@@ -1,0 +1,115 @@
+{
+  "scene_id": 40,
+  "media": "video",
+  "scene_duration_s": 8.0,
+  "narration": "NASA's Magellan spacecraft mapped Venus by radar from 1990 to 1992, and those maps are still being studied.",
+  "visual_brief": "Magellan spacecraft hardware and its radar mapping swaths, moving flyover of volcanoes.",
+  "purpose": "evidence",
+  "nasa_query": "Magellan spacecraft",
+  "candidates": [
+    {
+      "index": 0,
+      "file": "bolumler/2026-12-01-did-venus-eat-its-own-moon-two-2026-studies-kane-a/adaylar/scene_040/aday_0.jpg",
+      "nasa_id": "The Crew-3 Astronauts Return From the Space Station on This Week @NASA – May 6, 2022",
+      "title": "The Crew-3 Astronauts Return From the Space Station on This Week @NASA – May 6, 2022",
+      "center": "HQ",
+      "date": "2022-05-06",
+      "description": "The Crew-3 astronauts return from the space station, the spacecraft for another commercial crew mission is on the move, and discussing NASA’s budget … a few of the stories to tell you about – This Week at NASA!",
+      "links": [
+        "https://images-assets.nasa.gov/video/The Crew-3 Astronauts Return From the Space Station on This Week @NASA – May 6, 2022/The Crew-3 Astronauts Return From the Space Station on This Week @NASA – May 6, 2022~large.jpg",
+        "https://images-assets.nasa.gov/video/The Crew-3 Astronauts Return From the Space Station on This Week @NASA – May 6, 2022/The Crew-3 Astronauts Return From the Space Station on This Week @NASA – May 6, 2022~medium.jpg",
+        "https://images-assets.nasa.gov/video/The Crew-3 Astronauts Return From the Space Station on This Week @NASA – May 6, 2022/The Crew-3 Astronauts Return From the Space Station on This Week @NASA – May 6, 2022~small.jpg",
+        "https://images-assets.nasa.gov/video/The Crew-3 Astronauts Return From the Space Station on This Week @NASA – May 6, 2022/The Crew-3 Astronauts Return From the Space Station on This Week @NASA – May 6, 2022~thumb.jpg"
+      ],
+      "media": "video",
+      "source": "nasa-video",
+      "mp4": [
+        "http://images-assets.nasa.gov/video/The Crew-3 Astronauts Return From the Space Station on This Week @NASA – May 6, 2022/The Crew-3 Astronauts Return From the Space Station on This Week @NASA – May 6, 2022~large.mp4",
+        "http://images-assets.nasa.gov/video/The Crew-3 Astronauts Return From the Space Station on This Week @NASA – May 6, 2022/The Crew-3 Astronauts Return From the Space Station on This Week @NASA – May 6, 2022~medium.mp4",
+        "http://images-assets.nasa.gov/video/The Crew-3 Astronauts Return From the Space Station on This Week @NASA – May 6, 2022/The Crew-3 Astronauts Return From the Space Station on This Week @NASA – May 6, 2022~mobile.mp4",
+        "http://images-assets.nasa.gov/video/The Crew-3 Astronauts Return From the Space Station on This Week @NASA – May 6, 2022/The Crew-3 Astronauts Return From the Space Station on This Week @NASA – May 6, 2022~small.mp4",
+        "http://images-assets.nasa.gov/video/The Crew-3 Astronauts Return From the Space Station on This Week @NASA – May 6, 2022/The Crew-3 Astronauts Return From the Space Station on This Week @NASA – May 6, 2022~preview.mp4",
+        "http://images-assets.nasa.gov/video/The Crew-3 Astronauts Return From the Space Station on This Week @NASA – May 6, 2022/The Crew-3 Astronauts Return From the Space Station on This Week @NASA – May 6, 2022~orig.mp4"
+      ],
+      "duration_s": 223.0,
+      "width": 1920,
+      "height": 1080
+    },
+    {
+      "index": 1,
+      "file": "bolumler/2026-12-01-did-venus-eat-its-own-moon-two-2026-studies-kane-a/adaylar/scene_040/aday_1.jpg",
+      "nasa_id": "SVS-10904",
+      "title": "Love's Terrain",
+      "center": "NASA SVS",
+      "date": "2012-02-14",
+      "description": "Over centuries, the planet second closest to the sun was known by many names: Ishtar, Ouaiti, Hesperus, Aphrodite. But just as with the heart's memory one name prevails. In honor of Valentine's Day, homage is paid to the celestial sphere that personifies the mythological goddess of love and beauty—V",
+      "links": [
+        "https://svs.gsfc.nasa.gov/vis/a010000/a010900/a010904/COVER_1024x576.jpg"
+      ],
+      "media": "video",
+      "source": "svs",
+      "video_url": "https://svs.gsfc.nasa.gov/vis/a010000/a010900/a010904/3728_Venus_music-540-MASTER_high.mp4",
+      "duration_s": 60.0,
+      "width": 960,
+      "height": 540,
+      "credit_line": "NASA's Scientific Visualization Studio",
+      "page": "https://svs.gsfc.nasa.gov/10904/"
+    },
+    {
+      "index": 2,
+      "file": "bolumler/2026-12-01-did-venus-eat-its-own-moon-two-2026-studies-kane-a/adaylar/scene_040/aday_2.jpg",
+      "nasa_id": "SVS-3728",
+      "title": "Magellan: Venus False-Color Terrain",
+      "center": "NASA SVS",
+      "date": "2010-06-17",
+      "description": "This animation is a brief tour of the global terrain of the planet Venus as revealed by radar onboard the Magellan spacecraft. The height of the terrain is color-coded, with blues and greens representing low altitudes and reds representing high altitudes. Highlighted are two large \"continents,\" or h",
+      "links": [
+        "https://svs.gsfc.nasa.gov/vis/a000000/a003700/a003728/venus.0760.jpg"
+      ],
+      "media": "video",
+      "source": "svs",
+      "video_url": "https://svs.gsfc.nasa.gov/vis/a000000/a003700/a003728/venus_topo_720p.mp4",
+      "duration_s": 60.0,
+      "width": 1280,
+      "height": 720,
+      "credit_line": "NASA's Scientific Visualization Studio",
+      "page": "https://svs.gsfc.nasa.gov/3728/"
+    },
+    {
+      "index": 3,
+      "file": "bolumler/2026-12-01-did-venus-eat-its-own-moon-two-2026-studies-kane-a/adaylar/scene_040/aday_3.jpg",
+      "nasa_id": "s30-71-063",
+      "title": "IUS with Magellan spacecraft drifts into space after STS-30 deployment",
+      "center": "JSC",
+      "date": "1989-05-04",
+      "description": "STS030-71-063 (4 May 1989) --- This scene is one of two released by NASA showing the process of solar array panel deployment on the Magellan spacecraft. Panels are not fully extended in this frame. The spacecraft had earlier been released by the STS-30 crewmembers to begin its long journey to the pl",
+      "links": [
+        "https://images-assets.nasa.gov/image/s30-71-063/s30-71-063~medium.jpg",
+        "https://images-assets.nasa.gov/image/s30-71-063/s30-71-063~small.jpg",
+        "https://images-assets.nasa.gov/image/s30-71-063/s30-71-063~thumb.jpg",
+        "https://images-assets.nasa.gov/image/s30-71-063/s30-71-063~large.jpg",
+        "https://images-assets.nasa.gov/image/s30-71-063/s30-71-063~orig.jpg"
+      ],
+      "media": "photo",
+      "source": "nasa"
+    },
+    {
+      "index": 4,
+      "file": "bolumler/2026-12-01-did-venus-eat-its-own-moon-two-2026-studies-kane-a/adaylar/scene_040/aday_4.jpg",
+      "nasa_id": "s30-71-052",
+      "title": "STS-30 deployment of inertial upper stage (IUS) with Magellan spacecraft",
+      "center": "JSC",
+      "date": "1989-05-04",
+      "description": "STS030-71-052 (4 May 1989) --- In the early evening hours of the Space Shuttle Atlantis' first day in space for the four-day mission, the Magellan spacecraft begins its long journey to the planet Venus for an extensive radar mapping mission. The scene was photographed through Atlantis' aft flight de",
+      "links": [
+        "https://images-assets.nasa.gov/image/s30-71-052/s30-71-052~medium.jpg",
+        "https://images-assets.nasa.gov/image/s30-71-052/s30-71-052~small.jpg",
+        "https://images-assets.nasa.gov/image/s30-71-052/s30-71-052~thumb.jpg",
+        "https://images-assets.nasa.gov/image/s30-71-052/s30-71-052~large.jpg",
+        "https://images-assets.nasa.gov/image/s30-71-052/s30-71-052~orig.jpg"
+      ],
+      "media": "photo",
+      "source": "nasa"
+    }
+  ]
+}

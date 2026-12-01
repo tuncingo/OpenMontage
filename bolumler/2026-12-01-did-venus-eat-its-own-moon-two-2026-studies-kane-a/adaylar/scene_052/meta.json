@@ -1,0 +1,83 @@
+{
+  "scene_id": 52,
+  "media": "photo",
+  "scene_duration_s": 7.0,
+  "narration": "Here is why the preprint and journal versions matter. A preprint is posted before peer review.",
+  "visual_brief": "Timeline with preprint left of a peer review gate, journal after it.",
+  "purpose": "explain",
+  "nasa_query": "Venus Magellan globe",
+  "candidates": [
+    {
+      "index": 0,
+      "file": "bolumler/2026-12-01-did-venus-eat-its-own-moon-two-2026-studies-kane-a/adaylar/scene_052/aday_0.jpg",
+      "nasa_id": "PIA00252",
+      "title": "Venus - Computer Simulated Global View of Northern Hemisphere",
+      "center": "JPL",
+      "date": "1996-03-14",
+      "description": "The northern hemisphere is displayed in this global view of the surface of Venus. NASA Magellan synthetic aperture radar mosaics from the first cycle of Magellan mapping were mapped onto a computer-simulated globe to create this image. http://photojournal.jpl.nasa.gov/catalog/PIA00252",
+      "links": [
+        "https://images-assets.nasa.gov/image/PIA00252/PIA00252~medium.jpg",
+        "https://images-assets.nasa.gov/image/PIA00252/PIA00252~small.jpg",
+        "https://images-assets.nasa.gov/image/PIA00252/PIA00252~thumb.jpg",
+        "https://images-assets.nasa.gov/image/PIA00252/PIA00252~large.jpg",
+        "https://images-assets.nasa.gov/image/PIA00252/PIA00252~orig.jpg"
+      ],
+      "media": "photo",
+      "source": "nasa"
+    },
+    {
+      "index": 1,
+      "file": "bolumler/2026-12-01-did-venus-eat-its-own-moon-two-2026-studies-kane-a/adaylar/scene_052/aday_1.jpg",
+      "nasa_id": "PIA00257",
+      "title": "Venus - Computer Simulated Global View Centered at 0 Degrees East Longitude",
+      "center": "JPL",
+      "date": "1996-03-14",
+      "description": "This global view of the surface of Venus is centered at 0 degrees east longitude. NASA Magellan synthetic aperture radar mosaics from the first cycle of Magellan mapping were mapped onto a computer-simulated globe to create this image. http://photojournal.jpl.nasa.gov/catalog/PIA00257",
+      "links": [
+        "https://images-assets.nasa.gov/image/PIA00257/PIA00257~medium.jpg",
+        "https://images-assets.nasa.gov/image/PIA00257/PIA00257~small.jpg",
+        "https://images-assets.nasa.gov/image/PIA00257/PIA00257~thumb.jpg",
+        "https://images-assets.nasa.gov/image/PIA00257/PIA00257~large.jpg",
+        "https://images-assets.nasa.gov/image/PIA00257/PIA00257~orig.jpg"
+      ],
+      "media": "photo",
+      "source": "nasa"
+    },
+    {
+      "index": 2,
+      "file": "bolumler/2026-12-01-did-venus-eat-its-own-moon-two-2026-studies-kane-a/adaylar/scene_052/aday_2.jpg",
+      "nasa_id": "PIA03167",
+      "title": "Venus Hemispherical Globes with place names",
+      "center": "JPL",
+      "date": "2001-08-27",
+      "description": "The images used for the base of this globe show the northern and southern hemispheres of Venus as revealed by more than a decade of radar investigations culminating in the 1990-1994 NASA Magellan mission.",
+      "links": [
+        "https://images-assets.nasa.gov/image/PIA03167/PIA03167~medium.jpg",
+        "https://images-assets.nasa.gov/image/PIA03167/PIA03167~small.jpg",
+        "https://images-assets.nasa.gov/image/PIA03167/PIA03167~thumb.jpg",
+        "https://images-assets.nasa.gov/image/PIA03167/PIA03167~large.jpg",
+        "https://images-assets.nasa.gov/image/PIA03167/PIA03167~orig.jpg"
+      ],
+      "media": "photo",
+      "source": "nasa"
+    },
+    {
+      "index": 3,
+      "file": "bolumler/2026-12-01-did-venus-eat-its-own-moon-two-2026-studies-kane-a/adaylar/scene_052/aday_3.jpg",
+      "nasa_id": "PIA03151",
+      "title": "Venus Hemispherical Globes",
+      "center": "JPL",
+      "date": "2001-03-15",
+      "description": "The images used for the base of this globe show the northern and southern hemispheres of Venus as revealed by more than a decade of radar investigations culminating in the 1990-1994 NASA Magellan mission.",
+      "links": [
+        "https://images-assets.nasa.gov/image/PIA03151/PIA03151~medium.jpg",
+        "https://images-assets.nasa.gov/image/PIA03151/PIA03151~small.jpg",
+        "https://images-assets.nasa.gov/image/PIA03151/PIA03151~thumb.jpg",
+        "https://images-assets.nasa.gov/image/PIA03151/PIA03151~large.jpg",
+        "https://images-assets.nasa.gov/image/PIA03151/PIA03151~orig.jpg"
+      ],
+      "media": "photo",
+      "source": "nasa"
+    }
+  ]
+}

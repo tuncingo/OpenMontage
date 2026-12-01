@@ -1,0 +1,80 @@
+{
+  "scene_id": 11,
+  "media": "photo",
+  "scene_duration_s": 5.0,
+  "narration": "And if it existed, what tore it apart may not have been a collision.",
+  "visual_brief": "A drawn, dashed hypothetical moon beside Venus with a faint question mark path; clearly labelled Illustration.",
+  "purpose": "transition",
+  "nasa_query": "Venus Pioneer",
+  "candidates": [
+    {
+      "index": 0,
+      "file": "bolumler/2026-12-01-did-venus-eat-its-own-moon-two-2026-studies-kane-a/adaylar/scene_011/aday_0.jpg",
+      "nasa_id": "PIA00093",
+      "title": "Perspective View of Ishtar Terra",
+      "center": "JPL",
+      "date": "1998-06-03",
+      "description": "This perspective view of Ishtar Terra was derived from data obtained by NASA's Pioneer Venus spacecraft altimetry radar instrument. http://photojournal.jpl.nasa.gov/catalog/PIA00093",
+      "links": [
+        "https://images-assets.nasa.gov/image/PIA00093/PIA00093~thumb.jpg",
+        "https://images-assets.nasa.gov/image/PIA00093/PIA00093~orig.jpg"
+      ],
+      "media": "photo",
+      "source": "nasa"
+    },
+    {
+      "index": 1,
+      "file": "bolumler/2026-12-01-did-venus-eat-its-own-moon-two-2026-studies-kane-a/adaylar/scene_011/aday_1.jpg",
+      "nasa_id": "S91-50688",
+      "title": "Global view of Venus from Magellan, Pioneer, and Venera data",
+      "center": "JSC",
+      "date": "1991-10-29",
+      "description": "This global view of Venus, centered at 270 degrees east longitude, is a compilation of data from several sources. Magellan synthetic aperature radar mosaics from the first cycle of Magellan mapping are mapped onto a computer-simulated globe to create the image. Data gaps are filled with Pioneer-Venu",
+      "links": [
+        "https://images-assets.nasa.gov/image/S91-50688/S91-50688~medium.jpg",
+        "https://images-assets.nasa.gov/image/S91-50688/S91-50688~small.jpg",
+        "https://images-assets.nasa.gov/image/S91-50688/S91-50688~thumb.jpg",
+        "https://images-assets.nasa.gov/image/S91-50688/S91-50688~large.jpg",
+        "https://images-assets.nasa.gov/image/S91-50688/S91-50688~orig.jpg"
+      ],
+      "media": "photo",
+      "source": "nasa"
+    },
+    {
+      "index": 2,
+      "file": "bolumler/2026-12-01-did-venus-eat-its-own-moon-two-2026-studies-kane-a/adaylar/scene_011/aday_2.jpg",
+      "nasa_id": "PIA00464",
+      "title": "Venus - Magellan Data Superimposed on Pioneer Venus Data - Devana Chasma and Phoebe Regio",
+      "center": "JPL",
+      "date": "1996-09-26",
+      "description": "This image covers part of the 150 kilometer (90 mile) wide, 1 to 1.5 kilometer (0.6 to 0.9 mile) deep valley, Devana Chasma. The image is a composite of the first two orbits recorded by NASA's Magellan spacecraft in August 1990 superimposed on Pioneer Venus topography. This image is located at the i",
+      "links": [
+        "https://images-assets.nasa.gov/image/PIA00464/PIA00464~medium.jpg",
+        "https://images-assets.nasa.gov/image/PIA00464/PIA00464~small.jpg",
+        "https://images-assets.nasa.gov/image/PIA00464/PIA00464~thumb.jpg",
+        "https://images-assets.nasa.gov/image/PIA00464/PIA00464~large.jpg",
+        "https://images-assets.nasa.gov/image/PIA00464/PIA00464~orig.jpg"
+      ],
+      "media": "photo",
+      "source": "nasa"
+    },
+    {
+      "index": 3,
+      "file": "bolumler/2026-12-01-did-venus-eat-its-own-moon-two-2026-studies-kane-a/adaylar/scene_011/aday_3.jpg",
+      "nasa_id": "ARC-1980-A78-9095",
+      "title": "ARC-1980-A78-9095",
+      "center": "ARC",
+      "date": "1981-10-08",
+      "description": "Pioneer Venus Occp. Image 00118 Venus",
+      "links": [
+        "https://images-assets.nasa.gov/image/ARC-1980-A78-9095/ARC-1980-A78-9095~medium.jpg",
+        "https://images-assets.nasa.gov/image/ARC-1980-A78-9095/ARC-1980-A78-9095~small.jpg",
+        "https://images-assets.nasa.gov/image/ARC-1980-A78-9095/ARC-1980-A78-9095~thumb.jpg",
+        "https://images-assets.nasa.gov/image/ARC-1980-A78-9095/ARC-1980-A78-9095~large.jpg",
+        "https://images-assets.nasa.gov/image/ARC-1980-A78-9095/ARC-1980-A78-9095~orig.jpg"
+      ],
+      "media": "photo",
+      "source": "nasa"
+    }
+  ]
+}

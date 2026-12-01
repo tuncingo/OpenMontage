@@ -1,0 +1,112 @@
+{
+  "selections": [
+    {
+      "scene_id": 25,
+      "chosen": 0,
+      "focus_x": 0.5,
+      "start_s": 0,
+      "fit_score": 3,
+      "reason": "Kayıt, Venus veya Ay ile ilgili değil; nötron yıldızı birleşmesinin renkli ve sinematik bir SVS animasyonu, yalnızca genel kozmik atmosfer için kabul edilebilir.",
+      "issues": ["Gezegene yaklaşan ay temasını doğrudan karşılamıyor.", "Venus görüntüsü içeren uygun bir klip bulunamadı; kompozisyonda çizim (Illustration etiketi) ile desteklenmesi önerilir."]
+    },
+    {
+      "scene_id": 26,
+      "chosen": 0,
+      "focus_x": 0.45,
+      "start_s": 0,
+      "fit_score": 6,
+      "reason": "Pioneer Venus yörünge aracının sarı Venus arka planı önünde çizilmiş NASA sanat eseri, sahnenin koyu Venus arka planı ve bilimsel tonuna uyuyor.",
+      "issues": ["Sahne tek bir makale/önbaskı-dergi şeması istiyor; fotoğraf sadece arka plan olarak kullanılabilir, şema üst katman olarak eklenmeli.", "Fotoğraf sanat eseri (illüstrasyon), gerçek fotoğraf değil."]
+    },
+    {
+      "scene_id": 27,
+      "chosen": 3,
+      "focus_x": 0.5,
+      "start_s": 0,
+      "fit_score": 8,
+      "reason": "Cassini'nin son görevinden, halkaları arkadan aydınlatılmış Satürn'ü gösteren 1280x720 sinematik klip; Roche sınırı anlatımına uygun ve metin içermiyor.",
+      "issues": ["Klip 220 sn olup sahneden uzun; ilk kareleri kontrol edip gerekirse başlangıç kaydırılmalı."]
+    },
+    {
+      "scene_id": 28,
+      "chosen": 0,
+      "focus_x": 0.5,
+      "start_s": 0,
+      "fit_score": 5,
+      "reason": "Magellan radar verisinden oluşturulmuş turuncu Venus küresi, Venus'un gövdesini göstermek için uygun bir arka plan; ancak ölçek halkası 17.000 km gösterimi için yine de diyagram gerekir.",
+      "issues": ["Sahnenin ölçek diyagramı (17.000 km kesikli halka) fotoğrafta yok; diyagram katmanı eklenmeli.", "Fotoğraf yalnızca Venus yüzeyini gösteriyor, ölçek bilgisi taşımıyor."]
+    },
+    {
+      "scene_id": 29,
+      "chosen": 2,
+      "focus_x": 0.4,
+      "start_s": 0,
+      "fit_score": 5,
+      "reason": "Hubble'ın ultraviyole görüntüsünde Venus bulut tepeleri, bulut üstü seviyesini gösteren renkli ve uygun bir fotoğraf.",
+      "issues": ["Uygun Venus klibi yok; fotoğraf kullanıldı.", "Önizleme küçük (170x248); tam çözünürlük dosyasının kullanılabilirliği kontrol edilmeli.", "Bulut tepesi ile sınır arasındaki boşluk ve 11.000 km işareti için diyagram katmanı gerekir."]
+    },
+    {
+      "scene_id": 30,
+      "chosen": -1,
+      "focus_x": 0.5,
+      "start_s": 0,
+      "fit_score": 2,
+      "reason": "Hiçbir aday Ay'ın gelgit kuvveti nedeniyle yumurta şekline dönüşmesini göstermiyor; Io/Galileo görüntüleri konuyla ilgisiz.",
+      "issues": ["Uygun aday yok; diyagram yedeği kullanılmalı (yapay zeka görseli değil).", "Io ve Galileo görselleri gelgit uzanması ile ilgisiz."]
+    },
+    {
+      "scene_id": 31,
+      "chosen": 0,
+      "focus_x": 0.38,
+      "start_s": 0,
+      "fit_score": 8,
+      "reason": "Satürn'ün halkalarından madde kaybını gösteren 1920x1080 SVS klibi; sahnenin gezegen etrafındaki parlak enkaz halkası ve içe düşen akıntı anlatımına çok uygun.",
+      "issues": ["Klip 104 sn, sahne 8 sn; yeterli uzunlukta.", "Venus değil Satürn gösteriyor; anlatım Venus ile ilişkilendirilmeli."]
+    },
+    {
+      "scene_id": 33,
+      "chosen": 3,
+      "focus_x": 0.5,
+      "start_s": 0,
+      "fit_score": 5,
+      "reason": "Magellan verisinden Venus kutup görünümü, sahnenin Venus'un ters dönüşünü kutup bakışıyla göstermesine uygun; uygun Venus klibi bulunamadığı için fotoğraf kullanıldı.",
+      "issues": ["Uygun video yok; fotoğraf kullanıldı.", "Ters dönüş oku (dönüş yönü) için üst katman gerekir.", "Renkli topografik ölçek çubuğu kadrajda kalıyor; kırpma gerekebilir."]
+    },
+    {
+      "scene_id": 34,
+      "chosen": 0,
+      "focus_x": 0.42,
+      "start_s": 0,
+      "fit_score": 9,
+      "reason": "Goldstone Derin Uzay Ağı antenlerinin güneşli mavi gökyüzü altındaki gerçek donanım fotoğrafı, sahnenin radar ölçümleri anlatımına birebir uyuyor.",
+      "issues": []
+    },
+    {
+      "scene_id": 35,
+      "chosen": -1,
+      "focus_x": 0.5,
+      "start_s": 0,
+      "fit_score": 1,
+      "reason": "Tek aday olan HoloGlobe klibi 640x480 çözünürlükte ve üzerinde büyük başlık metni var; kullanılamaz.",
+      "issues": ["Uygun aday yok; diyagram yedeği kullanılmalı (243 gün etiketli Venus radar küresi).", "Aday 1280x720 şartını karşılamıyor ve başlık metni içeriyor."]
+    },
+    {
+      "scene_id": 36,
+      "chosen": -1,
+      "focus_x": 0.5,
+      "start_s": 0,
+      "fit_score": 2,
+      "reason": "Adaylardan biri ilgisiz manyetik yeniden bağlanma, diğeri Dünya'nın kutup hareketi grafiği; Venus'un gün uzunluğu değişimini göstermiyor.",
+      "issues": ["Uygun aday yok; diyagram yedeği kullanılmalı, yapay zeka görseli kullanılmamalı.", "Kutup hareketi grafiği Dünya'ya ait ve veri grafiği gibi duruyor."]
+    },
+    {
+      "scene_id": 37,
+      "chosen": -1,
+      "focus_x": 0.5,
+      "start_s": 0,
+      "fit_score": 2,
+      "reason": "Venus elektrik rüzgârı klibinin önizlemesi çizgisel 'VENUS' ve 'EARTH' etiketleri taşıyor; diğer adaylar Mars, düşük çözünürlük veya insan görüntüsü.",
+      "issues": ["Uygun aday yok; diyagram yedeği kullanılmalı.", "GSFC_20160620_Venus_m12208_ElectricWind klibi (159 sn) gövdede etiket olmadan bir kare bulunursa alternatif olabilir; önizlemedeki etiketler kaldırılamıyor.", "Hızlı Venus bulut zaman atlamalı klip bulunamadı."]
+    }
+  ]
+}

@@ -1,0 +1,108 @@
+{
+  "scene_id": 15,
+  "media": "video",
+  "scene_duration_s": 7.0,
+  "narration": "First, the big caveat. The paper does not show that Venus ever had a moon.",
+  "visual_brief": "A calm, wide view of the colourful Venus globe from Mariner 10, quiet and honest tone.",
+  "purpose": "explain",
+  "nasa_query": "Mariner 10 Venus",
+  "candidates": [
+    {
+      "index": 0,
+      "file": "bolumler/2026-12-01-did-venus-eat-its-own-moon-two-2026-studies-kane-a/adaylar/scene_015/aday_0.jpg",
+      "nasa_id": "ksc_020105_why_jpl",
+      "title": "KSC-05-S-00036",
+      "center": "KSC",
+      "date": "2005-02-03",
+      "description": "With a reputation for ingenious creativity and clever innovation, NASA's Jet Propulsion Laboratory in California is a center known for its daring robotic missions to Mars and beyond. JPL's prosperous history dates back to the 1930s. The foundation for the laboratory was laid in the city of Pasadena ",
+      "links": [
+        "https://images-assets.nasa.gov/video/ksc_020105_why_jpl/ksc_020105_why_jpl~small.jpg",
+        "https://images-assets.nasa.gov/video/ksc_020105_why_jpl/ksc_020105_why_jpl~thumb.jpg"
+      ],
+      "media": "video",
+      "source": "nasa-video",
+      "mp4": [
+        "http://images-assets.nasa.gov/video/ksc_020105_why_jpl/ksc_020105_why_jpl~mobile.mp4",
+        "http://images-assets.nasa.gov/video/ksc_020105_why_jpl/ksc_020105_why_jpl~preview.mp4",
+        "http://images-assets.nasa.gov/video/ksc_020105_why_jpl/ksc_020105_why_jpl~orig.mp4"
+      ],
+      "duration_s": 343.6,
+      "width": 320,
+      "height": 212
+    },
+    {
+      "index": 1,
+      "file": "bolumler/2026-12-01-did-venus-eat-its-own-moon-two-2026-studies-kane-a/adaylar/scene_015/aday_1.jpg",
+      "nasa_id": "SVS-12024",
+      "title": "President of South Korea to Visit NASA Goddard",
+      "center": "NASA SVS",
+      "date": "2015-10-12",
+      "description": "As part of her visit to the United States, President Park Geun-hye of South Korea visited NASA’s Goddard Space Flight Center in Greenbelt, Md. on Wednesday, Oct. 14, 2015. She was welcomed by Goddard Center Director Christopher Scolese and the First Lady of Maryland, Yumi Hogan. She was also greeted",
+      "links": [
+        "https://svs.gsfc.nasa.gov/vis/a010000/a012000/a012024/SoKorean_President_Visit.jpeg"
+      ],
+      "media": "video",
+      "source": "svs",
+      "video_url": "https://svs.gsfc.nasa.gov/vis/a010000/a012000/a012024/NASA_PODCAST_SoKorean_President_Visit_VX-210366_ipod_sm.mp4",
+      "duration_s": 67.1,
+      "width": 320,
+      "height": 240,
+      "credit_line": "NASA's Scientific Visualization Studio",
+      "page": "https://svs.gsfc.nasa.gov/12024/"
+    },
+    {
+      "index": 2,
+      "file": "bolumler/2026-12-01-did-venus-eat-its-own-moon-two-2026-studies-kane-a/adaylar/scene_015/aday_2.jpg",
+      "nasa_id": "SVS-10904",
+      "title": "Love's Terrain",
+      "center": "NASA SVS",
+      "date": "2012-02-14",
+      "description": "Over centuries, the planet second closest to the sun was known by many names: Ishtar, Ouaiti, Hesperus, Aphrodite. But just as with the heart's memory one name prevails. In honor of Valentine's Day, homage is paid to the celestial sphere that personifies the mythological goddess of love and beauty—V",
+      "links": [
+        "https://svs.gsfc.nasa.gov/vis/a010000/a010900/a010904/COVER_1024x576.jpg"
+      ],
+      "media": "video",
+      "source": "svs",
+      "video_url": "https://svs.gsfc.nasa.gov/vis/a010000/a010900/a010904/3728_Venus_music-540-MASTER_high.mp4",
+      "duration_s": 60.0,
+      "width": 960,
+      "height": 540,
+      "credit_line": "NASA's Scientific Visualization Studio",
+      "page": "https://svs.gsfc.nasa.gov/10904/"
+    },
+    {
+      "index": 3,
+      "file": "bolumler/2026-12-01-did-venus-eat-its-own-moon-two-2026-studies-kane-a/adaylar/scene_015/aday_3.jpg",
+      "nasa_id": "PIA23791",
+      "title": "Venus from Mariner 10",
+      "center": "JPL",
+      "date": "2020-06-08",
+      "description": "As it sped away from Venus, NASA's Mariner 10 spacecraft captured this seemingly peaceful view of a planet the size of Earth, wrapped in a dense, global cloud layer. But, contrary to its serene appearance, the clouded globe of Venus is a world of intense heat, crushing atmospheric pressure and cloud",
+      "links": [
+        "https://images-assets.nasa.gov/image/PIA23791/PIA23791~small.jpg",
+        "https://images-assets.nasa.gov/image/PIA23791/PIA23791~thumb.jpg",
+        "https://images-assets.nasa.gov/image/PIA23791/PIA23791~orig.jpg"
+      ],
+      "media": "photo",
+      "source": "nasa"
+    },
+    {
+      "index": 4,
+      "file": "bolumler/2026-12-01-did-venus-eat-its-own-moon-two-2026-studies-kane-a/adaylar/scene_015/aday_4.jpg",
+      "nasa_id": "PIA02236",
+      "title": "Mercury: Photomosaic of the Kuiper Quadrangle H-6",
+      "center": "JPL",
+      "date": "2000-01-19",
+      "description": "The Kuiper Quadrangle was named in memory of Dr. Gerard Kuiper, an imaging team member, and well-known astronomer, of NASA Mariner 10 Venus/Mercury. The Kuiper crater is seen left of center in this image.",
+      "links": [
+        "https://images-assets.nasa.gov/image/PIA02236/PIA02236~medium.jpg",
+        "https://images-assets.nasa.gov/image/PIA02236/PIA02236~small.jpg",
+        "https://images-assets.nasa.gov/image/PIA02236/PIA02236~thumb.jpg",
+        "https://images-assets.nasa.gov/image/PIA02236/PIA02236~large.jpg",
+        "https://images-assets.nasa.gov/image/PIA02236/PIA02236~orig.jpg"
+      ],
+      "media": "photo",
+      "source": "nasa"
+    }
+  ]
+}

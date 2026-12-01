@@ -1,0 +1,143 @@
+{
+  "scene_id": 14,
+  "media": "video",
+  "scene_duration_s": 5.0,
+  "narration": "And what tore it apart was not a collision. It was tides.",
+  "visual_brief": "Ocean tides on Earth animated from space, then a bulge stretching a planet: the idea of tides as the force.",
+  "purpose": "explain",
+  "nasa_query": "ocean tides Earth",
+  "candidates": [
+    {
+      "index": 0,
+      "file": "bolumler/2026-12-01-did-venus-eat-its-own-moon-two-2026-studies-kane-a/adaylar/scene_014/aday_0.jpg",
+      "nasa_id": "GSFC_20161212_Tidal_m12450_Magnetic",
+      "title": "Ocean Tides and Magnetic Fields",
+      "center": "GSFC",
+      "date": "2016-12-12",
+      "description": "Earth’s magnetic field is built up from many contributing sources ranging from the planet’s core to the magnetosphere in space. Untangling and identifying the different sources allows geomagnetic scientists to gather information about the individual processes that combine to create the full field. O",
+      "links": [
+        "https://images-assets.nasa.gov/video/GSFC_20161212_Tidal_m12450_Magnetic/GSFC_20161212_Tidal_m12450_Magnetic~large.jpg",
+        "https://images-assets.nasa.gov/video/GSFC_20161212_Tidal_m12450_Magnetic/GSFC_20161212_Tidal_m12450_Magnetic~medium.jpg",
+        "https://images-assets.nasa.gov/video/GSFC_20161212_Tidal_m12450_Magnetic/GSFC_20161212_Tidal_m12450_Magnetic~small.jpg",
+        "https://images-assets.nasa.gov/video/GSFC_20161212_Tidal_m12450_Magnetic/GSFC_20161212_Tidal_m12450_Magnetic~thumb.jpg"
+      ],
+      "media": "video",
+      "source": "nasa-video",
+      "mp4": [
+        "http://images-assets.nasa.gov/video/GSFC_20161212_Tidal_m12450_Magnetic/GSFC_20161212_Tidal_m12450_Magnetic~large.mp4",
+        "http://images-assets.nasa.gov/video/GSFC_20161212_Tidal_m12450_Magnetic/GSFC_20161212_Tidal_m12450_Magnetic~medium.mp4",
+        "http://images-assets.nasa.gov/video/GSFC_20161212_Tidal_m12450_Magnetic/GSFC_20161212_Tidal_m12450_Magnetic~mobile.mp4",
+        "http://images-assets.nasa.gov/video/GSFC_20161212_Tidal_m12450_Magnetic/GSFC_20161212_Tidal_m12450_Magnetic~small.mp4",
+        "http://images-assets.nasa.gov/video/GSFC_20161212_Tidal_m12450_Magnetic/GSFC_20161212_Tidal_m12450_Magnetic~preview.mp4",
+        "http://images-assets.nasa.gov/video/GSFC_20161212_Tidal_m12450_Magnetic/GSFC_20161212_Tidal_m12450_Magnetic~orig.mp4"
+      ],
+      "duration_s": 53.0,
+      "width": 1920,
+      "height": 1080
+    },
+    {
+      "index": 1,
+      "file": "bolumler/2026-12-01-did-venus-eat-its-own-moon-two-2026-studies-kane-a/adaylar/scene_014/aday_1.jpg",
+      "nasa_id": "GSFC_20161212_Ocean_m12456_Heat",
+      "title": "Tracking Ocean Heat With Magnetic Fields",
+      "center": "GSFC",
+      "date": "2016-12-12",
+      "description": "As Earth warms, much of the extra heat is stored in the planet’s ocean – but monitoring the magnitude of that heat content is a difficult task. A surprising feature of the tides could help, however. Scientists at NASA’s Goddard Space Flight Center in Greenbelt, Maryland, are developing a new way to ",
+      "links": [
+        "https://images-assets.nasa.gov/video/GSFC_20161212_Ocean_m12456_Heat/GSFC_20161212_Ocean_m12456_Heat~large.jpg",
+        "https://images-assets.nasa.gov/video/GSFC_20161212_Ocean_m12456_Heat/GSFC_20161212_Ocean_m12456_Heat~medium.jpg",
+        "https://images-assets.nasa.gov/video/GSFC_20161212_Ocean_m12456_Heat/GSFC_20161212_Ocean_m12456_Heat~small.jpg",
+        "https://images-assets.nasa.gov/video/GSFC_20161212_Ocean_m12456_Heat/GSFC_20161212_Ocean_m12456_Heat~thumb.jpg"
+      ],
+      "media": "video",
+      "source": "nasa-video",
+      "mp4": [
+        "http://images-assets.nasa.gov/video/GSFC_20161212_Ocean_m12456_Heat/GSFC_20161212_Ocean_m12456_Heat~large.mp4",
+        "http://images-assets.nasa.gov/video/GSFC_20161212_Ocean_m12456_Heat/GSFC_20161212_Ocean_m12456_Heat~medium.mp4",
+        "http://images-assets.nasa.gov/video/GSFC_20161212_Ocean_m12456_Heat/GSFC_20161212_Ocean_m12456_Heat~mobile.mp4",
+        "http://images-assets.nasa.gov/video/GSFC_20161212_Ocean_m12456_Heat/GSFC_20161212_Ocean_m12456_Heat~small.mp4",
+        "http://images-assets.nasa.gov/video/GSFC_20161212_Ocean_m12456_Heat/GSFC_20161212_Ocean_m12456_Heat~preview.mp4",
+        "http://images-assets.nasa.gov/video/GSFC_20161212_Ocean_m12456_Heat/GSFC_20161212_Ocean_m12456_Heat~orig.mp4"
+      ],
+      "duration_s": 48.0,
+      "width": 1920,
+      "height": 1080
+    },
+    {
+      "index": 2,
+      "file": "bolumler/2026-12-01-did-venus-eat-its-own-moon-two-2026-studies-kane-a/adaylar/scene_014/aday_2.jpg",
+      "nasa_id": "SVS-14025",
+      "title": "Strong Winds Power Electric Fields in the Upper Atmosphere",
+      "center": "NASA SVS",
+      "date": "2021-11-29",
+      "description": "Using observations from NASA’s ICON mission, scientists presented the first direct measurements of Earth’s long-theorized dynamo on the edge of space: a wind-driven electrical generator that spans the globe 60-plus miles above our heads. The dynamo churns in the ionosphere, the electrically charged ",
+      "links": [
+        "https://svs.gsfc.nasa.gov/vis/a010000/a014000/a014025/14025_ICON_Tides.00001_print.jpg"
+      ],
+      "media": "video",
+      "source": "svs",
+      "video_url": "https://svs.gsfc.nasa.gov/vis/a010000/a014000/a014025/14025_ICON_Tides.mp4",
+      "duration_s": 170.7,
+      "width": 3840,
+      "height": 2160,
+      "credit_line": "NASA's Scientific Visualization Studio",
+      "page": "https://svs.gsfc.nasa.gov/14025/"
+    },
+    {
+      "index": 3,
+      "file": "bolumler/2026-12-01-did-venus-eat-its-own-moon-two-2026-studies-kane-a/adaylar/scene_014/aday_3.jpg",
+      "nasa_id": "SVS-13805",
+      "title": "Swift Links Neutrino to Star-destroying Black Hole",
+      "center": "NASA SVS",
+      "date": "2021-02-22",
+      "description": "Watch how a monster black hole ripping apart a star may have launched a ghost particle toward Earth. Astronomers have long predicted that tidal disruption events could produce high-energy neutrinos, nearly massless particles from outside our galaxy traveling close to the speed of light. One recent e",
+      "links": [
+        "https://svs.gsfc.nasa.gov/vis/a010000/a013800/a013805/AT2019dsg_prores_still.jpg"
+      ],
+      "media": "video",
+      "source": "svs",
+      "video_url": "https://svs.gsfc.nasa.gov/vis/a010000/a013800/a013805/AT2019dsg_HQ.mp4",
+      "duration_s": 168.6,
+      "width": 1920,
+      "height": 1080,
+      "credit_line": "NASA's Scientific Visualization Studio",
+      "page": "https://svs.gsfc.nasa.gov/13805/"
+    },
+    {
+      "index": 4,
+      "file": "bolumler/2026-12-01-did-venus-eat-its-own-moon-two-2026-studies-kane-a/adaylar/scene_014/aday_4.jpg",
+      "nasa_id": "s26-42-015",
+      "title": "Converging Oceaniac Internal Waves, Somalia, Africa",
+      "center": "JSC",
+      "date": "1988-10-03",
+      "description": "The arculate fronts of these apparently converging internal waves off the northeast coast of Somalia (11.5N, 51.5E) probably were produced by interaction with two parallel submarine canyons off the Horn of Africa. Internal waves are packets of tidally generated waves traveling within the ocean at va",
+      "links": [
+        "https://images-assets.nasa.gov/image/s26-42-015/s26-42-015~medium.jpg",
+        "https://images-assets.nasa.gov/image/s26-42-015/s26-42-015~small.jpg",
+        "https://images-assets.nasa.gov/image/s26-42-015/s26-42-015~thumb.jpg",
+        "https://images-assets.nasa.gov/image/s26-42-015/s26-42-015~large.jpg",
+        "https://images-assets.nasa.gov/image/s26-42-015/s26-42-015~orig.jpg"
+      ],
+      "media": "photo",
+      "source": "nasa"
+    },
+    {
+      "index": 5,
+      "file": "bolumler/2026-12-01-did-venus-eat-its-own-moon-two-2026-studies-kane-a/adaylar/scene_014/aday_5.jpg",
+      "nasa_id": "iss073e0426077",
+      "title": "The aurora australis appears above the Indian Ocean southwest of Australia",
+      "center": "JSC",
+      "date": "2025-07-26",
+      "description": "iss073e0426077 (July 26, 2025) --- The aurora australis appears to lap over the Earth like a tide washing ashore in this photograph taken at approximately 3:45 a.m. local time from the International Space Station as it orbited 269 miles above the Indian Ocean southwest of Australia.",
+      "links": [
+        "https://images-assets.nasa.gov/image/iss073e0426077/iss073e0426077~medium.jpg",
+        "https://images-assets.nasa.gov/image/iss073e0426077/iss073e0426077~small.jpg",
+        "https://images-assets.nasa.gov/image/iss073e0426077/iss073e0426077~thumb.jpg",
+        "https://images-assets.nasa.gov/image/iss073e0426077/iss073e0426077~large.jpg",
+        "https://images-assets.nasa.gov/image/iss073e0426077/iss073e0426077~orig.jpg"
+      ],
+      "media": "photo",
+      "source": "nasa"
+    }
+  ]
+}

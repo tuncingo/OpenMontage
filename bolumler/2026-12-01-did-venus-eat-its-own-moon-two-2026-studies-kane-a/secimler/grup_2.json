@@ -1,0 +1,107 @@
+{
+  "selections": [
+    {
+      "scene_id": 13,
+      "chosen": 1,
+      "focus_x": 0.5,
+      "fit_score": 5,
+      "reason": "Venüs bulutlarının turuncu yanlış renkli Galileo haritası, zaman aralığı grafiğinin arka planı olarak renkli bir gezegen dokusu sunuyor; ancak zaman aralığının kendisini göstermiyor.",
+      "issues": ["Fotoğraf yalnızca arka plan işlevi görür; zaman aralığı bandı ayrıca çizilmeli."]
+    },
+    {
+      "scene_id": 14,
+      "chosen": 3,
+      "focus_x": 0.7,
+      "start_s": 0,
+      "fit_score": 8,
+      "reason": "Bir yıldızın kara delik tarafından gelgit kuvvetleriyle parçalanışını gösteren renkli ve sinematik klip, 'sonucu gelgitti' anlatımıyla doğrudan örtüşüyor.",
+      "issues": ["Klip Dünya okyanus gelgitlerini değil, kara delik gelgit olayını gösteriyor; metin buna göre hizalanmalı."]
+    },
+    {
+      "scene_id": 15,
+      "chosen": 3,
+      "focus_x": 0.74,
+      "fit_score": 5,
+      "reason": "Mariner 10 Venüs görüntüsü sakin ve gezegen odaklı; video adaylarının ya çözünürlüğü (960x540) ya da konusu uygun değil, bu yüzden fotoğraf yedeği seçildi.",
+      "issues": ["Görüntü iki panelli ve küçük (640x312); dikey kırpmada sağdaki küre seçilmeli.", "Video yerine fotoğraf kullanılıyor."]
+    },
+    {
+      "scene_id": 16,
+      "chosen": 1,
+      "focus_x": 0.5,
+      "start_s": 0,
+      "fit_score": 6,
+      "reason": "Parker WISPR ile çekilmiş, radar renkli Venüs gece yüzü haritası Magellan havasına yakın, renkli ve bilimsel olarak uygun.",
+      "issues": ["Üst ortada küçük bir tarih damgası var; dikey kırpmada görünmemeli veya gizlenmeli."]
+    },
+    {
+      "scene_id": 17,
+      "chosen": 4,
+      "focus_x": 0.5,
+      "start_s": 8,
+      "fit_score": 6,
+      "reason": "Cosmic Cliffs bölgesinin 3B uçuşu renkli ve sinematik; açılıştaki başlık kartı start_s ile atlanarak kullanılabilir.",
+      "issues": ["Önizleme karesinde büyük başlık yazısı var; ilk 8 saniyenin bu kartı içermediği kontrol edilmeli."]
+    },
+    {
+      "scene_id": 18,
+      "chosen": 1,
+      "focus_x": 0.5,
+      "start_s": 0,
+      "fit_score": 5,
+      "reason": "Okyanus gelgitlerinin küresel animasyonu konuyla doğrudan ilgili; ancak gezegen-ay enerji takası diyagramının yerini tam tutmuyor.",
+      "issues": ["Kare üstte ve altta beyaz bant içeriyor; dikey kırpmada belirgin görünür.", "Alt ortada küçük '21:04' zaman etiketi var.", "Gezegen-ay enerji takası okları ayrıca çizilmeli."]
+    },
+    {
+      "scene_id": 19,
+      "chosen": 1,
+      "focus_x": 0.5,
+      "start_s": 0,
+      "fit_score": 7,
+      "reason": "Parlayan sarı Güneş ve yan flareler renkli ve sinematik; Güneş-Ay tutulması klibi Güneş ve Ay kaynaklarından bahseden anlatıma uygun.",
+      "issues": ["Kare yalnızca Güneş'i gösteriyor; iki gelgit kaynağının diyagramı ayrıca gerekiyor."]
+    },
+    {
+      "scene_id": 20,
+      "chosen": 0,
+      "focus_x": 0.4,
+      "start_s": 0,
+      "fit_score": 6,
+      "reason": "Ay yüzeyinin yakın planı ve kenarda görünen Dünya, Ay-Dünya sistemi temasını renkli ve kaliteli biçimde veriyor.",
+      "issues": ["Görüntü Ay'ın yakın çekimi; Ay'ın dışa doğru göçü yörünge diyagramıyla anlatılmalı."]
+    },
+    {
+      "scene_id": 21,
+      "chosen": 0,
+      "focus_x": 0.5,
+      "start_s": 0,
+      "fit_score": 8,
+      "reason": "ISS'ten çekilmiş, sakin ve mavi Dünya limbi ile bulutlar; kesit planı için ideal.",
+      "issues": []
+    },
+    {
+      "scene_id": 22,
+      "chosen": 0,
+      "focus_x": 0.5,
+      "start_s": 0,
+      "fit_score": 5,
+      "reason": "Orion Bulutsusu üzerinde uçuş, renkli ve dönen gaz yapılarıyla genç yıldız bölgesi havasını veriyor.",
+      "issues": ["Önizleme karesi jenerik kartını gösteriyor; klibin ilk saniyelerinin bulutsu olduğu kontrol edilmeli.", "Klip 'Dome Version' adı taşıyor; görüntü fisheye ise dikey kırpma bozulur."]
+    },
+    {
+      "scene_id": 23,
+      "chosen": 1,
+      "focus_x": 0.5,
+      "fit_score": 5,
+      "reason": "Renkli Magellan Venüs küresi, iki gelgit modeli ızgarasının arka planı olarak uygun; ızgara ve iki panel ayrıca çizilmeli.",
+      "issues": ["Fotoğraf grafiği göstermez, yalnızca arka plan işlevi görür."]
+    },
+    {
+      "scene_id": 24,
+      "chosen": -1,
+      "fit_score": 2,
+      "reason": "Adaylar Magellan radar haritaları ve kıyas görüntüleri; hızlı ve yavaş dönüşün iki çizilmiş durumunu göstermiyor, bu yüzden diyagram yedeği gerekli.",
+      "issues": ["Uygun arşiv görseli yok; diyagram yedeği kullanılmalı."]
+    }
+  ]
+}

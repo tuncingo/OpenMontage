@@ -1,0 +1,172 @@
+{
+  "scene_id": 21,
+  "media": "video",
+  "scene_duration_s": 4.0,
+  "narration": "In that situation, a planet tends to keep its moon.",
+  "visual_brief": "Earth from orbit glowing blue, calm and stable.",
+  "purpose": "cutaway",
+  "nasa_query": "Earth from space",
+  "candidates": [
+    {
+      "index": 0,
+      "file": "bolumler/2026-12-01-did-venus-eat-its-own-moon-two-2026-studies-kane-a/adaylar/scene_021/aday_0.jpg",
+      "nasa_id": "Earth Views from the International Space Station",
+      "title": "Earth Views from the International Space Station",
+      "center": "HQ",
+      "date": "2019-04-30",
+      "description": "The International Space Station’s High Definition Earth Viewing (HDEV) experiment is an external camera platform located on the Columbus module of the space station. In addition to providing beautiful views of Earth, one of the goals of HDEV is to monitor the longevity and quality of its image senso",
+      "links": [
+        "https://images-assets.nasa.gov/video/Earth Views from the International Space Station/Earth Views from the International Space Station~large.jpg",
+        "https://images-assets.nasa.gov/video/Earth Views from the International Space Station/Earth Views from the International Space Station~medium.jpg",
+        "https://images-assets.nasa.gov/video/Earth Views from the International Space Station/Earth Views from the International Space Station~small.jpg",
+        "https://images-assets.nasa.gov/video/Earth Views from the International Space Station/Earth Views from the International Space Station~thumb.jpg"
+      ],
+      "media": "video",
+      "source": "nasa-video",
+      "mp4": [
+        "http://images-assets.nasa.gov/video/Earth Views from the International Space Station/Earth Views from the International Space Station~large.mp4",
+        "http://images-assets.nasa.gov/video/Earth Views from the International Space Station/Earth Views from the International Space Station~medium.mp4",
+        "http://images-assets.nasa.gov/video/Earth Views from the International Space Station/Earth Views from the International Space Station~mobile.mp4",
+        "http://images-assets.nasa.gov/video/Earth Views from the International Space Station/Earth Views from the International Space Station~small.mp4",
+        "http://images-assets.nasa.gov/video/Earth Views from the International Space Station/Earth Views from the International Space Station~preview.mp4",
+        "http://images-assets.nasa.gov/video/Earth Views from the International Space Station/Earth Views from the International Space Station~orig.mp4"
+      ],
+      "duration_s": 200.8,
+      "width": 1280,
+      "height": 720
+    },
+    {
+      "index": 1,
+      "file": "bolumler/2026-12-01-did-venus-eat-its-own-moon-two-2026-studies-kane-a/adaylar/scene_021/aday_1.jpg",
+      "nasa_id": "JPL-20240109-NISARf-0001-Tracking Earth's Changes from Space",
+      "title": "NISAR: Tracking Earth’s Changes From Space (Mission Overview)",
+      "center": "JPL",
+      "date": "2024-01-09",
+      "description": "NASA and ISRO (Indian Space Research Organisation) have teamed up to create a powerful new space mission that will track our changing Earth in fine detail. The satellite, called NISAR, will use an advanced radar system to deepen our understanding of deforestation, shrinking glaciers and sea ice loss",
+      "links": [
+        "https://images-assets.nasa.gov/video/JPL-20240109-NISARf-0001-Tracking Earth's Changes from Space/JPL-20240109-NISARf-0001-Tracking Earth's Changes from Space~large.jpg",
+        "https://images-assets.nasa.gov/video/JPL-20240109-NISARf-0001-Tracking Earth's Changes from Space/JPL-20240109-NISARf-0001-Tracking Earth's Changes from Space~medium.jpg",
+        "https://images-assets.nasa.gov/video/JPL-20240109-NISARf-0001-Tracking Earth's Changes from Space/JPL-20240109-NISARf-0001-Tracking Earth's Changes from Space~small.jpg",
+        "https://images-assets.nasa.gov/video/JPL-20240109-NISARf-0001-Tracking Earth's Changes from Space/JPL-20240109-NISARf-0001-Tracking Earth's Changes from Space~thumb.jpg"
+      ],
+      "media": "video",
+      "source": "nasa-video",
+      "mp4": [
+        "http://images-assets.nasa.gov/video/JPL-20240109-NISARf-0001-Tracking Earth's Changes from Space/JPL-20240109-NISARf-0001-Tracking Earth's Changes from Space~large.mp4",
+        "http://images-assets.nasa.gov/video/JPL-20240109-NISARf-0001-Tracking Earth's Changes from Space/JPL-20240109-NISARf-0001-Tracking Earth's Changes from Space~medium.mp4",
+        "http://images-assets.nasa.gov/video/JPL-20240109-NISARf-0001-Tracking Earth's Changes from Space/JPL-20240109-NISARf-0001-Tracking Earth's Changes from Space~mobile.mp4",
+        "http://images-assets.nasa.gov/video/JPL-20240109-NISARf-0001-Tracking Earth's Changes from Space/JPL-20240109-NISARf-0001-Tracking Earth's Changes from Space~small.mp4",
+        "http://images-assets.nasa.gov/video/JPL-20240109-NISARf-0001-Tracking Earth's Changes from Space/JPL-20240109-NISARf-0001-Tracking Earth's Changes from Space~preview.mp4",
+        "http://images-assets.nasa.gov/video/JPL-20240109-NISARf-0001-Tracking Earth's Changes from Space/JPL-20240109-NISARf-0001-Tracking Earth's Changes from Space~orig.mp4",
+        "http://images-assets.nasa.gov/video/JPL-20240109-NISARf-0001-Tracking Earth's Changes from Space/JPL-20240109-NISARf-0001-Tracking Earth's Changes from Space~orig.mp4"
+      ],
+      "duration_s": 182.0,
+      "width": 3840,
+      "height": 2160
+    },
+    {
+      "index": 2,
+      "file": "bolumler/2026-12-01-did-venus-eat-its-own-moon-two-2026-studies-kane-a/adaylar/scene_021/aday_2.jpg",
+      "nasa_id": "Safe Return to Earth from the Space Station on This Week @NASA – April 17, 2021",
+      "title": "Safe Return to Earth from the Space Station on This Week @NASA – April 17, 2021",
+      "center": "HQ",
+      "date": "2021-04-17",
+      "description": "A safe return to Earth from the space station, greeting the astronauts of the next Commercial Crew flight, and an update on the development of a human lunar landing system … a few of the stories to tell you about – This Week at NASA!",
+      "links": [
+        "https://images-assets.nasa.gov/video/Safe Return to Earth from the Space Station on This Week @NASA – April 17, 2021/Safe Return to Earth from the Space Station on This Week @NASA – April 17, 2021~large.jpg",
+        "https://images-assets.nasa.gov/video/Safe Return to Earth from the Space Station on This Week @NASA – April 17, 2021/Safe Return to Earth from the Space Station on This Week @NASA – April 17, 2021~medium.jpg",
+        "https://images-assets.nasa.gov/video/Safe Return to Earth from the Space Station on This Week @NASA – April 17, 2021/Safe Return to Earth from the Space Station on This Week @NASA – April 17, 2021~small.jpg",
+        "https://images-assets.nasa.gov/video/Safe Return to Earth from the Space Station on This Week @NASA – April 17, 2021/Safe Return to Earth from the Space Station on This Week @NASA – April 17, 2021~thumb.jpg"
+      ],
+      "media": "video",
+      "source": "nasa-video",
+      "mp4": [
+        "http://images-assets.nasa.gov/video/Safe Return to Earth from the Space Station on This Week @NASA – April 17, 2021/Safe Return to Earth from the Space Station on This Week @NASA – April 17, 2021~large.mp4",
+        "http://images-assets.nasa.gov/video/Safe Return to Earth from the Space Station on This Week @NASA – April 17, 2021/Safe Return to Earth from the Space Station on This Week @NASA – April 17, 2021~medium.mp4",
+        "http://images-assets.nasa.gov/video/Safe Return to Earth from the Space Station on This Week @NASA – April 17, 2021/Safe Return to Earth from the Space Station on This Week @NASA – April 17, 2021~mobile.mp4",
+        "http://images-assets.nasa.gov/video/Safe Return to Earth from the Space Station on This Week @NASA – April 17, 2021/Safe Return to Earth from the Space Station on This Week @NASA – April 17, 2021~small.mp4",
+        "http://images-assets.nasa.gov/video/Safe Return to Earth from the Space Station on This Week @NASA – April 17, 2021/Safe Return to Earth from the Space Station on This Week @NASA – April 17, 2021~preview.mp4",
+        "http://images-assets.nasa.gov/video/Safe Return to Earth from the Space Station on This Week @NASA – April 17, 2021/Safe Return to Earth from the Space Station on This Week @NASA – April 17, 2021~orig.mp4"
+      ],
+      "duration_s": 246.2,
+      "width": 1920,
+      "height": 1080
+    },
+    {
+      "index": 3,
+      "file": "bolumler/2026-12-01-did-venus-eat-its-own-moon-two-2026-studies-kane-a/adaylar/scene_021/aday_3.jpg",
+      "nasa_id": "SVS-5677",
+      "title": "Arctic Sea Ice Minimum 2026",
+      "center": "NASA SVS",
+      "date": "2026-09-23",
+      "description": "Arctic sea ice minimum 2026 print still || arctic_sea_ice_min_2026.still_print.jpg (1024x576) [162.0 KB] || arctic_sea_ice_min_2026.still.png (3840x2160) [6.7 MB] || arctic_sea_ice_min_2026.still_searchweb.png (320x180) [68.5 KB] || arctic_sea_ice_min_2026.still_web.png (320x180) [68.5 KB] || arctic",
+      "links": [
+        "https://svs.gsfc.nasa.gov/vis/a000000/a005600/a005677/arctic_sea_ice_min_2026_vertical.3201_print.jpg"
+      ],
+      "media": "video",
+      "source": "svs",
+      "video_url": "https://svs.gsfc.nasa.gov/vis/a000000/a005600/a005677/arctic_sea_ice_min_2026_2160p60.mp4",
+      "duration_s": 53.8,
+      "width": 3840,
+      "height": 2160,
+      "credit_line": "NASA's Scientific Visualization Studio",
+      "page": "https://svs.gsfc.nasa.gov/5677/"
+    },
+    {
+      "index": 4,
+      "file": "bolumler/2026-12-01-did-venus-eat-its-own-moon-two-2026-studies-kane-a/adaylar/scene_021/aday_4.jpg",
+      "nasa_id": "SVS-5668",
+      "title": "Unprecedented Wildfires in the Pacific Northwest Engulf the Region in Smoke",
+      "center": "NASA SVS",
+      "date": "2026-08-06",
+      "description": "Record-breaking wildfires impacted the Pacific Northwest. Watch how NASA’s GEOS model tracks the long-range transport of wildfire smoke as it travels across the continent. Additionally, Sentinel satellite imagery reveals the localized ground-level aftermath, showing burn scars and fire spread near S",
+      "links": [
+        "https://svs.gsfc.nasa.gov/vis/a000000/a005600/a005668/SmokeIntensity_PacificNW_1920x1080.png"
+      ],
+      "media": "video",
+      "source": "svs",
+      "video_url": "https://svs.gsfc.nasa.gov/vis/a000000/a005600/a005668/SmokeIntensity_PacificNW_080526_1920x1080.mp4",
+      "duration_s": 17.6,
+      "width": 3840,
+      "height": 2160,
+      "credit_line": "NASA's Scientific Visualization Studio",
+      "page": "https://svs.gsfc.nasa.gov/5668/"
+    },
+    {
+      "index": 5,
+      "file": "bolumler/2026-12-01-did-venus-eat-its-own-moon-two-2026-studies-kane-a/adaylar/scene_021/aday_5.jpg",
+      "nasa_id": "sl4-143-4707",
+      "title": "View of Skylab space station cluster in Earth orbit from CSM",
+      "center": "JSC",
+      "date": "1974-02-08",
+      "description": "SL4-143-4707 (8 Feb. 1974) --- An overhead view of the Skylab space station cluster in Earth orbit as photographed from the Skylab 4 Command and Service Modules (CSM) during the final fly-around by the CSM before returning home. The space station is contrasted against a cloud-covered Earth. Note the",
+      "links": [
+        "https://images-assets.nasa.gov/image/sl4-143-4707/sl4-143-4707~medium.jpg",
+        "https://images-assets.nasa.gov/image/sl4-143-4707/sl4-143-4707~small.jpg",
+        "https://images-assets.nasa.gov/image/sl4-143-4707/sl4-143-4707~thumb.jpg",
+        "https://images-assets.nasa.gov/image/sl4-143-4707/sl4-143-4707~large.jpg",
+        "https://images-assets.nasa.gov/image/sl4-143-4707/sl4-143-4707~orig.jpg"
+      ],
+      "media": "photo",
+      "source": "nasa"
+    },
+    {
+      "index": 6,
+      "file": "bolumler/2026-12-01-did-venus-eat-its-own-moon-two-2026-studies-kane-a/adaylar/scene_021/aday_6.jpg",
+      "nasa_id": "sl4-143-4706",
+      "title": "View of Skylab space station cluster in Earth orbit from CSM",
+      "center": "JSC",
+      "date": "2008-08-18",
+      "description": "SL4-143-4706 (8 Feb. 1974) --- An overhead view of the Skylab space station cluster in Earth orbit as photographed from the Skylab 4 Command and Service Modules (CSM) during the final fly-around by the CSM before returning home. The space station is contrasted against a cloud-covered Earth. Note the",
+      "links": [
+        "https://images-assets.nasa.gov/image/sl4-143-4706/sl4-143-4706~medium.jpg",
+        "https://images-assets.nasa.gov/image/sl4-143-4706/sl4-143-4706~small.jpg",
+        "https://images-assets.nasa.gov/image/sl4-143-4706/sl4-143-4706~thumb.jpg",
+        "https://images-assets.nasa.gov/image/sl4-143-4706/sl4-143-4706~large.jpg",
+        "https://images-assets.nasa.gov/image/sl4-143-4706/sl4-143-4706~orig.jpg"
+      ],
+      "media": "photo",
+      "source": "nasa"
+    }
+  ]
+}

@@ -1,0 +1,87 @@
+{
+  "scene_id": 63,
+  "media": "video",
+  "scene_duration_s": 10.0,
+  "narration": "Or it may have lost it some other way, such as an impact. The paper cannot tell us which, because there is nothing left to examine.",
+  "visual_brief": "Third path branches, three possibilities side by side, an impact one drawn dashed, over moving Venus radar.",
+  "purpose": "outro",
+  "nasa_query": "Venus surface radar",
+  "candidates": [
+    {
+      "index": 0,
+      "file": "bolumler/2026-12-01-did-venus-eat-its-own-moon-two-2026-studies-kane-a/adaylar/scene_063/aday_0.jpg",
+      "nasa_id": "SVS-14095",
+      "title": "NASA’s New Views of Venus’ Surface From Space",
+      "center": "NASA SVS",
+      "date": "2022-02-09",
+      "description": "NASA’s Parker Solar Probe has taken its first visible light images of the surface of Venus from space. Smothered in thick clouds, Venus’ surface is usually shrouded from sight. But in two recent flybys of the planet, Parker used its Wide-Field Imager, or WISPR, to image the entire nightside in wavel",
+      "links": [
+        "https://svs.gsfc.nasa.gov/vis/a010000/a014000/a014095/wispr_composite_topo_project_flat_vfb4.00017_print.jpg"
+      ],
+      "media": "video",
+      "source": "svs",
+      "video_url": "https://svs.gsfc.nasa.gov/vis/a010000/a014000/a014095/14095_ParkerVenus_YouTube.mp4",
+      "duration_s": 204.9,
+      "width": 1920,
+      "height": 1080,
+      "credit_line": "NASA's Scientific Visualization Studio",
+      "page": "https://svs.gsfc.nasa.gov/14095/"
+    },
+    {
+      "index": 1,
+      "file": "bolumler/2026-12-01-did-venus-eat-its-own-moon-two-2026-studies-kane-a/adaylar/scene_063/aday_1.jpg",
+      "nasa_id": "SVS-10904",
+      "title": "Love's Terrain",
+      "center": "NASA SVS",
+      "date": "2012-02-14",
+      "description": "Over centuries, the planet second closest to the sun was known by many names: Ishtar, Ouaiti, Hesperus, Aphrodite. But just as with the heart's memory one name prevails. In honor of Valentine's Day, homage is paid to the celestial sphere that personifies the mythological goddess of love and beauty—V",
+      "links": [
+        "https://svs.gsfc.nasa.gov/vis/a010000/a010900/a010904/COVER_1024x576.jpg"
+      ],
+      "media": "video",
+      "source": "svs",
+      "video_url": "https://svs.gsfc.nasa.gov/vis/a010000/a010900/a010904/3728_Venus_music-540-MASTER_high.mp4",
+      "duration_s": 60.0,
+      "width": 960,
+      "height": 540,
+      "credit_line": "NASA's Scientific Visualization Studio",
+      "page": "https://svs.gsfc.nasa.gov/10904/"
+    },
+    {
+      "index": 2,
+      "file": "bolumler/2026-12-01-did-venus-eat-its-own-moon-two-2026-studies-kane-a/adaylar/scene_063/aday_2.jpg",
+      "nasa_id": "PIA00481",
+      "title": "Venus - Three-Dimensional Perspective View of Alpha Region",
+      "center": "JPL",
+      "date": "1996-12-02",
+      "description": "A portion of Alpha Regio is displayed in this three-dimensional perspective view of the surface of Venus from NASA Magellan spacecraft. In 1963, Alpha Regio was the first feature on Venus to be identified from Earth-based radar. ",
+      "links": [
+        "https://images-assets.nasa.gov/image/PIA00481/PIA00481~medium.jpg",
+        "https://images-assets.nasa.gov/image/PIA00481/PIA00481~small.jpg",
+        "https://images-assets.nasa.gov/image/PIA00481/PIA00481~thumb.jpg",
+        "https://images-assets.nasa.gov/image/PIA00481/PIA00481~large.jpg",
+        "https://images-assets.nasa.gov/image/PIA00481/PIA00481~orig.jpg"
+      ],
+      "media": "photo",
+      "source": "nasa"
+    },
+    {
+      "index": 3,
+      "file": "bolumler/2026-12-01-did-venus-eat-its-own-moon-two-2026-studies-kane-a/adaylar/scene_063/aday_3.jpg",
+      "nasa_id": "S91-50687",
+      "title": "Magellan 3D perspective of Venus surface in western Eistla Regio",
+      "center": "JSC",
+      "date": "1991-10-29",
+      "description": "Magellan synthetic aperture radar data was used to create this three- dimensional (3D) perspective view of Venus' western Eistla Regio. This viewpoint is located at 1,310 kilometers (812 miles) southwest of Gula Mons at an elevation of 0.178 kilometers (0.48 miles). The view is of the northeast with",
+      "links": [
+        "https://images-assets.nasa.gov/image/S91-50687/S91-50687~medium.jpg",
+        "https://images-assets.nasa.gov/image/S91-50687/S91-50687~small.jpg",
+        "https://images-assets.nasa.gov/image/S91-50687/S91-50687~thumb.jpg",
+        "https://images-assets.nasa.gov/image/S91-50687/S91-50687~large.jpg",
+        "https://images-assets.nasa.gov/image/S91-50687/S91-50687~orig.jpg"
+      ],
+      "media": "photo",
+      "source": "nasa"
+    }
+  ]
+}

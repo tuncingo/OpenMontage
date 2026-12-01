@@ -1,0 +1,78 @@
+{
+  "scene_id": 23,
+  "media": "photo",
+  "scene_duration_s": 7.0,
+  "narration": "So the team tried many starting spins and many moon masses, in two different tidal models.",
+  "visual_brief": "A grid of many small runs, each cell a tiny teal orbit, two panels for two tidal models; cells light up.",
+  "purpose": "explain",
+  "nasa_query": "Venus radar map",
+  "candidates": [
+    {
+      "index": 0,
+      "file": "bolumler/2026-12-01-did-venus-eat-its-own-moon-two-2026-studies-kane-a/adaylar/scene_023/aday_0.jpg",
+      "nasa_id": "PIA18175",
+      "title": "Magellan Orbit Artist Concept",
+      "center": "JPL",
+      "date": "1990-08-10",
+      "description": "An artist's concept of the Magellan spacecraft making a radar map of Venus. Magellan mapped 98 percent of Venus' surface at a resolution of 100 to 150 meters (about the length of a football or soccer field), using synthetic aperture radar, a technique that simulates the use of a much larger radar an",
+      "links": [
+        "https://images-assets.nasa.gov/image/PIA18175/PIA18175~thumb.jpg",
+        "https://images-assets.nasa.gov/image/PIA18175/PIA18175~orig.jpg"
+      ],
+      "media": "photo",
+      "source": "nasa"
+    },
+    {
+      "index": 1,
+      "file": "bolumler/2026-12-01-did-venus-eat-its-own-moon-two-2026-studies-kane-a/adaylar/scene_023/aday_1.jpg",
+      "nasa_id": "PIA00252",
+      "title": "Venus - Computer Simulated Global View of Northern Hemisphere",
+      "center": "JPL",
+      "date": "1996-03-14",
+      "description": "The northern hemisphere is displayed in this global view of the surface of Venus. NASA Magellan synthetic aperture radar mosaics from the first cycle of Magellan mapping were mapped onto a computer-simulated globe to create this image. http://photojournal.jpl.nasa.gov/catalog/PIA00252",
+      "links": [
+        "https://images-assets.nasa.gov/image/PIA00252/PIA00252~medium.jpg",
+        "https://images-assets.nasa.gov/image/PIA00252/PIA00252~small.jpg",
+        "https://images-assets.nasa.gov/image/PIA00252/PIA00252~thumb.jpg",
+        "https://images-assets.nasa.gov/image/PIA00252/PIA00252~large.jpg",
+        "https://images-assets.nasa.gov/image/PIA00252/PIA00252~orig.jpg"
+      ],
+      "media": "photo",
+      "source": "nasa"
+    },
+    {
+      "index": 2,
+      "file": "bolumler/2026-12-01-did-venus-eat-its-own-moon-two-2026-studies-kane-a/adaylar/scene_023/aday_2.jpg",
+      "nasa_id": "PIA00257",
+      "title": "Venus - Computer Simulated Global View Centered at 0 Degrees East Longitude",
+      "center": "JPL",
+      "date": "1996-03-14",
+      "description": "This global view of the surface of Venus is centered at 0 degrees east longitude. NASA Magellan synthetic aperture radar mosaics from the first cycle of Magellan mapping were mapped onto a computer-simulated globe to create this image. http://photojournal.jpl.nasa.gov/catalog/PIA00257",
+      "links": [
+        "https://images-assets.nasa.gov/image/PIA00257/PIA00257~medium.jpg",
+        "https://images-assets.nasa.gov/image/PIA00257/PIA00257~small.jpg",
+        "https://images-assets.nasa.gov/image/PIA00257/PIA00257~thumb.jpg",
+        "https://images-assets.nasa.gov/image/PIA00257/PIA00257~large.jpg",
+        "https://images-assets.nasa.gov/image/PIA00257/PIA00257~orig.jpg"
+      ],
+      "media": "photo",
+      "source": "nasa"
+    },
+    {
+      "index": 3,
+      "file": "bolumler/2026-12-01-did-venus-eat-its-own-moon-two-2026-studies-kane-a/adaylar/scene_023/aday_3.jpg",
+      "nasa_id": "PIA00470",
+      "title": "Venus - Complex Crater Buck in Navka Region",
+      "center": "JPL",
+      "date": "1996-10-23",
+      "description": "This complex crater in the Navka region of Venus was mapped by Magellan on September 26-27, 1990 during orbits 459 and 460. The crater has a diameter of 22 kilometers (13.6 miles) and is located at latitude 5.75 degrees south, longitude 349.6 degrees east. It has the terraced walls, flat radar-dark ",
+      "links": [
+        "https://images-assets.nasa.gov/image/PIA00470/PIA00470~small.jpg",
+        "https://images-assets.nasa.gov/image/PIA00470/PIA00470~thumb.jpg",
+        "https://images-assets.nasa.gov/image/PIA00470/PIA00470~orig.jpg"
+      ],
+      "media": "photo",
+      "source": "nasa"
+    }
+  ]
+}

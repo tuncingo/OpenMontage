@@ -1,0 +1,51 @@
+{
+  "scene_id": 1,
+  "media": "video",
+  "scene_duration_s": 4.0,
+  "narration": "Venus takes longer to turn once on its axis",
+  "visual_brief": "Colourful moving ultraviolet view of Venus's swirling clouds, big and close, slowly rotating.",
+  "purpose": "hook",
+  "nasa_query": "Akatsuki Venus",
+  "candidates": [
+    {
+      "index": 0,
+      "file": "bolumler/2026-12-01-did-venus-eat-its-own-moon-two-2026-studies-kane-a/adaylar/scene_001/aday_0.jpg",
+      "nasa_id": "SVS-20351",
+      "title": "The DAVINCI Mission to Venus",
+      "center": "NASA SVS",
+      "date": "2021-11-09",
+      "description": "DAVINCI the Movie || DaVinci1021cut422HQ.00130_print.jpg (1024x438) [75.7 KB] || DaVinci1021cut422HQ.00130_searchweb.png (180x320) [61.3 KB] || DaVinci1021cut422HQ.00130_thm.png (80x40) [5.3 KB] || DaVinci1021cut1080h264.mp4 (1920x820) [208.7 MB] || DaVinci1021cut720422HQ.mov (1682x720) [3.5 GB] || ",
+      "links": [
+        "https://svs.gsfc.nasa.gov/vis/a020000/a020300/a020351/DaVinci1021cut422HQ.00130_print.jpg"
+      ],
+      "media": "video",
+      "source": "svs",
+      "video_url": "https://svs.gsfc.nasa.gov/vis/a020000/a020300/a020351/DaVinci1021cut720h264.mp4",
+      "duration_s": 173.0,
+      "width": 1280,
+      "height": 548,
+      "credit_line": "NASA's Scientific Visualization Studio",
+      "page": "https://svs.gsfc.nasa.gov/20351/"
+    },
+    {
+      "index": 1,
+      "file": "bolumler/2026-12-01-did-venus-eat-its-own-moon-two-2026-studies-kane-a/adaylar/scene_001/aday_1.jpg",
+      "nasa_id": "SVS-11003",
+      "title": "Excerpt from \"Dynamic Earth\"",
+      "center": "NASA SVS",
+      "date": "2012-06-19",
+      "description": "A giant explosion of magnetic energy from the sun, called a coronal mass ejection, slams into and is deflected completely by the Earth's powerful magnetic field. The sun also continually sends out streams of light and radiation energy. Earth's atmosphere acts like a radiation shield, blocking quite ",
+      "links": [
+        "https://svs.gsfc.nasa.gov/vis/a010000/a011000/a011003/DynamicEarth-Still1_02371.jpg"
+      ],
+      "media": "video",
+      "source": "svs",
+      "video_url": "https://svs.gsfc.nasa.gov/vis/a010000/a011000/a011003/DynamicEarthCMEonly_HD1080.mp4",
+      "duration_s": 97.0,
+      "width": 1920,
+      "height": 1080,
+      "credit_line": "NASA's Scientific Visualization Studio",
+      "page": "https://svs.gsfc.nasa.gov/11003/"
+    }
+  ]
+}

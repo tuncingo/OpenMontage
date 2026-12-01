@@ -1,0 +1,79 @@
+{
+  "scene_id": 56,
+  "media": "photo",
+  "scene_duration_s": 10.0,
+  "narration": "Giant impact simulations tend to give spins on the slow side of the safe range, and that puts a lunar-mass moon right at the edge of survival.",
+  "visual_brief": "A spin-rate axis with a safe range, impact simulations clustered on the slow end and a moon marker at the edge.",
+  "purpose": "explain",
+  "nasa_query": "Venus surface Magellan",
+  "candidates": [
+    {
+      "index": 0,
+      "file": "bolumler/2026-12-01-did-venus-eat-its-own-moon-two-2026-studies-kane-a/adaylar/scene_056/aday_0.jpg",
+      "nasa_id": "S91-50687",
+      "title": "Magellan 3D perspective of Venus surface in western Eistla Regio",
+      "center": "JSC",
+      "date": "1991-10-29",
+      "description": "Magellan synthetic aperture radar data was used to create this three- dimensional (3D) perspective view of Venus' western Eistla Regio. This viewpoint is located at 1,310 kilometers (812 miles) southwest of Gula Mons at an elevation of 0.178 kilometers (0.48 miles). The view is of the northeast with",
+      "links": [
+        "https://images-assets.nasa.gov/image/S91-50687/S91-50687~medium.jpg",
+        "https://images-assets.nasa.gov/image/S91-50687/S91-50687~small.jpg",
+        "https://images-assets.nasa.gov/image/S91-50687/S91-50687~thumb.jpg",
+        "https://images-assets.nasa.gov/image/S91-50687/S91-50687~large.jpg",
+        "https://images-assets.nasa.gov/image/S91-50687/S91-50687~orig.jpg"
+      ],
+      "media": "photo",
+      "source": "nasa"
+    },
+    {
+      "index": 1,
+      "file": "bolumler/2026-12-01-did-venus-eat-its-own-moon-two-2026-studies-kane-a/adaylar/scene_056/aday_1.jpg",
+      "nasa_id": "PIA00109",
+      "title": "Venus - 3-D Perspective View of Idem-Kuva",
+      "center": "JPL",
+      "date": "1996-02-02",
+      "description": "A corona is displayed in this computer-simulated view from NASA's Magellan spacecraft of the surface of Venus. http://photojournal.jpl.nasa.gov/catalog/PIA00109",
+      "links": [
+        "https://images-assets.nasa.gov/image/PIA00109/PIA00109~small.jpg",
+        "https://images-assets.nasa.gov/image/PIA00109/PIA00109~thumb.jpg",
+        "https://images-assets.nasa.gov/image/PIA00109/PIA00109~orig.jpg"
+      ],
+      "media": "photo",
+      "source": "nasa"
+    },
+    {
+      "index": 2,
+      "file": "bolumler/2026-12-01-did-venus-eat-its-own-moon-two-2026-studies-kane-a/adaylar/scene_056/aday_2.jpg",
+      "nasa_id": "PIA00234",
+      "title": "Venus - 3-D Perspective View of Gula Mons",
+      "center": "JPL",
+      "date": "1996-02-08",
+      "description": "Gula Mons is displayed in this computer-simulated view from NASA Magellan spacecraft of the surface of Venus. http://photojournal.jpl.nasa.gov/catalog/PIA00234",
+      "links": [
+        "https://images-assets.nasa.gov/image/PIA00234/PIA00234~small.jpg",
+        "https://images-assets.nasa.gov/image/PIA00234/PIA00234~thumb.jpg",
+        "https://images-assets.nasa.gov/image/PIA00234/PIA00234~orig.jpg"
+      ],
+      "media": "photo",
+      "source": "nasa"
+    },
+    {
+      "index": 3,
+      "file": "bolumler/2026-12-01-did-venus-eat-its-own-moon-two-2026-studies-kane-a/adaylar/scene_056/aday_3.jpg",
+      "nasa_id": "PIA00270",
+      "title": "Venus - Computer Simulated Global View Centered at 90 Degrees East Longitude",
+      "center": "JPL",
+      "date": "1996-09-23",
+      "description": "The northern hemisphere is displayed in this global view of the surface of Venus as seen by NASA Magellan spacecraft. http://photojournal.jpl.nasa.gov/catalog/PIA00270",
+      "links": [
+        "https://images-assets.nasa.gov/image/PIA00270/PIA00270~medium.jpg",
+        "https://images-assets.nasa.gov/image/PIA00270/PIA00270~small.jpg",
+        "https://images-assets.nasa.gov/image/PIA00270/PIA00270~thumb.jpg",
+        "https://images-assets.nasa.gov/image/PIA00270/PIA00270~large.jpg",
+        "https://images-assets.nasa.gov/image/PIA00270/PIA00270~orig.jpg"
+      ],
+      "media": "photo",
+      "source": "nasa"
+    }
+  ]
+}

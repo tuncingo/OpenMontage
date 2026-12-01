@@ -1,0 +1,44 @@
+{
+  "scene_id": 36,
+  "media": "photo",
+  "scene_duration_s": 6.0,
+  "narration": "But the length of a day varies by up to about twenty-one minutes over fifteen years,",
+  "visual_brief": "A wobbling line over fifteen years showing the day length varying by about twenty-one minutes, drawn as a range band.",
+  "purpose": "explain",
+  "nasa_query": "Venus Akatsuki clouds",
+  "candidates": [
+    {
+      "index": 0,
+      "file": "bolumler/2026-12-01-did-venus-eat-its-own-moon-two-2026-studies-kane-a/adaylar/scene_036/aday_0.jpg",
+      "nasa_id": "GSFC_20171208_Archive_e000101",
+      "title": "NASA missions studies magnetic space explosions",
+      "center": "GSFC",
+      "date": "2017-12-08",
+      "description": "Every day, invisible magnetic explosions are happening around Earth, on the surface of the sun and across the universe. These explosions, known as magnetic reconnection, occur when magnetic field lines cross, releasing stored magnetic energy. Such explosions are a key way that clouds of charged part",
+      "links": [
+        "https://images-assets.nasa.gov/image/GSFC_20171208_Archive_e000101/GSFC_20171208_Archive_e000101~small.jpg",
+        "https://images-assets.nasa.gov/image/GSFC_20171208_Archive_e000101/GSFC_20171208_Archive_e000101~thumb.jpg",
+        "https://images-assets.nasa.gov/image/GSFC_20171208_Archive_e000101/GSFC_20171208_Archive_e000101~orig.jpg"
+      ],
+      "media": "photo",
+      "source": "nasa"
+    },
+    {
+      "index": 1,
+      "file": "bolumler/2026-12-01-did-venus-eat-its-own-moon-two-2026-studies-kane-a/adaylar/scene_036/aday_1.jpg",
+      "nasa_id": "PIA26120",
+      "title": "Meandering Path of Earth's Spin Axis",
+      "center": "JPL",
+      "date": "2024-07-19",
+      "description": "The diagram – based on data used in a July 2024 NASA-funded study – shows polar motion, a phenomenon that results from the combined action of several physical processes that broadly shift the distribution of mass around the globe or create forces in its mantle and core that cause the planet to wobbl",
+      "links": [
+        "https://images-assets.nasa.gov/image/PIA26120/PIA26120~medium.jpg",
+        "https://images-assets.nasa.gov/image/PIA26120/PIA26120~small.jpg",
+        "https://images-assets.nasa.gov/image/PIA26120/PIA26120~thumb.jpg",
+        "https://images-assets.nasa.gov/image/PIA26120/PIA26120~orig.jpg"
+      ],
+      "media": "photo",
+      "source": "nasa"
+    }
+  ]
+}

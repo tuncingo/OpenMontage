@@ -1,0 +1,87 @@
+{
+  "scene_id": 55,
+  "media": "video",
+  "scene_duration_s": 6.0,
+  "narration": "Nobody has measured that directly. And the paper itself notes a tension.",
+  "visual_brief": "Question bracket over the interior drawing, then a pulled-tight line representing tension.",
+  "purpose": "explain",
+  "nasa_query": "Venus lava flows radar",
+  "candidates": [
+    {
+      "index": 0,
+      "file": "bolumler/2026-12-01-did-venus-eat-its-own-moon-two-2026-studies-kane-a/adaylar/scene_055/aday_0.jpg",
+      "nasa_id": "SVS-14346",
+      "title": "Skywatchers Delight! Venus Will Dazzle In The Night Sky Next Weekend! NASA’s Upcoming DAVINCI Mission Will Take The Plunge into Venus’s Hellish Atmosphere Live Shots",
+      "center": "NASA SVS",
+      "date": "2023-05-30",
+      "description": "Quick link to EDITED BROLL for the live shotsQuick link to pre-recorded interview with DR. JIM GARVIN / DAVINCI Principal InvestigatorAdditional still images of Venus from NASA's Magellan and Mariner missions. Credit: NASA/JPLLearn more about VENUS here!!Quick link to pre-recorded interview with MAT",
+      "links": [
+        "https://svs.gsfc.nasa.gov/vis/a010000/a014300/a014346/VENUS.jpeg"
+      ],
+      "media": "video",
+      "source": "svs",
+      "video_url": "https://svs.gsfc.nasa.gov/vis/a010000/a014300/a014346/Venus_LS_Broll.mp4",
+      "duration_s": 160.0,
+      "width": 1920,
+      "height": 1080,
+      "credit_line": "NASA's Scientific Visualization Studio",
+      "page": "https://svs.gsfc.nasa.gov/14346/"
+    },
+    {
+      "index": 1,
+      "file": "bolumler/2026-12-01-did-venus-eat-its-own-moon-two-2026-studies-kane-a/adaylar/scene_055/aday_1.jpg",
+      "nasa_id": "SVS-14321",
+      "title": "Cosmic Cycles 5: Planetary Fantasia",
+      "center": "NASA SVS",
+      "date": "2023-05-11",
+      "description": "This video includes music from a synthesized orchestra provided by composer Henry Dehlinger.Music credit: “Planetary Fantasia\" from Cosmic Cycles: A Space Symphony by Henry Dehlinger. Courtesy of the composer.Watch this video on the NASA Goddard YouTube channel. || Cosmic_Cycles_Planetary_Fantasia_V",
+      "links": [
+        "https://svs.gsfc.nasa.gov/vis/a010000/a014300/a014321/Cosmic_Cycles_Planetary_Fantasia_V2_print.jpg"
+      ],
+      "media": "video",
+      "source": "svs",
+      "video_url": "https://svs.gsfc.nasa.gov/vis/a010000/a014300/a014321/Cosmic_Cycles-Planetary_Fantasia_Online_50mbps.mp4",
+      "duration_s": 756.2,
+      "width": 1920,
+      "height": 1080,
+      "credit_line": "NASA's Scientific Visualization Studio",
+      "page": "https://svs.gsfc.nasa.gov/14321/"
+    },
+    {
+      "index": 2,
+      "file": "bolumler/2026-12-01-did-venus-eat-its-own-moon-two-2026-studies-kane-a/adaylar/scene_055/aday_2.jpg",
+      "nasa_id": "PIA00486",
+      "title": "Venus - System of Lava Flows and Ridge Belt",
+      "center": "JPL",
+      "date": "1996-11-14",
+      "description": "This radar image mosaic of Venus from NASA Magellan spacecraft, is in the Lada region. The mosaic shows a system of east-trending radar-bright and dark lava flows encountering and breaching a north-trending ridge belt left of center. ",
+      "links": [
+        "https://images-assets.nasa.gov/image/PIA00486/PIA00486~medium.jpg",
+        "https://images-assets.nasa.gov/image/PIA00486/PIA00486~small.jpg",
+        "https://images-assets.nasa.gov/image/PIA00486/PIA00486~thumb.jpg",
+        "https://images-assets.nasa.gov/image/PIA00486/PIA00486~large.jpg",
+        "https://images-assets.nasa.gov/image/PIA00486/PIA00486~orig.jpg"
+      ],
+      "media": "photo",
+      "source": "nasa"
+    },
+    {
+      "index": 3,
+      "file": "bolumler/2026-12-01-did-venus-eat-its-own-moon-two-2026-studies-kane-a/adaylar/scene_055/aday_3.jpg",
+      "nasa_id": "PIA00272",
+      "title": "Venus - Simulated Color of Ushas Mons",
+      "center": "JPL",
+      "date": "1996-07-19",
+      "description": "Ushas Mons, a volcano in the southern hemisphere of Venus is shown in this radar image from NASA Magellan spacecraft. The volcano is marked by numerous bright lava flows and a set of north-south trending fractures. http://photojournal.jpl.nasa.gov/catalog/PIA00272",
+      "links": [
+        "https://images-assets.nasa.gov/image/PIA00272/PIA00272~medium.jpg",
+        "https://images-assets.nasa.gov/image/PIA00272/PIA00272~small.jpg",
+        "https://images-assets.nasa.gov/image/PIA00272/PIA00272~thumb.jpg",
+        "https://images-assets.nasa.gov/image/PIA00272/PIA00272~large.jpg",
+        "https://images-assets.nasa.gov/image/PIA00272/PIA00272~orig.jpg"
+      ],
+      "media": "photo",
+      "source": "nasa"
+    }
+  ]
+}

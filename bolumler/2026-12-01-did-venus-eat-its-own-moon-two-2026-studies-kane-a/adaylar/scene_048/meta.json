@@ -1,0 +1,79 @@
+{
+  "scene_id": 48,
+  "media": "photo",
+  "scene_duration_s": 10.0,
+  "narration": "So think about the old question, \"who hit us?\" For the moon's disappearance, the honest answer may be: no second hit was needed.",
+  "visual_brief": "Crossed-out second impact in a schematic, a single patient tidal arrow remains.",
+  "purpose": "explain",
+  "nasa_query": "Venus Mariner",
+  "candidates": [
+    {
+      "index": 0,
+      "file": "bolumler/2026-12-01-did-venus-eat-its-own-moon-two-2026-studies-kane-a/adaylar/scene_048/aday_0.jpg",
+      "nasa_id": "PIA23791",
+      "title": "Venus from Mariner 10",
+      "center": "JPL",
+      "date": "2020-06-08",
+      "description": "As it sped away from Venus, NASA's Mariner 10 spacecraft captured this seemingly peaceful view of a planet the size of Earth, wrapped in a dense, global cloud layer. But, contrary to its serene appearance, the clouded globe of Venus is a world of intense heat, crushing atmospheric pressure and cloud",
+      "links": [
+        "https://images-assets.nasa.gov/image/PIA23791/PIA23791~small.jpg",
+        "https://images-assets.nasa.gov/image/PIA23791/PIA23791~thumb.jpg",
+        "https://images-assets.nasa.gov/image/PIA23791/PIA23791~orig.jpg"
+      ],
+      "media": "photo",
+      "source": "nasa"
+    },
+    {
+      "index": 1,
+      "file": "bolumler/2026-12-01-did-venus-eat-its-own-moon-two-2026-studies-kane-a/adaylar/scene_048/aday_1.jpg",
+      "nasa_id": "PIA04594",
+      "title": "Mariner 2 Artist Concept",
+      "center": "JPL",
+      "date": "2003-06-27",
+      "description": "NASA Mariner 2 was the world first successful interplanetary spacecraft. Launched August 27, 1962, on an Atlas-Agena rocket, Mariner 2 passed within about 34,000 kilometers 21,000 miles of Venus.",
+      "links": [
+        "https://images-assets.nasa.gov/image/PIA04594/PIA04594~small.jpg",
+        "https://images-assets.nasa.gov/image/PIA04594/PIA04594~thumb.jpg",
+        "https://images-assets.nasa.gov/image/PIA04594/PIA04594~orig.jpg"
+      ],
+      "media": "photo",
+      "source": "nasa"
+    },
+    {
+      "index": 2,
+      "file": "bolumler/2026-12-01-did-venus-eat-its-own-moon-two-2026-studies-kane-a/adaylar/scene_048/aday_2.jpg",
+      "nasa_id": "PIA02236",
+      "title": "Mercury: Photomosaic of the Kuiper Quadrangle H-6",
+      "center": "JPL",
+      "date": "2000-01-19",
+      "description": "The Kuiper Quadrangle was named in memory of Dr. Gerard Kuiper, an imaging team member, and well-known astronomer, of NASA Mariner 10 Venus/Mercury. The Kuiper crater is seen left of center in this image.",
+      "links": [
+        "https://images-assets.nasa.gov/image/PIA02236/PIA02236~medium.jpg",
+        "https://images-assets.nasa.gov/image/PIA02236/PIA02236~small.jpg",
+        "https://images-assets.nasa.gov/image/PIA02236/PIA02236~thumb.jpg",
+        "https://images-assets.nasa.gov/image/PIA02236/PIA02236~large.jpg",
+        "https://images-assets.nasa.gov/image/PIA02236/PIA02236~orig.jpg"
+      ],
+      "media": "photo",
+      "source": "nasa"
+    },
+    {
+      "index": 3,
+      "file": "bolumler/2026-12-01-did-venus-eat-its-own-moon-two-2026-studies-kane-a/adaylar/scene_048/aday_3.jpg",
+      "nasa_id": "9139577",
+      "title": "Launch Vehicles",
+      "center": "MSFC",
+      "date": "1973-11-03",
+      "description": "The launch of the Atlas-Centaur carrying the Mariner X spacecraft on November 3, 1973. This mission was for the exploration of the planets Venus and Mercury.",
+      "links": [
+        "https://images-assets.nasa.gov/image/9139577/9139577~medium.jpg",
+        "https://images-assets.nasa.gov/image/9139577/9139577~small.jpg",
+        "https://images-assets.nasa.gov/image/9139577/9139577~thumb.jpg",
+        "https://images-assets.nasa.gov/image/9139577/9139577~large.jpg",
+        "https://images-assets.nasa.gov/image/9139577/9139577~orig.jpg"
+      ],
+      "media": "photo",
+      "source": "nasa"
+    }
+  ]
+}

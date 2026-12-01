@@ -1,0 +1,83 @@
+{
+  "scene_id": 46,
+  "media": "photo",
+  "scene_duration_s": 6.0,
+  "narration": "The authors find that works only in a narrow region of possible settings.",
+  "visual_brief": "A parameter map with a small narrow amber region among a large grey field.",
+  "purpose": "explain",
+  "nasa_query": "Venus topography",
+  "candidates": [
+    {
+      "index": 0,
+      "file": "bolumler/2026-12-01-did-venus-eat-its-own-moon-two-2026-studies-kane-a/adaylar/scene_046/aday_0.jpg",
+      "nasa_id": "PIA00268",
+      "title": "Venus - 3-D Perspective View of Latona Corona and Dali Chasma",
+      "center": "JPL",
+      "date": "1996-03-14",
+      "description": "This computer-generated perspective view of Latona Corona and Dali Chasma on Venus shows NASA Magellan radar data superimposed on topography. http://photojournal.jpl.nasa.gov/catalog/PIA00268",
+      "links": [
+        "https://images-assets.nasa.gov/image/PIA00268/PIA00268~medium.jpg",
+        "https://images-assets.nasa.gov/image/PIA00268/PIA00268~small.jpg",
+        "https://images-assets.nasa.gov/image/PIA00268/PIA00268~thumb.jpg",
+        "https://images-assets.nasa.gov/image/PIA00268/PIA00268~large.jpg",
+        "https://images-assets.nasa.gov/image/PIA00268/PIA00268~orig.jpg"
+      ],
+      "media": "photo",
+      "source": "nasa"
+    },
+    {
+      "index": 1,
+      "file": "bolumler/2026-12-01-did-venus-eat-its-own-moon-two-2026-studies-kane-a/adaylar/scene_046/aday_1.jpg",
+      "nasa_id": "PIA25838",
+      "title": "VERITAS Mission Uses Iceland as Venus Stand-in",
+      "center": "JPL",
+      "date": "2023-09-19",
+      "description": "To lay the groundwork for NASA's VERITAS mission (Venus Emissivity, Radio science, InSAR, Topography, And Spectroscopy), members of the mission's international science team traveled in August 2023 to Iceland, using the island as a stand-in, or analog, for Venus. Using several techniques, the team st",
+      "links": [
+        "https://images-assets.nasa.gov/image/PIA25838/PIA25838~medium.jpg",
+        "https://images-assets.nasa.gov/image/PIA25838/PIA25838~small.jpg",
+        "https://images-assets.nasa.gov/image/PIA25838/PIA25838~thumb.jpg",
+        "https://images-assets.nasa.gov/image/PIA25838/PIA25838~large.jpg",
+        "https://images-assets.nasa.gov/image/PIA25838/PIA25838~orig.jpg"
+      ],
+      "media": "photo",
+      "source": "nasa"
+    },
+    {
+      "index": 2,
+      "file": "bolumler/2026-12-01-did-venus-eat-its-own-moon-two-2026-studies-kane-a/adaylar/scene_046/aday_2.jpg",
+      "nasa_id": "PIA25835",
+      "title": "VERITAS Science Team Members Begin Iceland Campaign",
+      "center": "JPL",
+      "date": "2023-08-10",
+      "description": "Members of the VERITAS science team pause for a photograph on July 31, 2023, after arriving in Iceland to begin a two-week campaign to study the volcanic island's geology to help the team prepare for NASA's VERITAS (short for Venus Emissivity, Radio science, InSAR, Topography, And Spectroscopy) miss",
+      "links": [
+        "https://images-assets.nasa.gov/image/PIA25835/PIA25835~medium.jpg",
+        "https://images-assets.nasa.gov/image/PIA25835/PIA25835~small.jpg",
+        "https://images-assets.nasa.gov/image/PIA25835/PIA25835~thumb.jpg",
+        "https://images-assets.nasa.gov/image/PIA25835/PIA25835~large.jpg",
+        "https://images-assets.nasa.gov/image/PIA25835/PIA25835~orig.jpg"
+      ],
+      "media": "photo",
+      "source": "nasa"
+    },
+    {
+      "index": 3,
+      "file": "bolumler/2026-12-01-did-venus-eat-its-own-moon-two-2026-studies-kane-a/adaylar/scene_046/aday_3.jpg",
+      "nasa_id": "PIA25839",
+      "title": "VERITAS Scientists Study Rocky Terrain in Iceland",
+      "center": "JPL",
+      "date": "2023-09-19",
+      "description": "During their August 2023 Iceland field campaign, international science team members of NASA's VERITAS (Venus Emissivity, Radio science, InSAR, Topography, And Spectroscopy) mission prepare for lidar (Light Detection and Ranging) imaging of rocks at a study area. Lidar measurements of rocky terrain c",
+      "links": [
+        "https://images-assets.nasa.gov/image/PIA25839/PIA25839~medium.jpg",
+        "https://images-assets.nasa.gov/image/PIA25839/PIA25839~small.jpg",
+        "https://images-assets.nasa.gov/image/PIA25839/PIA25839~thumb.jpg",
+        "https://images-assets.nasa.gov/image/PIA25839/PIA25839~large.jpg",
+        "https://images-assets.nasa.gov/image/PIA25839/PIA25839~orig.jpg"
+      ],
+      "media": "photo",
+      "source": "nasa"
+    }
+  ]
+}

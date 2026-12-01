@@ -1,0 +1,169 @@
+{
+  "scene_id": 61,
+  "media": "video",
+  "scene_duration_s": 7.0,
+  "narration": "So where does that leave us? A planet with no moon, and a day longer than its year.",
+  "visual_brief": "Venus as a lone planet against stars, spin and orbit bars again but small, a closing echo.",
+  "purpose": "outro",
+  "nasa_query": "Venus Akatsuki crescent",
+  "candidates": [
+    {
+      "index": 0,
+      "file": "bolumler/2026-12-01-did-venus-eat-its-own-moon-two-2026-studies-kane-a/adaylar/scene_061/aday_0.jpg",
+      "nasa_id": "NASA's Return to Venus",
+      "title": "NASA's Return to Venus",
+      "center": "HQ",
+      "date": "2021-06-02",
+      "description": "Venus, our planetary neighbor, is a hot, hellish unforgiving world and NASA has selected two bold new missions to study this inferno-like planet: DAVINCI+ and VERITAS. Are Venus and Earth fundamentally unique worlds? Or are the differences between these ‘twins’ only cosmetic? Answering this question",
+      "links": [
+        "https://images-assets.nasa.gov/video/NASA's Return to Venus/NASA's Return to Venus~large.jpg",
+        "https://images-assets.nasa.gov/video/NASA's Return to Venus/NASA's Return to Venus~medium.jpg",
+        "https://images-assets.nasa.gov/video/NASA's Return to Venus/NASA's Return to Venus~small.jpg",
+        "https://images-assets.nasa.gov/video/NASA's Return to Venus/NASA's Return to Venus~thumb.jpg"
+      ],
+      "media": "video",
+      "source": "nasa-video",
+      "mp4": [
+        "http://images-assets.nasa.gov/video/NASA's Return to Venus/NASA's Return to Venus~large.mp4",
+        "http://images-assets.nasa.gov/video/NASA's Return to Venus/NASA's Return to Venus~medium.mp4",
+        "http://images-assets.nasa.gov/video/NASA's Return to Venus/NASA's Return to Venus~mobile.mp4",
+        "http://images-assets.nasa.gov/video/NASA's Return to Venus/NASA's Return to Venus~small.mp4",
+        "http://images-assets.nasa.gov/video/NASA's Return to Venus/NASA's Return to Venus~preview.mp4",
+        "http://images-assets.nasa.gov/video/NASA's Return to Venus/NASA's Return to Venus~orig.mp4"
+      ],
+      "duration_s": 91.8,
+      "width": 1920,
+      "height": 1080
+    },
+    {
+      "index": 1,
+      "file": "bolumler/2026-12-01-did-venus-eat-its-own-moon-two-2026-studies-kane-a/adaylar/scene_061/aday_1.jpg",
+      "nasa_id": "GSFC_20160620_Venus_m12208_ElectricWind",
+      "title": "The Electric Wind of Venus",
+      "center": "GSFC",
+      "date": "2016-06-20",
+      "description": "Venus has an \"electric wind\" strong enough to remove the components of water from its upper atmosphere. This action may have played a significant role in stripping Earth's twin planet of its oceans, according to new research results from the European Space Agency's Venus Express mission led by NASA-",
+      "links": [
+        "https://images-assets.nasa.gov/video/GSFC_20160620_Venus_m12208_ElectricWind/GSFC_20160620_Venus_m12208_ElectricWind~large.jpg",
+        "https://images-assets.nasa.gov/video/GSFC_20160620_Venus_m12208_ElectricWind/GSFC_20160620_Venus_m12208_ElectricWind~medium.jpg",
+        "https://images-assets.nasa.gov/video/GSFC_20160620_Venus_m12208_ElectricWind/GSFC_20160620_Venus_m12208_ElectricWind~small.jpg",
+        "https://images-assets.nasa.gov/video/GSFC_20160620_Venus_m12208_ElectricWind/GSFC_20160620_Venus_m12208_ElectricWind~thumb.jpg"
+      ],
+      "media": "video",
+      "source": "nasa-video",
+      "mp4": [
+        "http://images-assets.nasa.gov/video/GSFC_20160620_Venus_m12208_ElectricWind/GSFC_20160620_Venus_m12208_ElectricWind~large.mp4",
+        "http://images-assets.nasa.gov/video/GSFC_20160620_Venus_m12208_ElectricWind/GSFC_20160620_Venus_m12208_ElectricWind~medium.mp4",
+        "http://images-assets.nasa.gov/video/GSFC_20160620_Venus_m12208_ElectricWind/GSFC_20160620_Venus_m12208_ElectricWind~mobile.mp4",
+        "http://images-assets.nasa.gov/video/GSFC_20160620_Venus_m12208_ElectricWind/GSFC_20160620_Venus_m12208_ElectricWind~small.mp4",
+        "http://images-assets.nasa.gov/video/GSFC_20160620_Venus_m12208_ElectricWind/GSFC_20160620_Venus_m12208_ElectricWind~preview.mp4",
+        "http://images-assets.nasa.gov/video/GSFC_20160620_Venus_m12208_ElectricWind/GSFC_20160620_Venus_m12208_ElectricWind~orig.mp4"
+      ],
+      "duration_s": 159.4,
+      "width": 1920,
+      "height": 1080
+    },
+    {
+      "index": 2,
+      "file": "bolumler/2026-12-01-did-venus-eat-its-own-moon-two-2026-studies-kane-a/adaylar/scene_061/aday_2.jpg",
+      "nasa_id": "GSFC_20140911_Venus_m11440_Ionospheric",
+      "title": "Ionospheric Holes on Venus",
+      "center": "GSFC",
+      "date": "2014-09-11",
+      "description": "The European Space Agency's Venus Express mission saw something it could not explain. It appeared that there were holes on the nightside of Venus' ionosphere. Researchers at NASA's Goddard Space Flight Center investigated these mysterious holes, and found evidence that the sun's magnetic field lines",
+      "links": [
+        "https://images-assets.nasa.gov/video/GSFC_20140911_Venus_m11440_Ionospheric/GSFC_20140911_Venus_m11440_Ionospheric~large.jpg",
+        "https://images-assets.nasa.gov/video/GSFC_20140911_Venus_m11440_Ionospheric/GSFC_20140911_Venus_m11440_Ionospheric~medium.jpg",
+        "https://images-assets.nasa.gov/video/GSFC_20140911_Venus_m11440_Ionospheric/GSFC_20140911_Venus_m11440_Ionospheric~small.jpg",
+        "https://images-assets.nasa.gov/video/GSFC_20140911_Venus_m11440_Ionospheric/GSFC_20140911_Venus_m11440_Ionospheric~thumb.jpg"
+      ],
+      "media": "video",
+      "source": "nasa-video",
+      "mp4": [
+        "http://images-assets.nasa.gov/video/GSFC_20140911_Venus_m11440_Ionospheric/GSFC_20140911_Venus_m11440_Ionospheric~large.mp4",
+        "http://images-assets.nasa.gov/video/GSFC_20140911_Venus_m11440_Ionospheric/GSFC_20140911_Venus_m11440_Ionospheric~medium.mp4",
+        "http://images-assets.nasa.gov/video/GSFC_20140911_Venus_m11440_Ionospheric/GSFC_20140911_Venus_m11440_Ionospheric~mobile.mp4",
+        "http://images-assets.nasa.gov/video/GSFC_20140911_Venus_m11440_Ionospheric/GSFC_20140911_Venus_m11440_Ionospheric~small.mp4",
+        "http://images-assets.nasa.gov/video/GSFC_20140911_Venus_m11440_Ionospheric/GSFC_20140911_Venus_m11440_Ionospheric~preview.mp4",
+        "http://images-assets.nasa.gov/video/GSFC_20140911_Venus_m11440_Ionospheric/GSFC_20140911_Venus_m11440_Ionospheric~orig.mp4"
+      ],
+      "duration_s": 200.3,
+      "width": 1280,
+      "height": 720
+    },
+    {
+      "index": 3,
+      "file": "bolumler/2026-12-01-did-venus-eat-its-own-moon-two-2026-studies-kane-a/adaylar/scene_061/aday_3.jpg",
+      "nasa_id": "SVS-11027",
+      "title": "RBSP L-14 Press Conference",
+      "center": "NASA SVS",
+      "date": "2012-08-09",
+      "description": "The Radiation Belt Storm Probes mission is part of NASA's Living With a Star Geospace program to explore fundamental processes that operate throughout the solar system, in particular those that generate hazardous space weather effects near the Earth and phenomena that could affect solar system explo",
+      "links": [
+        "https://svs.gsfc.nasa.gov/vis/a010000/a011000/a011027/EMFISIS_Still.png"
+      ],
+      "media": "video",
+      "source": "svs",
+      "video_url": "https://svs.gsfc.nasa.gov/vis/a010000/a011000/a011027/NewStorm-final-MPEG4_1920x1080_29.97.mp4",
+      "duration_s": 144.0,
+      "width": 1920,
+      "height": 1080,
+      "credit_line": "NASA's Scientific Visualization Studio",
+      "page": "https://svs.gsfc.nasa.gov/11027/"
+    },
+    {
+      "index": 4,
+      "file": "bolumler/2026-12-01-did-venus-eat-its-own-moon-two-2026-studies-kane-a/adaylar/scene_061/aday_4.jpg",
+      "nasa_id": "SVS-10904",
+      "title": "Love's Terrain",
+      "center": "NASA SVS",
+      "date": "2012-02-14",
+      "description": "Over centuries, the planet second closest to the sun was known by many names: Ishtar, Ouaiti, Hesperus, Aphrodite. But just as with the heart's memory one name prevails. In honor of Valentine's Day, homage is paid to the celestial sphere that personifies the mythological goddess of love and beauty—V",
+      "links": [
+        "https://svs.gsfc.nasa.gov/vis/a010000/a010900/a010904/COVER_1024x576.jpg"
+      ],
+      "media": "video",
+      "source": "svs",
+      "video_url": "https://svs.gsfc.nasa.gov/vis/a010000/a010900/a010904/3728_Venus_music-540-MASTER_high.mp4",
+      "duration_s": 60.0,
+      "width": 960,
+      "height": 540,
+      "credit_line": "NASA's Scientific Visualization Studio",
+      "page": "https://svs.gsfc.nasa.gov/10904/"
+    },
+    {
+      "index": 5,
+      "file": "bolumler/2026-12-01-did-venus-eat-its-own-moon-two-2026-studies-kane-a/adaylar/scene_061/aday_5.jpg",
+      "nasa_id": "PIA13001",
+      "title": "Surface Warmth on a Venus Volcano",
+      "center": "JPL",
+      "date": "2010-04-08",
+      "description": "This figure shows the volcanic peak Idunn Mons in the Imdr Regio area of Venus. The topographic backbone brown color was derived from data obtained by NASA Magellan spacecraft and the overlay was derived from data from ESA Venus Express Spacecraft.",
+      "links": [
+        "https://images-assets.nasa.gov/image/PIA13001/PIA13001~small.jpg",
+        "https://images-assets.nasa.gov/image/PIA13001/PIA13001~thumb.jpg",
+        "https://images-assets.nasa.gov/image/PIA13001/PIA13001~orig.jpg"
+      ],
+      "media": "photo",
+      "source": "nasa"
+    },
+    {
+      "index": 6,
+      "file": "bolumler/2026-12-01-did-venus-eat-its-own-moon-two-2026-studies-kane-a/adaylar/scene_061/aday_6.jpg",
+      "nasa_id": "GRC-2012-C-02176",
+      "title": "Venus Transit Event",
+      "center": "GRC",
+      "date": "2012-06-05",
+      "description": "Beautiful skies prevailed on the evening of the Venus Transit when NASA Glenn brought telescopes to Edgewater Park on Lake Erie for a view of the event.",
+      "links": [
+        "https://images-assets.nasa.gov/image/GRC-2012-C-02176/GRC-2012-C-02176~medium.jpg",
+        "https://images-assets.nasa.gov/image/GRC-2012-C-02176/GRC-2012-C-02176~small.jpg",
+        "https://images-assets.nasa.gov/image/GRC-2012-C-02176/GRC-2012-C-02176~thumb.jpg",
+        "https://images-assets.nasa.gov/image/GRC-2012-C-02176/GRC-2012-C-02176~large.jpg",
+        "https://images-assets.nasa.gov/image/GRC-2012-C-02176/GRC-2012-C-02176~orig.jpg"
+      ],
+      "media": "photo",
+      "source": "nasa"
+    }
+  ]
+}

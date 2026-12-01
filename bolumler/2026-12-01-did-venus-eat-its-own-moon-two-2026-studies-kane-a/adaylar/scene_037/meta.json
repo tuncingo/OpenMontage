@@ -1,0 +1,115 @@
+{
+  "scene_id": 37,
+  "media": "video",
+  "scene_duration_s": 5.0,
+  "narration": "probably because the thick atmosphere trades momentum with the surface.",
+  "visual_brief": "Fast-moving Venus clouds, atmosphere racing over the globe in time-lapse.",
+  "purpose": "cutaway",
+  "nasa_query": "Venus atmosphere winds",
+  "candidates": [
+    {
+      "index": 0,
+      "file": "bolumler/2026-12-01-did-venus-eat-its-own-moon-two-2026-studies-kane-a/adaylar/scene_037/aday_0.jpg",
+      "nasa_id": "GSFC_20160620_Venus_m12208_ElectricWind",
+      "title": "The Electric Wind of Venus",
+      "center": "GSFC",
+      "date": "2016-06-20",
+      "description": "Venus has an \"electric wind\" strong enough to remove the components of water from its upper atmosphere. This action may have played a significant role in stripping Earth's twin planet of its oceans, according to new research results from the European Space Agency's Venus Express mission led by NASA-",
+      "links": [
+        "https://images-assets.nasa.gov/video/GSFC_20160620_Venus_m12208_ElectricWind/GSFC_20160620_Venus_m12208_ElectricWind~large.jpg",
+        "https://images-assets.nasa.gov/video/GSFC_20160620_Venus_m12208_ElectricWind/GSFC_20160620_Venus_m12208_ElectricWind~medium.jpg",
+        "https://images-assets.nasa.gov/video/GSFC_20160620_Venus_m12208_ElectricWind/GSFC_20160620_Venus_m12208_ElectricWind~small.jpg",
+        "https://images-assets.nasa.gov/video/GSFC_20160620_Venus_m12208_ElectricWind/GSFC_20160620_Venus_m12208_ElectricWind~thumb.jpg"
+      ],
+      "media": "video",
+      "source": "nasa-video",
+      "mp4": [
+        "http://images-assets.nasa.gov/video/GSFC_20160620_Venus_m12208_ElectricWind/GSFC_20160620_Venus_m12208_ElectricWind~large.mp4",
+        "http://images-assets.nasa.gov/video/GSFC_20160620_Venus_m12208_ElectricWind/GSFC_20160620_Venus_m12208_ElectricWind~medium.mp4",
+        "http://images-assets.nasa.gov/video/GSFC_20160620_Venus_m12208_ElectricWind/GSFC_20160620_Venus_m12208_ElectricWind~mobile.mp4",
+        "http://images-assets.nasa.gov/video/GSFC_20160620_Venus_m12208_ElectricWind/GSFC_20160620_Venus_m12208_ElectricWind~small.mp4",
+        "http://images-assets.nasa.gov/video/GSFC_20160620_Venus_m12208_ElectricWind/GSFC_20160620_Venus_m12208_ElectricWind~preview.mp4",
+        "http://images-assets.nasa.gov/video/GSFC_20160620_Venus_m12208_ElectricWind/GSFC_20160620_Venus_m12208_ElectricWind~orig.mp4"
+      ],
+      "duration_s": 159.4,
+      "width": 1920,
+      "height": 1080
+    },
+    {
+      "index": 1,
+      "file": "bolumler/2026-12-01-did-venus-eat-its-own-moon-two-2026-studies-kane-a/adaylar/scene_037/aday_1.jpg",
+      "nasa_id": "SVS-20351",
+      "title": "The DAVINCI Mission to Venus",
+      "center": "NASA SVS",
+      "date": "2021-11-09",
+      "description": "DAVINCI the Movie || DaVinci1021cut422HQ.00130_print.jpg (1024x438) [75.7 KB] || DaVinci1021cut422HQ.00130_searchweb.png (180x320) [61.3 KB] || DaVinci1021cut422HQ.00130_thm.png (80x40) [5.3 KB] || DaVinci1021cut1080h264.mp4 (1920x820) [208.7 MB] || DaVinci1021cut720422HQ.mov (1682x720) [3.5 GB] || ",
+      "links": [
+        "https://svs.gsfc.nasa.gov/vis/a020000/a020300/a020351/DaVinci1021cut422HQ.00130_print.jpg"
+      ],
+      "media": "video",
+      "source": "svs",
+      "video_url": "https://svs.gsfc.nasa.gov/vis/a020000/a020300/a020351/DaVinci1021cut720h264.mp4",
+      "duration_s": 173.0,
+      "width": 1280,
+      "height": 548,
+      "credit_line": "NASA's Scientific Visualization Studio",
+      "page": "https://svs.gsfc.nasa.gov/20351/"
+    },
+    {
+      "index": 2,
+      "file": "bolumler/2026-12-01-did-venus-eat-its-own-moon-two-2026-studies-kane-a/adaylar/scene_037/aday_2.jpg",
+      "nasa_id": "SVS-12880",
+      "title": "Cosmic Designs and The Planets",
+      "center": "NASA SVS",
+      "date": "2018-03-05",
+      "description": "Greetings and welcome to “Cosmic Designs” a performance by the National Philharmonic presented in partnership with NASA’s Goddard Space Flight Center.“Cosmic Designs” is a voyage that blends together science and art. The pursuit of knowledge and the creative drive for artistic expression are inheren",
+      "links": [
+        "https://svs.gsfc.nasa.gov/vis/a010000/a012800/a012880/Mars_Image_print.jpg"
+      ],
+      "media": "video",
+      "source": "svs",
+      "video_url": "https://svs.gsfc.nasa.gov/vis/a010000/a012800/a012880/1.CosmicDesigns_Title_4K.mp4",
+      "duration_s": 30.0,
+      "width": 3840,
+      "height": 2160,
+      "credit_line": "NASA's Scientific Visualization Studio",
+      "page": "https://svs.gsfc.nasa.gov/12880/"
+    },
+    {
+      "index": 3,
+      "file": "bolumler/2026-12-01-did-venus-eat-its-own-moon-two-2026-studies-kane-a/adaylar/scene_037/aday_3.jpg",
+      "nasa_id": "ARC-1978-AC78-9464",
+      "title": "ARC-1978-AC78-9464",
+      "center": "ARC",
+      "date": "1978-03-20",
+      "description": "Graphic Art Venus - Day - Night drawing showing solar wind, bow shock, magnetosheath, clouds and streamers Pioneer Venus SP-461 fig 6-28 Interaction of the solar wind with the atmosphere of Venus as termined from Pioner Venus experiments and observations",
+      "links": [
+        "https://images-assets.nasa.gov/image/ARC-1978-AC78-9464/ARC-1978-AC78-9464~medium.jpg",
+        "https://images-assets.nasa.gov/image/ARC-1978-AC78-9464/ARC-1978-AC78-9464~small.jpg",
+        "https://images-assets.nasa.gov/image/ARC-1978-AC78-9464/ARC-1978-AC78-9464~thumb.jpg",
+        "https://images-assets.nasa.gov/image/ARC-1978-AC78-9464/ARC-1978-AC78-9464~large.jpg",
+        "https://images-assets.nasa.gov/image/ARC-1978-AC78-9464/ARC-1978-AC78-9464~orig.jpg"
+      ],
+      "media": "photo",
+      "source": "nasa"
+    },
+    {
+      "index": 4,
+      "file": "bolumler/2026-12-01-did-venus-eat-its-own-moon-two-2026-studies-kane-a/adaylar/scene_037/aday_4.jpg",
+      "nasa_id": "GSFC_20260805_DS_000924 (1)",
+      "title": " ",
+      "center": "GSFC",
+      "date": "2026-08-05",
+      "description": "Chullhee (Chace) Cho performs wind tunnel testing on a hardware component of the Deep Atmosphere Venus Investigation of Noble Gasses, Cåhemistry, and Imaging (DAVINCI) at University of Maryland, Aug 5, 2026. NASA/Mike Guinto",
+      "links": [
+        "https://images-assets.nasa.gov/image/GSFC_20260805_DS_000924 (1)/GSFC_20260805_DS_000924 (1)~large.jpg",
+        "https://images-assets.nasa.gov/image/GSFC_20260805_DS_000924 (1)/GSFC_20260805_DS_000924 (1)~medium.jpg",
+        "https://images-assets.nasa.gov/image/GSFC_20260805_DS_000924 (1)/GSFC_20260805_DS_000924 (1)~small.jpg",
+        "https://images-assets.nasa.gov/image/GSFC_20260805_DS_000924 (1)/GSFC_20260805_DS_000924 (1)~thumb.jpg",
+        "https://images-assets.nasa.gov/image/GSFC_20260805_DS_000924 (1)/GSFC_20260805_DS_000924 (1)~orig.jpg"
+      ],
+      "media": "photo",
+      "source": "nasa"
+    }
+  ]
+}

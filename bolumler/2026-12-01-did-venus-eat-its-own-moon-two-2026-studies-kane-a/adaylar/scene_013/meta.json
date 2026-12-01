@@ -1,0 +1,72 @@
+{
+  "scene_id": 13,
+  "media": "photo",
+  "scene_duration_s": 9.0,
+  "narration": "the model gives anywhere from about thirty million to nearly two billion years, depending on its mass and Venus's early spin.",
+  "visual_brief": "A logarithmic time bracket from about 30 million to nearly 2 billion years, drawn as a range band, not exact points.",
+  "purpose": "explain",
+  "nasa_query": "Venus clouds",
+  "candidates": [
+    {
+      "index": 0,
+      "file": "bolumler/2026-12-01-did-venus-eat-its-own-moon-two-2026-studies-kane-a/adaylar/scene_013/aday_0.jpg",
+      "nasa_id": "PIA01544",
+      "title": "Venus Cloud Tops Viewed by Hubble",
+      "center": "JPL",
+      "date": "1999-05-18",
+      "description": "Venus Cloud Tops Viewed by Hubble. This is a NASA Hubble Space Telescope ultraviolet-light image of the planet Venus, taken on January 24 1995, when Venus was at a distance of 70.6 million miles 113.6 million kilometers from Earth.",
+      "links": [
+        "https://images-assets.nasa.gov/image/PIA01544/PIA01544~thumb.jpg",
+        "https://images-assets.nasa.gov/image/PIA01544/PIA01544~orig.jpg"
+      ],
+      "media": "photo",
+      "source": "nasa"
+    },
+    {
+      "index": 1,
+      "file": "bolumler/2026-12-01-did-venus-eat-its-own-moon-two-2026-studies-kane-a/adaylar/scene_013/aday_1.jpg",
+      "nasa_id": "PIA00124",
+      "title": "Infrared Image of Low Clouds on Venus",
+      "center": "JPL",
+      "date": "1996-01-29",
+      "description": "This false-color image is a near-infrared map of lower-level clouds on the night side of Venus, obtained by NASA Galileo spacecraft as it approached the planet night side on Feb. 10, 1990. http://photojournal.jpl.nasa.gov/catalog/PIA00124",
+      "links": [
+        "https://images-assets.nasa.gov/image/PIA00124/PIA00124~small.jpg",
+        "https://images-assets.nasa.gov/image/PIA00124/PIA00124~thumb.jpg",
+        "https://images-assets.nasa.gov/image/PIA00124/PIA00124~orig.jpg"
+      ],
+      "media": "photo",
+      "source": "nasa"
+    },
+    {
+      "index": 2,
+      "file": "bolumler/2026-12-01-did-venus-eat-its-own-moon-two-2026-studies-kane-a/adaylar/scene_013/aday_2.jpg",
+      "nasa_id": "PIA00221",
+      "title": "Venus - Lower-level Clouds As Seen By NIMS",
+      "center": "JPL",
+      "date": "1996-02-08",
+      "description": "These images are two versions of a near-infrared map of lower-level clouds on the night side of Venus, obtained by the Near Infrared Mapping Spectrometer aboard NASA Galileo spacecraft as it approached the planet February 10, 1990. http://photojournal.jpl.nasa.gov/catalog/PIA00221",
+      "links": [
+        "https://images-assets.nasa.gov/image/PIA00221/PIA00221~thumb.jpg",
+        "https://images-assets.nasa.gov/image/PIA00221/PIA00221~orig.jpg"
+      ],
+      "media": "photo",
+      "source": "nasa"
+    },
+    {
+      "index": 3,
+      "file": "bolumler/2026-12-01-did-venus-eat-its-own-moon-two-2026-studies-kane-a/adaylar/scene_013/aday_3.jpg",
+      "nasa_id": "PIA00222",
+      "title": "Venus - Lower-level Nightside Clouds As Seen By NIMS",
+      "center": "JPL",
+      "date": "1996-02-08",
+      "description": "These images are two versions of a near-infrared map of lower-level clouds on the night side of Venus, obtained by the Near Infrared Mapping Spectrometer aboard NASA Galileo spacecraft as it approached the planet February 10, 1990. http://photojournal.jpl.nasa.gov/catalog/PIA00222",
+      "links": [
+        "https://images-assets.nasa.gov/image/PIA00222/PIA00222~thumb.jpg",
+        "https://images-assets.nasa.gov/image/PIA00222/PIA00222~orig.tif"
+      ],
+      "media": "photo",
+      "source": "nasa"
+    }
+  ]
+}

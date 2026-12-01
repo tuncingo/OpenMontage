@@ -1,0 +1,115 @@
+{
+  "scene_id": 8,
+  "media": "video",
+  "scene_duration_s": 9.0,
+  "narration": "Venus turns once in about two hundred and forty-three Earth days. It circles the Sun in about two hundred and twenty-five.",
+  "visual_brief": "Two bars drawn side by side, 243 days (spin, amber) longer than 224.7 days (orbit, teal), numerals counting up, over a darkened Venus rotation animation.",
+  "purpose": "evidence",
+  "nasa_query": "Venus rotation",
+  "candidates": [
+    {
+      "index": 0,
+      "file": "bolumler/2026-12-01-did-venus-eat-its-own-moon-two-2026-studies-kane-a/adaylar/scene_008/aday_0.jpg",
+      "nasa_id": "GSFC_20231116_NSL_Retrograde_Ep51",
+      "title": "NASA Science Live: The Science Behind Your Favorite Planet Being in Retrograde [Episode 51]",
+      "center": "GSFC",
+      "date": "2023-11-16",
+      "description": "Do you groan when you hear of a certain planet going into retrograde? Have you ever wondered what planets in retrograde actually means? Join planetary experts Thursday, Nov. 16, to learn about this fascinating phenomenon and other interesting facts about the orbits of planets. Submit your questions ",
+      "links": [
+        "https://images-assets.nasa.gov/video/GSFC_20231116_NSL_Retrograde_Ep51/GSFC_20231116_NSL_Retrograde_Ep51~large.jpg",
+        "https://images-assets.nasa.gov/video/GSFC_20231116_NSL_Retrograde_Ep51/GSFC_20231116_NSL_Retrograde_Ep51~medium.jpg",
+        "https://images-assets.nasa.gov/video/GSFC_20231116_NSL_Retrograde_Ep51/GSFC_20231116_NSL_Retrograde_Ep51~small.jpg",
+        "https://images-assets.nasa.gov/video/GSFC_20231116_NSL_Retrograde_Ep51/GSFC_20231116_NSL_Retrograde_Ep51~thumb.jpg"
+      ],
+      "media": "video",
+      "source": "nasa-video",
+      "mp4": [
+        "http://images-assets.nasa.gov/video/GSFC_20231116_NSL_Retrograde_Ep51/GSFC_20231116_NSL_Retrograde_Ep51~large.mp4",
+        "http://images-assets.nasa.gov/video/GSFC_20231116_NSL_Retrograde_Ep51/GSFC_20231116_NSL_Retrograde_Ep51~medium.mp4",
+        "http://images-assets.nasa.gov/video/GSFC_20231116_NSL_Retrograde_Ep51/GSFC_20231116_NSL_Retrograde_Ep51~mobile.mp4",
+        "http://images-assets.nasa.gov/video/GSFC_20231116_NSL_Retrograde_Ep51/GSFC_20231116_NSL_Retrograde_Ep51~small.mp4",
+        "http://images-assets.nasa.gov/video/GSFC_20231116_NSL_Retrograde_Ep51/GSFC_20231116_NSL_Retrograde_Ep51~preview.mp4",
+        "http://images-assets.nasa.gov/video/GSFC_20231116_NSL_Retrograde_Ep51/GSFC_20231116_NSL_Retrograde_Ep51~orig.mp4"
+      ],
+      "duration_s": 3280.1,
+      "width": 1920,
+      "height": 1080
+    },
+    {
+      "index": 1,
+      "file": "bolumler/2026-12-01-did-venus-eat-its-own-moon-two-2026-studies-kane-a/adaylar/scene_008/aday_1.jpg",
+      "nasa_id": "SVS-13223",
+      "title": "TESS Discovers Its Tiniest World To Date",
+      "center": "NASA SVS",
+      "date": "2019-06-27",
+      "description": "NASA’s Transiting Exoplanet Survey Satellite has confirmed the tiniest planet in its catalog so far — one of three discovered around a bright, nearby star called L 98-59. As shown in the illustrations in this video, all could occupy the “Venus zone,” the range of distances from the star where a Venu",
+      "links": [
+        "https://svs.gsfc.nasa.gov/vis/a010000/a013200/a013223/L98-59b_full_rotation_1080_HQ.00001_print.jpg"
+      ],
+      "media": "video",
+      "source": "svs",
+      "video_url": "https://svs.gsfc.nasa.gov/vis/a010000/a013200/a013223/L98-59b_full_rotation_LQ.mp4",
+      "duration_s": 30.0,
+      "width": 2048,
+      "height": 2048,
+      "credit_line": "NASA's Scientific Visualization Studio",
+      "page": "https://svs.gsfc.nasa.gov/13223/"
+    },
+    {
+      "index": 2,
+      "file": "bolumler/2026-12-01-did-venus-eat-its-own-moon-two-2026-studies-kane-a/adaylar/scene_008/aday_2.jpg",
+      "nasa_id": "SVS-11255",
+      "title": "Three Years of SDO Images",
+      "center": "NASA SVS",
+      "date": "2013-04-22",
+      "description": "In the three years since it first provided images of the sun in the spring of 2010, NASA's Solar Dynamics Observatory (SDO) has had virtually unbroken coverage of the sun's rise toward solar maximum, the peak of solar activity in its regular 11-year cycle. This video shows those three years of the s",
+      "links": [
+        "https://svs.gsfc.nasa.gov/vis/a010000/a011200/a011255/Timelapse_Sun_1080-16x9.jpg"
+      ],
+      "media": "video",
+      "source": "svs",
+      "video_url": "https://svs.gsfc.nasa.gov/vis/a010000/a011200/a011255/11255_SDO_Three_Years_MPEG4_1920x1080_29.97.mp4",
+      "duration_s": 237.7,
+      "width": 1920,
+      "height": 1080,
+      "credit_line": "NASA's Scientific Visualization Studio",
+      "page": "https://svs.gsfc.nasa.gov/11255/"
+    },
+    {
+      "index": 3,
+      "file": "bolumler/2026-12-01-did-venus-eat-its-own-moon-two-2026-studies-kane-a/adaylar/scene_008/aday_3.jpg",
+      "nasa_id": "PIA00260",
+      "title": "Venus - Comparison of Left and Right Looking Views of Imdr Region",
+      "center": "JPL",
+      "date": "1996-03-14",
+      "description": "As NASA Magellan mission progressed, areas of Venus became accessible for a second look. During Magellan second 243-day global mapping cycle, the spacecraft was rotated 180 degrees to view the surface from the opposite direction. http://photojournal.jpl.nasa.gov/catalog/PIA00260",
+      "links": [
+        "https://images-assets.nasa.gov/image/PIA00260/PIA00260~medium.jpg",
+        "https://images-assets.nasa.gov/image/PIA00260/PIA00260~small.jpg",
+        "https://images-assets.nasa.gov/image/PIA00260/PIA00260~thumb.jpg",
+        "https://images-assets.nasa.gov/image/PIA00260/PIA00260~large.jpg",
+        "https://images-assets.nasa.gov/image/PIA00260/PIA00260~orig.tif"
+      ],
+      "media": "photo",
+      "source": "nasa"
+    },
+    {
+      "index": 4,
+      "file": "bolumler/2026-12-01-did-venus-eat-its-own-moon-two-2026-studies-kane-a/adaylar/scene_008/aday_4.jpg",
+      "nasa_id": "ARC-1995-A91-2003",
+      "title": "ARC-1995-A91-2003",
+      "center": "ARC",
+      "date": "1995-01-20",
+      "description": "Range : 1.4 to 2 million miles This series of pictures shows four views of the planet Venus obtained by Galileo's Solid State Imaging System.The pictures in the top row were taken about 4 & 5 days after closest approach; those in the bottom row were taken about 6 days out, 2 hours apart. In these vi",
+      "links": [
+        "https://images-assets.nasa.gov/image/ARC-1995-A91-2003/ARC-1995-A91-2003~medium.jpg",
+        "https://images-assets.nasa.gov/image/ARC-1995-A91-2003/ARC-1995-A91-2003~small.jpg",
+        "https://images-assets.nasa.gov/image/ARC-1995-A91-2003/ARC-1995-A91-2003~thumb.jpg",
+        "https://images-assets.nasa.gov/image/ARC-1995-A91-2003/ARC-1995-A91-2003~large.jpg",
+        "https://images-assets.nasa.gov/image/ARC-1995-A91-2003/ARC-1995-A91-2003~orig.jpg"
+      ],
+      "media": "photo",
+      "source": "nasa"
+    }
+  ]
+}

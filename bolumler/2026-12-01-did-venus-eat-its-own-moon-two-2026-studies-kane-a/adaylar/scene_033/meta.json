@@ -1,0 +1,124 @@
+{
+  "scene_id": 33,
+  "media": "video",
+  "scene_duration_s": 6.0,
+  "narration": "And it is not just slow. It spins backwards. Nobody knows for sure why.",
+  "visual_brief": "Venus seen from the pole with a reversing arrow versus the other planets' spin direction.",
+  "purpose": "evidence",
+  "nasa_query": "Venus pole",
+  "candidates": [
+    {
+      "index": 0,
+      "file": "bolumler/2026-12-01-did-venus-eat-its-own-moon-two-2026-studies-kane-a/adaylar/scene_033/aday_0.jpg",
+      "nasa_id": "Launching a Pair of Earth-Observing Small Satellites on This Week @NASA – May 31, 2024",
+      "title": "Launching a Pair of Earth-Observing Small Satellites on This Week @NASA – May 31, 2024",
+      "center": "HQ",
+      "date": "2024-05-31",
+      "description": "Launching a pair of Earth-observing small satellites, an intriguing planet discovered outside of our solar system, and its “full cruise ahead” for our mission to a metal-rich asteroid … a few of the stories to tell you about – This Week at NASA!",
+      "links": [
+        "https://images-assets.nasa.gov/video/Launching a Pair of Earth-Observing Small Satellites on This Week @NASA – May 31, 2024/Launching a Pair of Earth-Observing Small Satellites on This Week @NASA – May 31, 2024~large.jpg",
+        "https://images-assets.nasa.gov/video/Launching a Pair of Earth-Observing Small Satellites on This Week @NASA – May 31, 2024/Launching a Pair of Earth-Observing Small Satellites on This Week @NASA – May 31, 2024~medium.jpg",
+        "https://images-assets.nasa.gov/video/Launching a Pair of Earth-Observing Small Satellites on This Week @NASA – May 31, 2024/Launching a Pair of Earth-Observing Small Satellites on This Week @NASA – May 31, 2024~small.jpg",
+        "https://images-assets.nasa.gov/video/Launching a Pair of Earth-Observing Small Satellites on This Week @NASA – May 31, 2024/Launching a Pair of Earth-Observing Small Satellites on This Week @NASA – May 31, 2024~thumb.jpg"
+      ],
+      "media": "video",
+      "source": "nasa-video",
+      "mp4": [
+        "http://images-assets.nasa.gov/video/Launching a Pair of Earth-Observing Small Satellites on This Week @NASA – May 31, 2024/Launching a Pair of Earth-Observing Small Satellites on This Week @NASA – May 31, 2024~large.mp4",
+        "http://images-assets.nasa.gov/video/Launching a Pair of Earth-Observing Small Satellites on This Week @NASA – May 31, 2024/Launching a Pair of Earth-Observing Small Satellites on This Week @NASA – May 31, 2024~medium.mp4",
+        "http://images-assets.nasa.gov/video/Launching a Pair of Earth-Observing Small Satellites on This Week @NASA – May 31, 2024/Launching a Pair of Earth-Observing Small Satellites on This Week @NASA – May 31, 2024~mobile.mp4",
+        "http://images-assets.nasa.gov/video/Launching a Pair of Earth-Observing Small Satellites on This Week @NASA – May 31, 2024/Launching a Pair of Earth-Observing Small Satellites on This Week @NASA – May 31, 2024~small.mp4",
+        "http://images-assets.nasa.gov/video/Launching a Pair of Earth-Observing Small Satellites on This Week @NASA – May 31, 2024/Launching a Pair of Earth-Observing Small Satellites on This Week @NASA – May 31, 2024~preview.mp4",
+        "http://images-assets.nasa.gov/video/Launching a Pair of Earth-Observing Small Satellites on This Week @NASA – May 31, 2024/Launching a Pair of Earth-Observing Small Satellites on This Week @NASA – May 31, 2024~orig.mp4",
+        "http://images-assets.nasa.gov/video/Launching a Pair of Earth-Observing Small Satellites on This Week @NASA – May 31, 2024/Launching a Pair of Earth-Observing Small Satellites on This Week @NASA – May 31, 2024~orig.mp4"
+      ],
+      "duration_s": 164.3,
+      "width": 1920,
+      "height": 1080
+    },
+    {
+      "index": 1,
+      "file": "bolumler/2026-12-01-did-venus-eat-its-own-moon-two-2026-studies-kane-a/adaylar/scene_033/aday_1.jpg",
+      "nasa_id": "JPL-20230501-WHATSUf-0001-Whats_Up_May_2023cc",
+      "title": "What's Up: May 2023 Skywatching Tips from NASA",
+      "center": "JPL",
+      "date": "2023-05-01",
+      "description": "What are some skywatching highlights in May 2023? Venus reaches its highest point in the evening sky for the year, while Jupiter disappears behind the Moon for some U.S. observers. Plus, some key differences in the Southern Hemisphere's skies compared to those of the North. Additional information ab",
+      "links": [
+        "https://images-assets.nasa.gov/video/JPL-20230501-WHATSUf-0001-Whats_Up_May_2023cc/JPL-20230501-WHATSUf-0001-Whats_Up_May_2023cc~large.jpg",
+        "https://images-assets.nasa.gov/video/JPL-20230501-WHATSUf-0001-Whats_Up_May_2023cc/JPL-20230501-WHATSUf-0001-Whats_Up_May_2023cc~medium.jpg",
+        "https://images-assets.nasa.gov/video/JPL-20230501-WHATSUf-0001-Whats_Up_May_2023cc/JPL-20230501-WHATSUf-0001-Whats_Up_May_2023cc~small.jpg",
+        "https://images-assets.nasa.gov/video/JPL-20230501-WHATSUf-0001-Whats_Up_May_2023cc/JPL-20230501-WHATSUf-0001-Whats_Up_May_2023cc~thumb.jpg"
+      ],
+      "media": "video",
+      "source": "nasa-video",
+      "mp4": [
+        "http://images-assets.nasa.gov/video/JPL-20230501-WHATSUf-0001-Whats_Up_May_2023cc/JPL-20230501-WHATSUf-0001-Whats_Up_May_2023cc~large.mp4",
+        "http://images-assets.nasa.gov/video/JPL-20230501-WHATSUf-0001-Whats_Up_May_2023cc/JPL-20230501-WHATSUf-0001-Whats_Up_May_2023cc~medium.mp4",
+        "http://images-assets.nasa.gov/video/JPL-20230501-WHATSUf-0001-Whats_Up_May_2023cc/JPL-20230501-WHATSUf-0001-Whats_Up_May_2023cc~mobile.mp4",
+        "http://images-assets.nasa.gov/video/JPL-20230501-WHATSUf-0001-Whats_Up_May_2023cc/JPL-20230501-WHATSUf-0001-Whats_Up_May_2023cc~small.mp4",
+        "http://images-assets.nasa.gov/video/JPL-20230501-WHATSUf-0001-Whats_Up_May_2023cc/JPL-20230501-WHATSUf-0001-Whats_Up_May_2023cc~preview.mp4",
+        "http://images-assets.nasa.gov/video/JPL-20230501-WHATSUf-0001-Whats_Up_May_2023cc/JPL-20230501-WHATSUf-0001-Whats_Up_May_2023cc~orig.mp4"
+      ],
+      "duration_s": 250.0,
+      "width": 1920,
+      "height": 1080
+    },
+    {
+      "index": 2,
+      "file": "bolumler/2026-12-01-did-venus-eat-its-own-moon-two-2026-studies-kane-a/adaylar/scene_033/aday_2.jpg",
+      "nasa_id": "SVS-13029",
+      "title": "Parker Solar Probe Pre-Launch Briefing",
+      "center": "NASA SVS",
+      "date": "2018-08-09",
+      "description": "Hosted by Karen Fox - Heliophysics Communications Lead, NASA Goddard/NASA HQSpeakers:Scott Messer - Program Manager, NASA Programs, United Launch AllianceOmar Baez - Launch Director, NASA, Kennedy Space CenterKathy Rice - Launch Weather Officer, 45th Weather Squadron, Cape Canaveral Air Force Statio",
+      "links": [
+        "https://svs.gsfc.nasa.gov/vis/a010000/a013000/a013029/ObservingtheSun-4K.00005_print.jpg"
+      ],
+      "media": "video",
+      "source": "svs",
+      "video_url": "https://svs.gsfc.nasa.gov/vis/a010000/a013000/a013029/ADRIESMAN1TPSInstallation.mp4",
+      "duration_s": 40.4,
+      "width": 3840,
+      "height": 2160,
+      "credit_line": "NASA's Scientific Visualization Studio",
+      "page": "https://svs.gsfc.nasa.gov/13029/"
+    },
+    {
+      "index": 3,
+      "file": "bolumler/2026-12-01-did-venus-eat-its-own-moon-two-2026-studies-kane-a/adaylar/scene_033/aday_3.jpg",
+      "nasa_id": "PIA00008",
+      "title": "Hemispheric View of Venus Centered at the South Pole",
+      "center": "JPL",
+      "date": "1996-06-03",
+      "description": "This hemispheric view of Venus, as revealed by more than a decade of radar investigations culminating in the 1990-1994 Magellan mission, is centered on the North Pole. NASA Magellan spacecraft imaged more than 98% of Venus. http://photojournal.jpl.nasa.gov/catalog/PIA00008",
+      "links": [
+        "https://images-assets.nasa.gov/image/PIA00008/PIA00008~medium.jpg",
+        "https://images-assets.nasa.gov/image/PIA00008/PIA00008~small.jpg",
+        "https://images-assets.nasa.gov/image/PIA00008/PIA00008~thumb.jpg",
+        "https://images-assets.nasa.gov/image/PIA00008/PIA00008~large.jpg",
+        "https://images-assets.nasa.gov/image/PIA00008/PIA00008~orig.jpg"
+      ],
+      "media": "photo",
+      "source": "nasa"
+    },
+    {
+      "index": 4,
+      "file": "bolumler/2026-12-01-did-venus-eat-its-own-moon-two-2026-studies-kane-a/adaylar/scene_033/aday_4.jpg",
+      "nasa_id": "PIA00007",
+      "title": "Hemispheric View of Venus Centered at the North Pole",
+      "center": "JPL",
+      "date": "1996-06-03",
+      "description": "The hemispheric view of Venus, as revealed by more than a decade of radar investigations culminating in the 1990-1994 Magellan mission, is centered on the North Pole. The Magellan spacecraft imaged more than 98% of Venus at a resolution of about 100 meters; the effective resolution of this image is ",
+      "links": [
+        "https://images-assets.nasa.gov/image/PIA00007/PIA00007~medium.jpg",
+        "https://images-assets.nasa.gov/image/PIA00007/PIA00007~small.jpg",
+        "https://images-assets.nasa.gov/image/PIA00007/PIA00007~thumb.jpg",
+        "https://images-assets.nasa.gov/image/PIA00007/PIA00007~large.jpg",
+        "https://images-assets.nasa.gov/image/PIA00007/PIA00007~orig.jpg"
+      ],
+      "media": "photo",
+      "source": "nasa"
+    }
+  ]
+}

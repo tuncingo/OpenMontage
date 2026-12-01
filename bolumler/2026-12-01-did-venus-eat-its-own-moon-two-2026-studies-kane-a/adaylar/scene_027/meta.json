@@ -1,0 +1,162 @@
+{
+  "scene_id": 27,
+  "media": "video",
+  "scene_duration_s": 7.0,
+  "narration": "There is a line the falling moon cannot cross. It is called the Roche limit.",
+  "visual_brief": "Saturn's rings seen in a moving Cassini flythrough, icy debris inside the Roche zone.",
+  "purpose": "cutaway",
+  "nasa_query": "Saturn rings Cassini",
+  "candidates": [
+    {
+      "index": 0,
+      "file": "bolumler/2026-12-01-did-venus-eat-its-own-moon-two-2026-studies-kane-a/adaylar/scene_027/aday_0.jpg",
+      "nasa_id": "GSFC_20170912_Cassini_m12709_CIRS_Long",
+      "title": "Cassini's Infrared Saturn (Directors Cut)",
+      "center": "GSFC",
+      "date": "2017-09-12",
+      "description": "The Cassini-Huygens mission arrived at Saturn in 2004, beginning an epic thirteen-year tour of the ringed planet and its many moons. Cassini and its companion probe, Huygens, were an international collaboration between NASA and the European Space Agency (ESA). Cassini carried an impressive array of ",
+      "links": [
+        "https://images-assets.nasa.gov/video/GSFC_20170912_Cassini_m12709_CIRS_Long/GSFC_20170912_Cassini_m12709_CIRS_Long~large.jpg",
+        "https://images-assets.nasa.gov/video/GSFC_20170912_Cassini_m12709_CIRS_Long/GSFC_20170912_Cassini_m12709_CIRS_Long~medium.jpg",
+        "https://images-assets.nasa.gov/video/GSFC_20170912_Cassini_m12709_CIRS_Long/GSFC_20170912_Cassini_m12709_CIRS_Long~small.jpg",
+        "https://images-assets.nasa.gov/video/GSFC_20170912_Cassini_m12709_CIRS_Long/GSFC_20170912_Cassini_m12709_CIRS_Long~thumb.jpg"
+      ],
+      "media": "video",
+      "source": "nasa-video",
+      "mp4": [
+        "http://images-assets.nasa.gov/video/GSFC_20170912_Cassini_m12709_CIRS_Long/GSFC_20170912_Cassini_m12709_CIRS_Long~large.mp4",
+        "http://images-assets.nasa.gov/video/GSFC_20170912_Cassini_m12709_CIRS_Long/GSFC_20170912_Cassini_m12709_CIRS_Long~medium.mp4",
+        "http://images-assets.nasa.gov/video/GSFC_20170912_Cassini_m12709_CIRS_Long/GSFC_20170912_Cassini_m12709_CIRS_Long~mobile.mp4",
+        "http://images-assets.nasa.gov/video/GSFC_20170912_Cassini_m12709_CIRS_Long/GSFC_20170912_Cassini_m12709_CIRS_Long~small.mp4",
+        "http://images-assets.nasa.gov/video/GSFC_20170912_Cassini_m12709_CIRS_Long/GSFC_20170912_Cassini_m12709_CIRS_Long~preview.mp4",
+        "http://images-assets.nasa.gov/video/GSFC_20170912_Cassini_m12709_CIRS_Long/GSFC_20170912_Cassini_m12709_CIRS_Long~orig.mp4"
+      ],
+      "duration_s": 565.6,
+      "width": 1920,
+      "height": 1080
+    },
+    {
+      "index": 1,
+      "file": "bolumler/2026-12-01-did-venus-eat-its-own-moon-two-2026-studies-kane-a/adaylar/scene_027/aday_1.jpg",
+      "nasa_id": "GSFC_20170912_Cassini_m12709_CIRS_Short",
+      "title": "Cassini's Infrared Saturn (Short Version)",
+      "center": "GSFC",
+      "date": "2017-09-12",
+      "description": "The Cassini-Huygens mission arrived at Saturn in 2004, beginning an epic thirteen-year tour of the ringed planet and its many moons. Cassini and its companion probe, Huygens, were an international collaboration between NASA and the European Space Agency (ESA). Cassini carried an impressive array of ",
+      "links": [
+        "https://images-assets.nasa.gov/video/GSFC_20170912_Cassini_m12709_CIRS_Short/GSFC_20170912_Cassini_m12709_CIRS_Short~large.jpg",
+        "https://images-assets.nasa.gov/video/GSFC_20170912_Cassini_m12709_CIRS_Short/GSFC_20170912_Cassini_m12709_CIRS_Short~medium.jpg",
+        "https://images-assets.nasa.gov/video/GSFC_20170912_Cassini_m12709_CIRS_Short/GSFC_20170912_Cassini_m12709_CIRS_Short~small.jpg",
+        "https://images-assets.nasa.gov/video/GSFC_20170912_Cassini_m12709_CIRS_Short/GSFC_20170912_Cassini_m12709_CIRS_Short~thumb.jpg"
+      ],
+      "media": "video",
+      "source": "nasa-video",
+      "mp4": [
+        "http://images-assets.nasa.gov/video/GSFC_20170912_Cassini_m12709_CIRS_Short/GSFC_20170912_Cassini_m12709_CIRS_Short~large.mp4",
+        "http://images-assets.nasa.gov/video/GSFC_20170912_Cassini_m12709_CIRS_Short/GSFC_20170912_Cassini_m12709_CIRS_Short~medium.mp4",
+        "http://images-assets.nasa.gov/video/GSFC_20170912_Cassini_m12709_CIRS_Short/GSFC_20170912_Cassini_m12709_CIRS_Short~mobile.mp4",
+        "http://images-assets.nasa.gov/video/GSFC_20170912_Cassini_m12709_CIRS_Short/GSFC_20170912_Cassini_m12709_CIRS_Short~small.mp4",
+        "http://images-assets.nasa.gov/video/GSFC_20170912_Cassini_m12709_CIRS_Short/GSFC_20170912_Cassini_m12709_CIRS_Short~preview.mp4",
+        "http://images-assets.nasa.gov/video/GSFC_20170912_Cassini_m12709_CIRS_Short/GSFC_20170912_Cassini_m12709_CIRS_Short~orig.mp4"
+      ],
+      "duration_s": 392.4,
+      "width": 1920,
+      "height": 1080
+    },
+    {
+      "index": 2,
+      "file": "bolumler/2026-12-01-did-venus-eat-its-own-moon-two-2026-studies-kane-a/adaylar/scene_027/aday_2.jpg",
+      "nasa_id": "ksc_061404_cassini",
+      "title": "KSC-04-S-00195",
+      "center": "KSC",
+      "date": "2004-06-15",
+      "description": "Nearly seven years ago, Cassini-Huygens (HOY-ginz) lifted off from Cape Canaveral, and began its voyage across the Solar System. Three weeks from now, that voyage will finally come to an end; Cassini is making its final approach to the great ringed giant, Saturn. Cassini is going to uncover some of ",
+      "links": [
+        "https://images-assets.nasa.gov/video/ksc_061404_cassini/ksc_061404_cassini~small.jpg",
+        "https://images-assets.nasa.gov/video/ksc_061404_cassini/ksc_061404_cassini~thumb.jpg"
+      ],
+      "media": "video",
+      "source": "nasa-video",
+      "mp4": [
+        "http://images-assets.nasa.gov/video/ksc_061404_cassini/ksc_061404_cassini~mobile.mp4",
+        "http://images-assets.nasa.gov/video/ksc_061404_cassini/ksc_061404_cassini~preview.mp4",
+        "http://images-assets.nasa.gov/video/ksc_061404_cassini/ksc_061404_cassini~orig.mp4"
+      ],
+      "duration_s": 71.9,
+      "width": 320,
+      "height": 212
+    },
+    {
+      "index": 3,
+      "file": "bolumler/2026-12-01-did-venus-eat-its-own-moon-two-2026-studies-kane-a/adaylar/scene_027/aday_3.jpg",
+      "nasa_id": "SVS-12735",
+      "title": "Cassini's Last Images",
+      "center": "NASA SVS",
+      "date": "2018-03-19",
+      "description": "Stunning views from Cassini's last month at Saturn. || pia17218-16.jpg (1399x787) [155.7 KB] || pia17218-16_1024x576.jpg (1024x576) [98.8 KB] || pia17218-16_searchweb.png (320x180) [22.5 KB] || pia17218-16_thm.png (80x40) [2.8 KB] || ",
+      "links": [
+        "https://svs.gsfc.nasa.gov/vis/a010000/a012700/a012735/pia17218-16.jpg"
+      ],
+      "media": "video",
+      "source": "svs",
+      "video_url": "https://svs.gsfc.nasa.gov/vis/a010000/a012700/a012735/CASSINIS_GRAND_FINALE_Film_ProRes_422_HQ-002_high.mp4",
+      "duration_s": 220.0,
+      "width": 1280,
+      "height": 720,
+      "credit_line": "NASA's Scientific Visualization Studio",
+      "page": "https://svs.gsfc.nasa.gov/12735/"
+    },
+    {
+      "index": 4,
+      "file": "bolumler/2026-12-01-did-venus-eat-its-own-moon-two-2026-studies-kane-a/adaylar/scene_027/aday_4.jpg",
+      "nasa_id": "SVS-11688",
+      "title": "The Fountains of Enceladus",
+      "center": "NASA SVS",
+      "date": "2014-12-04",
+      "description": "Enceladus, a tiny moon orbiting Saturn, is one of the solar system's most active objects. More than 100 distinct jets of water burst through four massive cracks near the moon's south pole. The water simultaneously freezes and boils when it hits the cold vacuum of space. Hundreds of miles above, the ",
+      "links": [
+        "https://svs.gsfc.nasa.gov/vis/a010000/a011600/a011688/cf-1024_print.jpg"
+      ],
+      "media": "video",
+      "source": "svs",
+      "video_url": "https://svs.gsfc.nasa.gov/vis/a010000/a011600/a011688/EnceladusJets-540-MASTER_high.mp4",
+      "duration_s": 31.0,
+      "width": 960,
+      "height": 540,
+      "credit_line": "NASA's Scientific Visualization Studio",
+      "page": "https://svs.gsfc.nasa.gov/11688/"
+    },
+    {
+      "index": 5,
+      "file": "bolumler/2026-12-01-did-venus-eat-its-own-moon-two-2026-studies-kane-a/adaylar/scene_027/aday_5.jpg",
+      "nasa_id": "PIA17199",
+      "title": "The Edge of the Night",
+      "center": "JPL",
+      "date": "2018-03-19",
+      "description": "Saturn's shadow sweeps across the rings in a view captured on Nov. 5, 2006 by NASA's Cassini spacecraft. In the bottom half of the image, the countless icy particles that make up the rings bask in full daylight. In the top half, they move through Saturn's shadow. On the right side of the image, the ",
+      "links": [
+        "https://images-assets.nasa.gov/image/PIA17199/PIA17199~small.jpg",
+        "https://images-assets.nasa.gov/image/PIA17199/PIA17199~thumb.jpg",
+        "https://images-assets.nasa.gov/image/PIA17199/PIA17199~orig.jpg"
+      ],
+      "media": "photo",
+      "source": "nasa"
+    },
+    {
+      "index": 6,
+      "file": "bolumler/2026-12-01-did-venus-eat-its-own-moon-two-2026-studies-kane-a/adaylar/scene_027/aday_6.jpg",
+      "nasa_id": "PIA21894",
+      "title": "Lone Propeller",
+      "center": "JPL",
+      "date": "2017-09-15",
+      "description": "This view of Saturn's A ring features a lone \"propeller\" -- one of many such features created by small moonlets embedded in the rings as they attempt, unsuccessfully, to open gaps in the ring material. The image was taken by NASA's Cassini spacecraft on Sept. 13, 2017. It is among the last images Ca",
+      "links": [
+        "https://images-assets.nasa.gov/image/PIA21894/PIA21894~small.jpg",
+        "https://images-assets.nasa.gov/image/PIA21894/PIA21894~thumb.jpg",
+        "https://images-assets.nasa.gov/image/PIA21894/PIA21894~orig.jpg"
+      ],
+      "media": "photo",
+      "source": "nasa"
+    }
+  ]
+}

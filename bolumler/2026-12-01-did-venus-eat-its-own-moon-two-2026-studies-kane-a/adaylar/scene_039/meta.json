@@ -1,0 +1,81 @@
+{
+  "scene_id": 39,
+  "media": "photo",
+  "scene_duration_s": 6.0,
+  "narration": "A 2025 preprint says that is possible, but no obvious impact scar has been found.",
+  "visual_brief": "Magellan radar surface with a smooth blank region, no obvious scar marked as a dashed empty circle.",
+  "purpose": "explain",
+  "nasa_query": "Magellan Venus crater",
+  "candidates": [
+    {
+      "index": 0,
+      "file": "bolumler/2026-12-01-did-venus-eat-its-own-moon-two-2026-studies-kane-a/adaylar/scene_039/aday_0.jpg",
+      "nasa_id": "S91-50686",
+      "title": "Magellan 3D view of Venus impact craters",
+      "center": "JSC",
+      "date": "1991-11-07",
+      "description": "Three impact craters in three-dimensional perspective located approximately 27 degrees south latitude, 339 degrees east longitude in the northwestern portion of Lavinia Planitia. The viewpoint is located southwest of Howe Crater which appears centered in the lower portion of the image. Howe has a di",
+      "links": [
+        "https://images-assets.nasa.gov/image/S91-50686/S91-50686~medium.jpg",
+        "https://images-assets.nasa.gov/image/S91-50686/S91-50686~small.jpg",
+        "https://images-assets.nasa.gov/image/S91-50686/S91-50686~thumb.jpg",
+        "https://images-assets.nasa.gov/image/S91-50686/S91-50686~large.jpg",
+        "https://images-assets.nasa.gov/image/S91-50686/S91-50686~orig.jpg"
+      ],
+      "media": "photo",
+      "source": "nasa"
+    },
+    {
+      "index": 1,
+      "file": "bolumler/2026-12-01-did-venus-eat-its-own-moon-two-2026-studies-kane-a/adaylar/scene_039/aday_1.jpg",
+      "nasa_id": "PIA00238",
+      "title": "Venus - Impact Crater in Guinevere Planitia",
+      "center": "JPL",
+      "date": "1996-03-07",
+      "description": "This image mosaic from NASA Magellan spacecraft is of an impact crater located in Guinevere Planitia on Venus. http://photojournal.jpl.nasa.gov/catalog/PIA00238",
+      "links": [
+        "https://images-assets.nasa.gov/image/PIA00238/PIA00238~small.jpg",
+        "https://images-assets.nasa.gov/image/PIA00238/PIA00238~thumb.jpg",
+        "https://images-assets.nasa.gov/image/PIA00238/PIA00238~orig.jpg"
+      ],
+      "media": "photo",
+      "source": "nasa"
+    },
+    {
+      "index": 2,
+      "file": "bolumler/2026-12-01-did-venus-eat-its-own-moon-two-2026-studies-kane-a/adaylar/scene_039/aday_2.jpg",
+      "nasa_id": "PIA00214",
+      "title": "Venus - Lavinia Region Impact Craters",
+      "center": "JPL",
+      "date": "1996-03-07",
+      "description": "Three large meteorite impact craters are seen in this image obtained by NASA Magellan spacecraft of the Lavinia region of Venus. http://photojournal.jpl.nasa.gov/catalog/PIA00214",
+      "links": [
+        "https://images-assets.nasa.gov/image/PIA00214/PIA00214~medium.jpg",
+        "https://images-assets.nasa.gov/image/PIA00214/PIA00214~small.jpg",
+        "https://images-assets.nasa.gov/image/PIA00214/PIA00214~thumb.jpg",
+        "https://images-assets.nasa.gov/image/PIA00214/PIA00214~large.jpg",
+        "https://images-assets.nasa.gov/image/PIA00214/PIA00214~orig.jpg"
+      ],
+      "media": "photo",
+      "source": "nasa"
+    },
+    {
+      "index": 3,
+      "file": "bolumler/2026-12-01-did-venus-eat-its-own-moon-two-2026-studies-kane-a/adaylar/scene_039/aday_3.jpg",
+      "nasa_id": "PIA00480",
+      "title": "Venus - Impact Crater Isabella",
+      "center": "JPL",
+      "date": "1996-11-26",
+      "description": "Crater Isabella is seen in this radar image from NASA Magellan spacecraft. The second largest impact crater on Venus, the crater is named in honor of the 15th Century queen of Spain, Isabella of Castile. ",
+      "links": [
+        "https://images-assets.nasa.gov/image/PIA00480/PIA00480~medium.jpg",
+        "https://images-assets.nasa.gov/image/PIA00480/PIA00480~small.jpg",
+        "https://images-assets.nasa.gov/image/PIA00480/PIA00480~thumb.jpg",
+        "https://images-assets.nasa.gov/image/PIA00480/PIA00480~large.jpg",
+        "https://images-assets.nasa.gov/image/PIA00480/PIA00480~orig.jpg"
+      ],
+      "media": "photo",
+      "source": "nasa"
+    }
+  ]
+}

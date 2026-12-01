@@ -1,0 +1,66 @@
+{
+  "scene_id": 7,
+  "media": "video",
+  "scene_duration_s": 7.0,
+  "narration": "They tracked its appearances. Its spin, and its missing moon, are a modern puzzle.",
+  "visual_brief": "Colourful Magellan radar globe of Venus, golden-orange surface revealed, slowly turning: the modern view.",
+  "purpose": "cutaway",
+  "nasa_query": "Magellan Venus radar",
+  "candidates": [
+    {
+      "index": 0,
+      "file": "bolumler/2026-12-01-did-venus-eat-its-own-moon-two-2026-studies-kane-a/adaylar/scene_007/aday_0.jpg",
+      "nasa_id": "SVS-10904",
+      "title": "Love's Terrain",
+      "center": "NASA SVS",
+      "date": "2012-02-14",
+      "description": "Over centuries, the planet second closest to the sun was known by many names: Ishtar, Ouaiti, Hesperus, Aphrodite. But just as with the heart's memory one name prevails. In honor of Valentine's Day, homage is paid to the celestial sphere that personifies the mythological goddess of love and beauty—V",
+      "links": [
+        "https://svs.gsfc.nasa.gov/vis/a010000/a010900/a010904/COVER_1024x576.jpg"
+      ],
+      "media": "video",
+      "source": "svs",
+      "video_url": "https://svs.gsfc.nasa.gov/vis/a010000/a010900/a010904/3728_Venus_music-540-MASTER_high.mp4",
+      "duration_s": 60.0,
+      "width": 960,
+      "height": 540,
+      "credit_line": "NASA's Scientific Visualization Studio",
+      "page": "https://svs.gsfc.nasa.gov/10904/"
+    },
+    {
+      "index": 1,
+      "file": "bolumler/2026-12-01-did-venus-eat-its-own-moon-two-2026-studies-kane-a/adaylar/scene_007/aday_1.jpg",
+      "nasa_id": "PIA00220",
+      "title": "Venus - Comparison of Initial Magellan Radar Test and Data Acquired in 4/91",
+      "center": "JPL",
+      "date": "1996-02-01",
+      "description": "This image compares NASA Magellan data acquired in August 1990 during the initial test of the radar system black and white insets with data acquired by the spacecraft in April 1991 color background. The area is in the southern hemisphere of Venus. http://photojournal.jpl.nasa.gov/catalog/PIA00220",
+      "links": [
+        "https://images-assets.nasa.gov/image/PIA00220/PIA00220~medium.jpg",
+        "https://images-assets.nasa.gov/image/PIA00220/PIA00220~small.jpg",
+        "https://images-assets.nasa.gov/image/PIA00220/PIA00220~thumb.jpg",
+        "https://images-assets.nasa.gov/image/PIA00220/PIA00220~orig.jpg"
+      ],
+      "media": "photo",
+      "source": "nasa"
+    },
+    {
+      "index": 2,
+      "file": "bolumler/2026-12-01-did-venus-eat-its-own-moon-two-2026-studies-kane-a/adaylar/scene_007/aday_2.jpg",
+      "nasa_id": "S91-50688",
+      "title": "Global view of Venus from Magellan, Pioneer, and Venera data",
+      "center": "JSC",
+      "date": "1991-10-29",
+      "description": "This global view of Venus, centered at 270 degrees east longitude, is a compilation of data from several sources. Magellan synthetic aperature radar mosaics from the first cycle of Magellan mapping are mapped onto a computer-simulated globe to create the image. Data gaps are filled with Pioneer-Venu",
+      "links": [
+        "https://images-assets.nasa.gov/image/S91-50688/S91-50688~medium.jpg",
+        "https://images-assets.nasa.gov/image/S91-50688/S91-50688~small.jpg",
+        "https://images-assets.nasa.gov/image/S91-50688/S91-50688~thumb.jpg",
+        "https://images-assets.nasa.gov/image/S91-50688/S91-50688~large.jpg",
+        "https://images-assets.nasa.gov/image/S91-50688/S91-50688~orig.jpg"
+      ],
+      "media": "photo",
+      "source": "nasa"
+    }
+  ]
+}

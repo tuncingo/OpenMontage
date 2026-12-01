@@ -1,0 +1,87 @@
+{
+  "scene_id": 12,
+  "media": "video",
+  "scene_duration_s": 6.0,
+  "narration": "But that is not the strangest part. In the scenarios where the moon is doomed,",
+  "visual_brief": "VISUAL cue: an orbit spiralling in toward the planet. A drawn orbit line tightening around Venus, moon dot sliding along it; label Illustration.",
+  "purpose": "explain",
+  "nasa_query": "Venus orbit spiral",
+  "candidates": [
+    {
+      "index": 0,
+      "file": "bolumler/2026-12-01-did-venus-eat-its-own-moon-two-2026-studies-kane-a/adaylar/scene_012/aday_0.jpg",
+      "nasa_id": "SVS-15117",
+      "title": "How Gravitational Waves Can Reveal New Worlds",
+      "center": "NASA SVS",
+      "date": "2026-11-10",
+      "description": "Watch to learn how the presence of a planet modifies the gravitational wave signal from tightly orbiting white dwarfs. The LISA (Laser Interferometer Space Antenna) observatory could detect a Jupiter-mass planet in such systems up to thousands of light-years away.Credit: NASA Goddard Space Flight Ce",
+      "links": [
+        "https://svs.gsfc.nasa.gov/vis/a010000/a015100/a015117/YTframe_Design_LISA_GW_Exo.jpg"
+      ],
+      "media": "video",
+      "source": "svs",
+      "video_url": "https://svs.gsfc.nasa.gov/vis/a010000/a015100/a015117/15117_LISA_GW_Exoplanet_HORIZ_Final_10mbps.mp4",
+      "duration_s": 74.7,
+      "width": 1920,
+      "height": 1080,
+      "credit_line": "NASA's Scientific Visualization Studio",
+      "page": "https://svs.gsfc.nasa.gov/15117/"
+    },
+    {
+      "index": 1,
+      "file": "bolumler/2026-12-01-did-venus-eat-its-own-moon-two-2026-studies-kane-a/adaylar/scene_012/aday_1.jpg",
+      "nasa_id": "SVS-20320",
+      "title": "Solar Energetic Particles",
+      "center": "NASA SVS",
+      "date": "2020-08-14",
+      "description": "The Sun goes through phases of strong activity, during which eruptions can occur. Such eruptions can have multiple components, including X rays, coronal mass ejection plasma, and solar energetic particles – bursts or events of fast-moving particles. These events can occur suddenly and have the poten",
+      "links": [
+        "https://svs.gsfc.nasa.gov/vis/a020000/a020300/a020320/SEP_wideview_v01160_print.jpg"
+      ],
+      "media": "video",
+      "source": "svs",
+      "video_url": "https://svs.gsfc.nasa.gov/vis/a020000/a020300/a020320/SEP-spacecraft_v01.mp4",
+      "duration_s": 7.5,
+      "width": 3840,
+      "height": 2160,
+      "credit_line": "NASA's Scientific Visualization Studio",
+      "page": "https://svs.gsfc.nasa.gov/20320/"
+    },
+    {
+      "index": 2,
+      "file": "bolumler/2026-12-01-did-venus-eat-its-own-moon-two-2026-studies-kane-a/adaylar/scene_012/aday_2.jpg",
+      "nasa_id": "KSC-07pd3542",
+      "title": "KSC-07pd3542",
+      "center": "KSC",
+      "date": "2007-12-03",
+      "description": "KENNEDY SPACE CENTER, FLA. -- STS-122 Commander Steve Frick waves from inside the cockpit of the shuttle training aircraft, or STA, at NASA's Kennedy Space Center. Frick and Pilot Alan Poindexter will practice shuttle landings in the STA before the Dec. 6 launch on space shuttle Atlantis. The STA is",
+      "links": [
+        "https://images-assets.nasa.gov/image/KSC-07pd3542/KSC-07pd3542~medium.jpg",
+        "https://images-assets.nasa.gov/image/KSC-07pd3542/KSC-07pd3542~small.jpg",
+        "https://images-assets.nasa.gov/image/KSC-07pd3542/KSC-07pd3542~thumb.jpg",
+        "https://images-assets.nasa.gov/image/KSC-07pd3542/KSC-07pd3542~large.jpg",
+        "https://images-assets.nasa.gov/image/KSC-07pd3542/KSC-07pd3542~orig.jpg"
+      ],
+      "media": "photo",
+      "source": "nasa"
+    },
+    {
+      "index": 3,
+      "file": "bolumler/2026-12-01-did-venus-eat-its-own-moon-two-2026-studies-kane-a/adaylar/scene_012/aday_3.jpg",
+      "nasa_id": "KSC-07pd3539",
+      "title": "KSC-07pd3539",
+      "center": "KSC",
+      "date": "2007-12-03",
+      "description": "KENNEDY SPACE CENTER, FLA. -- Dressed in his launch and entry suit, STS-122 Pilot Alan Poindexter climbs the steps to the shuttle training aircraft, or STA, at NASA's Kennedy Space Center. Poindexter and Commander Steve Frick will practice shuttle landings in the STA before the Dec. 6 launch on spac",
+      "links": [
+        "https://images-assets.nasa.gov/image/KSC-07pd3539/KSC-07pd3539~medium.jpg",
+        "https://images-assets.nasa.gov/image/KSC-07pd3539/KSC-07pd3539~small.jpg",
+        "https://images-assets.nasa.gov/image/KSC-07pd3539/KSC-07pd3539~thumb.jpg",
+        "https://images-assets.nasa.gov/image/KSC-07pd3539/KSC-07pd3539~large.jpg",
+        "https://images-assets.nasa.gov/image/KSC-07pd3539/KSC-07pd3539~orig.jpg"
+      ],
+      "media": "photo",
+      "source": "nasa"
+    }
+  ]
+}

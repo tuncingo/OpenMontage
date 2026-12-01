@@ -1,0 +1,75 @@
+{
+  "scene_id": 62,
+  "media": "photo",
+  "scene_duration_s": 7.0,
+  "narration": "Venus may have had a moon and lost it to slow tides. It may never have had one.",
+  "visual_brief": "Two branching paths: moon with tides, no moon at all, labelled Illustration.",
+  "purpose": "outro",
+  "nasa_query": "Venus Mariner 10",
+  "candidates": [
+    {
+      "index": 0,
+      "file": "bolumler/2026-12-01-did-venus-eat-its-own-moon-two-2026-studies-kane-a/adaylar/scene_062/aday_0.jpg",
+      "nasa_id": "PIA23791",
+      "title": "Venus from Mariner 10",
+      "center": "JPL",
+      "date": "2020-06-08",
+      "description": "As it sped away from Venus, NASA's Mariner 10 spacecraft captured this seemingly peaceful view of a planet the size of Earth, wrapped in a dense, global cloud layer. But, contrary to its serene appearance, the clouded globe of Venus is a world of intense heat, crushing atmospheric pressure and cloud",
+      "links": [
+        "https://images-assets.nasa.gov/image/PIA23791/PIA23791~small.jpg",
+        "https://images-assets.nasa.gov/image/PIA23791/PIA23791~thumb.jpg",
+        "https://images-assets.nasa.gov/image/PIA23791/PIA23791~orig.jpg"
+      ],
+      "media": "photo",
+      "source": "nasa"
+    },
+    {
+      "index": 1,
+      "file": "bolumler/2026-12-01-did-venus-eat-its-own-moon-two-2026-studies-kane-a/adaylar/scene_062/aday_1.jpg",
+      "nasa_id": "PIA02236",
+      "title": "Mercury: Photomosaic of the Kuiper Quadrangle H-6",
+      "center": "JPL",
+      "date": "2000-01-19",
+      "description": "The Kuiper Quadrangle was named in memory of Dr. Gerard Kuiper, an imaging team member, and well-known astronomer, of NASA Mariner 10 Venus/Mercury. The Kuiper crater is seen left of center in this image.",
+      "links": [
+        "https://images-assets.nasa.gov/image/PIA02236/PIA02236~medium.jpg",
+        "https://images-assets.nasa.gov/image/PIA02236/PIA02236~small.jpg",
+        "https://images-assets.nasa.gov/image/PIA02236/PIA02236~thumb.jpg",
+        "https://images-assets.nasa.gov/image/PIA02236/PIA02236~large.jpg",
+        "https://images-assets.nasa.gov/image/PIA02236/PIA02236~orig.jpg"
+      ],
+      "media": "photo",
+      "source": "nasa"
+    },
+    {
+      "index": 2,
+      "file": "bolumler/2026-12-01-did-venus-eat-its-own-moon-two-2026-studies-kane-a/adaylar/scene_062/aday_2.jpg",
+      "nasa_id": "PIA02412",
+      "title": "Uncratered Area on Mercury",
+      "center": "JPL",
+      "date": "1999-10-08",
+      "description": "A dark, smooth, relatively uncratered area on Mercury was photographed two hours after NASA Mariner 10 flew by the planet. The prominent, sharp crater with a central peak is 30 kilometers 19 miles across.",
+      "links": [
+        "https://images-assets.nasa.gov/image/PIA02412/PIA02412~thumb.jpg",
+        "https://images-assets.nasa.gov/image/PIA02412/PIA02412~orig.jpg"
+      ],
+      "media": "photo",
+      "source": "nasa"
+    },
+    {
+      "index": 3,
+      "file": "bolumler/2026-12-01-did-venus-eat-its-own-moon-two-2026-studies-kane-a/adaylar/scene_062/aday_3.jpg",
+      "nasa_id": "PIA02409",
+      "title": "Fresh Crater in Center of Older Crater Basin",
+      "center": "JPL",
+      "date": "1999-10-08",
+      "description": "A fresh new crater in the center of an older crater basin is shown in this picture of the surface of Mercury taken March 29, 1974 by NASA Mariner 10.",
+      "links": [
+        "https://images-assets.nasa.gov/image/PIA02409/PIA02409~thumb.jpg",
+        "https://images-assets.nasa.gov/image/PIA02409/PIA02409~orig.jpg"
+      ],
+      "media": "photo",
+      "source": "nasa"
+    }
+  ]
+}

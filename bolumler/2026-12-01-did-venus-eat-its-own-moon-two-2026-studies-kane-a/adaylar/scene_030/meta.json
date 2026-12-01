@@ -1,0 +1,77 @@
+{
+  "scene_id": 30,
+  "media": "photo",
+  "scene_duration_s": 7.0,
+  "narration": "Cross that line, and the planet pulls on the near side of the moon harder than on the far side.",
+  "visual_brief": "A drawn moon stretching into an egg shape as it nears the planet, near side arrow longer than far side.",
+  "purpose": "explain",
+  "nasa_query": "Jupiter Io Galileo",
+  "candidates": [
+    {
+      "index": 0,
+      "file": "bolumler/2026-12-01-did-venus-eat-its-own-moon-two-2026-studies-kane-a/adaylar/scene_030/aday_0.jpg",
+      "nasa_id": "S89-42941",
+      "title": "Artist concept of Galileo encountering Io during its Jupiter approach",
+      "center": "JSC",
+      "date": "1989-08-25",
+      "description": "Artist concept shows Galileo spacecraft while still approaching Jupiter having a satellite encounter. Galileo is flying about 600 miles above Io's volcano-torn surface, twenty times closer than the closest flyby altitude of Voyager in 1979.",
+      "links": [
+        "https://images-assets.nasa.gov/image/S89-42941/S89-42941~medium.jpg",
+        "https://images-assets.nasa.gov/image/S89-42941/S89-42941~small.jpg",
+        "https://images-assets.nasa.gov/image/S89-42941/S89-42941~thumb.jpg",
+        "https://images-assets.nasa.gov/image/S89-42941/S89-42941~large.jpg",
+        "https://images-assets.nasa.gov/image/S89-42941/S89-42941~orig.jpg"
+      ],
+      "media": "photo",
+      "source": "nasa"
+    },
+    {
+      "index": 1,
+      "file": "bolumler/2026-12-01-did-venus-eat-its-own-moon-two-2026-studies-kane-a/adaylar/scene_030/aday_1.jpg",
+      "nasa_id": "PIA02560",
+      "title": "Temperature Map of Pele, Io",
+      "center": "JPL",
+      "date": "2000-05-31",
+      "description": "Pele, one of Io best-known volcanoes, was observed by NASA Galileo spacecraft, during the flyby of Jupiter moon Io on February 22, 2000.",
+      "links": [
+        "https://images-assets.nasa.gov/image/PIA02560/PIA02560~thumb.jpg",
+        "https://images-assets.nasa.gov/image/PIA02560/PIA02560~orig.jpg"
+      ],
+      "media": "photo",
+      "source": "nasa"
+    },
+    {
+      "index": 2,
+      "file": "bolumler/2026-12-01-did-venus-eat-its-own-moon-two-2026-studies-kane-a/adaylar/scene_030/aday_2.jpg",
+      "nasa_id": "PIA00845",
+      "title": "NIMS: hotspots on Io during G2 continued",
+      "center": "JPL",
+      "date": "1998-03-26",
+      "description": "This is an image of Io, taken by NASA Galileo spacecraft during the G2 encounter in September 1996. This is a dayside image of Io on the right against the clouds of Jupiter the blue background. ",
+      "links": [
+        "https://images-assets.nasa.gov/image/PIA00845/PIA00845~medium.jpg",
+        "https://images-assets.nasa.gov/image/PIA00845/PIA00845~small.jpg",
+        "https://images-assets.nasa.gov/image/PIA00845/PIA00845~thumb.jpg",
+        "https://images-assets.nasa.gov/image/PIA00845/PIA00845~orig.jpg"
+      ],
+      "media": "photo",
+      "source": "nasa"
+    },
+    {
+      "index": 3,
+      "file": "bolumler/2026-12-01-did-venus-eat-its-own-moon-two-2026-studies-kane-a/adaylar/scene_030/aday_3.jpg",
+      "nasa_id": "PIA02515",
+      "title": "Io Prometheus Regions as Viewed by Galileo NIMS",
+      "center": "JPL",
+      "date": "1999-11-19",
+      "description": "This image shows the region around the Prometheus volcano on Jupiter moon Io. It was observed by NASA Galileo spacecraft in 1996 as it was flying away from a close approach to Io. ",
+      "links": [
+        "https://images-assets.nasa.gov/image/PIA02515/PIA02515~small.jpg",
+        "https://images-assets.nasa.gov/image/PIA02515/PIA02515~thumb.jpg",
+        "https://images-assets.nasa.gov/image/PIA02515/PIA02515~orig.jpg"
+      ],
+      "media": "photo",
+      "source": "nasa"
+    }
+  ]
+}

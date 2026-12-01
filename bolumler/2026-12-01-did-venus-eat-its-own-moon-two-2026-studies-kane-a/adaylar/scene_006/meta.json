@@ -1,0 +1,77 @@
+{
+  "scene_id": 6,
+  "media": "photo",
+  "scene_duration_s": 6.0,
+  "narration": "The Maya Dresden Codex has a table tracking Venus as morning star, with auguries.",
+  "visual_brief": "Schematic of a codex page: a grid of glyph-like boxes and a morning-star dot rising above a horizon, drawn in hairlines.",
+  "purpose": "explain",
+  "nasa_query": "Venus morning sky",
+  "candidates": [
+    {
+      "index": 0,
+      "file": "bolumler/2026-12-01-did-venus-eat-its-own-moon-two-2026-studies-kane-a/adaylar/scene_006/aday_0.jpg",
+      "nasa_id": "PIA00799",
+      "title": "Dust Devil Schematic",
+      "center": "JPL",
+      "date": "1997-08-15",
+      "description": "Dust Devil Schematic",
+      "links": [
+        "https://images-assets.nasa.gov/image/PIA00799/PIA00799~thumb.jpg",
+        "https://images-assets.nasa.gov/image/PIA00799/PIA00799~orig.tif"
+      ],
+      "media": "photo",
+      "source": "nasa"
+    },
+    {
+      "index": 1,
+      "file": "bolumler/2026-12-01-did-venus-eat-its-own-moon-two-2026-studies-kane-a/adaylar/scene_006/aday_1.jpg",
+      "nasa_id": "PIA13790",
+      "title": "Schematic of Sample Analysis at Mars SAM Instrument",
+      "center": "JPL",
+      "date": "2011-01-18",
+      "description": "This schematic illustration for NASA Mars Science Laboratory Sample Analysis at Mars SAM instrument shows major components of the microwave-oven-size instrument, which will examine samples of Martian rocks, soil and atmosphere.",
+      "links": [
+        "https://images-assets.nasa.gov/image/PIA13790/PIA13790~thumb.jpg",
+        "https://images-assets.nasa.gov/image/PIA13790/PIA13790~orig.jpg"
+      ],
+      "media": "photo",
+      "source": "nasa"
+    },
+    {
+      "index": 2,
+      "file": "bolumler/2026-12-01-did-venus-eat-its-own-moon-two-2026-studies-kane-a/adaylar/scene_006/aday_2.jpg",
+      "nasa_id": "s93-33258",
+      "title": "Schematic diagram of light path in Wide Field Planetary Camera 2",
+      "center": "JSC",
+      "date": "1993-03-15",
+      "description": "S93-33258 (15 Mar 1993) --- An optical schematic diagram of one of the four channels of the Wide Field\\Planetary Camera-2 (WF\\PC-2) shows the path taken by beams from the Hubble Space Telescope (HST) before an image is formed at the camera's charge-coupled devices. A team of NASA astronauts will pay",
+      "links": [
+        "https://images-assets.nasa.gov/image/s93-33258/s93-33258~medium.jpg",
+        "https://images-assets.nasa.gov/image/s93-33258/s93-33258~small.jpg",
+        "https://images-assets.nasa.gov/image/s93-33258/s93-33258~thumb.jpg",
+        "https://images-assets.nasa.gov/image/s93-33258/s93-33258~large.jpg",
+        "https://images-assets.nasa.gov/image/s93-33258/s93-33258~orig.jpg"
+      ],
+      "media": "photo",
+      "source": "nasa"
+    },
+    {
+      "index": 3,
+      "file": "bolumler/2026-12-01-did-venus-eat-its-own-moon-two-2026-studies-kane-a/adaylar/scene_006/aday_3.jpg",
+      "nasa_id": "jsc2019e039831",
+      "title": "Hourglass Apparatus Schematic",
+      "center": "JSC",
+      "date": "2019-07-08",
+      "description": "jsc2019e039831 (7/8/2019) --- A view of the Hourglass Apparatus schematic. The Hourglass investigation examines the relationship between gravity and the behavior of granular materials such as regolith that covers the surface of planets and planetary-like bodies. Researchers observe various granular ",
+      "links": [
+        "https://images-assets.nasa.gov/image/jsc2019e039831/jsc2019e039831~medium.jpg",
+        "https://images-assets.nasa.gov/image/jsc2019e039831/jsc2019e039831~small.jpg",
+        "https://images-assets.nasa.gov/image/jsc2019e039831/jsc2019e039831~thumb.jpg",
+        "https://images-assets.nasa.gov/image/jsc2019e039831/jsc2019e039831~large.jpg",
+        "https://images-assets.nasa.gov/image/jsc2019e039831/jsc2019e039831~orig.jpg"
+      ],
+      "media": "photo",
+      "source": "nasa"
+    }
+  ]
+}

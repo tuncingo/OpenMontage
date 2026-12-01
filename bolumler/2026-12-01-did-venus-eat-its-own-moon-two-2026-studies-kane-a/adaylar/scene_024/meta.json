@@ -1,0 +1,80 @@
+{
+  "scene_id": 24,
+  "media": "photo",
+  "scene_duration_s": 9.0,
+  "narration": "And the result comes down to one rule. Spin fast, and the moon is pushed away. Spin slow, and it is pulled in.",
+  "visual_brief": "Two drawn cases side by side: fast spin with an outward arrow, slow spin with an inward arrow.",
+  "purpose": "evidence",
+  "nasa_query": "Venus Magellan",
+  "candidates": [
+    {
+      "index": 0,
+      "file": "bolumler/2026-12-01-did-venus-eat-its-own-moon-two-2026-studies-kane-a/adaylar/scene_024/aday_0.jpg",
+      "nasa_id": "PIA00207",
+      "title": "Venus - Magellan and Arecibo Comparison",
+      "center": "JPL",
+      "date": "1996-02-05",
+      "description": "This image shows a comparison between NASA Magellan image right and the highest resolution Earth-based Arecibo radar image of Venus. http://photojournal.jpl.nasa.gov/catalog/PIA00207",
+      "links": [
+        "https://images-assets.nasa.gov/image/PIA00207/PIA00207~medium.jpg",
+        "https://images-assets.nasa.gov/image/PIA00207/PIA00207~small.jpg",
+        "https://images-assets.nasa.gov/image/PIA00207/PIA00207~thumb.jpg",
+        "https://images-assets.nasa.gov/image/PIA00207/PIA00207~large.jpg",
+        "https://images-assets.nasa.gov/image/PIA00207/PIA00207~orig.jpg"
+      ],
+      "media": "photo",
+      "source": "nasa"
+    },
+    {
+      "index": 1,
+      "file": "bolumler/2026-12-01-did-venus-eat-its-own-moon-two-2026-studies-kane-a/adaylar/scene_024/aday_1.jpg",
+      "nasa_id": "PIA00465",
+      "title": "Venus - Comparison of Venera and Magellan Resolutions",
+      "center": "JPL",
+      "date": "1996-09-26",
+      "description": "These radar images show an identical area on Venus (centered at 110 degrees longitude and 64 degrees north latitude) as imaged by the U.S. NASA Magellan spacecraft in 1991 (left) and the U.S.S.R. Venera 15/16 spacecraft in the early 1980's (right). Illumination is from the left (or west) in the Mage",
+      "links": [
+        "https://images-assets.nasa.gov/image/PIA00465/PIA00465~medium.jpg",
+        "https://images-assets.nasa.gov/image/PIA00465/PIA00465~small.jpg",
+        "https://images-assets.nasa.gov/image/PIA00465/PIA00465~thumb.jpg",
+        "https://images-assets.nasa.gov/image/PIA00465/PIA00465~large.jpg",
+        "https://images-assets.nasa.gov/image/PIA00465/PIA00465~orig.tif"
+      ],
+      "media": "photo",
+      "source": "nasa"
+    },
+    {
+      "index": 2,
+      "file": "bolumler/2026-12-01-did-venus-eat-its-own-moon-two-2026-studies-kane-a/adaylar/scene_024/aday_2.jpg",
+      "nasa_id": "PIA00220",
+      "title": "Venus - Comparison of Initial Magellan Radar Test and Data Acquired in 4/91",
+      "center": "JPL",
+      "date": "1996-02-01",
+      "description": "This image compares NASA Magellan data acquired in August 1990 during the initial test of the radar system black and white insets with data acquired by the spacecraft in April 1991 color background. The area is in the southern hemisphere of Venus. http://photojournal.jpl.nasa.gov/catalog/PIA00220",
+      "links": [
+        "https://images-assets.nasa.gov/image/PIA00220/PIA00220~medium.jpg",
+        "https://images-assets.nasa.gov/image/PIA00220/PIA00220~small.jpg",
+        "https://images-assets.nasa.gov/image/PIA00220/PIA00220~thumb.jpg",
+        "https://images-assets.nasa.gov/image/PIA00220/PIA00220~orig.jpg"
+      ],
+      "media": "photo",
+      "source": "nasa"
+    },
+    {
+      "index": 3,
+      "file": "bolumler/2026-12-01-did-venus-eat-its-own-moon-two-2026-studies-kane-a/adaylar/scene_024/aday_3.jpg",
+      "nasa_id": "PIA00248",
+      "title": "Venus - Aphrodite Terra",
+      "center": "JPL",
+      "date": "1996-03-14",
+      "description": "Landslides on Venus! The image on the left was taken in late November of 1990 during Magellan first trip around Venus. The image on the right was taken July 23, as the Magellan spacecraft passed over the region for the second time. http://photojournal.jpl.nasa.gov/catalog/PIA00248",
+      "links": [
+        "https://images-assets.nasa.gov/image/PIA00248/PIA00248~small.jpg",
+        "https://images-assets.nasa.gov/image/PIA00248/PIA00248~thumb.jpg",
+        "https://images-assets.nasa.gov/image/PIA00248/PIA00248~orig.jpg"
+      ],
+      "media": "photo",
+      "source": "nasa"
+    }
+  ]
+}

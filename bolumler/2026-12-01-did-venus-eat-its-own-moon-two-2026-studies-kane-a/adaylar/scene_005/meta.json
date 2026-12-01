@@ -1,0 +1,27 @@
+{
+  "scene_id": 5,
+  "media": "photo",
+  "scene_duration_s": 10.0,
+  "narration": "The Venus Tablet of Ammisaduqa, a Babylonian record of its appearances kept as omens, survives in copies from the seventh century BC.",
+  "visual_brief": "A document-style schematic of a clay tablet with rows of wedge-mark lines, a table of Venus appearances drawn line by line; no archive photo is claimed.",
+  "purpose": "explain",
+  "nasa_query": "Venus morning star",
+  "candidates": [
+    {
+      "index": 0,
+      "file": "bolumler/2026-12-01-did-venus-eat-its-own-moon-two-2026-studies-kane-a/adaylar/scene_005/aday_0.jpg",
+      "nasa_id": "PIA14936",
+      "title": "Morning Star",
+      "center": "JPL",
+      "date": "2013-03-04",
+      "description": "Dawn on Saturn is greeted across the vastness of interplanetary space by the morning star, Venus, in this image from NASA Cassini spacecraft. Venus appears just off the edge of the planet directly above the white streak of Saturn G ring.",
+      "links": [
+        "https://images-assets.nasa.gov/image/PIA14936/PIA14936~small.jpg",
+        "https://images-assets.nasa.gov/image/PIA14936/PIA14936~thumb.jpg",
+        "https://images-assets.nasa.gov/image/PIA14936/PIA14936~orig.jpg"
+      ],
+      "media": "photo",
+      "source": "nasa"
+    }
+  ]
+}

@@ -1,0 +1,95 @@
+{
+  "scene_id": 38,
+  "media": "video",
+  "scene_duration_s": 8.0,
+  "narration": "So what flipped it? There are rival stories. The first is a giant impact that turned Venus over.",
+  "visual_brief": "A moving simulation of a planet-sized body hitting a planet in a flash, rendered animation.",
+  "purpose": "transition",
+  "nasa_query": "giant impact simulation",
+  "candidates": [
+    {
+      "index": 0,
+      "file": "bolumler/2026-12-01-did-venus-eat-its-own-moon-two-2026-studies-kane-a/adaylar/scene_038/aday_0.jpg",
+      "nasa_id": "ARC-20221004-AAV3443-MoonOrigin-Social-NASAWeb-1080p",
+      "title": "New Supercomputer Simulation Sheds Light on Moon’s Origin",
+      "center": "ARC",
+      "date": "2022-10-04",
+      "description": "A new NASA and Durham University simulation puts forth a different theory of the Moon’s origin – the Moon may have formed in a matter of hours, when material from the Earth and a Mars sized-body were launched directly into orbit after the impact. The simulations used in this research are some of the",
+      "links": [
+        "https://images-assets.nasa.gov/video/ARC-20221004-AAV3443-MoonOrigin-Social-NASAWeb-1080p/ARC-20221004-AAV3443-MoonOrigin-Social-NASAWeb-1080p~large.jpg",
+        "https://images-assets.nasa.gov/video/ARC-20221004-AAV3443-MoonOrigin-Social-NASAWeb-1080p/ARC-20221004-AAV3443-MoonOrigin-Social-NASAWeb-1080p~medium.jpg",
+        "https://images-assets.nasa.gov/video/ARC-20221004-AAV3443-MoonOrigin-Social-NASAWeb-1080p/ARC-20221004-AAV3443-MoonOrigin-Social-NASAWeb-1080p~small.jpg",
+        "https://images-assets.nasa.gov/video/ARC-20221004-AAV3443-MoonOrigin-Social-NASAWeb-1080p/ARC-20221004-AAV3443-MoonOrigin-Social-NASAWeb-1080p~thumb.jpg"
+      ],
+      "media": "video",
+      "source": "nasa-video",
+      "mp4": [
+        "http://images-assets.nasa.gov/video/ARC-20221004-AAV3443-MoonOrigin-Social-NASAWeb-1080p/ARC-20221004-AAV3443-MoonOrigin-Social-NASAWeb-1080p~large.mp4",
+        "http://images-assets.nasa.gov/video/ARC-20221004-AAV3443-MoonOrigin-Social-NASAWeb-1080p/ARC-20221004-AAV3443-MoonOrigin-Social-NASAWeb-1080p~medium.mp4",
+        "http://images-assets.nasa.gov/video/ARC-20221004-AAV3443-MoonOrigin-Social-NASAWeb-1080p/ARC-20221004-AAV3443-MoonOrigin-Social-NASAWeb-1080p~mobile.mp4",
+        "http://images-assets.nasa.gov/video/ARC-20221004-AAV3443-MoonOrigin-Social-NASAWeb-1080p/ARC-20221004-AAV3443-MoonOrigin-Social-NASAWeb-1080p~small.mp4",
+        "http://images-assets.nasa.gov/video/ARC-20221004-AAV3443-MoonOrigin-Social-NASAWeb-1080p/ARC-20221004-AAV3443-MoonOrigin-Social-NASAWeb-1080p~preview.mp4",
+        "http://images-assets.nasa.gov/video/ARC-20221004-AAV3443-MoonOrigin-Social-NASAWeb-1080p/ARC-20221004-AAV3443-MoonOrigin-Social-NASAWeb-1080p~orig.mp4"
+      ],
+      "duration_s": 110.9,
+      "width": 1920,
+      "height": 1080
+    },
+    {
+      "index": 1,
+      "file": "bolumler/2026-12-01-did-venus-eat-its-own-moon-two-2026-studies-kane-a/adaylar/scene_038/aday_1.jpg",
+      "nasa_id": "SVS-14938",
+      "title": "Artemis Science: Visualizing NASA’s Next Lunar Flyby",
+      "center": "NASA SVS",
+      "date": "2025-12-22",
+      "description": "Artemis II visualization lead Ernie Wright explains how his data-driven animations are helping astronauts to prepare for a historic flyby of the Moon.",
+      "links": [
+        "https://svs.gsfc.nasa.gov/vis/a010000/a014900/a014938/Artemis-Sci-Wright-A2Sim-Thumbnail.jpg"
+      ],
+      "media": "video",
+      "source": "svs",
+      "video_url": "https://svs.gsfc.nasa.gov/vis/a010000/a014900/a014938/14938_Artemis_Sci_Wright_A2Sim_4K_Small.mp4",
+      "duration_s": 357.0,
+      "width": 3840,
+      "height": 2160,
+      "credit_line": "NASA's Scientific Visualization Studio",
+      "page": "https://svs.gsfc.nasa.gov/14938/"
+    },
+    {
+      "index": 2,
+      "file": "bolumler/2026-12-01-did-venus-eat-its-own-moon-two-2026-studies-kane-a/adaylar/scene_038/aday_2.jpg",
+      "nasa_id": "MAF_20220919_EUSISS_MovetoDock-10",
+      "title": "Inter-Stage Simulator for Exploration Upper Stage Moves to Michoud Dock for Transport",
+      "center": "MAF",
+      "date": "2022-09-18",
+      "description": "Move crews at NASA’s Michoud Assembly Facility in New Orleans guide the Inter-Stage Simulator (ISS) to the Michoud deep water port on Monday, Sept. 19 in preparation for transportation by barge to the agency’s Stennis Space Center near Bay St. Louis, Mississippi. Crews will lift the simulator into t",
+      "links": [
+        "https://images-assets.nasa.gov/image/MAF_20220919_EUSISS_MovetoDock-10/MAF_20220919_EUSISS_MovetoDock-10~medium.jpg",
+        "https://images-assets.nasa.gov/image/MAF_20220919_EUSISS_MovetoDock-10/MAF_20220919_EUSISS_MovetoDock-10~small.jpg",
+        "https://images-assets.nasa.gov/image/MAF_20220919_EUSISS_MovetoDock-10/MAF_20220919_EUSISS_MovetoDock-10~thumb.jpg",
+        "https://images-assets.nasa.gov/image/MAF_20220919_EUSISS_MovetoDock-10/MAF_20220919_EUSISS_MovetoDock-10~large.jpg",
+        "https://images-assets.nasa.gov/image/MAF_20220919_EUSISS_MovetoDock-10/MAF_20220919_EUSISS_MovetoDock-10~orig.jpg"
+      ],
+      "media": "photo",
+      "source": "nasa"
+    },
+    {
+      "index": 3,
+      "file": "bolumler/2026-12-01-did-venus-eat-its-own-moon-two-2026-studies-kane-a/adaylar/scene_038/aday_3.jpg",
+      "nasa_id": "MAF_20220919_EUSISS_MovetoDock-02",
+      "title": "Inter-Stage Simulator for Exploration Upper Stage Moves to Michoud Dock for Transport",
+      "center": "MAF",
+      "date": "2022-09-18",
+      "description": "Move crews at NASA’s Michoud Assembly Facility in New Orleans guide the Inter-Stage Simulator (ISS) to the Michoud deep water port on Monday, Sept. 19 in preparation for transportation by barge to the agency’s Stennis Space Center near Bay St. Louis, Mississippi. Once it arrives at Stennis, the simu",
+      "links": [
+        "https://images-assets.nasa.gov/image/MAF_20220919_EUSISS_MovetoDock-02/MAF_20220919_EUSISS_MovetoDock-02~medium.jpg",
+        "https://images-assets.nasa.gov/image/MAF_20220919_EUSISS_MovetoDock-02/MAF_20220919_EUSISS_MovetoDock-02~small.jpg",
+        "https://images-assets.nasa.gov/image/MAF_20220919_EUSISS_MovetoDock-02/MAF_20220919_EUSISS_MovetoDock-02~thumb.jpg",
+        "https://images-assets.nasa.gov/image/MAF_20220919_EUSISS_MovetoDock-02/MAF_20220919_EUSISS_MovetoDock-02~large.jpg",
+        "https://images-assets.nasa.gov/image/MAF_20220919_EUSISS_MovetoDock-02/MAF_20220919_EUSISS_MovetoDock-02~orig.jpg"
+      ],
+      "media": "photo",
+      "source": "nasa"
+    }
+  ]
+}

@@ -1,0 +1,83 @@
+{
+  "scene_id": 64,
+  "media": "video",
+  "scene_duration_s": 5.0,
+  "narration": "Maybe the quietest thing about Venus is what it lost.",
+  "visual_brief": "Slow, quiet final shot of Venus with an empty orbit around it, fading toward black.",
+  "purpose": "outro",
+  "nasa_query": "Venus night side",
+  "candidates": [
+    {
+      "index": 0,
+      "file": "bolumler/2026-12-01-did-venus-eat-its-own-moon-two-2026-studies-kane-a/adaylar/scene_064/aday_0.jpg",
+      "nasa_id": "SVS-5534",
+      "title": "Parker Solar Probe - Extended Mission",
+      "center": "NASA SVS",
+      "date": "2025-06-18",
+      "description": "After it's ultimate perihelion in December 2024, the Parker Solar Probe will continue it's orbits around the Sun. This visualization presents a projection of it's current orbit through 2029.",
+      "links": [
+        "https://svs.gsfc.nasa.gov/vis/a000000/a005500/a005534/ParkerSPExtendedTourView1HAEAUclockSlate_EarthTargetHD108001200.jpg"
+      ],
+      "media": "video",
+      "source": "svs",
+      "video_url": "https://svs.gsfc.nasa.gov/vis/a000000/a005500/a005534/ParkerSPExtended.top.HAE.AU.clockSlate_EarthTarget.HD1080_p30.mp4",
+      "duration_s": 408.9,
+      "width": 1920,
+      "height": 1080,
+      "credit_line": "NASA's Scientific Visualization Studio",
+      "page": "https://svs.gsfc.nasa.gov/5534/"
+    },
+    {
+      "index": 1,
+      "file": "bolumler/2026-12-01-did-venus-eat-its-own-moon-two-2026-studies-kane-a/adaylar/scene_064/aday_1.jpg",
+      "nasa_id": "SVS-4653",
+      "title": "Parker Solar Probe and Solar Orbiter Trajectories",
+      "center": "NASA SVS",
+      "date": "2018-06-05",
+      "description": "This visualization opens near Earth for the launch of Parker Solar Probe August 12, 2018. Then the camera moves around the Sun to match of with Earth again for the launch of Solar Orbiter in 2020. After that, the camera moves in a slow drift around the Sun as the orbits evolve. The Parker Solar Prob",
+      "links": [
+        "https://svs.gsfc.nasa.gov/vis/a000000/a004600/a004653/ParkerAndSolarOrbiter.side.HAE.AU.clockSlate_EarthTarget.HD1080i.02000_print.jpg"
+      ],
+      "media": "video",
+      "source": "svs",
+      "video_url": "https://svs.gsfc.nasa.gov/vis/a000000/a004600/a004653/ParkerAndSolarOrbiter.InnerTourDeluxe_2160p30.mp4",
+      "duration_s": 148.3,
+      "width": 3840,
+      "height": 2160,
+      "credit_line": "NASA's Scientific Visualization Studio",
+      "page": "https://svs.gsfc.nasa.gov/4653/"
+    },
+    {
+      "index": 2,
+      "file": "bolumler/2026-12-01-did-venus-eat-its-own-moon-two-2026-studies-kane-a/adaylar/scene_064/aday_2.jpg",
+      "nasa_id": "PIA00124",
+      "title": "Infrared Image of Low Clouds on Venus",
+      "center": "JPL",
+      "date": "1996-01-29",
+      "description": "This false-color image is a near-infrared map of lower-level clouds on the night side of Venus, obtained by NASA Galileo spacecraft as it approached the planet night side on Feb. 10, 1990. http://photojournal.jpl.nasa.gov/catalog/PIA00124",
+      "links": [
+        "https://images-assets.nasa.gov/image/PIA00124/PIA00124~small.jpg",
+        "https://images-assets.nasa.gov/image/PIA00124/PIA00124~thumb.jpg",
+        "https://images-assets.nasa.gov/image/PIA00124/PIA00124~orig.jpg"
+      ],
+      "media": "photo",
+      "source": "nasa"
+    },
+    {
+      "index": 3,
+      "file": "bolumler/2026-12-01-did-venus-eat-its-own-moon-two-2026-studies-kane-a/adaylar/scene_064/aday_3.jpg",
+      "nasa_id": "PIA00112",
+      "title": "Venus Nightside through the Near Infrared Mapping Spectrometer",
+      "center": "JPL",
+      "date": "1996-01-29",
+      "description": "This image is a false color version of a near infrared map of lower level clouds on the night side of Venus, obtained by the Near Infrared Mapping Spectrometer aboard NASA's Galileo spacecraft as it approached the planet Feb. 10, 1990. http://photojournal.jpl.nasa.gov/catalog/PIA00112",
+      "links": [
+        "https://images-assets.nasa.gov/image/PIA00112/PIA00112~small.jpg",
+        "https://images-assets.nasa.gov/image/PIA00112/PIA00112~thumb.jpg",
+        "https://images-assets.nasa.gov/image/PIA00112/PIA00112~orig.jpg"
+      ],
+      "media": "photo",
+      "source": "nasa"
+    }
+  ]
+}

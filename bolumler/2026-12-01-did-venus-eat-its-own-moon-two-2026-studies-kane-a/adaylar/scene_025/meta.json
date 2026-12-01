@@ -1,0 +1,47 @@
+{
+  "scene_id": 25,
+  "media": "video",
+  "scene_duration_s": 7.0,
+  "narration": "Picture it. A moon that has circled peacefully for ages begins, slowly, to spiral down.",
+  "visual_brief": "Slow spiral toward a bright cloudy planet, a moon dot falling inward; label Illustration.",
+  "purpose": "cutaway",
+  "nasa_query": "Venus clouds Akatsuki",
+  "candidates": [
+    {
+      "index": 0,
+      "file": "bolumler/2026-12-01-did-venus-eat-its-own-moon-two-2026-studies-kane-a/adaylar/scene_025/aday_0.jpg",
+      "nasa_id": "SVS-12740",
+      "title": "Doomed Neutron Stars Create Blast of Light and Gravitational Waves",
+      "center": "NASA SVS",
+      "date": "2017-10-16",
+      "description": "This animation captures phenomena observed over the course of nine days following the neutron star merger known as GW170817, detected on Aug. 17, 2017. They include gravitational waves (pale arcs), a near-light-speed jet that produced gamma rays (magenta), expanding debris from a kilonova that produ",
+      "links": [
+        "https://svs.gsfc.nasa.gov/vis/a010000/a012700/a012740/Neutron_Star_Merger_Still_2_new_1080.jpg"
+      ],
+      "media": "video",
+      "source": "svs",
+      "video_url": "https://svs.gsfc.nasa.gov/vis/a010000/a012700/a012740/12740_NS_Merger_4k_Update_H264.mp4",
+      "duration_s": 42.3,
+      "width": 3840,
+      "height": 2160,
+      "credit_line": "NASA's Scientific Visualization Studio",
+      "page": "https://svs.gsfc.nasa.gov/12740/"
+    },
+    {
+      "index": 1,
+      "file": "bolumler/2026-12-01-did-venus-eat-its-own-moon-two-2026-studies-kane-a/adaylar/scene_025/aday_1.jpg",
+      "nasa_id": "PIA23791",
+      "title": "Venus from Mariner 10",
+      "center": "JPL",
+      "date": "2020-06-08",
+      "description": "As it sped away from Venus, NASA's Mariner 10 spacecraft captured this seemingly peaceful view of a planet the size of Earth, wrapped in a dense, global cloud layer. But, contrary to its serene appearance, the clouded globe of Venus is a world of intense heat, crushing atmospheric pressure and cloud",
+      "links": [
+        "https://images-assets.nasa.gov/image/PIA23791/PIA23791~small.jpg",
+        "https://images-assets.nasa.gov/image/PIA23791/PIA23791~thumb.jpg",
+        "https://images-assets.nasa.gov/image/PIA23791/PIA23791~orig.jpg"
+      ],
+      "media": "photo",
+      "source": "nasa"
+    }
+  ]
+}

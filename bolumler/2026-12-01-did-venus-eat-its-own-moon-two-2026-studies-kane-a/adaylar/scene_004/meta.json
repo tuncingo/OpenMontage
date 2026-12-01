@@ -1,0 +1,64 @@
+{
+  "scene_id": 4,
+  "media": "video",
+  "scene_duration_s": 4.0,
+  "narration": "People have watched Venus for millennia.",
+  "visual_brief": "Venus transit across the Sun, a moving colourful solar view, the old ancient-sky watcher feeling.",
+  "purpose": "cutaway",
+  "nasa_query": "Venus transit Sun",
+  "candidates": [
+    {
+      "index": 0,
+      "file": "bolumler/2026-12-01-did-venus-eat-its-own-moon-two-2026-studies-kane-a/adaylar/scene_004/aday_0.jpg",
+      "nasa_id": "SVS-4776",
+      "title": "Ten Years of Solar Dynamics Observatory",
+      "center": "NASA SVS",
+      "date": "2020-06-24",
+      "description": "Ten years of SDO AIA 171 angstrom data with day time stamp overlay. Frames are sampled approximately one image every hour. || SDOat10_AIA171_stand.UHD2160.01500_print.jpg (1024x576) [47.4 KB] || SDOat10_AIA171_stand.UHD2160.01500_searchweb.png (320x180) [40.9 KB] || SDOat10_AIA171_stand.UHD2160.0150",
+      "links": [
+        "https://svs.gsfc.nasa.gov/vis/a000000/a004700/a004776/SDOat10_AIA171.01500_print.jpg"
+      ],
+      "media": "video",
+      "source": "svs",
+      "video_url": "https://svs.gsfc.nasa.gov/vis/a000000/a004700/a004776/SDOat10_AIA171.UHD2160_p30.mp4",
+      "duration_s": 2923.2,
+      "width": 3840,
+      "height": 2160,
+      "credit_line": "NASA's Scientific Visualization Studio",
+      "page": "https://svs.gsfc.nasa.gov/4776/"
+    },
+    {
+      "index": 1,
+      "file": "bolumler/2026-12-01-did-venus-eat-its-own-moon-two-2026-studies-kane-a/adaylar/scene_004/aday_1.jpg",
+      "nasa_id": "GSFC_20171208_Archive_e001726",
+      "title": "Venus Transit Viewing at NASA Goddard",
+      "center": "GSFC",
+      "date": "2017-12-08",
+      "description": "A &quot;transit of Venus&quot; occurs when the planet Venus passes directly between the sun and the Earth. During the event, Venus will be seen from Earth as a small black sphere moving across the face of the sun. Such an event won’t occur again until the year 2117. The Goddard Visitor Center hosted",
+      "links": [
+        "https://images-assets.nasa.gov/image/GSFC_20171208_Archive_e001726/GSFC_20171208_Archive_e001726~medium.jpg",
+        "https://images-assets.nasa.gov/image/GSFC_20171208_Archive_e001726/GSFC_20171208_Archive_e001726~small.jpg",
+        "https://images-assets.nasa.gov/image/GSFC_20171208_Archive_e001726/GSFC_20171208_Archive_e001726~thumb.jpg",
+        "https://images-assets.nasa.gov/image/GSFC_20171208_Archive_e001726/GSFC_20171208_Archive_e001726~large.jpg",
+        "https://images-assets.nasa.gov/image/GSFC_20171208_Archive_e001726/GSFC_20171208_Archive_e001726~orig.jpg"
+      ],
+      "media": "photo",
+      "source": "nasa"
+    },
+    {
+      "index": 2,
+      "file": "bolumler/2026-12-01-did-venus-eat-its-own-moon-two-2026-studies-kane-a/adaylar/scene_004/aday_2.jpg",
+      "nasa_id": "GSFC_20171208_Archive_e001746",
+      "title": "NASA's SDO Satellite Captures Venus Transit Approach",
+      "center": "GSFC",
+      "date": "2017-12-08",
+      "description": "NASA image captured June 5, 2012 at 212357 UTC (about 5:24 p.m. EDT). On June 5-6 2012, SDO is collecting images of one of the rarest predictable solar events: the transit of Venus across the face of the sun. This event happens in pairs eight years apart that are separated from each other by 105 or ",
+      "links": [
+        "https://images-assets.nasa.gov/image/GSFC_20171208_Archive_e001746/GSFC_20171208_Archive_e001746~thumb.jpg",
+        "https://images-assets.nasa.gov/image/GSFC_20171208_Archive_e001746/GSFC_20171208_Archive_e001746~orig.jpg"
+      ],
+      "media": "photo",
+      "source": "nasa"
+    }
+  ]
+}

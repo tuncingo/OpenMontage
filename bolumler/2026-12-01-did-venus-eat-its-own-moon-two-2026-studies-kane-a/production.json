@@ -1,0 +1,2003 @@
+{
+  "slug": "2026-12-01-did-venus-eat-its-own-moon-two-2026-studies-kane-a",
+  "total_duration_s": 449.0,
+  "music": {
+    "mood": "quiet, wondering, slow strings and soft pads",
+    "changes": [
+      {
+        "at_scene": 1,
+        "mood": "mysterious pulse for the hook"
+      },
+      {
+        "at_scene": 12,
+        "mood": "rising tension, slow build as the orbit spirals"
+      },
+      {
+        "at_scene": 26,
+        "mood": "calm, analytical"
+      },
+      {
+        "at_scene": 50,
+        "mood": "cautious, sparse"
+      },
+      {
+        "at_scene": 61,
+        "mood": "reflective, warm close"
+      }
+    ]
+  },
+  "music_file": "kanal/muzik/long_voyage_to_outer_space.mp3",
+  "director_notes": "Bolumun gorsel fikri: Venus'un renkli, hareketli goruntuleri (Akatsuki, Venus Express, Magellan radar, Parker Solar Probe) ile kanalin sessiz cizgi semalari birbirini izler. Ilk 4 saniyede iki sahne var, ikinci sahnede (zoom-through) yorungeli SVS animasyonuna gecilir; 30-60 saniye arasinda (sahne 5-9) Babil tableti semasi, Magellan radar kuresi, sayac cubuklari ve donus animasyonu ile gorsel belirgin sekilde degisir. Senaryodaki [VISUAL:] isareti sahne 12'de yorungenin gezegene dogru sarmal yapmasiyla karsilanir. Yapay zeka goruntusu yok: arsivde karsiligi olmayan sahneler Diagram bileseniyle cizilir ve cizilen her ay 'Illustration' etiketi tasir. Genel cumleler renkli kozmik ara planlarla (Carina, Orion, Pillars of Creation, Saturn halkalari) desteklenir. Spin ve yorunge sayilari, 17.000 km Roche siniri ve 30 milyon-2 milyar yil araligi yalnizca senaryodaki rakamlarla cizilir; kesin olmayan degerler aralik olarak gosterilir.",
+  "thumbnail": {
+    "headline": "IT ATE ITS MOON?",
+    "layout": "16:9. Sagda bulutlu Venus yakin plan (gercek NASA/ESA Venus goruntusu, Magellan veya Akatsuki/Galileo tabanli; Dunya kuresi ve Dunya'nin Ay'i YOK). Solda kucuk, acikca cizim oldugu belli gri bir ay Roche sinirini gecip ince turuncu bir enkaz yayina donusur ve Venus'a akar; ince teal ok yonu gosterir. Metin sol ustte, 3 satir veya 2 satir, buyuk harf: 'IT ATE ITS' beyaz, 'MOON?' turuncu vurgulu. Sol alt kosede kucuk 'ILLUSTRATION' etiketi. Cok bos koyu alan, telefonda okunur.",
+    "image_prompt": "Compositing brief, no AI-generated planet: real NASA/ESA image of cloud-wrapped Venus filling the right half on near-black #05070C ground with drifting star dust; on the left a simple flat vector drawing of a small grey rocky moon being drawn out into a thin glowing orange arc of debris flowing toward the planet, a hairline teal arrow showing the direction; lots of dark negative space top left; no text, no logos, no faces.",
+    "text_color": "#F2F5FF",
+    "accent_color": "#FF6A00"
+  },
+  "design_notes": "Yapay zeka gorseli yok. Secici -1 verdigi sahneler (1, 5, 6, 8, 9, 11, 12, 24, 30, 35, 36, 37, 38, 42, 46, 48, 49, 51, 52, 53, 54, 55, 56, 58, 62) kanalin sessiz cizgi semalariyla yapilir: #05070C zemin, hairline cizgiler (teal = konu, amber = vurgu/degisim, gri = eksen), suzulen yildiz tozu, kaynak satiri sag altta. Cizilen her ay ve yerine gecen her cizim sol ustte veya altta 'ILLUSTRATION' etiketi tasir. Sahne ozellikleri: S1 teal Venus dairesi, tek amber tik yavasca doner; S5 tablet taslagi, satir satir amber kama izleri (fotograf iddiasi yok, kaynak Wikipedia); S6 kutu izgarasi ve yukselen teal nokta; S8 iki yatay cubuk, 243 gun amber, 224.7 gun teal, sayac artar, kaynak NASA Venus fact sheet; S9 ustten gorunum, ters donus oku, 117 gun; S11 kesikli amber hipotetik ay; S12 ve S25 icine sarmal yorunge (S25 klibi gercek bir notron yildizi birlesmesi animasyonu, uzerine cizim bindirilir, bu yuzden Illustration etiketi sart); S24 iki panel, hizli donus disa ok, yavas donus ice ok; S30 ay yumurta seklinde uzar, yakin taraf oku daha uzun; S35 buyuk 243 rakami ve donen tik; S36 dalgali teal cizgi, 15 yil ekseni, amber bant yaklasik 21 dakika (aralik, nokta degil; kaynak UCLA); S37 atmosfer oklari yuzeye surtunur; S38 kucuk daire buyuge carpar, egim oku; S42 uc fren oku ve cevrilen donus oku; S46 gri alanda dar amber bant (arXiv 2608.25036); S48 ikinci carpisma cizili, tek teal gelgit oku; S49 iki acik soru parantezi; S51 bir dolu teal nokta (ONE TEAM) ve bir bos kesikli nokta (NOT YET TESTED); S52 on baski, hakem kapisi, dergi zaman cizelgesi; S53 isaretci amber kapidan gecer; S54 katmanli daire ve dagilan isi dalgalari; S55 kesikli parantez ve gerilen cizgi; S56 donus hizi ekseni, guvenli aralik teal, amber kume yavas uca; S58 genis braket daralir (kaynak SpaceDaily); S62 iki dalli yol, biri kesikli ay, biri bos yorunge. Sayilar yalniz senaryodan: 243, 224.7, 117, 17,000 km, 11,000 km, 30 milyon ile 'nearly 2 billion' (aralik olarak, yuvarlanmadi), 21 dakika, 2006-2020, 1990-1992. S14 klibi Dunya okyanus gelgiti degil, kara delik tarafindan parcalanan yildiz animasyonu: kaynak satirinda belirtilmeli, dis ses 'tides' dedigi icin etiketle yaniltici olmayacak. S31 klibi Saturn halkasi: kaynak satirina 'Saturn' yazilmali. S29, S57, S65 kucuk onizlemeli fotograflar, render oncesi tam cozunurluk kontrol edilmeli. Yer paylasimi: Illustration etiketi top/bottom, tracker sol ust, kaynak sag alt; hepsi %10 guvenli kenar icinde, en az 64 px, gerekirse yumusak koyu scrim. Kapak: ogrenilenler.md'ye gore 2-4 kelimelik eylem fiilli ifade, Dunya kuresi ve Dunya'nin Ay'i yok; ana gorsel Venus; turuncu #FF6A00 olay, teal yon.",
+  "style_guide": "# Rebel Minds: Cosmos — Style Guide\n\n## Voice\nCurious, slightly rebellious, evidence-driven. We question the consensus but never overclaim. We make the viewer feel smart, not lectured. No hype words (\"scientists are shocked\", \"this changes everything\", \"proves\").\n\n## Narrator voice (TTS)\nThe channel's default narrator is **Kokoro `bm_lewis` (British English), speed 0.9** (settings in `kanal/ayarlar.json`: `narration_voice`, `narration_speed`, `narration_lang`). Calm, measured, slightly warm documentary delivery. Each sentence is synthesised on its own with **~0.35 s of silence after a sentence** and **~0.7 s between paragraphs**, then normalised to **-14 LUFS**. Shorts use the same voice automatically: they re-cut the episode's own narration (the per-scene wavs or `final.mp4` audio) and never synthesise a second voice.\n\n## Script\n- Language: English. Pace: ~140 words per minute. Default length: 10 minutes.\n- First 15 seconds: a hook built on genuine tension or a question — no false promises.\n- Short-to-medium sentences written for text-to-speech; no parentheses; numbers written the way they should be spoken.\n- Cite every factual sentence with [S1], [S2]… mapped to a `## Sources` list.\n- Put `[EVIDENCE: short label]` on its own line right before a NEW piece of evidence is introduced (drives the evidence tracker).\n- Open curiosity loops and pay them off. Reflective close, one natural call to action.\n\n## Look\nThe channel's look is quiet and precise: a near-black ground, hairline line graphics, thin numerals, small restrained colour. Think scientific figure, not poster.\n- Ground: `#05070C` (near-black), with a light drifting star/dust layer. No bright gradients behind graphics.\n- Strokes: hairlines (1.5–3 px) in teal, with a muted amber for the thing being highlighted. Grey for axes and context.\n- Constantly moving, never a static frame: slow push-in, pull-out, pan, parallax, slow drift of lines and dust.\n- Never the same visual treatment twice in a row; never the same image twice in an episode.\n- Prefer real imagery (NASA/ESA/ESO) when the narration refers to a real mission, object or instrument. Where no honest image exists, use a generic cosmic cutaway (below) instead of a look-alike photo of a different vehicle or mission; never present a stand-in as the real thing.\n- Anything drawn rather than photographed that stands in for a real mission carries a small \"Illustration\" label.\n\n## Cosmic cutaways\nŞematik çizgi grafikler yalnızca veri, rakam ve karşılaştırma için. Genel cümlelerde renkli, hareketli kozmik ara planlar (nebula, yıldız kümesi, gezegen) kullanılmaya devam eder; bunlar ilgisiz sayılmaz.\n(English: line schematics are only for data, numbers and comparisons. General sentences keep using colourful, moving cosmic backgrounds — nebulae, star clusters, planets — and a reviewer must not count them as irrelevant.)\n- Cutaways are real NASA/ESA/ESO images with slow Ken Burns, parallax and the drifting star/dust layer; credit them in the source line.\n\n## Moving footage\nHer sahne için Yönetmen \"photo\" ya da \"video\" seçer. Genel cümleler ve kozmik ara planlar için video tercih edilir; belirli bir nesnenin, donanımın ya da kanıt anının fotoğrafı için photo.\n(English: every scene is planned as `photo` or `video`. Video is preferred for general sentences and cosmic cutaways; photo is for a specific named object, hardware or evidence moment.)\n- Video comes from the NASA Image Library (media type video) and NASA's Scientific Visualization Studio (svs.gsfc.nasa.gov). Both are credited in the source line (\"Video: NASA/GSFC\", \"Video: NASA's Scientific Visualization Studio\").\n- Clips are cut to the scene, muted (the narration and the music are the only sound), at most 1080p. A clip shorter than its scene loops; prefer calm, repeating motion for those.\n- The image selector looks at the preview frame and the clip's length and resolution; clips with baked-in captions or logos are rejected.\n\n## Music\nThe channel's default music is `kanal/muzik/long_voyage_to_outer_space.mp3` (YouTube Audio Library). If an episode has its own `bolumler/<kod>/muzik/` folder, the first track in it is used instead.\n- The music bed sits about **20 dB under the narration** (≈ -34 LUFS against narration at **-14 LUFS**); the narration level is never changed by the music.\n- A soft fade in at the start and a soft fade out at the end (2 s / 3 s for episodes, 0.4 s / 1.5 s for Shorts).\n- A track shorter than the video loops: its end is cross-faded (equal power, 4 s) into its start so the seam is not noticeable.\n- The credit line \"Music: Sir Cubworth - The Long Voyage to Outer Space (YouTube Audio Library)\" goes into `credits.txt` and the description.\n\n## Shorts\nVertical 1080x1920, 4-5 per episode, made by `/shorts <kod>`. Cut points are chosen by the YouTube strategist; **every Short starts at the beginning of a sentence and ends at the end of a sentence**, 20-55 seconds.\n- **Layout:** each Short is composed natively as a 1080x1920 vertical frame in Remotion, re-rendered from the episode's original `assets/` photos and clips — never a crop of the finished 16:9 video. Every photo and clip **fills the whole frame (cover)**; there is **no 16:9 box and no blurred band**. The image selector gives each scene a focus point `focus_x` (0-1 across the width); the Ken Burns move is a slow **horizontal pan across that point** (plus a gentle push-in), so the subject is never cut off. Schematic graphics are redrawn for the vertical frame (axis running top to bottom, labels beside it, all text ≥ 36 px, everything inside x 60-900 and y 230-1120); big numbers, headlines and the evidence tracker sit in the same zone on a soft dark scrim, are never cut at the edges, and wait until the hook has finished (the first 2 s). The small grey source credit sits just above the caption zone (y ≈ 1158).\n- **No flat black (backdrop):** in scenes that are a schematic graphic or a code-drawn drawing, the screen is never plain black. One of the episode's own space photos or clips (the nearest cutaway scene that has one) fills the whole frame **darkened to about 25 % brightness**, moving slowly (the same horizontal pan and push-in as any scene), and the graphic sits on top of it. Code-drawn scenes are blended over it. Every frame of a Short therefore shows real imagery.\n- **Temperature scale over a photo (`thermal_inset`):** the photograph fills the screen, darkened (about 30 % brightness), **with no circular mask or panel** — the scale is drawn straight on top of it.\n- **Schematic sizes for a phone:** strokes at least **3 px** (axes and ticks 3-4 px, bars 10 px); axis, tick, kicker and label text at least **48 px**; big numerals (the temperature readout, the phase numerals 01/02/03, the \"2027\") **1.3x** their 16:9 size, as far as the 840 px safe width allows; overlay numbers likewise. A schematic uses the safe zone fully: **y 230-1150**, x 60-900. The graphic carries a faint dark shadow so it reads on any backdrop.\n- **Captions (safe area):** centred on **y ≈ 1250**; **600 px stay empty at the bottom** (nothing below y 1320) and **180 px stay empty on the right** (nothing right of x 900); **at most 2 lines**, about 20 characters per line, Inter Medium 48 px on a soft dark pill. Captions follow the narration (timing from `subtitles_en.srt`).\n- **Hook (first 2 seconds):** a big visual hook at the top of the picture, on a legible **dark panel** (near-black, ~93% opaque, fading out at its lower edge, y 0-780): one number (Inter Light, very large) or a short claim of at most 6 words, with an amber hairline and an optional small caps line in teal. It must come from the script and be supported by its sources.\n- **End card (last 2 seconds):** \"Full episode on the channel\" (Inter Medium, 84 px) over a dimmed picture, with \"Rebel Minds: Cosmos\" in grey capitals beneath.\n- **Sound:** narration at **-14 LUFS**, music as in the Music section (about 20 dB under the narration).\n- **Packaging:** each Short has a vertical cover brief (1080x1920, key content away from the bottom 600 px and the right 180 px), an English title (max 70 characters), description and pinned comment, all in `yayin_paketi.md`. Sober and scientifically accurate, like everything else.\n\n## Schematic graphics\nKey facts are shown as drawn line graphics that build themselves on screen (lines draw, markers slide, numerals count up):\n- Timelines for plans and schedule slips (planned vs. now), scales for comparisons (e.g. temperature), orbits and lattices for physical ideas.\n- Axes and ticks in grey, the subject in teal, the change or the warning in muted amber.\n- Every graphic names its source in the bottom-right source line.\n- Draw only numbers that are in the script and its sources. Do not invent positions or dates; if an exact value is unknown, use a bracket or range, not a point.\n\n## On-screen text (must be legible on a phone)\n- Big numbers: Inter Light, very large, with a hairline rule underneath and a one-line explanation in Inter Regular. They enter with a rise and un-blur (counting up where it makes sense) and leave the same way.\n- Labels, kickers and captions: Inter Medium, letter-spaced capitals, **at least 36 px on a 1080p frame**. Nothing smaller except the source line.\n- Headlines and lower thirds: Inter Medium, at least 60 px, a thin teal bar at the left; max 6 words.\n- Everything stays inside 10% safe margins; use a soft dark scrim only when the background is a photograph.\n- Few overlays rather than many — only where they help understanding or land a key number.\n\n## Source line\nEvery scene with a photo or a graphic shows a small, pale-grey source or image credit at the bottom right (for example \"Image: NASA/JSC\" or \"Source: SpacePolicyOnline, Nov 2026\"). It fades in a moment after the scene starts and out before it ends.\n\n## Evidence tracker\nA recurring graphic at the top left that appears ONLY when a new piece of evidence is introduced, then disappears: an outlined counter circle (the number rolls up), a hairline that draws out, \"EVIDENCE\" and a short label (36 px) typed in. It folds away after a few seconds. Never permanent clutter.\n\n## Palette & type\n- Ground `#05070C`, ice white `#F2F5FF`, teal `#62C2CF` (accent), muted amber `#D9A25B` (highlight), grey `#8A93A6` (axes, context), dim grey `#5E6678`.\n- Inter only: Light for big numerals, Regular for explanations, Medium for labels, headlines and tracker.\n- Fonts are bundled in the renderer (SIL OFL); do not depend on a network font service.\n\n## Thumbnail\nMax 4 words, one focal subject, readable at phone size, built from the palette above (near-black ground, teal and amber accents).\n\n### Cover concepts (3 per episode)\nEvery episode gets three cover concepts for the main video — **number** (one figure that is in the script), **mystery** (an open question, never a fake threat) and **clean** (one subject, lots of dark space, hairline detail). Each has an English headline of at most 4 words and an English visual brief to paste into Canva. Headlines are sober and scientifically accurate: no \"shocking\", \"proves\", \"secret\", \"impossible\"; nothing the video does not show. Where a real mission is meant, the brief names the real NASA/ESA/ESO image to upload instead of generating a look-alike. All of it lives, ready to paste, in `bolumler/<kod>/yayin_paketi.md`.\n",
+  "scenes": [
+    {
+      "id": 1,
+      "start_s": 0.0,
+      "duration_s": 4.0,
+      "narration": "Venus takes longer to turn once on its axis",
+      "purpose": "hook",
+      "motion": "slow push-in on the cloud swirl, drifting star layer",
+      "transition": "cut",
+      "media": "photo",
+      "image": null,
+      "video": null,
+      "schematic": "Channel-style schematic on near-black ground #05070C with a drifting star-dust layer. A teal hairline circle (Venus, 2-3 px stroke) with one muted amber #D9A25B tick on its rim turning slowly. Small label ILLUSTRATION in grey #8A93A6, at least 36 px, letter-spaced capitals. No other numbers.",
+      "ai_prompt": null,
+      "overlays": [
+        {
+          "scene_id": 1,
+          "text": "VENUS SPINS BACKWARDS",
+          "position": "center",
+          "style": "headline",
+          "in_s": 0.2,
+          "out_s": 2.0
+        }
+      ],
+      "evidence_tracker": null
+    },
+    {
+      "id": 2,
+      "start_s": 4.0,
+      "duration_s": 4.0,
+      "narration": "than to travel once around the Sun.",
+      "purpose": "hook",
+      "motion": "zoom-through cut, camera pulls out as Venus travels its orbit",
+      "transition": "zoom-through",
+      "media": "video",
+      "image": null,
+      "video": {
+        "file": "assets/scene_002.mp4",
+        "source": "svs",
+        "nasa_id": "SVS-5534",
+        "title": "Parker Solar Probe - Extended Mission",
+        "credit": "NASA's Scientific Visualization Studio — SVS-5534",
+        "fit_score": 7,
+        "reason": "Parker Solar Probe yörünge animasyonu Venüs, Merkür ve Güneş'i iç gezegen yörüngeleriyle birlikte gösterdiği için ikinci kanca sahnesine uygun.",
+        "media": "video",
+        "clip_s": 7.9,
+        "width": 1920,
+        "height": 1080,
+        "start_s": 0.0,
+        "source_clip_s": 408.9,
+        "focus_x": 0.55
+      },
+      "schematic": null,
+      "ai_prompt": null,
+      "overlays": [],
+      "evidence_tracker": null
+    },
+    {
+      "id": 3,
+      "start_s": 8.0,
+      "duration_s": 7.0,
+      "narration": "The Sun rises in the west. And our sister planet has no moon at all.",
+      "purpose": "hook",
+      "motion": "slow pan west to east then pull-out revealing empty space",
+      "transition": "crossfade",
+      "media": "video",
+      "image": null,
+      "video": {
+        "file": "assets/scene_003.mp4",
+        "source": "nasa",
+        "nasa_id": "GSFC_20140911_Venus_m11440_Ionospheric",
+        "title": "Ionospheric Holes on Venus",
+        "credit": "NASA/GSFC — GSFC_20140911_Venus_m11440_Ionospheric",
+        "fit_score": 6,
+        "reason": "Güneş rüzgârının Venüs'ü sardığı renkli ve hareketli klip, Venüs'ün aydınlık kenarı ve karanlık uzay alanıyla sahnenin Venüs görüntüsüne yakın.",
+        "media": "video",
+        "clip_s": 12.7,
+        "width": 1280,
+        "height": 720,
+        "start_s": 0.0,
+        "source_clip_s": 200.3,
+        "focus_x": 0.5
+      },
+      "schematic": null,
+      "ai_prompt": null,
+      "overlays": [
+        {
+          "scene_id": 3,
+          "text": "NO MOON",
+          "position": "lower-third",
+          "style": "headline",
+          "in_s": 3.8,
+          "out_s": 6.5
+        }
+      ],
+      "evidence_tracker": null
+    },
+    {
+      "id": 4,
+      "start_s": 15.0,
+      "duration_s": 4.0,
+      "narration": "People have watched Venus for millennia.",
+      "purpose": "cutaway",
+      "motion": "slow zoom on the dark disc crossing the Sun",
+      "transition": "crossfade",
+      "media": "photo",
+      "image": {
+        "file": "assets/scene_004.jpg",
+        "source": "nasa",
+        "nasa_id": "GSFC_20171208_Archive_e001746",
+        "title": "NASA's SDO Satellite Captures Venus Transit Approach",
+        "credit": "NASA/GSFC — GSFC_20171208_Archive_e001746",
+        "fit_score": 7,
+        "reason": "Güneş diskinin önünde Venüs geçişini net gösteren SDO fotoğrafı, transit sahnesi için hareketli klip bulunamadığında en uygun yedek.",
+        "focus_x": 0.12
+      },
+      "video": null,
+      "schematic": null,
+      "ai_prompt": null,
+      "overlays": [],
+      "evidence_tracker": null
+    },
+    {
+      "id": 5,
+      "start_s": 19.0,
+      "duration_s": 10.0,
+      "narration": "The Venus Tablet of Ammisaduqa, a Babylonian record of its appearances kept as omens, survives in copies from the seventh century BC.",
+      "purpose": "explain",
+      "motion": "lines draw themselves row by row, slow push-in, dust drift",
+      "transition": "whip",
+      "media": "photo",
+      "image": null,
+      "video": null,
+      "schematic": "Document-style schematic on near-black ground #05070C with drifting star dust. Hairline (1.5-3 px) outline of a tablet in grey #8A93A6, teal #62C2CF column rules, and rows of small muted amber #D9A25B wedge ticks that draw themselves in row by row. Kicker in letter-spaced capitals, at least 36 px: 7TH CENTURY BC COPIES. Small label ILLUSTRATION (at least 36 px). Source line bottom right, pale grey: Wikipedia. No other numbers.",
+      "ai_prompt": null,
+      "overlays": [
+        {
+          "scene_id": 5,
+          "text": "7TH CENTURY BC COPIES",
+          "position": "lower-third",
+          "style": "label",
+          "in_s": 3.0,
+          "out_s": 9.0
+        },
+        {
+          "scene_id": 5,
+          "text": "ILLUSTRATION",
+          "position": "top",
+          "style": "label",
+          "in_s": 0.5,
+          "out_s": 9.5
+        }
+      ],
+      "evidence_tracker": null
+    },
+    {
+      "id": 6,
+      "start_s": 29.0,
+      "duration_s": 6.0,
+      "narration": "The Maya Dresden Codex has a table tracking Venus as morning star, with auguries.",
+      "purpose": "explain",
+      "motion": "panel grid builds left to right, parallax star dust",
+      "transition": "cut",
+      "media": "photo",
+      "image": null,
+      "video": null,
+      "schematic": "Schematic on near-black ground #05070C with drifting star dust. A grid of grey hairline boxes (codex page, 1.5-3 px) filling in left to right, and a bright teal #62C2CF dot rising above a grey horizon line, with one amber #D9A25B box highlighted. Label ILLUSTRATION in letter-spaced capitals, at least 36 px. No numbers.",
+      "ai_prompt": null,
+      "overlays": [
+        {
+          "scene_id": 6,
+          "text": "ILLUSTRATION",
+          "position": "top",
+          "style": "label",
+          "in_s": 0.5,
+          "out_s": 5.5
+        }
+      ],
+      "evidence_tracker": null
+    },
+    {
+      "id": 7,
+      "start_s": 35.0,
+      "duration_s": 7.0,
+      "narration": "They tracked its appearances. Its spin, and its missing moon, are a modern puzzle.",
+      "purpose": "cutaway",
+      "motion": "slow rotation of the radar globe with gentle push-in",
+      "transition": "crossfade",
+      "media": "photo",
+      "image": {
+        "file": "assets/scene_007.jpg",
+        "source": "nasa",
+        "nasa_id": "S91-50688",
+        "title": "Global view of Venus from Magellan, Pioneer, and Venera data",
+        "credit": "NASA/JSC — S91-50688",
+        "fit_score": 7,
+        "reason": "Magellan radar verisinden oluşturulan altın-turuncu küresel Venüs görünümü, sahnenin modern Venüs görünümü ihtiyacını karşılıyor.",
+        "focus_x": 0.5
+      },
+      "video": null,
+      "schematic": null,
+      "ai_prompt": null,
+      "overlays": [],
+      "evidence_tracker": null
+    },
+    {
+      "id": 8,
+      "start_s": 42.0,
+      "duration_s": 9.0,
+      "narration": "Venus turns once in about two hundred and forty-three Earth days. It circles the Sun in about two hundred and twenty-five.",
+      "purpose": "evidence",
+      "motion": "bars draw out, numerals count up, backdrop clip drifts darkened",
+      "transition": "cut",
+      "media": "photo",
+      "image": null,
+      "video": null,
+      "schematic": "Data schematic drawn over a darkened (about 25 % brightness) moving Venus clip. Two horizontal hairline bars (10 px) from a grey #8A93A6 axis: amber #D9A25B bar for the spin, longer, labelled ABOUT 243 DAYS; teal #62C2CF bar for the orbit, shorter, labelled ABOUT 225 DAYS (numerals in Inter Light counting up, labels at least 36 px in letter-spaced capitals: SPIN, ORBIT). Source line bottom right, pale grey: NASA Venus fact sheet.",
+      "ai_prompt": null,
+      "overlays": [
+        {
+          "scene_id": 8,
+          "text": "243 DAYS",
+          "position": "center",
+          "style": "number",
+          "in_s": 3.0,
+          "out_s": 5.5
+        },
+        {
+          "scene_id": 8,
+          "text": "224.7 DAYS",
+          "position": "center",
+          "style": "number",
+          "in_s": 5.8,
+          "out_s": 8.8
+        }
+      ],
+      "evidence_tracker": {
+        "scene_id": 8,
+        "count": 1,
+        "label": "DAY LONGER THAN YEAR"
+      }
+    },
+    {
+      "id": 9,
+      "start_s": 51.0,
+      "duration_s": 9.0,
+      "narration": "Because it spins backwards while orbiting the Sun, the Sun rises and rises again only about every one hundred and seventeen Earth days.",
+      "purpose": "explain",
+      "motion": "orbit-view pan, sunrise marker sweeps around the globe",
+      "transition": "whip",
+      "media": "photo",
+      "image": null,
+      "video": null,
+      "schematic": "Top-down schematic over a darkened (about 25 % brightness) moving backdrop. Teal #62C2CF hairline planet circle with a rotating arrow turning the wrong way (clockwise seen from the north) and a muted amber #D9A25B sunrise marker sweeping around the rim. Big numeral 117 in Inter Light with a hairline rule and the caption DAYS BETWEEN SUNRISES (at least 36 px, letter-spaced capitals). Label ILLUSTRATION at least 36 px. No other numbers.",
+      "ai_prompt": null,
+      "overlays": [
+        {
+          "scene_id": 9,
+          "text": "117 DAYS",
+          "position": "center",
+          "style": "number",
+          "in_s": 4.5,
+          "out_s": 8.5
+        }
+      ],
+      "evidence_tracker": null
+    },
+    {
+      "id": 10,
+      "start_s": 60.0,
+      "duration_s": 8.0,
+      "narration": "A paper published this September asks a strange question. Did Venus once have a moon, and then lose it?",
+      "purpose": "transition",
+      "motion": "slow drift past the glowing night side, dust layer parallax",
+      "transition": "crossfade",
+      "media": "photo",
+      "image": {
+        "file": "assets/scene_010.jpg",
+        "source": "nasa",
+        "nasa_id": "PIA00124",
+        "title": "Infrared Image of Low Clouds on Venus",
+        "credit": "NASA/JPL — PIA00124",
+        "fit_score": 6,
+        "reason": "Galileo kızılötesi gece yüzü görüntüsü Venüs'ün renkli ve kızılötesi gece parıltısını gösteriyor; sahnenin yan tarafındaki karanlık boşluğa uygun bir fotoğraf.",
+        "focus_x": 0.6
+      },
+      "video": null,
+      "schematic": null,
+      "ai_prompt": null,
+      "overlays": [
+        {
+          "scene_id": 10,
+          "text": "ASTROPHYSICAL JOURNAL, 2026",
+          "position": "lower-third",
+          "style": "label",
+          "in_s": 0.8,
+          "out_s": 4.5
+        },
+        {
+          "scene_id": 10,
+          "text": "ILLUSTRATION",
+          "position": "top",
+          "style": "label",
+          "in_s": 4.5,
+          "out_s": 7.8
+        }
+      ],
+      "evidence_tracker": null
+    },
+    {
+      "id": 11,
+      "start_s": 68.0,
+      "duration_s": 5.0,
+      "narration": "And if it existed, what tore it apart may not have been a collision.",
+      "purpose": "transition",
+      "motion": "slow push-in, dashed moon outline pulses faintly",
+      "transition": "cut",
+      "media": "photo",
+      "image": null,
+      "video": null,
+      "schematic": "Schematic on near-black ground #05070C with drifting star dust. Teal #62C2CF hairline Venus circle, a dashed muted amber #D9A25B circle for the hypothetical moon beside it, and a grey #8A93A6 arrow path leading away. Label in letter-spaced capitals, at least 36 px: ILLUSTRATION - HYPOTHETICAL MOON. No numbers.",
+      "ai_prompt": null,
+      "overlays": [
+        {
+          "scene_id": 11,
+          "text": "ILLUSTRATION",
+          "position": "top",
+          "style": "label",
+          "in_s": 0.4,
+          "out_s": 4.6
+        }
+      ],
+      "evidence_tracker": null
+    },
+    {
+      "id": 12,
+      "start_s": 73.0,
+      "duration_s": 6.0,
+      "narration": "But that is not the strangest part. In the scenarios where the moon is doomed,",
+      "purpose": "explain",
+      "motion": "orbit tightens into a spiral, camera follows the dot inward",
+      "transition": "zoom-through",
+      "media": "photo",
+      "image": null,
+      "video": null,
+      "schematic": "Schematic over a darkened (about 25 % brightness) moving backdrop. A teal #62C2CF hairline orbit that spirals inward toward a filled Venus disc, with a muted amber #D9A25B moon dot sliding along it. Drawn moon labelled ILLUSTRATION (letter-spaced capitals, at least 36 px). No numbers.",
+      "ai_prompt": null,
+      "overlays": [
+        {
+          "scene_id": 12,
+          "text": "ILLUSTRATION",
+          "position": "top",
+          "style": "label",
+          "in_s": 0.4,
+          "out_s": 5.6
+        }
+      ],
+      "evidence_tracker": null
+    },
+    {
+      "id": 13,
+      "start_s": 79.0,
+      "duration_s": 9.0,
+      "narration": "the model gives anywhere from about thirty million to nearly two billion years, depending on its mass and Venus's early spin.",
+      "purpose": "explain",
+      "motion": "bracket stretches out from left to right, numerals count up",
+      "transition": "cut",
+      "media": "photo",
+      "image": {
+        "file": "assets/scene_013.jpg",
+        "source": "nasa",
+        "nasa_id": "PIA00124",
+        "title": "Infrared Image of Low Clouds on Venus",
+        "credit": "NASA/JPL — PIA00124",
+        "fit_score": 5,
+        "reason": "Venüs bulutlarının turuncu yanlış renkli Galileo haritası, zaman aralığı grafiğinin arka planı olarak renkli bir gezegen dokusu sunuyor; ancak zaman aralığının kendisini göstermiyor.",
+        "focus_x": 0.5
+      },
+      "video": null,
+      "schematic": null,
+      "ai_prompt": null,
+      "overlays": [
+        {
+          "scene_id": 13,
+          "text": "30 MILLION TO NEARLY 2 BILLION",
+          "position": "center",
+          "style": "number",
+          "in_s": 2.0,
+          "out_s": 8.5
+        }
+      ],
+      "evidence_tracker": null
+    },
+    {
+      "id": 14,
+      "start_s": 88.0,
+      "duration_s": 5.0,
+      "narration": "And what tore it apart was not a collision. It was tides.",
+      "purpose": "explain",
+      "motion": "slow zoom, bulge pulses",
+      "transition": "whip",
+      "media": "video",
+      "image": null,
+      "video": {
+        "file": "assets/scene_014.mp4",
+        "source": "svs",
+        "nasa_id": "SVS-13805",
+        "title": "Swift Links Neutrino to Star-destroying Black Hole",
+        "credit": "NASA's Scientific Visualization Studio — SVS-13805",
+        "fit_score": 8,
+        "reason": "Bir yıldızın kara delik tarafından gelgit kuvvetleriyle parçalanışını gösteren renkli ve sinematik klip, 'sonucu gelgitti' anlatımıyla doğrudan örtüşüyor.",
+        "media": "video",
+        "clip_s": 9.5,
+        "width": 1920,
+        "height": 1080,
+        "start_s": 0.0,
+        "source_clip_s": 168.6,
+        "focus_x": 0.7
+      },
+      "schematic": null,
+      "ai_prompt": null,
+      "overlays": [
+        {
+          "scene_id": 14,
+          "text": "TIDES, NOT A CRASH",
+          "position": "lower-third",
+          "style": "headline",
+          "in_s": 1.5,
+          "out_s": 4.6
+        }
+      ],
+      "evidence_tracker": null
+    },
+    {
+      "id": 15,
+      "start_s": 93.0,
+      "duration_s": 7.0,
+      "narration": "First, the big caveat. The paper does not show that Venus ever had a moon.",
+      "purpose": "explain",
+      "motion": "slow pull-out",
+      "transition": "crossfade",
+      "media": "photo",
+      "image": {
+        "file": "assets/scene_015.jpg",
+        "source": "nasa",
+        "nasa_id": "PIA23791",
+        "title": "Venus from Mariner 10",
+        "credit": "NASA/JPL — PIA23791",
+        "fit_score": 5,
+        "reason": "Mariner 10 Venüs görüntüsü sakin ve gezegen odaklı; video adaylarının ya çözünürlüğü (960x540) ya da konusu uygun değil, bu yüzden fotoğraf yedeği seçildi.",
+        "focus_x": 0.74
+      },
+      "video": null,
+      "schematic": null,
+      "ai_prompt": null,
+      "overlays": [
+        {
+          "scene_id": 15,
+          "text": "A CAVEAT",
+          "position": "lower-third",
+          "style": "headline",
+          "in_s": 0.4,
+          "out_s": 3.0
+        }
+      ],
+      "evidence_tracker": null
+    },
+    {
+      "id": 16,
+      "start_s": 100.0,
+      "duration_s": 9.0,
+      "narration": "It shows that having no moon today does not rule one out. Nothing of such a moon is left to test.",
+      "purpose": "explain",
+      "motion": "slow flyover across radar terrain",
+      "transition": "cut",
+      "media": "video",
+      "image": null,
+      "video": {
+        "file": "assets/scene_016.mp4",
+        "source": "svs",
+        "nasa_id": "SVS-14095",
+        "title": "NASA’s New Views of Venus’ Surface From Space",
+        "credit": "NASA's Scientific Visualization Studio — SVS-14095",
+        "fit_score": 6,
+        "reason": "Parker WISPR ile çekilmiş, radar renkli Venüs gece yüzü haritası Magellan havasına yakın, renkli ve bilimsel olarak uygun.",
+        "media": "video",
+        "clip_s": 15.9,
+        "width": 1920,
+        "height": 1080,
+        "start_s": 0.0,
+        "source_clip_s": 204.9,
+        "focus_x": 0.5
+      },
+      "schematic": null,
+      "ai_prompt": null,
+      "overlays": [],
+      "evidence_tracker": null
+    },
+    {
+      "id": 17,
+      "start_s": 109.0,
+      "duration_s": 8.0,
+      "narration": "Everything that follows is a model of a hypothetical moon. So how does a model destroy a moon?",
+      "purpose": "transition",
+      "motion": "slow flythrough with parallax of dust",
+      "transition": "crossfade",
+      "media": "video",
+      "image": null,
+      "video": {
+        "file": "assets/scene_017.mp4",
+        "source": "svs",
+        "nasa_id": "SVS-31348",
+        "title": "Exploring the Cosmic Cliffs in 3D",
+        "credit": "NASA's Scientific Visualization Studio — SVS-31348",
+        "fit_score": 6,
+        "reason": "Cosmic Cliffs bölgesinin 3B uçuşu renkli ve sinematik; açılıştaki başlık kartı start_s ile atlanarak kullanılabilir.",
+        "media": "video",
+        "clip_s": 14.3,
+        "width": 1920,
+        "height": 1080,
+        "start_s": 8.0,
+        "source_clip_s": 103.6,
+        "focus_x": 0.5
+      },
+      "schematic": null,
+      "ai_prompt": null,
+      "overlays": [
+        {
+          "scene_id": 17,
+          "text": "A MODEL DESTROYS A MOON. HOW?",
+          "position": "center",
+          "style": "headline",
+          "in_s": 3.5,
+          "out_s": 7.6
+        }
+      ],
+      "evidence_tracker": null
+    },
+    {
+      "id": 18,
+      "start_s": 117.0,
+      "duration_s": 9.0,
+      "narration": "Tides. A moon raises tides on its planet, and the planet's spin and the moon's orbit slowly trade energy.",
+      "purpose": "evidence",
+      "motion": "arrows animate between spin and orbit, slow push-in",
+      "transition": "cut",
+      "media": "video",
+      "image": null,
+      "video": {
+        "file": "assets/scene_018.mp4",
+        "source": "svs",
+        "nasa_id": "SVS-4821",
+        "title": "Barotropic Global Ocean Tides",
+        "credit": "NASA's Scientific Visualization Studio — SVS-4821",
+        "fit_score": 5,
+        "reason": "Okyanus gelgitlerinin küresel animasyonu konuyla doğrudan ilgili; ancak gezegen-ay enerji takası diyagramının yerini tam tutmuyor.",
+        "media": "video",
+        "clip_s": 15.9,
+        "width": 1920,
+        "height": 1080,
+        "start_s": 0.0,
+        "source_clip_s": 133.4,
+        "focus_x": 0.5
+      },
+      "schematic": null,
+      "ai_prompt": null,
+      "overlays": [
+        {
+          "scene_id": 18,
+          "text": "ILLUSTRATION",
+          "position": "bottom",
+          "style": "label",
+          "in_s": 0.5,
+          "out_s": 8.5
+        }
+      ],
+      "evidence_tracker": {
+        "scene_id": 18,
+        "count": 2,
+        "label": "TIDES LINK SPIN, ORBIT"
+      }
+    },
+    {
+      "id": 19,
+      "start_s": 126.0,
+      "duration_s": 6.0,
+      "narration": "The team modelled that exchange, with tides from the moon and from the Sun.",
+      "purpose": "explain",
+      "motion": "slow drift across the Sun's surface",
+      "transition": "whip",
+      "media": "video",
+      "image": null,
+      "video": {
+        "file": "assets/scene_019.mp4",
+        "source": "nasa",
+        "nasa_id": "GSFC_20160624_SDO_m12292_DoubleEclipse",
+        "title": "Solar Highlights of 2016/2017: Double Eclipse",
+        "credit": "NASA/GSFC — GSFC_20160624_SDO_m12292_DoubleEclipse",
+        "fit_score": 7,
+        "reason": "Parlayan sarı Güneş ve yan flareler renkli ve sinematik; Güneş-Ay tutulması klibi Güneş ve Ay kaynaklarından bahseden anlatıma uygun.",
+        "media": "video",
+        "clip_s": 11.1,
+        "width": 1920,
+        "height": 1080,
+        "start_s": 0.0,
+        "source_clip_s": 34.0,
+        "focus_x": 0.5
+      },
+      "schematic": null,
+      "ai_prompt": null,
+      "overlays": [],
+      "evidence_tracker": null
+    },
+    {
+      "id": 20,
+      "start_s": 132.0,
+      "duration_s": 6.0,
+      "narration": "Earth spins faster than the Moon orbits, so tides push the Moon gradually outward.",
+      "purpose": "explain",
+      "motion": "orbit widens, slow pull-out",
+      "transition": "crossfade",
+      "media": "video",
+      "image": null,
+      "video": {
+        "file": "assets/scene_020.mp4",
+        "source": "nasa",
+        "nasa_id": "GSFC_20190207_LRO_m13144_Impacts",
+        "title": "Moon Sheds Light on Earth's Impact History",
+        "credit": "NASA/GSFC — GSFC_20190207_LRO_m13144_Impacts",
+        "fit_score": 6,
+        "reason": "Ay yüzeyinin yakın planı ve kenarda görünen Dünya, Ay-Dünya sistemi temasını renkli ve kaliteli biçimde veriyor.",
+        "media": "video",
+        "clip_s": 11.1,
+        "width": 1920,
+        "height": 1080,
+        "start_s": 0.0,
+        "source_clip_s": 116.8,
+        "focus_x": 0.4
+      },
+      "schematic": null,
+      "ai_prompt": null,
+      "overlays": [],
+      "evidence_tracker": null
+    },
+    {
+      "id": 21,
+      "start_s": 138.0,
+      "duration_s": 4.0,
+      "narration": "In that situation, a planet tends to keep its moon.",
+      "purpose": "cutaway",
+      "motion": "slow rotation of Earth",
+      "transition": "cut",
+      "media": "video",
+      "image": null,
+      "video": {
+        "file": "assets/scene_021.mp4",
+        "source": "nasa",
+        "nasa_id": "Earth Views from the International Space Station",
+        "title": "Earth Views from the International Space Station",
+        "credit": "NASA/HQ — Earth Views from the International Space Station",
+        "fit_score": 8,
+        "reason": "ISS'ten çekilmiş, sakin ve mavi Dünya limbi ile bulutlar; kesit planı için ideal.",
+        "media": "video",
+        "clip_s": 7.9,
+        "width": 1280,
+        "height": 720,
+        "start_s": 0.0,
+        "source_clip_s": 200.8,
+        "focus_x": 0.5
+      },
+      "schematic": null,
+      "ai_prompt": null,
+      "overlays": [],
+      "evidence_tracker": null
+    },
+    {
+      "id": 22,
+      "start_s": 142.0,
+      "duration_s": 4.0,
+      "narration": "But we do not know how fast young Venus spun.",
+      "purpose": "transition",
+      "motion": "slow flight into the nebula",
+      "transition": "whip",
+      "media": "video",
+      "image": null,
+      "video": {
+        "file": "assets/scene_022.mp4",
+        "source": "svs",
+        "nasa_id": "SVS-14658",
+        "title": "Flight Through the Orion Nebula in Visible Light (Dome Version)",
+        "credit": "NASA's Scientific Visualization Studio — SVS-14658",
+        "fit_score": 5,
+        "reason": "Orion Bulutsusu üzerinde uçuş, renkli ve dönen gaz yapılarıyla genç yıldız bölgesi havasını veriyor.",
+        "media": "video",
+        "clip_s": 7.9,
+        "width": 1920,
+        "height": 1080,
+        "start_s": 0.0,
+        "source_clip_s": 137.0,
+        "focus_x": 0.5
+      },
+      "schematic": null,
+      "ai_prompt": null,
+      "overlays": [],
+      "evidence_tracker": null
+    },
+    {
+      "id": 23,
+      "start_s": 146.0,
+      "duration_s": 7.0,
+      "narration": "So the team tried many starting spins and many moon masses, in two different tidal models.",
+      "purpose": "explain",
+      "motion": "cells fill in a sweep, slow push-in",
+      "transition": "cut",
+      "media": "photo",
+      "image": {
+        "file": "assets/scene_023.jpg",
+        "source": "nasa",
+        "nasa_id": "PIA00252",
+        "title": "Venus - Computer Simulated Global View of Northern Hemisphere",
+        "credit": "NASA/JPL — PIA00252",
+        "fit_score": 5,
+        "reason": "Renkli Magellan Venüs küresi, iki gelgit modeli ızgarasının arka planı olarak uygun; ızgara ve iki panel ayrıca çizilmeli.",
+        "focus_x": 0.5
+      },
+      "video": null,
+      "schematic": null,
+      "ai_prompt": null,
+      "overlays": [],
+      "evidence_tracker": null
+    },
+    {
+      "id": 24,
+      "start_s": 153.0,
+      "duration_s": 9.0,
+      "narration": "And the result comes down to one rule. Spin fast, and the moon is pushed away. Spin slow, and it is pulled in.",
+      "purpose": "evidence",
+      "motion": "arrows slide out then in, panels build one after another",
+      "transition": "cut",
+      "media": "photo",
+      "image": null,
+      "video": null,
+      "schematic": "Two-panel schematic on near-black ground #05070C with drifting star dust. Left panel: teal #62C2CF planet with a long fast-spin arrow and a muted amber #D9A25B arrow pointing the moon outward. Right panel: planet with a short slow-spin arrow and an amber arrow pointing the moon inward. Panels build one after another. Labels in letter-spaced capitals, at least 36 px: FAST = PUSHED AWAY, SLOW = PULLED IN. Drawn moons labelled ILLUSTRATION. No numbers.",
+      "ai_prompt": null,
+      "overlays": [
+        {
+          "scene_id": 24,
+          "text": "FAST: PUSHED AWAY",
+          "position": "center",
+          "style": "headline",
+          "in_s": 3.8,
+          "out_s": 6.2
+        },
+        {
+          "scene_id": 24,
+          "text": "SLOW: PULLED IN",
+          "position": "center",
+          "style": "headline",
+          "in_s": 6.4,
+          "out_s": 8.8
+        },
+        {
+          "scene_id": 24,
+          "text": "ILLUSTRATION",
+          "position": "bottom",
+          "style": "label",
+          "in_s": 0.5,
+          "out_s": 8.8
+        }
+      ],
+      "evidence_tracker": {
+        "scene_id": 24,
+        "count": 3,
+        "label": "THE ONE RULE"
+      }
+    },
+    {
+      "id": 25,
+      "start_s": 162.0,
+      "duration_s": 7.0,
+      "narration": "Picture it. A moon that has circled peacefully for ages begins, slowly, to spiral down.",
+      "purpose": "cutaway",
+      "motion": "camera follows the spiral inward, gentle zoom",
+      "transition": "zoom-through",
+      "media": "video",
+      "image": null,
+      "video": {
+        "file": "assets/scene_025.mp4",
+        "source": "svs",
+        "nasa_id": "SVS-12740",
+        "title": "Doomed Neutron Stars Create Blast of Light and Gravitational Waves",
+        "credit": "NASA's Scientific Visualization Studio — SVS-12740",
+        "fit_score": 3,
+        "reason": "Kayıt, Venus veya Ay ile ilgili değil; nötron yıldızı birleşmesinin renkli ve sinematik bir SVS animasyonu, yalnızca genel kozmik atmosfer için kabul edilebilir.",
+        "media": "video",
+        "clip_s": 12.7,
+        "width": 1920,
+        "height": 1080,
+        "start_s": 0.0,
+        "source_clip_s": 42.3,
+        "focus_x": 0.5
+      },
+      "schematic": null,
+      "ai_prompt": null,
+      "overlays": [
+        {
+          "scene_id": 25,
+          "text": "ILLUSTRATION",
+          "position": "top",
+          "style": "label",
+          "in_s": 0.4,
+          "out_s": 6.6
+        }
+      ],
+      "evidence_tracker": null
+    },
+    {
+      "id": 26,
+      "start_s": 169.0,
+      "duration_s": 9.0,
+      "narration": "One note: despite the headlines, this is a single paper, first posted as a preprint, later published in The Astrophysical Journal.",
+      "purpose": "explain",
+      "motion": "page outlines draw, arrow slides across",
+      "transition": "cut",
+      "media": "photo",
+      "image": {
+        "file": "assets/scene_026.jpg",
+        "source": "nasa",
+        "nasa_id": "ARC-1977-AC77-0475-11",
+        "title": "ARC-1977-AC77-0475-11",
+        "credit": "NASA/ARC — ARC-1977-AC77-0475-11",
+        "fit_score": 6,
+        "reason": "Pioneer Venus yörünge aracının sarı Venus arka planı önünde çizilmiş NASA sanat eseri, sahnenin koyu Venus arka planı ve bilimsel tonuna uyuyor.",
+        "focus_x": 0.45
+      },
+      "video": null,
+      "schematic": null,
+      "ai_prompt": null,
+      "overlays": [],
+      "evidence_tracker": null
+    },
+    {
+      "id": 27,
+      "start_s": 178.0,
+      "duration_s": 7.0,
+      "narration": "There is a line the falling moon cannot cross. It is called the Roche limit.",
+      "purpose": "cutaway",
+      "motion": "slow flythrough above the ring plane",
+      "transition": "crossfade",
+      "media": "video",
+      "image": null,
+      "video": {
+        "file": "assets/scene_027.mp4",
+        "source": "svs",
+        "nasa_id": "SVS-12735",
+        "title": "Cassini's Last Images",
+        "credit": "NASA's Scientific Visualization Studio — SVS-12735",
+        "fit_score": 8,
+        "reason": "Cassini'nin son görevinden, halkaları arkadan aydınlatılmış Satürn'ü gösteren 1280x720 sinematik klip; Roche sınırı anlatımına uygun ve metin içermiyor.",
+        "media": "video",
+        "clip_s": 12.7,
+        "width": 1280,
+        "height": 720,
+        "start_s": 0.0,
+        "source_clip_s": 220.0,
+        "focus_x": 0.5
+      },
+      "schematic": null,
+      "ai_prompt": null,
+      "overlays": [
+        {
+          "scene_id": 27,
+          "text": "THE ROCHE LIMIT",
+          "position": "lower-third",
+          "style": "headline",
+          "in_s": 3.0,
+          "out_s": 6.8
+        }
+      ],
+      "evidence_tracker": null
+    },
+    {
+      "id": 28,
+      "start_s": 185.0,
+      "duration_s": 6.0,
+      "narration": "For Venus, it lies about seventeen thousand kilometres from the planet's centre.",
+      "purpose": "explain",
+      "motion": "ring draws around Venus, number counts up",
+      "transition": "cut",
+      "media": "photo",
+      "image": {
+        "file": "assets/scene_028.jpg",
+        "source": "nasa",
+        "nasa_id": "PIA00252",
+        "title": "Venus - Computer Simulated Global View of Northern Hemisphere",
+        "credit": "NASA/JPL — PIA00252",
+        "fit_score": 5,
+        "reason": "Magellan radar verisinden oluşturulmuş turuncu Venus küresi, Venus'un gövdesini göstermek için uygun bir arka plan; ancak ölçek halkası 17.000 km gösterimi için yine de diyagram gerekir.",
+        "focus_x": 0.5
+      },
+      "video": null,
+      "schematic": null,
+      "ai_prompt": null,
+      "overlays": [
+        {
+          "scene_id": 28,
+          "text": "ABOUT 17,000 KM FROM CENTRE",
+          "position": "center",
+          "style": "number",
+          "in_s": 1.5,
+          "out_s": 5.6
+        }
+      ],
+      "evidence_tracker": null
+    },
+    {
+      "id": 29,
+      "start_s": 191.0,
+      "duration_s": 5.0,
+      "narration": "That is roughly eleven thousand kilometres above the cloud tops.",
+      "purpose": "explain",
+      "motion": "push-in to the bracket, clouds drift",
+      "transition": "cut",
+      "media": "photo",
+      "image": {
+        "file": "assets/scene_029.jpg",
+        "source": "nasa",
+        "nasa_id": "PIA01544",
+        "title": "Venus Cloud Tops Viewed by Hubble",
+        "credit": "NASA/JPL — PIA01544",
+        "fit_score": 5,
+        "reason": "Hubble'ın ultraviyole görüntüsünde Venus bulut tepeleri, bulut üstü seviyesini gösteren renkli ve uygun bir fotoğraf.",
+        "focus_x": 0.4
+      },
+      "video": null,
+      "schematic": null,
+      "ai_prompt": null,
+      "overlays": [
+        {
+          "scene_id": 29,
+          "text": "ROUGHLY 11,000 KM ABOVE CLOUDS",
+          "position": "lower-third",
+          "style": "label",
+          "in_s": 1.0,
+          "out_s": 4.7
+        }
+      ],
+      "evidence_tracker": null
+    },
+    {
+      "id": 30,
+      "start_s": 196.0,
+      "duration_s": 7.0,
+      "narration": "Cross that line, and the planet pulls on the near side of the moon harder than on the far side.",
+      "purpose": "explain",
+      "motion": "moon stretches slowly, arrows pulse",
+      "transition": "whip",
+      "media": "photo",
+      "image": null,
+      "video": null,
+      "schematic": "Schematic on near-black ground #05070C with drifting star dust. A grey #8A93A6 hairline moon circle stretching into an egg shape as it nears a teal #62C2CF planet edge; two muted amber #D9A25B arrows on the moon, the near-side arrow clearly longer than the far-side arrow. Label ILLUSTRATION in letter-spaced capitals, at least 36 px. No numbers.",
+      "ai_prompt": null,
+      "overlays": [
+        {
+          "scene_id": 30,
+          "text": "ILLUSTRATION",
+          "position": "top",
+          "style": "label",
+          "in_s": 0.4,
+          "out_s": 6.6
+        }
+      ],
+      "evidence_tracker": null
+    },
+    {
+      "id": 31,
+      "start_s": 203.0,
+      "duration_s": 8.0,
+      "narration": "The moon is torn apart. It becomes a temporary ring, and much of it rains down onto Venus.",
+      "purpose": "cutaway",
+      "motion": "ring rotates, fragments drift inward",
+      "transition": "zoom-through",
+      "media": "video",
+      "image": null,
+      "video": {
+        "file": "assets/scene_031.mp4",
+        "source": "nasa",
+        "nasa_id": "GSFC_20181217_Saturn_m12672_Rings",
+        "title": "Saturn's Rings Are Disappearing",
+        "credit": "NASA/GSFC — GSFC_20181217_Saturn_m12672_Rings",
+        "fit_score": 8,
+        "reason": "Satürn'ün halkalarından madde kaybını gösteren 1920x1080 SVS klibi; sahnenin gezegen etrafındaki parlak enkaz halkası ve içe düşen akıntı anlatımına çok uygun.",
+        "media": "video",
+        "clip_s": 14.3,
+        "width": 1920,
+        "height": 1080,
+        "start_s": 0.0,
+        "source_clip_s": 104.1,
+        "focus_x": 0.38
+      },
+      "schematic": null,
+      "ai_prompt": null,
+      "overlays": [
+        {
+          "scene_id": 31,
+          "text": "ILLUSTRATION",
+          "position": "top",
+          "style": "label",
+          "in_s": 0.4,
+          "out_s": 7.6
+        }
+      ],
+      "evidence_tracker": null
+    },
+    {
+      "id": 32,
+      "start_s": 211.0,
+      "duration_s": 5.0,
+      "narration": "So here is the question. Why would Venus slow down at all?",
+      "purpose": "transition",
+      "motion": "slow push-in on the circle, spin arrow slows, question line draws out, star dust drifts",
+      "transition": "crossfade",
+      "media": "photo",
+      "image": null,
+      "video": null,
+      "schematic": "Question schematic on near-black ground #05070C with a drifting star-dust layer, or over a darkened (about 25 % brightness) moving backdrop if one is available; it must read fully without any clip. A teal #62C2CF hairline circle (Venus, 2-3 px stroke) at centre-left with a muted amber #D9A25B spin arrow curving round it that visibly slows: its dashes lengthen and space out as it turns. A grey #8A93A6 hairline leader line leads to the open question WHY SLOW DOWN? in Inter Medium, letter-spaced capitals, at least 60 px with a thin teal bar at the left. Small label ILLUSTRATION in grey, at least 36 px. No numbers.",
+      "ai_prompt": null,
+      "overlays": [
+        {
+          "scene_id": 32,
+          "text": "WHY SLOW DOWN?",
+          "position": "lower-third",
+          "style": "headline",
+          "in_s": 2.0,
+          "out_s": 4.8
+        }
+      ],
+      "evidence_tracker": null
+    },
+    {
+      "id": 33,
+      "start_s": 216.0,
+      "duration_s": 6.0,
+      "narration": "And it is not just slow. It spins backwards. Nobody knows for sure why.",
+      "purpose": "evidence",
+      "motion": "rotation arrow reverses, slow zoom",
+      "transition": "cut",
+      "media": "photo",
+      "image": {
+        "file": "assets/scene_033.jpg",
+        "source": "nasa",
+        "nasa_id": "PIA00008",
+        "title": "Hemispheric View of Venus Centered at the South Pole",
+        "credit": "NASA/JPL — PIA00008",
+        "fit_score": 5,
+        "reason": "Magellan verisinden Venus kutup görünümü, sahnenin Venus'un ters dönüşünü kutup bakışıyla göstermesine uygun; uygun Venus klibi bulunamadığı için fotoğraf kullanıldı.",
+        "focus_x": 0.5
+      },
+      "video": null,
+      "schematic": null,
+      "ai_prompt": null,
+      "overlays": [],
+      "evidence_tracker": {
+        "scene_id": 33,
+        "count": 4,
+        "label": "SPINS BACKWARDS, WHY UNKNOWN"
+      }
+    },
+    {
+      "id": 34,
+      "start_s": 222.0,
+      "duration_s": 7.0,
+      "narration": "Even today, the spin is not steady. Radar measurements from Goldstone, between 2006 and 2020,",
+      "purpose": "evidence",
+      "motion": "slow tilt up along the dish, stars drift",
+      "transition": "cut",
+      "media": "photo",
+      "image": {
+        "file": "assets/scene_034.jpg",
+        "source": "nasa",
+        "nasa_id": "PIA23214",
+        "title": "NASA's Deep Space Network Goldstone Complex",
+        "credit": "NASA/JPL — PIA23214",
+        "fit_score": 9,
+        "reason": "Goldstone Derin Uzay Ağı antenlerinin güneşli mavi gökyüzü altındaki gerçek donanım fotoğrafı, sahnenin radar ölçümleri anlatımına birebir uyuyor.",
+        "focus_x": 0.42
+      },
+      "video": null,
+      "schematic": null,
+      "ai_prompt": null,
+      "overlays": [
+        {
+          "scene_id": 34,
+          "text": "GOLDSTONE, 2006 TO 2020",
+          "position": "lower-third",
+          "style": "label",
+          "in_s": 3.0,
+          "out_s": 6.8
+        }
+      ],
+      "evidence_tracker": null
+    },
+    {
+      "id": 35,
+      "start_s": 229.0,
+      "duration_s": 4.0,
+      "narration": "put one turn at about two hundred and forty-three days.",
+      "purpose": "explain",
+      "motion": "numeral counts up while globe turns",
+      "transition": "cut",
+      "media": "photo",
+      "image": null,
+      "video": null,
+      "schematic": "Single-number schematic over a darkened (about 25 % brightness) moving backdrop. Large numeral 243 in Inter Light (ice white #F2F5FF) with a teal #62C2CF hairline rule underneath and the caption ABOUT 243 DAYS PER TURN (at least 36 px, letter-spaced capitals); beside it a teal hairline circle with one muted amber #D9A25B tick rotating. Label ILLUSTRATION at least 36 px.",
+      "ai_prompt": null,
+      "overlays": [
+        {
+          "scene_id": 35,
+          "text": "ABOUT 243 DAYS",
+          "position": "center",
+          "style": "number",
+          "in_s": 0.5,
+          "out_s": 3.6
+        }
+      ],
+      "evidence_tracker": null
+    },
+    {
+      "id": 36,
+      "start_s": 233.0,
+      "duration_s": 6.0,
+      "narration": "But the length of a day varies by up to about twenty-one minutes over fifteen years,",
+      "purpose": "explain",
+      "motion": "line draws left to right, band widens",
+      "transition": "whip",
+      "media": "photo",
+      "image": null,
+      "video": null,
+      "schematic": "Data schematic on near-black ground #05070C with drifting star dust. A thin wavy teal #62C2CF hairline drawing left to right along a grey #8A93A6 time axis labelled 15 YEARS, with a muted amber #D9A25B band around it widening to a range labelled UP TO ABOUT 21 MINUTES (a bracket, not a point). All labels at least 36 px, letter-spaced capitals. Source line bottom right, pale grey: UCLA.",
+      "ai_prompt": null,
+      "overlays": [
+        {
+          "scene_id": 36,
+          "text": "UP TO ABOUT 21 MINUTES",
+          "position": "center",
+          "style": "number",
+          "in_s": 2.0,
+          "out_s": 5.6
+        }
+      ],
+      "evidence_tracker": null
+    },
+    {
+      "id": 37,
+      "start_s": 239.0,
+      "duration_s": 5.0,
+      "narration": "probably because the thick atmosphere trades momentum with the surface.",
+      "purpose": "cutaway",
+      "motion": "time-lapse cloud drift, parallax",
+      "transition": "crossfade",
+      "media": "photo",
+      "image": null,
+      "video": null,
+      "schematic": "Schematic over a darkened (about 25 % brightness) moving cloud backdrop. A teal #62C2CF hairline planet arc with a thick atmosphere layer drawn as a band above it; muted amber #D9A25B arrows in the layer brushing across the surface line and a short grey #8A93A6 arrow pushing back. Label ILLUSTRATION and caption MOMENTUM SWAPPED, letter-spaced capitals, at least 36 px. No numbers.",
+      "ai_prompt": null,
+      "overlays": [],
+      "evidence_tracker": null
+    },
+    {
+      "id": 38,
+      "start_s": 244.0,
+      "duration_s": 8.0,
+      "narration": "So what flipped it? There are rival stories. The first is a giant impact that turned Venus over.",
+      "purpose": "transition",
+      "motion": "impact flash then slow zoom-out as the planet tilts",
+      "transition": "whip",
+      "media": "photo",
+      "image": null,
+      "video": null,
+      "schematic": "Schematic over a darkened (about 25 % brightness) moving backdrop. A small grey #8A93A6 hairline circle striking a larger teal #62C2CF circle, with a muted amber #D9A25B tilt arrow curving round the larger one as it turns over. Kicker STORY ONE and label ILLUSTRATION, letter-spaced capitals, at least 36 px. No numbers.",
+      "ai_prompt": null,
+      "overlays": [
+        {
+          "scene_id": 38,
+          "text": "STORY ONE",
+          "position": "lower-third",
+          "style": "headline",
+          "in_s": 3.0,
+          "out_s": 6.0
+        },
+        {
+          "scene_id": 38,
+          "text": "ILLUSTRATION",
+          "position": "top",
+          "style": "label",
+          "in_s": 0.4,
+          "out_s": 7.6
+        }
+      ],
+      "evidence_tracker": null
+    },
+    {
+      "id": 39,
+      "start_s": 252.0,
+      "duration_s": 6.0,
+      "narration": "A 2025 preprint says that is possible, but no obvious impact scar has been found.",
+      "purpose": "explain",
+      "motion": "slow pan across radar terrain",
+      "transition": "cut",
+      "media": "photo",
+      "image": {
+        "file": "assets/scene_039.jpg",
+        "source": "nasa",
+        "nasa_id": "S91-50686",
+        "title": "Magellan 3D view of Venus impact craters",
+        "credit": "NASA/JSC — S91-50686",
+        "fit_score": 4,
+        "reason": "Magellan radar gorunumu (aday_0) Venus yuzeyini renkli ve 3B olarak gosteriyor, ancak sahnenin istedigi puruzsuz ve izsiz bolge yerine kraterler iceriyor; tum Magellan adaylari krater iceriyor.",
+        "focus_x": 0.5
+      },
+      "video": null,
+      "schematic": null,
+      "ai_prompt": null,
+      "overlays": [],
+      "evidence_tracker": null
+    },
+    {
+      "id": 40,
+      "start_s": 258.0,
+      "duration_s": 8.0,
+      "narration": "NASA's Magellan spacecraft mapped Venus by radar from 1990 to 1992, and those maps are still being studied.",
+      "purpose": "evidence",
+      "motion": "flyover across lava plains, slight tilt",
+      "transition": "crossfade",
+      "media": "video",
+      "image": null,
+      "video": {
+        "file": "assets/scene_040.mp4",
+        "source": "svs",
+        "nasa_id": "SVS-3728",
+        "title": "Magellan: Venus False-Color Terrain",
+        "credit": "NASA's Scientific Visualization Studio — SVS-3728",
+        "fit_score": 8,
+        "reason": "Magellan radar verisinden uretilmis renkli Venus topografyasi (SVS, 1280x720, 60 sn) Magellan haritalamasi ve yanardag vurgusu icin uygun ve hareket ediyor.",
+        "media": "video",
+        "clip_s": 14.3,
+        "width": 1280,
+        "height": 720,
+        "start_s": 0.0,
+        "source_clip_s": 60.0,
+        "focus_x": 0.5
+      },
+      "schematic": null,
+      "ai_prompt": null,
+      "overlays": [
+        {
+          "scene_id": 40,
+          "text": "MAGELLAN 1990 TO 1992",
+          "position": "lower-third",
+          "style": "label",
+          "in_s": 1.0,
+          "out_s": 5.5
+        }
+      ],
+      "evidence_tracker": null
+    },
+    {
+      "id": 41,
+      "start_s": 266.0,
+      "duration_s": 5.0,
+      "narration": "The second needs no impact at all. Tides in the dense atmosphere,",
+      "purpose": "transition",
+      "motion": "clouds roll, slow zoom",
+      "transition": "cut",
+      "media": "video",
+      "image": null,
+      "video": {
+        "file": "assets/scene_041.mp4",
+        "source": "svs",
+        "nasa_id": "SVS-20308",
+        "title": "Evolution of Venus Animations",
+        "credit": "NASA's Scientific Visualization Studio — SVS-20308",
+        "fit_score": 4,
+        "reason": "Istenen yogun sari bulut tabakasi yerine erken Venus yuzeyi ve yanardag iceren hareketli bir SVS canlandirmasi (5044x2160, 43.9 sn) secildi; Venus temali ve video oldugu icin fotograf adaylarina tercih edildi.",
+        "media": "video",
+        "clip_s": 9.5,
+        "width": 1920,
+        "height": 822,
+        "start_s": 0.0,
+        "source_clip_s": 43.9,
+        "focus_x": 0.58
+      },
+      "schematic": null,
+      "ai_prompt": null,
+      "overlays": [
+        {
+          "scene_id": 41,
+          "text": "STORY TWO",
+          "position": "lower-third",
+          "style": "headline",
+          "in_s": 0.4,
+          "out_s": 3.0
+        }
+      ],
+      "evidence_tracker": null
+    },
+    {
+      "id": 42,
+      "start_s": 271.0,
+      "duration_s": 8.0,
+      "narration": "with friction inside the planet and the pull of the Sun, could slowly brake a spin and even reverse it.",
+      "purpose": "explain",
+      "motion": "arrow slows then flips, concentric rings pulse",
+      "transition": "cut",
+      "media": "photo",
+      "image": null,
+      "video": null,
+      "schematic": "Cutaway schematic on near-black ground #05070C with drifting star dust. A teal #62C2CF circle with layered grey #8A93A6 hairline rings (interior), three small labelled arrows pressing on it: ATMOSPHERE TIDES, INTERIOR FRICTION, THE SUN (letter-spaced capitals, at least 36 px). A muted amber #D9A25B spin arrow that shrinks, then flips direction while concentric rings pulse. Label ILLUSTRATION. No numbers.",
+      "ai_prompt": null,
+      "overlays": [],
+      "evidence_tracker": null
+    },
+    {
+      "id": 43,
+      "start_s": 279.0,
+      "duration_s": 8.0,
+      "narration": "Variations on the impact idea have also been proposed. Simulations say these routes are physically possible.",
+      "purpose": "cutaway",
+      "motion": "slow zoom into drifting debris",
+      "transition": "crossfade",
+      "media": "video",
+      "image": null,
+      "video": {
+        "file": "assets/scene_043.mp4",
+        "source": "svs",
+        "nasa_id": "SVS-4317",
+        "title": "Exoplanet Disks In Formation",
+        "credit": "NASA's Scientific Visualization Studio — SVS-4317",
+        "fit_score": 6,
+        "reason": "Gezegen olusumu diskinin turuncu-kahve tozlu animasyonu (SVS, 1920x1080, 20 sn) renkli ve kozmik bir kesit sunuyor; carpisma enkazi yerine disk gosterimi yapiyor.",
+        "media": "video",
+        "clip_s": 14.3,
+        "width": 1920,
+        "height": 1080,
+        "start_s": 0.0,
+        "source_clip_s": 20.0,
+        "focus_x": 0.5
+      },
+      "schematic": null,
+      "ai_prompt": null,
+      "overlays": [],
+      "evidence_tracker": null
+    },
+    {
+      "id": 44,
+      "start_s": 287.0,
+      "duration_s": 6.0,
+      "narration": "There is no consensus. And this is what makes the new paper interesting.",
+      "purpose": "transition",
+      "motion": "slow rotation and push-in",
+      "transition": "crossfade",
+      "media": "photo",
+      "image": {
+        "file": "assets/scene_044.jpg",
+        "source": "nasa",
+        "nasa_id": "GSFC_20171208_Archive_e000687",
+        "title": "Hubble peeks at a spiral galaxy",
+        "credit": "NASA/GSFC — GSFC_20171208_Archive_e000687",
+        "fit_score": 6,
+        "reason": "Yuzune bakan spiral galaksi (LEDA 89996) sakin ve temiz bir kozmik gorsel sunuyor; video adaylarinin hepsi baslik, etiket veya infografik iceriyor.",
+        "focus_x": 0.5
+      },
+      "video": null,
+      "schematic": null,
+      "ai_prompt": null,
+      "overlays": [],
+      "evidence_tracker": null
+    },
+    {
+      "id": 45,
+      "start_s": 293.0,
+      "duration_s": 10.0,
+      "narration": "In this scenario, where Venus once had a moon, explaining today's Venus means both losing that moon and slowing an initially fast spinner.",
+      "purpose": "explain",
+      "motion": "steps build in sequence, moon dot drifts away, spin arrow shrinks, slow push-in",
+      "transition": "cut",
+      "media": "photo",
+      "image": null,
+      "video": null,
+      "schematic": "Two-step schematic on near-black ground #05070C with drifting star dust. Left step: a teal #62C2CF hairline Venus circle with a dashed muted amber #D9A25B moon circle beside it that drifts away along a grey #8A93A6 arrow path; caption LOSE THE MOON. Right step: the same teal circle with a long amber spin arrow that shrinks to a short one; caption SLOW THE SPIN. Kicker TWO JOBS above both, a thin grey hairline between the steps. The steps build one after the other. All labels in Inter Medium, letter-spaced capitals, at least 36 px; the drawn moon labelled ILLUSTRATION. No numbers.",
+      "ai_prompt": null,
+      "overlays": [
+        {
+          "scene_id": 45,
+          "text": "LOSE THE MOON, SLOW THE SPIN",
+          "position": "center",
+          "style": "headline",
+          "in_s": 3.5,
+          "out_s": 9.2
+        },
+        {
+          "scene_id": 45,
+          "text": "ILLUSTRATION",
+          "position": "top",
+          "style": "label",
+          "in_s": 0.4,
+          "out_s": 9.4
+        }
+      ],
+      "evidence_tracker": null
+    },
+    {
+      "id": 46,
+      "start_s": 303.0,
+      "duration_s": 6.0,
+      "narration": "The authors find that works only in a narrow region of possible settings.",
+      "purpose": "explain",
+      "motion": "band lights up, slow zoom",
+      "transition": "cut",
+      "media": "photo",
+      "image": null,
+      "video": null,
+      "schematic": "Parameter-map schematic on near-black ground #05070C with drifting star dust. A large grey #8A93A6 hairline rectangle with a narrow muted amber #D9A25B band lighting up inside it; axes labelled SPIN and MOON MASS (letter-spaced capitals, at least 36 px) and a caption A NARROW REGION. Source line bottom right, pale grey: arXiv 2608.25036. No numbers.",
+      "ai_prompt": null,
+      "overlays": [
+        {
+          "scene_id": 46,
+          "text": "A NARROW REGION",
+          "position": "lower-third",
+          "style": "headline",
+          "in_s": 2.0,
+          "out_s": 5.5
+        }
+      ],
+      "evidence_tracker": null
+    },
+    {
+      "id": 47,
+      "start_s": 309.0,
+      "duration_s": 8.0,
+      "narration": "But in that region, tides alone can do the job. No later catastrophic stripping event has to be added.",
+      "purpose": "cutaway",
+      "motion": "slow flow, gentle drift",
+      "transition": "crossfade",
+      "media": "photo",
+      "image": {
+        "file": "assets/scene_047.jpg",
+        "source": "nasa",
+        "nasa_id": "S44-79-077",
+        "title": "Internal Waves, Western Indian Ocean",
+        "credit": "NASA/JSC — S44-79-077",
+        "fit_score": 5,
+        "reason": "Dalgalari ve gunes parlamasini gosteren okyanus fotografi (sakin bir gelgit temasi) yazi icermeyen tek uygun gorsel; hareketli adaylar ya bilimsel veri grafigi ya da kenarlarinda beyaz serit ve zaman damgasi iceriyor.",
+        "focus_x": 0.5
+      },
+      "video": null,
+      "schematic": null,
+      "ai_prompt": null,
+      "overlays": [],
+      "evidence_tracker": null
+    },
+    {
+      "id": 48,
+      "start_s": 317.0,
+      "duration_s": 10.0,
+      "narration": "So think about the old question, \"who hit us?\" For the moon's disappearance, the honest answer may be: no second hit was needed.",
+      "purpose": "explain",
+      "motion": "impact mark fades while arrow draws",
+      "transition": "whip",
+      "media": "photo",
+      "image": null,
+      "video": null,
+      "schematic": "Schematic on near-black ground #05070C with drifting star dust. A faded grey #8A93A6 impact star struck through by a thin line, and one calm teal #62C2CF curved arrow (the patient tide) drawing across beneath it, with a single muted amber #D9A25B accent on the arrow tip. Headline NO SECOND HIT NEEDED (at least 60 px, thin teal bar at left, max 6 words). Label ILLUSTRATION at least 36 px. No numbers.",
+      "ai_prompt": null,
+      "overlays": [
+        {
+          "scene_id": 48,
+          "text": "NO SECOND HIT NEEDED",
+          "position": "center",
+          "style": "headline",
+          "in_s": 4.5,
+          "out_s": 9.4
+        }
+      ],
+      "evidence_tracker": null
+    },
+    {
+      "id": 49,
+      "start_s": 327.0,
+      "duration_s": 9.0,
+      "narration": "Slow, patient tides could finish the job. What made the moon, and what flipped the spin, is still open.",
+      "purpose": "outro",
+      "motion": "slow drift past Venus",
+      "transition": "crossfade",
+      "media": "photo",
+      "image": null,
+      "video": null,
+      "schematic": "Schematic over a darkened (about 25 % brightness) moving Venus backdrop. A teal #62C2CF hairline planet with two open grey #8A93A6 question brackets beside it, labelled ORIGIN and FLIP, the brackets drawn with a gap in muted amber #D9A25B to show they are unresolved. Labels in letter-spaced capitals, at least 36 px, plus ILLUSTRATION. No numbers.",
+      "ai_prompt": null,
+      "overlays": [
+        {
+          "scene_id": 49,
+          "text": "STILL OPEN: ORIGIN, FLIP",
+          "position": "lower-third",
+          "style": "label",
+          "in_s": 4.0,
+          "out_s": 8.5
+        }
+      ],
+      "evidence_tracker": null
+    },
+    {
+      "id": 50,
+      "start_s": 336.0,
+      "duration_s": 4.0,
+      "narration": "Now, should we trust that? Let's be careful.",
+      "purpose": "transition",
+      "motion": "slow drifting stars",
+      "transition": "cut",
+      "media": "photo",
+      "image": {
+        "file": "assets/scene_050.jpg",
+        "source": "nasa",
+        "nasa_id": "PIA19645",
+        "title": "Asteroid Euphrosyne as Seen by WISE",
+        "credit": "NASA/JPL — PIA19645",
+        "fit_score": 5,
+        "reason": "Euphrosyne asteroidinin zaman ortusu, koyu yildizli sakin bir alan sunuyor; video adaylari logo, baslik karti veya cok dusuk cozunurluk nedeniyle elendi.",
+        "focus_x": 0.5
+      },
+      "video": null,
+      "schematic": null,
+      "ai_prompt": null,
+      "overlays": [],
+      "evidence_tracker": null
+    },
+    {
+      "id": 51,
+      "start_s": 340.0,
+      "duration_s": 9.0,
+      "narration": "It is one modelling study from one team. It passed peer review, but no independent group has tested it yet.",
+      "purpose": "explain",
+      "motion": "dots draw in, slow push-in",
+      "transition": "cut",
+      "media": "photo",
+      "image": null,
+      "video": null,
+      "schematic": "Minimal schematic on near-black ground #05070C with drifting star dust. One filled teal #62C2CF dot labelled ONE TEAM beside one empty dashed muted amber #D9A25B dot labelled NOT YET TESTED, drawn in with hairlines (1.5-3 px). Labels in letter-spaced capitals, at least 36 px. Kicker ONE STUDY, ONE TEAM. No other numbers.",
+      "ai_prompt": null,
+      "overlays": [
+        {
+          "scene_id": 51,
+          "text": "ONE STUDY, ONE TEAM",
+          "position": "lower-third",
+          "style": "headline",
+          "in_s": 1.0,
+          "out_s": 5.0
+        }
+      ],
+      "evidence_tracker": null
+    },
+    {
+      "id": 52,
+      "start_s": 349.0,
+      "duration_s": 7.0,
+      "narration": "Here is why the preprint and journal versions matter. A preprint is posted before peer review.",
+      "purpose": "explain",
+      "motion": "marker slides along the timeline",
+      "transition": "whip",
+      "media": "photo",
+      "image": null,
+      "video": null,
+      "schematic": "Timeline schematic on near-black ground #05070C with drifting star dust. A grey #8A93A6 horizontal hairline timeline: teal #62C2CF marker labelled PREPRINT on the left, a muted amber #D9A25B vertical gate labelled PEER REVIEW in the middle, a second marker labelled JOURNAL after it. The preprint marker slides along the line up to the gate. Labels in letter-spaced capitals, at least 36 px. No numbers.",
+      "ai_prompt": null,
+      "overlays": [],
+      "evidence_tracker": null
+    },
+    {
+      "id": 53,
+      "start_s": 356.0,
+      "duration_s": 6.0,
+      "narration": "The journal version has been through it. Review means experts checked the work.",
+      "purpose": "explain",
+      "motion": "marker passes through the gate, slow zoom",
+      "transition": "crossfade",
+      "media": "photo",
+      "image": null,
+      "video": null,
+      "schematic": "Timeline schematic over a darkened (about 25 % brightness) moving backdrop. The same grey #8A93A6 timeline as the previous scene: the teal #62C2CF marker now passes through the muted amber #D9A25B gate labelled PEER REVIEW and continues to JOURNAL; a simple hairline icon of two readers beside the gate, no checkmark. Labels in letter-spaced capitals, at least 36 px. No numbers.",
+      "ai_prompt": null,
+      "overlays": [],
+      "evidence_tracker": null
+    },
+    {
+      "id": 54,
+      "start_s": 362.0,
+      "duration_s": 9.0,
+      "narration": "It does not mean someone else has repeated it. The result also depends on how Venus's interior dissipates tidal energy.",
+      "purpose": "explain",
+      "motion": "waves ripple outward through layers",
+      "transition": "cut",
+      "media": "photo",
+      "image": null,
+      "video": null,
+      "schematic": "Cutaway schematic on near-black ground #05070C with drifting star dust. A teal #62C2CF layered circle (grey #8A93A6 hairline layers for the interior) with wavy muted amber #D9A25B lines of dissipated heat rippling outward through the layers. Caption TIDAL ENERGY DISSIPATES INSIDE (letter-spaced capitals, at least 36 px) and label ILLUSTRATION. No numbers.",
+      "ai_prompt": null,
+      "overlays": [
+        {
+          "scene_id": 54,
+          "text": "ILLUSTRATION",
+          "position": "top",
+          "style": "label",
+          "in_s": 0.4,
+          "out_s": 8.5
+        }
+      ],
+      "evidence_tracker": null
+    },
+    {
+      "id": 55,
+      "start_s": 371.0,
+      "duration_s": 6.0,
+      "narration": "Nobody has measured that directly. And the paper itself notes a tension.",
+      "purpose": "explain",
+      "motion": "slow flyover then line tightens",
+      "transition": "crossfade",
+      "media": "photo",
+      "image": null,
+      "video": null,
+      "schematic": "Schematic over a darkened (about 25 % brightness) moving radar-terrain backdrop. A dashed grey #8A93A6 bracket marked with a gap over a simple interior circle, then a muted amber #D9A25B line pulled tight between two points to show tension. Labels NOT MEASURED and A TENSION in letter-spaced capitals, at least 36 px. No numbers.",
+      "ai_prompt": null,
+      "overlays": [],
+      "evidence_tracker": null
+    },
+    {
+      "id": 56,
+      "start_s": 377.0,
+      "duration_s": 10.0,
+      "narration": "Giant impact simulations tend to give spins on the slow side of the safe range, and that puts a lunar-mass moon right at the edge of survival.",
+      "purpose": "explain",
+      "motion": "cluster slides to the edge, moon dot wavers",
+      "transition": "cut",
+      "media": "photo",
+      "image": null,
+      "video": null,
+      "schematic": "Axis schematic on near-black ground #05070C with drifting star dust. A grey #8A93A6 horizontal axis labelled SPIN RATE (fast left, slow right), a teal #62C2CF bar for the SAFE RANGE, a muted amber #D9A25B cluster of dots sliding to the slow edge, and a drawn moon dot at the edge that wavers, labelled ILLUSTRATION. Headline AT THE EDGE OF SURVIVAL (at least 60 px, max 6 words). All labels at least 36 px. No numbers.",
+      "ai_prompt": null,
+      "overlays": [
+        {
+          "scene_id": 56,
+          "text": "AT THE EDGE OF SURVIVAL",
+          "position": "center",
+          "style": "headline",
+          "in_s": 6.0,
+          "out_s": 9.6
+        },
+        {
+          "scene_id": 56,
+          "text": "ILLUSTRATION",
+          "position": "top",
+          "style": "label",
+          "in_s": 0.4,
+          "out_s": 9.6
+        }
+      ],
+      "evidence_tracker": null
+    },
+    {
+      "id": 57,
+      "start_s": 387.0,
+      "duration_s": 5.0,
+      "narration": "So what could test it? Not a moon. There is none to find.",
+      "purpose": "transition",
+      "motion": "slow pull-out",
+      "transition": "crossfade",
+      "media": "photo",
+      "image": {
+        "file": "assets/scene_057.jpg",
+        "source": "nasa",
+        "nasa_id": "PIA01544",
+        "title": "Venus Cloud Tops Viewed by Hubble",
+        "credit": "NASA/JPL — PIA01544",
+        "fit_score": 6,
+        "reason": "Venüs'ün karanlık uzaydaki ince hilali (Hubble UV, PIA01544) sahnenin yalnız gezegen ve boş uzay fikrine uyuyor; uygun klip olmadığı için fotoğraf yedeği seçildi.",
+        "focus_x": 0.4
+      },
+      "video": null,
+      "schematic": null,
+      "ai_prompt": null,
+      "overlays": [],
+      "evidence_tracker": null
+    },
+    {
+      "id": 58,
+      "start_s": 392.0,
+      "duration_s": 8.0,
+      "narration": "But a direct measure of how Venus's interior handles tides would narrow the range of possible stories.",
+      "purpose": "explain",
+      "motion": "bracket contracts smoothly",
+      "transition": "cut",
+      "media": "photo",
+      "image": null,
+      "video": null,
+      "schematic": "Range schematic on near-black ground #05070C with drifting star dust. A wide muted amber #D9A25B bracket on a grey #8A93A6 axis contracting smoothly to a short teal #62C2CF bracket. Caption NARROWER RANGE (letter-spaced capitals, at least 36 px). Source line bottom right, pale grey: SpaceDaily. No numbers.",
+      "ai_prompt": null,
+      "overlays": [
+        {
+          "scene_id": 58,
+          "text": "NARROWER RANGE",
+          "position": "lower-third",
+          "style": "headline",
+          "in_s": 3.5,
+          "out_s": 7.5
+        }
+      ],
+      "evidence_tracker": null
+    },
+    {
+      "id": 59,
+      "start_s": 400.0,
+      "duration_s": 7.0,
+      "narration": "Missions to Venus are in development, though their launch dates are not firmly confirmed.",
+      "purpose": "explain",
+      "motion": "slow zoom, spacecraft glides",
+      "transition": "crossfade",
+      "media": "video",
+      "image": null,
+      "video": {
+        "file": "assets/scene_059.mp4",
+        "source": "nasa",
+        "nasa_id": "NASA's Return to Venus",
+        "title": "NASA's Return to Venus",
+        "credit": "NASA/HQ — NASA's Return to Venus",
+        "fit_score": 6,
+        "reason": "NASA'nın Venüs görevleri animasyonu (DAVINCI ve VERITAS) uzay aracının Venüs'e gidişini anlatıyor; 1920x1080, 91.8 sn.",
+        "media": "video",
+        "clip_s": 12.7,
+        "width": 1920,
+        "height": 1080,
+        "start_s": 6.0,
+        "source_clip_s": 91.8,
+        "focus_x": 0.5
+      },
+      "schematic": null,
+      "ai_prompt": null,
+      "overlays": [
+        {
+          "scene_id": 59,
+          "text": "DATES NOT CONFIRMED",
+          "position": "lower-third",
+          "style": "label",
+          "in_s": 3.5,
+          "out_s": 6.8
+        },
+        {
+          "scene_id": 59,
+          "text": "ILLUSTRATION",
+          "position": "top",
+          "style": "label",
+          "in_s": 0.4,
+          "out_s": 6.8
+        }
+      ],
+      "evidence_tracker": null
+    },
+    {
+      "id": 60,
+      "start_s": 407.0,
+      "duration_s": 8.0,
+      "narration": "So this is a possible story that works only under narrow conditions. It is not a verdict.",
+      "purpose": "explain",
+      "motion": "slow push-in through gas clouds",
+      "transition": "crossfade",
+      "media": "video",
+      "image": null,
+      "video": {
+        "file": "assets/scene_060.mp4",
+        "source": "nasa",
+        "nasa_id": "The Webb Space Telescope’s New Look at a “Star Factory” on This Week @NASA – October 21, 2022",
+        "title": "The Webb Space Telescope’s New Look at a “Star Factory” on This Week @NASA – October 21, 2022",
+        "credit": "NASA/HQ — The Webb Space Telescope’s New Look at a “Star Factory” on This Week @NASA – October 21, 2022",
+        "fit_score": 7,
+        "reason": "Webb 'Star Factory' klibi parlak ve renkli bir kozmik bulutsu gösteriyor; sakin tonuyla sahnenin kapanışa hazırlığına uyuyor (1920x1080, 100.9 sn).",
+        "media": "video",
+        "clip_s": 14.3,
+        "width": 1920,
+        "height": 1080,
+        "start_s": 0.0,
+        "source_clip_s": 100.9,
+        "focus_x": 0.55
+      },
+      "schematic": null,
+      "ai_prompt": null,
+      "overlays": [
+        {
+          "scene_id": 60,
+          "text": "A POSSIBLE STORY, NOT A VERDICT",
+          "position": "center",
+          "style": "headline",
+          "in_s": 3.0,
+          "out_s": 7.6
+        }
+      ],
+      "evidence_tracker": null
+    },
+    {
+      "id": 61,
+      "start_s": 415.0,
+      "duration_s": 7.0,
+      "narration": "So where does that leave us? A planet with no moon, and a day longer than its year.",
+      "purpose": "outro",
+      "motion": "slow pull-out to wide",
+      "transition": "crossfade",
+      "media": "video",
+      "image": null,
+      "video": {
+        "file": "assets/scene_061.mp4",
+        "source": "nasa",
+        "nasa_id": "GSFC_20140911_Venus_m11440_Ionospheric",
+        "title": "Ionospheric Holes on Venus",
+        "credit": "NASA/GSFC — GSFC_20140911_Venus_m11440_Ionospheric",
+        "fit_score": 6,
+        "reason": "Venüs'ün iyonosfer akışlarıyla parlayan kuyruklu görüntüsü kapanış için yalnız gezegen hissi veriyor (1280x720, 200.3 sn).",
+        "media": "video",
+        "clip_s": 12.7,
+        "width": 1280,
+        "height": 720,
+        "start_s": 0.0,
+        "source_clip_s": 200.3,
+        "focus_x": 0.55
+      },
+      "schematic": null,
+      "ai_prompt": null,
+      "overlays": [],
+      "evidence_tracker": null
+    },
+    {
+      "id": 62,
+      "start_s": 422.0,
+      "duration_s": 7.0,
+      "narration": "Venus may have had a moon and lost it to slow tides. It may never have had one.",
+      "purpose": "outro",
+      "motion": "branches draw outward",
+      "transition": "cut",
+      "media": "photo",
+      "image": null,
+      "video": null,
+      "schematic": "Branching schematic on near-black ground #05070C with drifting star dust. One teal #62C2CF hairline path splitting into two branches: one ending in a dashed muted amber #D9A25B moon circle labelled LOST TO TIDES, the other ending in an empty grey #8A93A6 orbit labelled NEVER A MOON. Branches draw outward. Labels in letter-spaced capitals, at least 36 px; drawn moon labelled ILLUSTRATION. No numbers.",
+      "ai_prompt": null,
+      "overlays": [
+        {
+          "scene_id": 62,
+          "text": "ILLUSTRATION",
+          "position": "top",
+          "style": "label",
+          "in_s": 0.4,
+          "out_s": 6.6
+        }
+      ],
+      "evidence_tracker": null
+    },
+    {
+      "id": 63,
+      "start_s": 429.0,
+      "duration_s": 10.0,
+      "narration": "Or it may have lost it some other way, such as an impact. The paper cannot tell us which, because there is nothing left to examine.",
+      "purpose": "outro",
+      "motion": "third branch appears, slow pull-out",
+      "transition": "crossfade",
+      "media": "photo",
+      "image": {
+        "file": "assets/scene_063.jpg",
+        "source": "nasa",
+        "nasa_id": "PIA00481",
+        "title": "Venus - Three-Dimensional Perspective View of Alpha Region",
+        "credit": "NASA/JPL — PIA00481",
+        "fit_score": 6,
+        "reason": "Video adaylarinda uygun klip yok: aday 0 Venus radar haritasi olarak uygun ama uzerinde tarih damgasi var, aday 1 ise 960x540 cozunurlukte. Bu nedenle renkli Magellan yuzey fotografi (aday 2) secildi.",
+        "focus_x": 0.5
+      },
+      "video": null,
+      "schematic": null,
+      "ai_prompt": null,
+      "overlays": [
+        {
+          "scene_id": 63,
+          "text": "THREE POSSIBLE ROUTES",
+          "position": "lower-third",
+          "style": "headline",
+          "in_s": 5.0,
+          "out_s": 9.5
+        },
+        {
+          "scene_id": 63,
+          "text": "ILLUSTRATION",
+          "position": "top",
+          "style": "label",
+          "in_s": 0.4,
+          "out_s": 9.5
+        }
+      ],
+      "evidence_tracker": null
+    },
+    {
+      "id": 64,
+      "start_s": 439.0,
+      "duration_s": 5.0,
+      "narration": "Maybe the quietest thing about Venus is what it lost.",
+      "purpose": "outro",
+      "motion": "very slow pull-out, fade of dust",
+      "transition": "crossfade",
+      "media": "photo",
+      "image": {
+        "file": "assets/scene_064.jpg",
+        "source": "nasa",
+        "nasa_id": "PIA00124",
+        "title": "Infrared Image of Low Clouds on Venus",
+        "credit": "NASA/JPL — PIA00124",
+        "fit_score": 6,
+        "reason": "Her iki video adayi Venus degil Parker/Solar Orbiter yorunge diyagrami; sakin, renkli bir Venus bulut gorseli olarak Galileo kizilotesi bulut fotografi (aday 2) secildi.",
+        "focus_x": 0.58
+      },
+      "video": null,
+      "schematic": null,
+      "ai_prompt": null,
+      "overlays": [],
+      "evidence_tracker": null
+    },
+    {
+      "id": 65,
+      "start_s": 444.0,
+      "duration_s": 5.0,
+      "narration": "Tell us in the comments: a lost moon, or never a moon at all?",
+      "purpose": "outro",
+      "motion": "slow zoom on the clouds",
+      "transition": "crossfade",
+      "media": "photo",
+      "image": {
+        "file": "assets/scene_065.jpg",
+        "source": "nasa",
+        "nasa_id": "PIA01544",
+        "title": "Venus Cloud Tops Viewed by Hubble",
+        "credit": "NASA/JPL — PIA01544",
+        "fit_score": 5,
+        "reason": "Video adaylari uygun degil: aday 0 astronot klibi, aday 2 Dunya CME klibi, aday 1 Venus CME klibi ise sabit izgara etiketleri tasiyor. Hubble UV ile cekilmis renkli Venus bulutlari (aday 3) CTA icin kullanildi.",
+        "focus_x": 0.4
+      },
+      "video": null,
+      "schematic": null,
+      "ai_prompt": null,
+      "overlays": [
+        {
+          "scene_id": 65,
+          "text": "LOST MOON OR NEVER A MOON?",
+          "position": "center",
+          "style": "headline",
+          "in_s": 0.8,
+          "out_s": 4.6
+        }
+      ],
+      "evidence_tracker": null
+    }
+  ]
+}

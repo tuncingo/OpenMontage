@@ -1,0 +1,112 @@
+{
+  "scene_id": 65,
+  "media": "video",
+  "scene_duration_s": 5.0,
+  "narration": "Tell us in the comments: a lost moon, or never a moon at all?",
+  "visual_brief": "Call to action over a colourful Venus clouds loop, text of the question.",
+  "purpose": "outro",
+  "nasa_query": "Venus ultraviolet",
+  "candidates": [
+    {
+      "index": 0,
+      "file": "bolumler/2026-12-01-did-venus-eat-its-own-moon-two-2026-studies-kane-a/adaylar/scene_065/aday_0.jpg",
+      "nasa_id": "The Crew-3 Astronauts Return From the Space Station on This Week @NASA – May 6, 2022",
+      "title": "The Crew-3 Astronauts Return From the Space Station on This Week @NASA – May 6, 2022",
+      "center": "HQ",
+      "date": "2022-05-06",
+      "description": "The Crew-3 astronauts return from the space station, the spacecraft for another commercial crew mission is on the move, and discussing NASA’s budget … a few of the stories to tell you about – This Week at NASA!",
+      "links": [
+        "https://images-assets.nasa.gov/video/The Crew-3 Astronauts Return From the Space Station on This Week @NASA – May 6, 2022/The Crew-3 Astronauts Return From the Space Station on This Week @NASA – May 6, 2022~large.jpg",
+        "https://images-assets.nasa.gov/video/The Crew-3 Astronauts Return From the Space Station on This Week @NASA – May 6, 2022/The Crew-3 Astronauts Return From the Space Station on This Week @NASA – May 6, 2022~medium.jpg",
+        "https://images-assets.nasa.gov/video/The Crew-3 Astronauts Return From the Space Station on This Week @NASA – May 6, 2022/The Crew-3 Astronauts Return From the Space Station on This Week @NASA – May 6, 2022~small.jpg",
+        "https://images-assets.nasa.gov/video/The Crew-3 Astronauts Return From the Space Station on This Week @NASA – May 6, 2022/The Crew-3 Astronauts Return From the Space Station on This Week @NASA – May 6, 2022~thumb.jpg"
+      ],
+      "media": "video",
+      "source": "nasa-video",
+      "mp4": [
+        "http://images-assets.nasa.gov/video/The Crew-3 Astronauts Return From the Space Station on This Week @NASA – May 6, 2022/The Crew-3 Astronauts Return From the Space Station on This Week @NASA – May 6, 2022~large.mp4",
+        "http://images-assets.nasa.gov/video/The Crew-3 Astronauts Return From the Space Station on This Week @NASA – May 6, 2022/The Crew-3 Astronauts Return From the Space Station on This Week @NASA – May 6, 2022~medium.mp4",
+        "http://images-assets.nasa.gov/video/The Crew-3 Astronauts Return From the Space Station on This Week @NASA – May 6, 2022/The Crew-3 Astronauts Return From the Space Station on This Week @NASA – May 6, 2022~mobile.mp4",
+        "http://images-assets.nasa.gov/video/The Crew-3 Astronauts Return From the Space Station on This Week @NASA – May 6, 2022/The Crew-3 Astronauts Return From the Space Station on This Week @NASA – May 6, 2022~small.mp4",
+        "http://images-assets.nasa.gov/video/The Crew-3 Astronauts Return From the Space Station on This Week @NASA – May 6, 2022/The Crew-3 Astronauts Return From the Space Station on This Week @NASA – May 6, 2022~preview.mp4",
+        "http://images-assets.nasa.gov/video/The Crew-3 Astronauts Return From the Space Station on This Week @NASA – May 6, 2022/The Crew-3 Astronauts Return From the Space Station on This Week @NASA – May 6, 2022~orig.mp4"
+      ],
+      "duration_s": 223.0,
+      "width": 1920,
+      "height": 1080
+    },
+    {
+      "index": 1,
+      "file": "bolumler/2026-12-01-did-venus-eat-its-own-moon-two-2026-studies-kane-a/adaylar/scene_065/aday_1.jpg",
+      "nasa_id": "SVS-3867",
+      "title": "A Coronal Mass Ejection strikes Venus!",
+      "center": "NASA SVS",
+      "date": "2012-09-01",
+      "description": "Energetic events on the Sun have impacts throughout the Solar System. This visualization, developed for the \"Dynamic Earth\" dome show, opens with a closeup view of the Sun. The solar imagery was collected from the Solar Dynamics Observatory (SDO) using an ultraviolet filter (wavelength 304 Ångstroms",
+      "links": [
+        "https://svs.gsfc.nasa.gov/vis/a000000/a003800/a003867/Venus_RGB.1900_5x3_hw_print.jpg"
+      ],
+      "media": "video",
+      "source": "svs",
+      "video_url": "https://svs.gsfc.nasa.gov/vis/a000000/a003800/a003867/Venus_RGB.mp4",
+      "duration_s": 66.0,
+      "width": 4096,
+      "height": 4096,
+      "credit_line": "NASA's Scientific Visualization Studio",
+      "page": "https://svs.gsfc.nasa.gov/3867/"
+    },
+    {
+      "index": 2,
+      "file": "bolumler/2026-12-01-did-venus-eat-its-own-moon-two-2026-studies-kane-a/adaylar/scene_065/aday_2.jpg",
+      "nasa_id": "SVS-11003",
+      "title": "Excerpt from \"Dynamic Earth\"",
+      "center": "NASA SVS",
+      "date": "2012-06-19",
+      "description": "A giant explosion of magnetic energy from the sun, called a coronal mass ejection, slams into and is deflected completely by the Earth's powerful magnetic field. The sun also continually sends out streams of light and radiation energy. Earth's atmosphere acts like a radiation shield, blocking quite ",
+      "links": [
+        "https://svs.gsfc.nasa.gov/vis/a010000/a011000/a011003/DynamicEarth-Still1_02371.jpg"
+      ],
+      "media": "video",
+      "source": "svs",
+      "video_url": "https://svs.gsfc.nasa.gov/vis/a010000/a011000/a011003/DynamicEarthCMEonly_HD1080.mp4",
+      "duration_s": 97.0,
+      "width": 1920,
+      "height": 1080,
+      "credit_line": "NASA's Scientific Visualization Studio",
+      "page": "https://svs.gsfc.nasa.gov/11003/"
+    },
+    {
+      "index": 3,
+      "file": "bolumler/2026-12-01-did-venus-eat-its-own-moon-two-2026-studies-kane-a/adaylar/scene_065/aday_3.jpg",
+      "nasa_id": "PIA01544",
+      "title": "Venus Cloud Tops Viewed by Hubble",
+      "center": "JPL",
+      "date": "1999-05-18",
+      "description": "Venus Cloud Tops Viewed by Hubble. This is a NASA Hubble Space Telescope ultraviolet-light image of the planet Venus, taken on January 24 1995, when Venus was at a distance of 70.6 million miles 113.6 million kilometers from Earth.",
+      "links": [
+        "https://images-assets.nasa.gov/image/PIA01544/PIA01544~thumb.jpg",
+        "https://images-assets.nasa.gov/image/PIA01544/PIA01544~orig.jpg"
+      ],
+      "media": "photo",
+      "source": "nasa"
+    },
+    {
+      "index": 4,
+      "file": "bolumler/2026-12-01-did-venus-eat-its-own-moon-two-2026-studies-kane-a/adaylar/scene_065/aday_4.jpg",
+      "nasa_id": "ARC-1990-AC91-2004",
+      "title": "ARC-1990-AC91-2004",
+      "center": "ARC",
+      "date": "1990-02-14",
+      "description": "Range : 1.7 million miles This colorized picture of Venus was taken about 6 days after Galileo's closest approach to the planet. It has been colorized to a bluish hue to emphasize subtle contrasts in the cloud markings and to indicate that it was taken through a violet filter. Features in the sulfur",
+      "links": [
+        "https://images-assets.nasa.gov/image/ARC-1990-AC91-2004/ARC-1990-AC91-2004~medium.jpg",
+        "https://images-assets.nasa.gov/image/ARC-1990-AC91-2004/ARC-1990-AC91-2004~small.jpg",
+        "https://images-assets.nasa.gov/image/ARC-1990-AC91-2004/ARC-1990-AC91-2004~thumb.jpg",
+        "https://images-assets.nasa.gov/image/ARC-1990-AC91-2004/ARC-1990-AC91-2004~large.jpg",
+        "https://images-assets.nasa.gov/image/ARC-1990-AC91-2004/ARC-1990-AC91-2004~orig.jpg"
+      ],
+      "media": "photo",
+      "source": "nasa"
+    }
+  ]
+}

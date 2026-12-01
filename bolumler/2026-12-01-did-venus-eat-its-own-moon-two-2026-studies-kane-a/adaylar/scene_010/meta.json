@@ -1,0 +1,134 @@
+{
+  "scene_id": 10,
+  "media": "video",
+  "scene_duration_s": 8.0,
+  "narration": "A paper published this September asks a strange question. Did Venus once have a moon, and then lose it?",
+  "visual_brief": "Venus in a different colourful view (infrared night side glow from Venus Express), dark space beside it where a moon would be.",
+  "purpose": "transition",
+  "nasa_query": "Venus infrared",
+  "candidates": [
+    {
+      "index": 0,
+      "file": "bolumler/2026-12-01-did-venus-eat-its-own-moon-two-2026-studies-kane-a/adaylar/scene_010/aday_0.jpg",
+      "nasa_id": "Fine-Tuning the James Webb Space Telescope on This Week @NASA – February 11, 2022",
+      "title": "Fine-Tuning the James Webb Space Telescope on This Week @NASA – February 11, 2022",
+      "center": "HQ",
+      "date": "2022-02-11",
+      "description": "Fine-tuning the James Webb Space Telescope, a different view of Venus, and the science on an upcoming space station resupply mission … a few of the stories to tell you about – This Week at NASA!",
+      "links": [
+        "https://images-assets.nasa.gov/video/Fine-Tuning the James Webb Space Telescope on This Week @NASA – February 11, 2022/Fine-Tuning the James Webb Space Telescope on This Week @NASA – February 11, 2022~large.jpg",
+        "https://images-assets.nasa.gov/video/Fine-Tuning the James Webb Space Telescope on This Week @NASA – February 11, 2022/Fine-Tuning the James Webb Space Telescope on This Week @NASA – February 11, 2022~medium.jpg",
+        "https://images-assets.nasa.gov/video/Fine-Tuning the James Webb Space Telescope on This Week @NASA – February 11, 2022/Fine-Tuning the James Webb Space Telescope on This Week @NASA – February 11, 2022~small.jpg",
+        "https://images-assets.nasa.gov/video/Fine-Tuning the James Webb Space Telescope on This Week @NASA – February 11, 2022/Fine-Tuning the James Webb Space Telescope on This Week @NASA – February 11, 2022~thumb.jpg"
+      ],
+      "media": "video",
+      "source": "nasa-video",
+      "mp4": [
+        "http://images-assets.nasa.gov/video/Fine-Tuning the James Webb Space Telescope on This Week @NASA – February 11, 2022/Fine-Tuning the James Webb Space Telescope on This Week @NASA – February 11, 2022~large.mp4",
+        "http://images-assets.nasa.gov/video/Fine-Tuning the James Webb Space Telescope on This Week @NASA – February 11, 2022/Fine-Tuning the James Webb Space Telescope on This Week @NASA – February 11, 2022~medium.mp4",
+        "http://images-assets.nasa.gov/video/Fine-Tuning the James Webb Space Telescope on This Week @NASA – February 11, 2022/Fine-Tuning the James Webb Space Telescope on This Week @NASA – February 11, 2022~mobile.mp4",
+        "http://images-assets.nasa.gov/video/Fine-Tuning the James Webb Space Telescope on This Week @NASA – February 11, 2022/Fine-Tuning the James Webb Space Telescope on This Week @NASA – February 11, 2022~small.mp4",
+        "http://images-assets.nasa.gov/video/Fine-Tuning the James Webb Space Telescope on This Week @NASA – February 11, 2022/Fine-Tuning the James Webb Space Telescope on This Week @NASA – February 11, 2022~preview.mp4",
+        "http://images-assets.nasa.gov/video/Fine-Tuning the James Webb Space Telescope on This Week @NASA – February 11, 2022/Fine-Tuning the James Webb Space Telescope on This Week @NASA – February 11, 2022~orig.mp4"
+      ],
+      "duration_s": 208.4,
+      "width": 1920,
+      "height": 1080
+    },
+    {
+      "index": 1,
+      "file": "bolumler/2026-12-01-did-venus-eat-its-own-moon-two-2026-studies-kane-a/adaylar/scene_010/aday_1.jpg",
+      "nasa_id": "ksc_020105_why_jpl",
+      "title": "KSC-05-S-00036",
+      "center": "KSC",
+      "date": "2005-02-03",
+      "description": "With a reputation for ingenious creativity and clever innovation, NASA's Jet Propulsion Laboratory in California is a center known for its daring robotic missions to Mars and beyond. JPL's prosperous history dates back to the 1930s. The foundation for the laboratory was laid in the city of Pasadena ",
+      "links": [
+        "https://images-assets.nasa.gov/video/ksc_020105_why_jpl/ksc_020105_why_jpl~small.jpg",
+        "https://images-assets.nasa.gov/video/ksc_020105_why_jpl/ksc_020105_why_jpl~thumb.jpg"
+      ],
+      "media": "video",
+      "source": "nasa-video",
+      "mp4": [
+        "http://images-assets.nasa.gov/video/ksc_020105_why_jpl/ksc_020105_why_jpl~mobile.mp4",
+        "http://images-assets.nasa.gov/video/ksc_020105_why_jpl/ksc_020105_why_jpl~preview.mp4",
+        "http://images-assets.nasa.gov/video/ksc_020105_why_jpl/ksc_020105_why_jpl~orig.mp4"
+      ],
+      "duration_s": 343.6,
+      "width": 320,
+      "height": 212
+    },
+    {
+      "index": 2,
+      "file": "bolumler/2026-12-01-did-venus-eat-its-own-moon-two-2026-studies-kane-a/adaylar/scene_010/aday_2.jpg",
+      "nasa_id": "SVS-14095",
+      "title": "NASA’s New Views of Venus’ Surface From Space",
+      "center": "NASA SVS",
+      "date": "2022-02-09",
+      "description": "NASA’s Parker Solar Probe has taken its first visible light images of the surface of Venus from space. Smothered in thick clouds, Venus’ surface is usually shrouded from sight. But in two recent flybys of the planet, Parker used its Wide-Field Imager, or WISPR, to image the entire nightside in wavel",
+      "links": [
+        "https://svs.gsfc.nasa.gov/vis/a010000/a014000/a014095/wispr_composite_topo_project_flat_vfb4.00017_print.jpg"
+      ],
+      "media": "video",
+      "source": "svs",
+      "video_url": "https://svs.gsfc.nasa.gov/vis/a010000/a014000/a014095/14095_ParkerVenus_YouTube.mp4",
+      "duration_s": 204.9,
+      "width": 1920,
+      "height": 1080,
+      "credit_line": "NASA's Scientific Visualization Studio",
+      "page": "https://svs.gsfc.nasa.gov/14095/"
+    },
+    {
+      "index": 3,
+      "file": "bolumler/2026-12-01-did-venus-eat-its-own-moon-two-2026-studies-kane-a/adaylar/scene_010/aday_3.jpg",
+      "nasa_id": "SVS-13795",
+      "title": "NASA’s Roman Mission Will Probe Galaxy’s Core for Hot Jupiters, Brown Dwarfs",
+      "center": "NASA SVS",
+      "date": "2021-01-25",
+      "description": "Illustration depicting a brown dwarf, which range from about 4,000 to 25,000 times Earth’s mass. They’re too heavy to be characterized as planets, but not quite massive enough to undergo nuclear fusion in their cores like stars. Watch this video on the NASA.gov Video YouTube channel. || Brown_Dwarf_",
+      "links": [
+        "https://svs.gsfc.nasa.gov/vis/a010000/a013700/a013795/Brown_Dwarf_Still.png"
+      ],
+      "media": "video",
+      "source": "svs",
+      "video_url": "https://svs.gsfc.nasa.gov/vis/a010000/a013700/a013795/Brown_Dwarf_Beauty_Pass_1080.mp4",
+      "duration_s": 20.5,
+      "width": 1920,
+      "height": 1080,
+      "credit_line": "NASA's Scientific Visualization Studio",
+      "page": "https://svs.gsfc.nasa.gov/13795/"
+    },
+    {
+      "index": 4,
+      "file": "bolumler/2026-12-01-did-venus-eat-its-own-moon-two-2026-studies-kane-a/adaylar/scene_010/aday_4.jpg",
+      "nasa_id": "PIA00124",
+      "title": "Infrared Image of Low Clouds on Venus",
+      "center": "JPL",
+      "date": "1996-01-29",
+      "description": "This false-color image is a near-infrared map of lower-level clouds on the night side of Venus, obtained by NASA Galileo spacecraft as it approached the planet night side on Feb. 10, 1990. http://photojournal.jpl.nasa.gov/catalog/PIA00124",
+      "links": [
+        "https://images-assets.nasa.gov/image/PIA00124/PIA00124~small.jpg",
+        "https://images-assets.nasa.gov/image/PIA00124/PIA00124~thumb.jpg",
+        "https://images-assets.nasa.gov/image/PIA00124/PIA00124~orig.jpg"
+      ],
+      "media": "photo",
+      "source": "nasa"
+    },
+    {
+      "index": 5,
+      "file": "bolumler/2026-12-01-did-venus-eat-its-own-moon-two-2026-studies-kane-a/adaylar/scene_010/aday_5.jpg",
+      "nasa_id": "PIA00112",
+      "title": "Venus Nightside through the Near Infrared Mapping Spectrometer",
+      "center": "JPL",
+      "date": "1996-01-29",
+      "description": "This image is a false color version of a near infrared map of lower level clouds on the night side of Venus, obtained by the Near Infrared Mapping Spectrometer aboard NASA's Galileo spacecraft as it approached the planet Feb. 10, 1990. http://photojournal.jpl.nasa.gov/catalog/PIA00112",
+      "links": [
+        "https://images-assets.nasa.gov/image/PIA00112/PIA00112~small.jpg",
+        "https://images-assets.nasa.gov/image/PIA00112/PIA00112~thumb.jpg",
+        "https://images-assets.nasa.gov/image/PIA00112/PIA00112~orig.jpg"
+      ],
+      "media": "photo",
+      "source": "nasa"
+    }
+  ]
+}

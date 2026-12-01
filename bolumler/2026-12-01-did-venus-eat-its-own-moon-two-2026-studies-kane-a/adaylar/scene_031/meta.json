@@ -1,0 +1,164 @@
+{
+  "scene_id": 31,
+  "media": "video",
+  "scene_duration_s": 8.0,
+  "narration": "The moon is torn apart. It becomes a temporary ring, and much of it rains down onto Venus.",
+  "visual_brief": "A glowing debris ring around a planet with streaks falling inward, moving ring animation.",
+  "purpose": "cutaway",
+  "nasa_query": "planetary rings",
+  "candidates": [
+    {
+      "index": 0,
+      "file": "bolumler/2026-12-01-did-venus-eat-its-own-moon-two-2026-studies-kane-a/adaylar/scene_031/aday_0.jpg",
+      "nasa_id": "GSFC_20181217_Saturn_m12672_Rings",
+      "title": "Saturn's Rings Are Disappearing",
+      "center": "GSFC",
+      "date": "2018-12-17",
+      "description": "This video explores how Saturn is losing its rings at a rapid rate, and what that also reveals about the planet's history. Infrared observations of Saturn were recorded using the 10-meter diameter Keck telescope in Hawaii. Through a careful analysis, Dr. James O'Donoghue and his team found a series ",
+      "links": [
+        "https://images-assets.nasa.gov/video/GSFC_20181217_Saturn_m12672_Rings/GSFC_20181217_Saturn_m12672_Rings~large.jpg",
+        "https://images-assets.nasa.gov/video/GSFC_20181217_Saturn_m12672_Rings/GSFC_20181217_Saturn_m12672_Rings~medium.jpg",
+        "https://images-assets.nasa.gov/video/GSFC_20181217_Saturn_m12672_Rings/GSFC_20181217_Saturn_m12672_Rings~small.jpg",
+        "https://images-assets.nasa.gov/video/GSFC_20181217_Saturn_m12672_Rings/GSFC_20181217_Saturn_m12672_Rings~thumb.jpg"
+      ],
+      "media": "video",
+      "source": "nasa-video",
+      "mp4": [
+        "http://images-assets.nasa.gov/video/GSFC_20181217_Saturn_m12672_Rings/GSFC_20181217_Saturn_m12672_Rings~large.mp4",
+        "http://images-assets.nasa.gov/video/GSFC_20181217_Saturn_m12672_Rings/GSFC_20181217_Saturn_m12672_Rings~medium.mp4",
+        "http://images-assets.nasa.gov/video/GSFC_20181217_Saturn_m12672_Rings/GSFC_20181217_Saturn_m12672_Rings~mobile.mp4",
+        "http://images-assets.nasa.gov/video/GSFC_20181217_Saturn_m12672_Rings/GSFC_20181217_Saturn_m12672_Rings~small.mp4",
+        "http://images-assets.nasa.gov/video/GSFC_20181217_Saturn_m12672_Rings/GSFC_20181217_Saturn_m12672_Rings~preview.mp4",
+        "http://images-assets.nasa.gov/video/GSFC_20181217_Saturn_m12672_Rings/GSFC_20181217_Saturn_m12672_Rings~orig.mp4"
+      ],
+      "duration_s": 104.1,
+      "width": 1920,
+      "height": 1080
+    },
+    {
+      "index": 1,
+      "file": "bolumler/2026-12-01-did-venus-eat-its-own-moon-two-2026-studies-kane-a/adaylar/scene_031/aday_1.jpg",
+      "nasa_id": "JPL-20260529-WHATSUf-0001-Whats_Up_June_2026",
+      "title": "What's Up: June 2026 Skywatching Tips from NASA",
+      "center": "JPL",
+      "date": "2026-05-29",
+      "description": "Venus and Jupiter meet after sunset, the Moon passes in front of Venus, summer begins, and deep-sky treasures rise into view. To start June, look west after sunset to spot Venus and Jupiter shining close together, with Mercury joining the view low in the sky. Around June 9, Venus and Jupiter appear ",
+      "links": [
+        "https://images-assets.nasa.gov/video/JPL-20260529-WHATSUf-0001-Whats_Up_June_2026/JPL-20260529-WHATSUf-0001-Whats_Up_June_2026~large.jpg",
+        "https://images-assets.nasa.gov/video/JPL-20260529-WHATSUf-0001-Whats_Up_June_2026/JPL-20260529-WHATSUf-0001-Whats_Up_June_2026~medium.jpg",
+        "https://images-assets.nasa.gov/video/JPL-20260529-WHATSUf-0001-Whats_Up_June_2026/JPL-20260529-WHATSUf-0001-Whats_Up_June_2026~small.jpg",
+        "https://images-assets.nasa.gov/video/JPL-20260529-WHATSUf-0001-Whats_Up_June_2026/JPL-20260529-WHATSUf-0001-Whats_Up_June_2026~thumb.jpg"
+      ],
+      "media": "video",
+      "source": "nasa-video",
+      "mp4": [
+        "http://images-assets.nasa.gov/video/JPL-20260529-WHATSUf-0001-Whats_Up_June_2026/JPL-20260529-WHATSUf-0001-Whats_Up_June_2026~large.mp4",
+        "http://images-assets.nasa.gov/video/JPL-20260529-WHATSUf-0001-Whats_Up_June_2026/JPL-20260529-WHATSUf-0001-Whats_Up_June_2026~medium.mp4",
+        "http://images-assets.nasa.gov/video/JPL-20260529-WHATSUf-0001-Whats_Up_June_2026/JPL-20260529-WHATSUf-0001-Whats_Up_June_2026~mobile.mp4",
+        "http://images-assets.nasa.gov/video/JPL-20260529-WHATSUf-0001-Whats_Up_June_2026/JPL-20260529-WHATSUf-0001-Whats_Up_June_2026~small.mp4",
+        "http://images-assets.nasa.gov/video/JPL-20260529-WHATSUf-0001-Whats_Up_June_2026/JPL-20260529-WHATSUf-0001-Whats_Up_June_2026~preview.mp4",
+        "http://images-assets.nasa.gov/video/JPL-20260529-WHATSUf-0001-Whats_Up_June_2026/JPL-20260529-WHATSUf-0001-Whats_Up_June_2026~orig.mp4",
+        "http://images-assets.nasa.gov/video/JPL-20260529-WHATSUf-0001-Whats_Up_June_2026/JPL-20260529-WHATSUf-0001-Whats_Up_June_2026~orig.mp4"
+      ],
+      "duration_s": 229.3,
+      "width": 1920,
+      "height": 1080
+    },
+    {
+      "index": 2,
+      "file": "bolumler/2026-12-01-did-venus-eat-its-own-moon-two-2026-studies-kane-a/adaylar/scene_031/aday_2.jpg",
+      "nasa_id": "ksc_020105_why_jpl",
+      "title": "KSC-05-S-00036",
+      "center": "KSC",
+      "date": "2005-02-03",
+      "description": "With a reputation for ingenious creativity and clever innovation, NASA's Jet Propulsion Laboratory in California is a center known for its daring robotic missions to Mars and beyond. JPL's prosperous history dates back to the 1930s. The foundation for the laboratory was laid in the city of Pasadena ",
+      "links": [
+        "https://images-assets.nasa.gov/video/ksc_020105_why_jpl/ksc_020105_why_jpl~small.jpg",
+        "https://images-assets.nasa.gov/video/ksc_020105_why_jpl/ksc_020105_why_jpl~thumb.jpg"
+      ],
+      "media": "video",
+      "source": "nasa-video",
+      "mp4": [
+        "http://images-assets.nasa.gov/video/ksc_020105_why_jpl/ksc_020105_why_jpl~mobile.mp4",
+        "http://images-assets.nasa.gov/video/ksc_020105_why_jpl/ksc_020105_why_jpl~preview.mp4",
+        "http://images-assets.nasa.gov/video/ksc_020105_why_jpl/ksc_020105_why_jpl~orig.mp4"
+      ],
+      "duration_s": 343.6,
+      "width": 320,
+      "height": 212
+    },
+    {
+      "index": 3,
+      "file": "bolumler/2026-12-01-did-venus-eat-its-own-moon-two-2026-studies-kane-a/adaylar/scene_031/aday_3.jpg",
+      "nasa_id": "SVS-14901",
+      "title": "White Dwarf Eating Pluto-Like Object",
+      "center": "NASA SVS",
+      "date": "2025-09-18",
+      "description": "In a nearby corner of our galactic neighborhood, NASA’s Hubble Space Telescope just caught a white dwarf star having a cosmic snack. This burned-out star is about half the mass of our Sun, crammed into a body the size of Earth, and it’s tearing apart something a lot like Pluto. Thanks to Hubble, we ",
+      "links": [
+        "https://svs.gsfc.nasa.gov/vis/a010000/a014900/a014901/14901_WD_WIDE_PRINT.jpg"
+      ],
+      "media": "video",
+      "source": "svs",
+      "video_url": "https://svs.gsfc.nasa.gov/vis/a010000/a014900/a014901/14901_WD_WIDE_MP4.mp4",
+      "duration_s": 89.0,
+      "width": 1920,
+      "height": 1080,
+      "credit_line": "NASA's Scientific Visualization Studio",
+      "page": "https://svs.gsfc.nasa.gov/14901/"
+    },
+    {
+      "index": 4,
+      "file": "bolumler/2026-12-01-did-venus-eat-its-own-moon-two-2026-studies-kane-a/adaylar/scene_031/aday_4.jpg",
+      "nasa_id": "SVS-14374",
+      "title": "A Guide to Cosmic Temperatures",
+      "center": "NASA SVS",
+      "date": "2023-08-03",
+      "description": "Explore the temperatures of the cosmos, from absolute zero to the hottest temperatures yet achieved, with this infographic. Targets for the XRISM mission include supernova remnants, binary systems with stellar-mass black holes, galaxies powered by supermassive black holes, and vast clusters of galax",
+      "links": [
+        "https://svs.gsfc.nasa.gov/vis/a010000/a014300/a014374/Temperature_Infographic_Crop.jpg"
+      ],
+      "media": "video",
+      "source": "svs",
+      "video_url": "https://svs.gsfc.nasa.gov/vis/a010000/a014300/a014374/Temp_Infographic_Individual_16x9_MOVEMENT_Resolve.mp4",
+      "duration_s": 10.0,
+      "width": 1920,
+      "height": 1080,
+      "credit_line": "NASA's Scientific Visualization Studio",
+      "page": "https://svs.gsfc.nasa.gov/14374/"
+    },
+    {
+      "index": 5,
+      "file": "bolumler/2026-12-01-did-venus-eat-its-own-moon-two-2026-studies-kane-a/adaylar/scene_031/aday_5.jpg",
+      "nasa_id": "PIA14443",
+      "title": "Looking Down a Barrel of Gas at a Doomed Star",
+      "center": "JPL",
+      "date": "1999-01-06",
+      "description": "NASA Hubble Space Telescope captured this sharpest view yet of the most famous of all planetary nebulae: the Ring Nebula M57. The colors are approximately true colors.",
+      "links": [
+        "https://images-assets.nasa.gov/image/PIA14443/PIA14443~small.jpg",
+        "https://images-assets.nasa.gov/image/PIA14443/PIA14443~thumb.jpg",
+        "https://images-assets.nasa.gov/image/PIA14443/PIA14443~orig.jpg"
+      ],
+      "media": "photo",
+      "source": "nasa"
+    },
+    {
+      "index": 6,
+      "file": "bolumler/2026-12-01-did-venus-eat-its-own-moon-two-2026-studies-kane-a/adaylar/scene_031/aday_6.jpg",
+      "nasa_id": "PIA07343",
+      "title": "Ring Beholds a Delicate Flower",
+      "center": "JPL",
+      "date": "2005-02-11",
+      "description": "NASA Spitzer Space Telescope finds a delicate flower in the Ring Nebula, as shown in this image. The outer shell of this planetary nebula looks surprisingly similar to the delicate petals of a camellia blossom. ",
+      "links": [
+        "https://images-assets.nasa.gov/image/PIA07343/PIA07343~medium.jpg",
+        "https://images-assets.nasa.gov/image/PIA07343/PIA07343~small.jpg",
+        "https://images-assets.nasa.gov/image/PIA07343/PIA07343~thumb.jpg",
+        "https://images-assets.nasa.gov/image/PIA07343/PIA07343~orig.jpg"
+      ],
+      "media": "photo",
+      "source": "nasa"
+    }
+  ]
+}

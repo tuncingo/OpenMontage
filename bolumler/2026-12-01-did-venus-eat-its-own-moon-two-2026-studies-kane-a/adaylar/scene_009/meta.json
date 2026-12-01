@@ -1,0 +1,166 @@
+{
+  "scene_id": 9,
+  "media": "video",
+  "scene_duration_s": 9.0,
+  "narration": "Because it spins backwards while orbiting the Sun, the Sun rises and rises again only about every one hundred and seventeen Earth days.",
+  "visual_brief": "Animated top-down view of Venus rotating the wrong way around the Sun, a sunrise marker advancing; the 117 day figure appears.",
+  "purpose": "explain",
+  "nasa_query": "Venus Sun day",
+  "candidates": [
+    {
+      "index": 0,
+      "file": "bolumler/2026-12-01-did-venus-eat-its-own-moon-two-2026-studies-kane-a/adaylar/scene_009/aday_0.jpg",
+      "nasa_id": "JPL-20201221-M2020f-0002-EDL Full Version w SFX",
+      "title": "NASA's Mars 2020 Perseverance Rover Landing Animations",
+      "center": "JPL",
+      "date": "2020-12-21",
+      "description": "Animations for media and public use. This reel depicts key events during entry, descent, and landing that will occur when NASA’s Perseverance rover lands on Mars February 18, 2021. In the span of about seven minutes, the spacecraft slows down from about 12,100 mph (19,500 kph) at the top of the Mart",
+      "links": [
+        "https://images-assets.nasa.gov/video/JPL-20201221-M2020f-0002-EDL Full Version w SFX/JPL-20201221-M2020f-0002-EDL Full Version w SFX~large.jpg",
+        "https://images-assets.nasa.gov/video/JPL-20201221-M2020f-0002-EDL Full Version w SFX/JPL-20201221-M2020f-0002-EDL Full Version w SFX~medium.jpg",
+        "https://images-assets.nasa.gov/video/JPL-20201221-M2020f-0002-EDL Full Version w SFX/JPL-20201221-M2020f-0002-EDL Full Version w SFX~small.jpg",
+        "https://images-assets.nasa.gov/video/JPL-20201221-M2020f-0002-EDL Full Version w SFX/JPL-20201221-M2020f-0002-EDL Full Version w SFX~thumb.jpg"
+      ],
+      "media": "video",
+      "source": "nasa-video",
+      "mp4": [
+        "http://images-assets.nasa.gov/video/JPL-20201221-M2020f-0002-EDL Full Version w SFX/JPL-20201221-M2020f-0002-EDL Full Version w SFX~large.mp4",
+        "http://images-assets.nasa.gov/video/JPL-20201221-M2020f-0002-EDL Full Version w SFX/JPL-20201221-M2020f-0002-EDL Full Version w SFX~medium.mp4",
+        "http://images-assets.nasa.gov/video/JPL-20201221-M2020f-0002-EDL Full Version w SFX/JPL-20201221-M2020f-0002-EDL Full Version w SFX~mobile.mp4",
+        "http://images-assets.nasa.gov/video/JPL-20201221-M2020f-0002-EDL Full Version w SFX/JPL-20201221-M2020f-0002-EDL Full Version w SFX~small.mp4",
+        "http://images-assets.nasa.gov/video/JPL-20201221-M2020f-0002-EDL Full Version w SFX/JPL-20201221-M2020f-0002-EDL Full Version w SFX~preview.mp4",
+        "http://images-assets.nasa.gov/video/JPL-20201221-M2020f-0002-EDL Full Version w SFX/JPL-20201221-M2020f-0002-EDL Full Version w SFX~orig.mp4"
+      ],
+      "duration_s": 190.3,
+      "width": 3840,
+      "height": 2160
+    },
+    {
+      "index": 1,
+      "file": "bolumler/2026-12-01-did-venus-eat-its-own-moon-two-2026-studies-kane-a/adaylar/scene_009/aday_1.jpg",
+      "nasa_id": "GSFC_20200226_M4795_BennuGlobal",
+      "title": "Global Model of Asteroid Bennu",
+      "center": "GSFC",
+      "date": "2020-02-26",
+      "description": "When NASA’s OSIRIS-REx spacecraft arrived at asteroid Bennu in December 2018, its close-up images confirmed what mission planners had predicted nearly two decades before: Bennu is made of loose material weakly clumped together by gravity, and shaped like a spinning top. This major validation, howeve",
+      "links": [
+        "https://images-assets.nasa.gov/video/GSFC_20200226_M4795_BennuGlobal/GSFC_20200226_M4795_BennuGlobal~large.jpg",
+        "https://images-assets.nasa.gov/video/GSFC_20200226_M4795_BennuGlobal/GSFC_20200226_M4795_BennuGlobal~medium.jpg",
+        "https://images-assets.nasa.gov/video/GSFC_20200226_M4795_BennuGlobal/GSFC_20200226_M4795_BennuGlobal~small.jpg",
+        "https://images-assets.nasa.gov/video/GSFC_20200226_M4795_BennuGlobal/GSFC_20200226_M4795_BennuGlobal~thumb.jpg"
+      ],
+      "media": "video",
+      "source": "nasa-video",
+      "mp4": [
+        "http://images-assets.nasa.gov/video/GSFC_20200226_M4795_BennuGlobal/GSFC_20200226_M4795_BennuGlobal~large.mp4",
+        "http://images-assets.nasa.gov/video/GSFC_20200226_M4795_BennuGlobal/GSFC_20200226_M4795_BennuGlobal~medium.mp4",
+        "http://images-assets.nasa.gov/video/GSFC_20200226_M4795_BennuGlobal/GSFC_20200226_M4795_BennuGlobal~mobile.mp4",
+        "http://images-assets.nasa.gov/video/GSFC_20200226_M4795_BennuGlobal/GSFC_20200226_M4795_BennuGlobal~small.mp4",
+        "http://images-assets.nasa.gov/video/GSFC_20200226_M4795_BennuGlobal/GSFC_20200226_M4795_BennuGlobal~preview.mp4",
+        "http://images-assets.nasa.gov/video/GSFC_20200226_M4795_BennuGlobal/GSFC_20200226_M4795_BennuGlobal~orig.mp4"
+      ],
+      "duration_s": 120.0,
+      "width": 3840,
+      "height": 2160
+    },
+    {
+      "index": 2,
+      "file": "bolumler/2026-12-01-did-venus-eat-its-own-moon-two-2026-studies-kane-a/adaylar/scene_009/aday_2.jpg",
+      "nasa_id": "ksc_080805_mro_zurek",
+      "title": "KSC-05-S-00249",
+      "center": "KSC",
+      "date": "2005-08-17",
+      "description": "TIFFANY NAIL: So what happens just after liftoff? Just how does the MRO spacecraft get from Earth to Mars? Dr. Richard Zurek, MRO project scientist, takes a closer look with this fascinating animation. ZUREK: This August is an opportunity to launch a spacecraft to Mars. These opportunities come ever",
+      "links": [
+        "https://images-assets.nasa.gov/video/ksc_080805_mro_zurek/ksc_080805_mro_zurek~small.jpg",
+        "https://images-assets.nasa.gov/video/ksc_080805_mro_zurek/ksc_080805_mro_zurek~thumb.jpg"
+      ],
+      "media": "video",
+      "source": "nasa-video",
+      "mp4": [
+        "http://images-assets.nasa.gov/video/ksc_080805_mro_zurek/ksc_080805_mro_zurek~mobile.mp4",
+        "http://images-assets.nasa.gov/video/ksc_080805_mro_zurek/ksc_080805_mro_zurek~preview.mp4",
+        "http://images-assets.nasa.gov/video/ksc_080805_mro_zurek/ksc_080805_mro_zurek~orig.mp4"
+      ],
+      "duration_s": 216.9,
+      "width": 320,
+      "height": 212
+    },
+    {
+      "index": 3,
+      "file": "bolumler/2026-12-01-did-venus-eat-its-own-moon-two-2026-studies-kane-a/adaylar/scene_009/aday_3.jpg",
+      "nasa_id": "SVS-5674",
+      "title": "Solar System: EIC Display",
+      "center": "NASA SVS",
+      "date": "2026-10-20",
+      "description": "A view of our Solar System",
+      "links": [
+        "https://svs.gsfc.nasa.gov/vis/a000000/a005600/a005674/solar_system.Still004_preview.jpg"
+      ],
+      "media": "video",
+      "source": "svs",
+      "video_url": "https://svs.gsfc.nasa.gov/vis/a000000/a005600/a005674/solar_system_EIC_3840x1080.mp4",
+      "duration_s": 20.0,
+      "width": 3840,
+      "height": 1080,
+      "credit_line": "NASA's Scientific Visualization Studio",
+      "page": "https://svs.gsfc.nasa.gov/5674/"
+    },
+    {
+      "index": 4,
+      "file": "bolumler/2026-12-01-did-venus-eat-its-own-moon-two-2026-studies-kane-a/adaylar/scene_009/aday_4.jpg",
+      "nasa_id": "SVS-31381",
+      "title": "NASA’S PUNCH Images Eruptions from the Sun",
+      "center": "NASA SVS",
+      "date": "2026-03-31",
+      "description": "This video shows several coronal mass ejections (CMEs) erupting from the Sun’s surface from Oct. 21 to Nov. 12, 2025.",
+      "links": [
+        "https://svs.gsfc.nasa.gov/vis/a030000/a031300/a031381/PUNCH_CME_mosaic_20251112_032829_med.png"
+      ],
+      "media": "video",
+      "source": "svs",
+      "video_url": "https://svs.gsfc.nasa.gov/vis/a030000/a031300/a031381/PUNCH_CME_Mosiac_20251021-20251112.mp4",
+      "duration_s": 33.2,
+      "width": 2310,
+      "height": 2310,
+      "credit_line": "NASA's Scientific Visualization Studio",
+      "page": "https://svs.gsfc.nasa.gov/31381/"
+    },
+    {
+      "index": 5,
+      "file": "bolumler/2026-12-01-did-venus-eat-its-own-moon-two-2026-studies-kane-a/adaylar/scene_009/aday_5.jpg",
+      "nasa_id": "PIA21425",
+      "title": "TRAPPIST-1 Statistics Table",
+      "center": "JPL",
+      "date": "2017-02-22",
+      "description": "This chart shows, on the top row, artist concepts of the seven planets of TRAPPIST-1 with their orbital periods, distances from their star, radii and masses as compared to those of Earth. On the bottom row, the same numbers are displayed for the bodies of our inner solar system: Mercury, Venus, Eart",
+      "links": [
+        "https://images-assets.nasa.gov/image/PIA21425/PIA21425~medium.jpg",
+        "https://images-assets.nasa.gov/image/PIA21425/PIA21425~small.jpg",
+        "https://images-assets.nasa.gov/image/PIA21425/PIA21425~thumb.jpg",
+        "https://images-assets.nasa.gov/image/PIA21425/PIA21425~large.jpg",
+        "https://images-assets.nasa.gov/image/PIA21425/PIA21425~orig.jpg"
+      ],
+      "media": "photo",
+      "source": "nasa"
+    },
+    {
+      "index": 6,
+      "file": "bolumler/2026-12-01-did-venus-eat-its-own-moon-two-2026-studies-kane-a/adaylar/scene_009/aday_6.jpg",
+      "nasa_id": "PIA22094",
+      "title": "TRAPPIST-1 Planet Lineup - Updated Feb. 2018",
+      "center": "JPL",
+      "date": "2018-02-05",
+      "description": "This chart shows, on the top row, artist concepts of the seven planets of TRAPPIST-1 with their orbital periods, distances from their star, radii, masses, densities and surface gravity as compared to those of Earth. These numbers are current as of February 2018. On the bottom row, the same numbers a",
+      "links": [
+        "https://images-assets.nasa.gov/image/PIA22094/PIA22094~medium.jpg",
+        "https://images-assets.nasa.gov/image/PIA22094/PIA22094~small.jpg",
+        "https://images-assets.nasa.gov/image/PIA22094/PIA22094~thumb.jpg",
+        "https://images-assets.nasa.gov/image/PIA22094/PIA22094~large.jpg",
+        "https://images-assets.nasa.gov/image/PIA22094/PIA22094~orig.tif"
+      ],
+      "media": "photo",
+      "source": "nasa"
+    }
+  ]
+}

@@ -1,0 +1,163 @@
+{
+  "scene_id": 50,
+  "media": "video",
+  "scene_duration_s": 4.0,
+  "narration": "Now, should we trust that? Let's be careful.",
+  "visual_brief": "Dark star field, a slow quiet beat before the caution.",
+  "purpose": "transition",
+  "nasa_query": "starfield timelapse",
+  "candidates": [
+    {
+      "index": 0,
+      "file": "bolumler/2026-12-01-did-venus-eat-its-own-moon-two-2026-studies-kane-a/adaylar/scene_050/aday_0.jpg",
+      "nasa_id": "ksc_061404_t-nebula",
+      "title": "KSC-04-S-00193",
+      "center": "KSC",
+      "date": "2004-06-14",
+      "description": "The Hubble Space Telescope has trained its eyes on the Trifid Nebula, a dazzling star nursery 9,000 light-years from Earth. With its three huge intersecting dark lanes of interstellar dust, the Trifid Nebula is easily recognizable in the night sky. In the nebula's center is a group of young, massive",
+      "links": [
+        "https://images-assets.nasa.gov/video/ksc_061404_t-nebula/ksc_061404_t-nebula~small.jpg",
+        "https://images-assets.nasa.gov/video/ksc_061404_t-nebula/ksc_061404_t-nebula~thumb.jpg"
+      ],
+      "media": "video",
+      "source": "nasa-video",
+      "mp4": [
+        "http://images-assets.nasa.gov/video/ksc_061404_t-nebula/ksc_061404_t-nebula~mobile.mp4",
+        "http://images-assets.nasa.gov/video/ksc_061404_t-nebula/ksc_061404_t-nebula~preview.mp4",
+        "http://images-assets.nasa.gov/video/ksc_061404_t-nebula/ksc_061404_t-nebula~orig.mp4"
+      ],
+      "duration_s": 68.0,
+      "width": 320,
+      "height": 212
+    },
+    {
+      "index": 1,
+      "file": "bolumler/2026-12-01-did-venus-eat-its-own-moon-two-2026-studies-kane-a/adaylar/scene_050/aday_1.jpg",
+      "nasa_id": "GSFC_20080822_HST_m10233_WFC2_Fixture",
+      "title": "HST SM4 WFC3 Installation EVA Fixture",
+      "center": "GSFC",
+      "date": "2008-08-22",
+      "description": "Wide Field Camera 3 (WFC3) will have a broad range of inquiry, from early and distant galaxies beyond Hubble's current reach, to more nearby galaxies with \"stories to tell\" about their star formation histories, to the planets in our solar system. Along the way, \"dark energy\" will be seriously probed",
+      "links": [
+        "https://images-assets.nasa.gov/video/GSFC_20080822_HST_m10233_WFC2_Fixture/GSFC_20080822_HST_m10233_WFC2_Fixture~large.jpg",
+        "https://images-assets.nasa.gov/video/GSFC_20080822_HST_m10233_WFC2_Fixture/GSFC_20080822_HST_m10233_WFC2_Fixture~medium.jpg",
+        "https://images-assets.nasa.gov/video/GSFC_20080822_HST_m10233_WFC2_Fixture/GSFC_20080822_HST_m10233_WFC2_Fixture~small.jpg",
+        "https://images-assets.nasa.gov/video/GSFC_20080822_HST_m10233_WFC2_Fixture/GSFC_20080822_HST_m10233_WFC2_Fixture~thumb.jpg"
+      ],
+      "media": "video",
+      "source": "nasa-video",
+      "mp4": [
+        "http://images-assets.nasa.gov/video/GSFC_20080822_HST_m10233_WFC2_Fixture/GSFC_20080822_HST_m10233_WFC2_Fixture~large.mp4",
+        "http://images-assets.nasa.gov/video/GSFC_20080822_HST_m10233_WFC2_Fixture/GSFC_20080822_HST_m10233_WFC2_Fixture~medium.mp4",
+        "http://images-assets.nasa.gov/video/GSFC_20080822_HST_m10233_WFC2_Fixture/GSFC_20080822_HST_m10233_WFC2_Fixture~mobile.mp4",
+        "http://images-assets.nasa.gov/video/GSFC_20080822_HST_m10233_WFC2_Fixture/GSFC_20080822_HST_m10233_WFC2_Fixture~small.mp4",
+        "http://images-assets.nasa.gov/video/GSFC_20080822_HST_m10233_WFC2_Fixture/GSFC_20080822_HST_m10233_WFC2_Fixture~preview.mp4",
+        "http://images-assets.nasa.gov/video/GSFC_20080822_HST_m10233_WFC2_Fixture/GSFC_20080822_HST_m10233_WFC2_Fixture~orig.mp4"
+      ],
+      "duration_s": 8.0,
+      "width": 1920,
+      "height": 1080
+    },
+    {
+      "index": 2,
+      "file": "bolumler/2026-12-01-did-venus-eat-its-own-moon-two-2026-studies-kane-a/adaylar/scene_050/aday_2.jpg",
+      "nasa_id": "GSFC_20080822_HST_m10233_WFC3",
+      "title": "HST SM4 WFC3 Installation EVA",
+      "center": "GSFC",
+      "date": "2008-08-22",
+      "description": "Wide Field Camera 3 (WFC3) will have a broad range of inquiry, from early and distant galaxies beyond Hubble's current reach, to more nearby galaxies with \"stories to tell\" about their star formation histories, to the planets in our solar system. Along the way, \"dark energy\" will be seriously probed",
+      "links": [
+        "https://images-assets.nasa.gov/video/GSFC_20080822_HST_m10233_WFC3/GSFC_20080822_HST_m10233_WFC3~large.jpg",
+        "https://images-assets.nasa.gov/video/GSFC_20080822_HST_m10233_WFC3/GSFC_20080822_HST_m10233_WFC3~medium.jpg",
+        "https://images-assets.nasa.gov/video/GSFC_20080822_HST_m10233_WFC3/GSFC_20080822_HST_m10233_WFC3~small.jpg",
+        "https://images-assets.nasa.gov/video/GSFC_20080822_HST_m10233_WFC3/GSFC_20080822_HST_m10233_WFC3~thumb.jpg"
+      ],
+      "media": "video",
+      "source": "nasa-video",
+      "mp4": [
+        "http://images-assets.nasa.gov/video/GSFC_20080822_HST_m10233_WFC3/GSFC_20080822_HST_m10233_WFC3~large.mp4",
+        "http://images-assets.nasa.gov/video/GSFC_20080822_HST_m10233_WFC3/GSFC_20080822_HST_m10233_WFC3~medium.mp4",
+        "http://images-assets.nasa.gov/video/GSFC_20080822_HST_m10233_WFC3/GSFC_20080822_HST_m10233_WFC3~mobile.mp4",
+        "http://images-assets.nasa.gov/video/GSFC_20080822_HST_m10233_WFC3/GSFC_20080822_HST_m10233_WFC3~small.mp4",
+        "http://images-assets.nasa.gov/video/GSFC_20080822_HST_m10233_WFC3/GSFC_20080822_HST_m10233_WFC3~preview.mp4",
+        "http://images-assets.nasa.gov/video/GSFC_20080822_HST_m10233_WFC3/GSFC_20080822_HST_m10233_WFC3~orig.mp4"
+      ],
+      "duration_s": 56.0,
+      "width": 1920,
+      "height": 1080
+    },
+    {
+      "index": 3,
+      "file": "bolumler/2026-12-01-did-venus-eat-its-own-moon-two-2026-studies-kane-a/adaylar/scene_050/aday_3.jpg",
+      "nasa_id": "SVS-15114",
+      "title": "Star Charts for ESCAPADE’s Earth Flyby",
+      "center": "NASA SVS",
+      "date": "2026-11-02",
+      "description": "In November 2026, each of NASA’s two **ESCAPADE** (Escape and Plasma Acceleration and Dynamics Explorers) spacecraft will perform a “powered” flyby of Earth, combining Earth’s gravity with an approximately 9-minute engine burn, to slingshot itself toward Mars.",
+      "links": [
+        "https://svs.gsfc.nasa.gov/vis/a010000/a015100/a015114/Boulder/Boulder-star-chart-Nov7.png"
+      ],
+      "media": "video",
+      "source": "svs",
+      "video_url": "https://svs.gsfc.nasa.gov/vis/a010000/a015100/a015114/Berkeley/Berkeley-star-chart-Nov7-movie.mp4",
+      "duration_s": 30.0,
+      "width": 1080,
+      "height": 1080,
+      "credit_line": "NASA's Scientific Visualization Studio",
+      "page": "https://svs.gsfc.nasa.gov/15114/"
+    },
+    {
+      "index": 4,
+      "file": "bolumler/2026-12-01-did-venus-eat-its-own-moon-two-2026-studies-kane-a/adaylar/scene_050/aday_4.jpg",
+      "nasa_id": "SVS-15090",
+      "title": "Flash Talk: Roman Spacecraft Overview",
+      "center": "NASA SVS",
+      "date": "2026-09-04",
+      "description": "This presentation was orginally given by Josh Schlieder at special day-of-launch event. It was designed specifically to be followed by the Science Overview presentation.His script notes for a five-minute presentation are available with each individual graphic and also collected here . || ",
+      "links": [
+        "https://svs.gsfc.nasa.gov/vis/a010000/a015000/a015090/Launch_Flash_Talk_Spacecraft_Overview_Slide_18_print.jpg"
+      ],
+      "media": "video",
+      "source": "svs",
+      "video_url": "https://svs.gsfc.nasa.gov/vis/a010000/a015000/a015090/Launch_Flash_Talk_Spacecraft_Overview_Slide_2-Launch.mp4",
+      "duration_s": 19.5,
+      "width": 1920,
+      "height": 1080,
+      "credit_line": "NASA's Scientific Visualization Studio",
+      "page": "https://svs.gsfc.nasa.gov/15090/"
+    },
+    {
+      "index": 5,
+      "file": "bolumler/2026-12-01-did-venus-eat-its-own-moon-two-2026-studies-kane-a/adaylar/scene_050/aday_5.jpg",
+      "nasa_id": "PIA17036",
+      "title": "Voyager the Explorer",
+      "center": "JPL",
+      "date": "2013-07-03",
+      "description": "This artist concept shows NASA Voyager spacecraft against a field of stars in the darkness of space as they travel farther away from Earth, on a journey to interstellar space, and will eventually circle around the center of the Milky Way galaxy.",
+      "links": [
+        "https://images-assets.nasa.gov/image/PIA17036/PIA17036~thumb.jpg",
+        "https://images-assets.nasa.gov/image/PIA17036/PIA17036~orig.jpg"
+      ],
+      "media": "photo",
+      "source": "nasa"
+    },
+    {
+      "index": 6,
+      "file": "bolumler/2026-12-01-did-venus-eat-its-own-moon-two-2026-studies-kane-a/adaylar/scene_050/aday_6.jpg",
+      "nasa_id": "PIA19645",
+      "title": "Asteroid Euphrosyne as Seen by WISE",
+      "center": "JPL",
+      "date": "2015-08-03",
+      "description": "The asteroid Euphrosyne glides across a field of background stars in this time-lapse view from NASA's WISE spacecraft. WISE obtained the images used to create this view over a period of about a day around May 17, 2010, during which it observed the asteroid four times. Because WISE (renamed NEOWISE i",
+      "links": [
+        "https://images-assets.nasa.gov/image/PIA19645/PIA19645~medium.jpg",
+        "https://images-assets.nasa.gov/image/PIA19645/PIA19645~small.jpg",
+        "https://images-assets.nasa.gov/image/PIA19645/PIA19645~thumb.jpg",
+        "https://images-assets.nasa.gov/image/PIA19645/PIA19645~large.jpg",
+        "https://images-assets.nasa.gov/image/PIA19645/PIA19645~orig.jpg"
+      ],
+      "media": "photo",
+      "source": "nasa"
+    }
+  ]
+}

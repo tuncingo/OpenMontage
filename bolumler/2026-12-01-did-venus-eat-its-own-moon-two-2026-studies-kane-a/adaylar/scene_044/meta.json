@@ -1,0 +1,113 @@
+{
+  "scene_id": 44,
+  "media": "video",
+  "scene_duration_s": 6.0,
+  "narration": "There is no consensus. And this is what makes the new paper interesting.",
+  "visual_brief": "Spiral galaxy rotating slowly, a quiet beat.",
+  "purpose": "transition",
+  "nasa_query": "Hubble spiral galaxy",
+  "candidates": [
+    {
+      "index": 0,
+      "file": "bolumler/2026-12-01-did-venus-eat-its-own-moon-two-2026-studies-kane-a/adaylar/scene_044/aday_0.jpg",
+      "nasa_id": "Onward and Upward! New Crew Launches to the Space Station on This Week @NASA – October 7, 2022",
+      "title": "Onward and Upward! New Crew Launches to the Space Station on This Week @NASA – October 7, 2022",
+      "center": "HQ",
+      "date": "2022-10-07",
+      "description": "Launching a new crew to the space station, the plan moving forward for Artemis I, and Webb’s new look at a pair of galaxies … a few of the stories to tell you about – This Week at NASA!",
+      "links": [
+        "https://images-assets.nasa.gov/video/Onward and Upward! New Crew Launches to the Space Station on This Week @NASA – October 7, 2022/Onward and Upward! New Crew Launches to the Space Station on This Week @NASA – October 7, 2022~large.jpg",
+        "https://images-assets.nasa.gov/video/Onward and Upward! New Crew Launches to the Space Station on This Week @NASA – October 7, 2022/Onward and Upward! New Crew Launches to the Space Station on This Week @NASA – October 7, 2022~medium.jpg",
+        "https://images-assets.nasa.gov/video/Onward and Upward! New Crew Launches to the Space Station on This Week @NASA – October 7, 2022/Onward and Upward! New Crew Launches to the Space Station on This Week @NASA – October 7, 2022~small.jpg",
+        "https://images-assets.nasa.gov/video/Onward and Upward! New Crew Launches to the Space Station on This Week @NASA – October 7, 2022/Onward and Upward! New Crew Launches to the Space Station on This Week @NASA – October 7, 2022~thumb.jpg"
+      ],
+      "media": "video",
+      "source": "nasa-video",
+      "mp4": [
+        "http://images-assets.nasa.gov/video/Onward and Upward! New Crew Launches to the Space Station on This Week @NASA – October 7, 2022/Onward and Upward! New Crew Launches to the Space Station on This Week @NASA – October 7, 2022~large.mp4",
+        "http://images-assets.nasa.gov/video/Onward and Upward! New Crew Launches to the Space Station on This Week @NASA – October 7, 2022/Onward and Upward! New Crew Launches to the Space Station on This Week @NASA – October 7, 2022~medium.mp4",
+        "http://images-assets.nasa.gov/video/Onward and Upward! New Crew Launches to the Space Station on This Week @NASA – October 7, 2022/Onward and Upward! New Crew Launches to the Space Station on This Week @NASA – October 7, 2022~mobile.mp4",
+        "http://images-assets.nasa.gov/video/Onward and Upward! New Crew Launches to the Space Station on This Week @NASA – October 7, 2022/Onward and Upward! New Crew Launches to the Space Station on This Week @NASA – October 7, 2022~small.mp4",
+        "http://images-assets.nasa.gov/video/Onward and Upward! New Crew Launches to the Space Station on This Week @NASA – October 7, 2022/Onward and Upward! New Crew Launches to the Space Station on This Week @NASA – October 7, 2022~preview.mp4",
+        "http://images-assets.nasa.gov/video/Onward and Upward! New Crew Launches to the Space Station on This Week @NASA – October 7, 2022/Onward and Upward! New Crew Launches to the Space Station on This Week @NASA – October 7, 2022~orig.mp4"
+      ],
+      "duration_s": 93.9,
+      "width": 1920,
+      "height": 1080
+    },
+    {
+      "index": 1,
+      "file": "bolumler/2026-12-01-did-venus-eat-its-own-moon-two-2026-studies-kane-a/adaylar/scene_044/aday_1.jpg",
+      "nasa_id": "SVS-31393",
+      "title": "Messier 101",
+      "center": "NASA SVS",
+      "date": "2026-05-05",
+      "description": "A stunning view of M101, also known as the Pinwheel galaxy, one of the largest images Hubble has captured of a spiral galaxy. Assembled from 51 exposures taken over nearly ten years, this infrared and visible-light image measures 16,000 by 12,000 pixels. Ground-based images were used to fill in the ",
+      "links": [
+        "https://svs.gsfc.nasa.gov/vis/a030000/a031300/a031393/Messier-101_00000.png"
+      ],
+      "media": "video",
+      "source": "svs",
+      "video_url": "https://svs.gsfc.nasa.gov/vis/a030000/a031300/a031393/Messier-101_1920-HD.mp4",
+      "duration_s": 61.0,
+      "width": 1920,
+      "height": 1080,
+      "credit_line": "NASA's Scientific Visualization Studio",
+      "page": "https://svs.gsfc.nasa.gov/31393/"
+    },
+    {
+      "index": 2,
+      "file": "bolumler/2026-12-01-did-venus-eat-its-own-moon-two-2026-studies-kane-a/adaylar/scene_044/aday_2.jpg",
+      "nasa_id": "SVS-14917",
+      "title": "Roman Galactic Plane Survey",
+      "center": "NASA SVS",
+      "date": "2025-12-12",
+      "description": "No description available.",
+      "links": [
+        "https://svs.gsfc.nasa.gov/vis/a010000/a014900/a014917/Roman_GalacticPlaneSurvey_Final_Half.jpg"
+      ],
+      "media": "video",
+      "source": "svs",
+      "video_url": "https://svs.gsfc.nasa.gov/vis/a010000/a014900/a014917/Roman_GPS_Carina_Zoom_Out_1080.mp4",
+      "duration_s": 43.0,
+      "width": 3840,
+      "height": 2160,
+      "credit_line": "NASA's Scientific Visualization Studio",
+      "page": "https://svs.gsfc.nasa.gov/14917/"
+    },
+    {
+      "index": 3,
+      "file": "bolumler/2026-12-01-did-venus-eat-its-own-moon-two-2026-studies-kane-a/adaylar/scene_044/aday_3.jpg",
+      "nasa_id": "GSFC_20171208_Archive_e000158",
+      "title": "Hubble Spies Spiral Galaxy",
+      "center": "GSFC",
+      "date": "2017-12-08",
+      "description": "Spiral galaxy NGC 3274 is a relatively faint galaxy located over 20 million light-years away in the constellation of Leo (The Lion). This NASA/ESA Hubble Space Telescope image comes courtesy of Hubble's Wide Field Camera 3 (WFC3), whose multi-color vision allows astronomers to study a wide range of ",
+      "links": [
+        "https://images-assets.nasa.gov/image/GSFC_20171208_Archive_e000158/GSFC_20171208_Archive_e000158~medium.jpg",
+        "https://images-assets.nasa.gov/image/GSFC_20171208_Archive_e000158/GSFC_20171208_Archive_e000158~small.jpg",
+        "https://images-assets.nasa.gov/image/GSFC_20171208_Archive_e000158/GSFC_20171208_Archive_e000158~thumb.jpg",
+        "https://images-assets.nasa.gov/image/GSFC_20171208_Archive_e000158/GSFC_20171208_Archive_e000158~large.jpg",
+        "https://images-assets.nasa.gov/image/GSFC_20171208_Archive_e000158/GSFC_20171208_Archive_e000158~orig.jpg"
+      ],
+      "media": "photo",
+      "source": "nasa"
+    },
+    {
+      "index": 4,
+      "file": "bolumler/2026-12-01-did-venus-eat-its-own-moon-two-2026-studies-kane-a/adaylar/scene_044/aday_4.jpg",
+      "nasa_id": "GSFC_20171208_Archive_e000687",
+      "title": "Hubble peeks at a spiral galaxy",
+      "center": "GSFC",
+      "date": "2017-12-08",
+      "description": "This little-known galaxy, officially named J04542829-6625280, but most often referred to as LEDA 89996, is a classic example of a spiral galaxy. The galaxy is much like our own galaxy, the Milky Way. The disk-shaped galaxy is seen face on, revealing the winding structure of the spiral arms. Dark pat",
+      "links": [
+        "https://images-assets.nasa.gov/image/GSFC_20171208_Archive_e000687/GSFC_20171208_Archive_e000687~small.jpg",
+        "https://images-assets.nasa.gov/image/GSFC_20171208_Archive_e000687/GSFC_20171208_Archive_e000687~thumb.jpg",
+        "https://images-assets.nasa.gov/image/GSFC_20171208_Archive_e000687/GSFC_20171208_Archive_e000687~orig.jpg"
+      ],
+      "media": "photo",
+      "source": "nasa"
+    }
+  ]
+}

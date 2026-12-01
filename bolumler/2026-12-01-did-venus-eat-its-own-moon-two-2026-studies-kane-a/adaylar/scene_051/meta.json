@@ -1,0 +1,45 @@
+{
+  "scene_id": 51,
+  "media": "photo",
+  "scene_duration_s": 9.0,
+  "narration": "It is one modelling study from one team. It passed peer review, but no independent group has tested it yet.",
+  "visual_brief": "One teal dot (one team) and an empty dashed dot (no independent test) drawn side by side.",
+  "purpose": "explain",
+  "nasa_query": "Venus Express",
+  "candidates": [
+    {
+      "index": 0,
+      "file": "bolumler/2026-12-01-did-venus-eat-its-own-moon-two-2026-studies-kane-a/adaylar/scene_051/aday_0.jpg",
+      "nasa_id": "PIA13001",
+      "title": "Surface Warmth on a Venus Volcano",
+      "center": "JPL",
+      "date": "2010-04-08",
+      "description": "This figure shows the volcanic peak Idunn Mons in the Imdr Regio area of Venus. The topographic backbone brown color was derived from data obtained by NASA Magellan spacecraft and the overlay was derived from data from ESA Venus Express Spacecraft.",
+      "links": [
+        "https://images-assets.nasa.gov/image/PIA13001/PIA13001~small.jpg",
+        "https://images-assets.nasa.gov/image/PIA13001/PIA13001~thumb.jpg",
+        "https://images-assets.nasa.gov/image/PIA13001/PIA13001~orig.jpg"
+      ],
+      "media": "photo",
+      "source": "nasa"
+    },
+    {
+      "index": 1,
+      "file": "bolumler/2026-12-01-did-venus-eat-its-own-moon-two-2026-studies-kane-a/adaylar/scene_051/aday_1.jpg",
+      "nasa_id": "ARC-1989-A89-7025",
+      "title": "ARC-1989-A89-7025",
+      "center": "ARC",
+      "date": "1989-08-24",
+      "description": "P-34687 Range : 530,000 km. ( 330,000 miles ) Smallest Resolvable Feature : 10 km or 6 miles This Voyager 2 image of Neptune's satellite Triton shows the first photo of Triton to reveal surface topography. The south pole, continuously illuminated by sunlight at this season, ia at bottom left. the bo",
+      "links": [
+        "https://images-assets.nasa.gov/image/ARC-1989-A89-7025/ARC-1989-A89-7025~medium.jpg",
+        "https://images-assets.nasa.gov/image/ARC-1989-A89-7025/ARC-1989-A89-7025~small.jpg",
+        "https://images-assets.nasa.gov/image/ARC-1989-A89-7025/ARC-1989-A89-7025~thumb.jpg",
+        "https://images-assets.nasa.gov/image/ARC-1989-A89-7025/ARC-1989-A89-7025~large.jpg",
+        "https://images-assets.nasa.gov/image/ARC-1989-A89-7025/ARC-1989-A89-7025~orig.jpg"
+      ],
+      "media": "photo",
+      "source": "nasa"
+    }
+  ]
+}

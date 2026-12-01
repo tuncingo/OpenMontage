@@ -1,0 +1,167 @@
+{
+  "scene_id": 53,
+  "media": "video",
+  "scene_duration_s": 6.0,
+  "narration": "The journal version has been through it. Review means experts checked the work.",
+  "visual_brief": "The gate is passed; checkmark-free hairline icon of experts reading, drawn simply.",
+  "purpose": "explain",
+  "nasa_query": "Hubble Space Telescope",
+  "candidates": [
+    {
+      "index": 0,
+      "file": "bolumler/2026-12-01-did-venus-eat-its-own-moon-two-2026-studies-kane-a/adaylar/scene_053/aday_0.jpg",
+      "nasa_id": "GSFC_20080822_HST_m10329_Bottom_Shot_014",
+      "title": "HST SM4 Rendezvous and Capture Bottom View of Shuttle",
+      "center": "GSFC",
+      "date": "2008-08-22",
+      "description": "Animated sequence shows the rendezvous, capture and berthing of the Hubble Space Telescope.",
+      "links": [
+        "https://images-assets.nasa.gov/video/GSFC_20080822_HST_m10329_Bottom_Shot_014/GSFC_20080822_HST_m10329_Bottom_Shot_014~large.jpg",
+        "https://images-assets.nasa.gov/video/GSFC_20080822_HST_m10329_Bottom_Shot_014/GSFC_20080822_HST_m10329_Bottom_Shot_014~medium.jpg",
+        "https://images-assets.nasa.gov/video/GSFC_20080822_HST_m10329_Bottom_Shot_014/GSFC_20080822_HST_m10329_Bottom_Shot_014~small.jpg",
+        "https://images-assets.nasa.gov/video/GSFC_20080822_HST_m10329_Bottom_Shot_014/GSFC_20080822_HST_m10329_Bottom_Shot_014~thumb.jpg"
+      ],
+      "media": "video",
+      "source": "nasa-video",
+      "mp4": [
+        "http://images-assets.nasa.gov/video/GSFC_20080822_HST_m10329_Bottom_Shot_014/GSFC_20080822_HST_m10329_Bottom_Shot_014~large.mp4",
+        "http://images-assets.nasa.gov/video/GSFC_20080822_HST_m10329_Bottom_Shot_014/GSFC_20080822_HST_m10329_Bottom_Shot_014~medium.mp4",
+        "http://images-assets.nasa.gov/video/GSFC_20080822_HST_m10329_Bottom_Shot_014/GSFC_20080822_HST_m10329_Bottom_Shot_014~mobile.mp4",
+        "http://images-assets.nasa.gov/video/GSFC_20080822_HST_m10329_Bottom_Shot_014/GSFC_20080822_HST_m10329_Bottom_Shot_014~small.mp4",
+        "http://images-assets.nasa.gov/video/GSFC_20080822_HST_m10329_Bottom_Shot_014/GSFC_20080822_HST_m10329_Bottom_Shot_014~preview.mp4",
+        "http://images-assets.nasa.gov/video/GSFC_20080822_HST_m10329_Bottom_Shot_014/GSFC_20080822_HST_m10329_Bottom_Shot_014~orig.mp4"
+      ],
+      "duration_s": 9.7,
+      "width": 1920,
+      "height": 1080
+    },
+    {
+      "index": 1,
+      "file": "bolumler/2026-12-01-did-venus-eat-its-own-moon-two-2026-studies-kane-a/adaylar/scene_053/aday_1.jpg",
+      "nasa_id": "GSFC_20080822_HST_m10329_Coupling_Shot_BTY_007",
+      "title": "HST SM4 Rendezvous and Capture Robotic Arm Coupling HST",
+      "center": "GSFC",
+      "date": "2008-08-22",
+      "description": "Animated sequence shows the rendezvous, capture and berthing of the Hubble Space Telescope.",
+      "links": [
+        "https://images-assets.nasa.gov/video/GSFC_20080822_HST_m10329_Coupling_Shot_BTY_007/GSFC_20080822_HST_m10329_Coupling_Shot_BTY_007~large.jpg",
+        "https://images-assets.nasa.gov/video/GSFC_20080822_HST_m10329_Coupling_Shot_BTY_007/GSFC_20080822_HST_m10329_Coupling_Shot_BTY_007~medium.jpg",
+        "https://images-assets.nasa.gov/video/GSFC_20080822_HST_m10329_Coupling_Shot_BTY_007/GSFC_20080822_HST_m10329_Coupling_Shot_BTY_007~small.jpg",
+        "https://images-assets.nasa.gov/video/GSFC_20080822_HST_m10329_Coupling_Shot_BTY_007/GSFC_20080822_HST_m10329_Coupling_Shot_BTY_007~thumb.jpg"
+      ],
+      "media": "video",
+      "source": "nasa-video",
+      "mp4": [
+        "http://images-assets.nasa.gov/video/GSFC_20080822_HST_m10329_Coupling_Shot_BTY_007/GSFC_20080822_HST_m10329_Coupling_Shot_BTY_007~large.mp4",
+        "http://images-assets.nasa.gov/video/GSFC_20080822_HST_m10329_Coupling_Shot_BTY_007/GSFC_20080822_HST_m10329_Coupling_Shot_BTY_007~medium.mp4",
+        "http://images-assets.nasa.gov/video/GSFC_20080822_HST_m10329_Coupling_Shot_BTY_007/GSFC_20080822_HST_m10329_Coupling_Shot_BTY_007~mobile.mp4",
+        "http://images-assets.nasa.gov/video/GSFC_20080822_HST_m10329_Coupling_Shot_BTY_007/GSFC_20080822_HST_m10329_Coupling_Shot_BTY_007~small.mp4",
+        "http://images-assets.nasa.gov/video/GSFC_20080822_HST_m10329_Coupling_Shot_BTY_007/GSFC_20080822_HST_m10329_Coupling_Shot_BTY_007~preview.mp4",
+        "http://images-assets.nasa.gov/video/GSFC_20080822_HST_m10329_Coupling_Shot_BTY_007/GSFC_20080822_HST_m10329_Coupling_Shot_BTY_007~orig.mp4"
+      ],
+      "duration_s": 14.8,
+      "width": 1920,
+      "height": 1080
+    },
+    {
+      "index": 2,
+      "file": "bolumler/2026-12-01-did-venus-eat-its-own-moon-two-2026-studies-kane-a/adaylar/scene_053/aday_2.jpg",
+      "nasa_id": "GSFC_20080822_HST_m10329_Capture_005",
+      "title": "HST SM4 Rendezvous and Capturing",
+      "center": "GSFC",
+      "date": "2008-08-22",
+      "description": "Animated sequence shows the rendezvous, capture and berthing of the Hubble Space Telescope.",
+      "links": [
+        "https://images-assets.nasa.gov/video/GSFC_20080822_HST_m10329_Capture_005/GSFC_20080822_HST_m10329_Capture_005~large.jpg",
+        "https://images-assets.nasa.gov/video/GSFC_20080822_HST_m10329_Capture_005/GSFC_20080822_HST_m10329_Capture_005~medium.jpg",
+        "https://images-assets.nasa.gov/video/GSFC_20080822_HST_m10329_Capture_005/GSFC_20080822_HST_m10329_Capture_005~small.jpg",
+        "https://images-assets.nasa.gov/video/GSFC_20080822_HST_m10329_Capture_005/GSFC_20080822_HST_m10329_Capture_005~thumb.jpg"
+      ],
+      "media": "video",
+      "source": "nasa-video",
+      "mp4": [
+        "http://images-assets.nasa.gov/video/GSFC_20080822_HST_m10329_Capture_005/GSFC_20080822_HST_m10329_Capture_005~large.mp4",
+        "http://images-assets.nasa.gov/video/GSFC_20080822_HST_m10329_Capture_005/GSFC_20080822_HST_m10329_Capture_005~medium.mp4",
+        "http://images-assets.nasa.gov/video/GSFC_20080822_HST_m10329_Capture_005/GSFC_20080822_HST_m10329_Capture_005~mobile.mp4",
+        "http://images-assets.nasa.gov/video/GSFC_20080822_HST_m10329_Capture_005/GSFC_20080822_HST_m10329_Capture_005~small.mp4",
+        "http://images-assets.nasa.gov/video/GSFC_20080822_HST_m10329_Capture_005/GSFC_20080822_HST_m10329_Capture_005~preview.mp4",
+        "http://images-assets.nasa.gov/video/GSFC_20080822_HST_m10329_Capture_005/GSFC_20080822_HST_m10329_Capture_005~orig.mp4"
+      ],
+      "duration_s": 10.4,
+      "width": 1920,
+      "height": 1080
+    },
+    {
+      "index": 3,
+      "file": "bolumler/2026-12-01-did-venus-eat-its-own-moon-two-2026-studies-kane-a/adaylar/scene_053/aday_3.jpg",
+      "nasa_id": "SVS-15121",
+      "title": "Hubble and Roman: A Partnership 36 Years in the Making",
+      "center": "NASA SVS",
+      "date": "2026-11-16",
+      "description": "Two powerful space telescopes. Two unique views of the universe. One shared mission of discovery. NASA’s Hubble and Nancy Grace Roman Space Telescopes are designed to explore the cosmos in different but complementary ways. While Roman will survey vast regions of space to uncover new insights into da",
+      "links": [
+        "https://svs.gsfc.nasa.gov/vis/a010000/a015100/a015121/15121_HUBROM_WIDE_PRINT.jpg"
+      ],
+      "media": "video",
+      "source": "svs",
+      "video_url": "https://svs.gsfc.nasa.gov/vis/a010000/a015100/a015121/15121_HUBROM_4K_MP4.mp4",
+      "duration_s": 338.5,
+      "width": 3840,
+      "height": 2160,
+      "credit_line": "NASA's Scientific Visualization Studio",
+      "page": "https://svs.gsfc.nasa.gov/15121/"
+    },
+    {
+      "index": 4,
+      "file": "bolumler/2026-12-01-did-venus-eat-its-own-moon-two-2026-studies-kane-a/adaylar/scene_053/aday_4.jpg",
+      "nasa_id": "SVS-15115",
+      "title": "Giant Cosmic Cat Spotted!",
+      "center": "NASA SVS",
+      "date": "2026-10-29",
+      "description": "Pspspsp! Just in time for Halloween, NASA’s Hubble and James Webb Space Telescopes recently stared at an eerie star-forming scene within the Carina Nebula, a massive gas and dust cloud located approximately 7,500 light-years away from Earth.The two telescopes offer complementary views of the shadowy",
+      "links": [
+        "https://svs.gsfc.nasa.gov/vis/a010000/a015100/a015115/15115_CAT_WIDE_PRINT.jpg"
+      ],
+      "media": "video",
+      "source": "svs",
+      "video_url": "https://svs.gsfc.nasa.gov/vis/a010000/a015100/a015115/15115_CAT_WIDE_MP4.mp4",
+      "duration_s": 133.6,
+      "width": 1920,
+      "height": 1080,
+      "credit_line": "NASA's Scientific Visualization Studio",
+      "page": "https://svs.gsfc.nasa.gov/15115/"
+    },
+    {
+      "index": 5,
+      "file": "bolumler/2026-12-01-did-venus-eat-its-own-moon-two-2026-studies-kane-a/adaylar/scene_053/aday_5.jpg",
+      "nasa_id": "PIA05982",
+      "title": "Saturn from Far and Near Hubble Space Telescope",
+      "center": "JPL",
+      "date": "2004-05-26",
+      "description": "Saturn from Far and Near Hubble Space Telescope",
+      "links": [
+        "https://images-assets.nasa.gov/image/PIA05982/PIA05982~medium.jpg",
+        "https://images-assets.nasa.gov/image/PIA05982/PIA05982~small.jpg",
+        "https://images-assets.nasa.gov/image/PIA05982/PIA05982~thumb.jpg",
+        "https://images-assets.nasa.gov/image/PIA05982/PIA05982~orig.jpg"
+      ],
+      "media": "photo",
+      "source": "nasa"
+    },
+    {
+      "index": 6,
+      "file": "bolumler/2026-12-01-did-venus-eat-its-own-moon-two-2026-studies-kane-a/adaylar/scene_053/aday_6.jpg",
+      "nasa_id": "PIA01267",
+      "title": "Hubble Space Telescope Resolves Volcanoes on Io",
+      "center": "JPL",
+      "date": "1998-05-02",
+      "description": "Hubble Space Telescope Resolves Volcanoes on Io",
+      "links": [
+        "https://images-assets.nasa.gov/image/PIA01267/PIA01267~thumb.jpg",
+        "https://images-assets.nasa.gov/image/PIA01267/PIA01267~orig.jpg"
+      ],
+      "media": "photo",
+      "source": "nasa"
+    }
+  ]
+}

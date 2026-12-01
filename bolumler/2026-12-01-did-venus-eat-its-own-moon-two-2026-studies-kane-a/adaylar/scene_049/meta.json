@@ -1,0 +1,172 @@
+{
+  "scene_id": 49,
+  "media": "video",
+  "scene_duration_s": 9.0,
+  "narration": "Slow, patient tides could finish the job. What made the moon, and what flipped the spin, is still open.",
+  "visual_brief": "Parker Solar Probe view of Venus passing in colour, vast and unresolved.",
+  "purpose": "outro",
+  "nasa_query": "Parker Solar Probe Venus",
+  "candidates": [
+    {
+      "index": 0,
+      "file": "bolumler/2026-12-01-did-venus-eat-its-own-moon-two-2026-studies-kane-a/adaylar/scene_049/aday_0.jpg",
+      "nasa_id": "JPL-20241101-WHATSUf-0001-Whats_Up_November_2024cc",
+      "title": "What's Up: November 2024 Skywatching Tips from NASA",
+      "center": "JPL",
+      "date": "2024-11-01",
+      "description": "What are some skywatching highlights in November 2024? This month, catch planetary views of Saturn, Jupiter, and Mars, witness a close pass of the Parker Solar Probe by Venus, and get ready for an occultation of the bright star Spica by the Moon. Additional information about topics covered in this e",
+      "links": [
+        "https://images-assets.nasa.gov/video/JPL-20241101-WHATSUf-0001-Whats_Up_November_2024cc/JPL-20241101-WHATSUf-0001-Whats_Up_November_2024cc~large.jpg",
+        "https://images-assets.nasa.gov/video/JPL-20241101-WHATSUf-0001-Whats_Up_November_2024cc/JPL-20241101-WHATSUf-0001-Whats_Up_November_2024cc~medium.jpg",
+        "https://images-assets.nasa.gov/video/JPL-20241101-WHATSUf-0001-Whats_Up_November_2024cc/JPL-20241101-WHATSUf-0001-Whats_Up_November_2024cc~small.jpg",
+        "https://images-assets.nasa.gov/video/JPL-20241101-WHATSUf-0001-Whats_Up_November_2024cc/JPL-20241101-WHATSUf-0001-Whats_Up_November_2024cc~thumb.jpg"
+      ],
+      "media": "video",
+      "source": "nasa-video",
+      "mp4": [
+        "http://images-assets.nasa.gov/video/JPL-20241101-WHATSUf-0001-Whats_Up_November_2024cc/JPL-20241101-WHATSUf-0001-Whats_Up_November_2024cc~large.mp4",
+        "http://images-assets.nasa.gov/video/JPL-20241101-WHATSUf-0001-Whats_Up_November_2024cc/JPL-20241101-WHATSUf-0001-Whats_Up_November_2024cc~medium.mp4",
+        "http://images-assets.nasa.gov/video/JPL-20241101-WHATSUf-0001-Whats_Up_November_2024cc/JPL-20241101-WHATSUf-0001-Whats_Up_November_2024cc~mobile.mp4",
+        "http://images-assets.nasa.gov/video/JPL-20241101-WHATSUf-0001-Whats_Up_November_2024cc/JPL-20241101-WHATSUf-0001-Whats_Up_November_2024cc~small.mp4",
+        "http://images-assets.nasa.gov/video/JPL-20241101-WHATSUf-0001-Whats_Up_November_2024cc/JPL-20241101-WHATSUf-0001-Whats_Up_November_2024cc~preview.mp4",
+        "http://images-assets.nasa.gov/video/JPL-20241101-WHATSUf-0001-Whats_Up_November_2024cc/JPL-20241101-WHATSUf-0001-Whats_Up_November_2024cc~orig.mp4",
+        "http://images-assets.nasa.gov/video/JPL-20241101-WHATSUf-0001-Whats_Up_November_2024cc/JPL-20241101-WHATSUf-0001-Whats_Up_November_2024cc~orig.mp4"
+      ],
+      "duration_s": 300.1,
+      "width": 1920,
+      "height": 1080
+    },
+    {
+      "index": 1,
+      "file": "bolumler/2026-12-01-did-venus-eat-its-own-moon-two-2026-studies-kane-a/adaylar/scene_049/aday_1.jpg",
+      "nasa_id": "GSFC_20180808_Parker_m13017_SolarProbe",
+      "title": "It's Surprisingly Hard to Go to the Sun",
+      "center": "GSFC",
+      "date": "2018-08-08",
+      "description": "The Sun contains 99.8 percent of the mass in our solar system. Its gravitational pull is what keeps everything here, from tiny Mercury to the gas giants to the Oort Cloud, 186 billion miles away. But even though the Sun has such a powerful pull, it's surprisingly hard to actually go to the Sun: It t",
+      "links": [
+        "https://images-assets.nasa.gov/video/GSFC_20180808_Parker_m13017_SolarProbe/GSFC_20180808_Parker_m13017_SolarProbe~large.jpg",
+        "https://images-assets.nasa.gov/video/GSFC_20180808_Parker_m13017_SolarProbe/GSFC_20180808_Parker_m13017_SolarProbe~medium.jpg",
+        "https://images-assets.nasa.gov/video/GSFC_20180808_Parker_m13017_SolarProbe/GSFC_20180808_Parker_m13017_SolarProbe~small.jpg",
+        "https://images-assets.nasa.gov/video/GSFC_20180808_Parker_m13017_SolarProbe/GSFC_20180808_Parker_m13017_SolarProbe~thumb.jpg"
+      ],
+      "media": "video",
+      "source": "nasa-video",
+      "mp4": [
+        "http://images-assets.nasa.gov/video/GSFC_20180808_Parker_m13017_SolarProbe/GSFC_20180808_Parker_m13017_SolarProbe~large.mp4",
+        "http://images-assets.nasa.gov/video/GSFC_20180808_Parker_m13017_SolarProbe/GSFC_20180808_Parker_m13017_SolarProbe~medium.mp4",
+        "http://images-assets.nasa.gov/video/GSFC_20180808_Parker_m13017_SolarProbe/GSFC_20180808_Parker_m13017_SolarProbe~mobile.mp4",
+        "http://images-assets.nasa.gov/video/GSFC_20180808_Parker_m13017_SolarProbe/GSFC_20180808_Parker_m13017_SolarProbe~small.mp4",
+        "http://images-assets.nasa.gov/video/GSFC_20180808_Parker_m13017_SolarProbe/GSFC_20180808_Parker_m13017_SolarProbe~preview.mp4",
+        "http://images-assets.nasa.gov/video/GSFC_20180808_Parker_m13017_SolarProbe/GSFC_20180808_Parker_m13017_SolarProbe~orig.mp4"
+      ],
+      "duration_s": 143.8,
+      "width": 1920,
+      "height": 1080
+    },
+    {
+      "index": 2,
+      "file": "bolumler/2026-12-01-did-venus-eat-its-own-moon-two-2026-studies-kane-a/adaylar/scene_049/aday_2.jpg",
+      "nasa_id": "Fine-Tuning the James Webb Space Telescope on This Week @NASA – February 11, 2022",
+      "title": "Fine-Tuning the James Webb Space Telescope on This Week @NASA – February 11, 2022",
+      "center": "HQ",
+      "date": "2022-02-11",
+      "description": "Fine-tuning the James Webb Space Telescope, a different view of Venus, and the science on an upcoming space station resupply mission … a few of the stories to tell you about – This Week at NASA!",
+      "links": [
+        "https://images-assets.nasa.gov/video/Fine-Tuning the James Webb Space Telescope on This Week @NASA – February 11, 2022/Fine-Tuning the James Webb Space Telescope on This Week @NASA – February 11, 2022~large.jpg",
+        "https://images-assets.nasa.gov/video/Fine-Tuning the James Webb Space Telescope on This Week @NASA – February 11, 2022/Fine-Tuning the James Webb Space Telescope on This Week @NASA – February 11, 2022~medium.jpg",
+        "https://images-assets.nasa.gov/video/Fine-Tuning the James Webb Space Telescope on This Week @NASA – February 11, 2022/Fine-Tuning the James Webb Space Telescope on This Week @NASA – February 11, 2022~small.jpg",
+        "https://images-assets.nasa.gov/video/Fine-Tuning the James Webb Space Telescope on This Week @NASA – February 11, 2022/Fine-Tuning the James Webb Space Telescope on This Week @NASA – February 11, 2022~thumb.jpg"
+      ],
+      "media": "video",
+      "source": "nasa-video",
+      "mp4": [
+        "http://images-assets.nasa.gov/video/Fine-Tuning the James Webb Space Telescope on This Week @NASA – February 11, 2022/Fine-Tuning the James Webb Space Telescope on This Week @NASA – February 11, 2022~large.mp4",
+        "http://images-assets.nasa.gov/video/Fine-Tuning the James Webb Space Telescope on This Week @NASA – February 11, 2022/Fine-Tuning the James Webb Space Telescope on This Week @NASA – February 11, 2022~medium.mp4",
+        "http://images-assets.nasa.gov/video/Fine-Tuning the James Webb Space Telescope on This Week @NASA – February 11, 2022/Fine-Tuning the James Webb Space Telescope on This Week @NASA – February 11, 2022~mobile.mp4",
+        "http://images-assets.nasa.gov/video/Fine-Tuning the James Webb Space Telescope on This Week @NASA – February 11, 2022/Fine-Tuning the James Webb Space Telescope on This Week @NASA – February 11, 2022~small.mp4",
+        "http://images-assets.nasa.gov/video/Fine-Tuning the James Webb Space Telescope on This Week @NASA – February 11, 2022/Fine-Tuning the James Webb Space Telescope on This Week @NASA – February 11, 2022~preview.mp4",
+        "http://images-assets.nasa.gov/video/Fine-Tuning the James Webb Space Telescope on This Week @NASA – February 11, 2022/Fine-Tuning the James Webb Space Telescope on This Week @NASA – February 11, 2022~orig.mp4"
+      ],
+      "duration_s": 208.4,
+      "width": 1920,
+      "height": 1080
+    },
+    {
+      "index": 3,
+      "file": "bolumler/2026-12-01-did-venus-eat-its-own-moon-two-2026-studies-kane-a/adaylar/scene_049/aday_3.jpg",
+      "nasa_id": "SVS-5534",
+      "title": "Parker Solar Probe - Extended Mission",
+      "center": "NASA SVS",
+      "date": "2025-06-18",
+      "description": "After it's ultimate perihelion in December 2024, the Parker Solar Probe will continue it's orbits around the Sun. This visualization presents a projection of it's current orbit through 2029.",
+      "links": [
+        "https://svs.gsfc.nasa.gov/vis/a000000/a005500/a005534/ParkerSPExtendedTourView1HAEAUclockSlate_EarthTargetHD108001200.jpg"
+      ],
+      "media": "video",
+      "source": "svs",
+      "video_url": "https://svs.gsfc.nasa.gov/vis/a000000/a005500/a005534/ParkerSPExtended.top.HAE.AU.clockSlate_EarthTarget.HD1080_p30.mp4",
+      "duration_s": 408.9,
+      "width": 1920,
+      "height": 1080,
+      "credit_line": "NASA's Scientific Visualization Studio",
+      "page": "https://svs.gsfc.nasa.gov/5534/"
+    },
+    {
+      "index": 4,
+      "file": "bolumler/2026-12-01-did-venus-eat-its-own-moon-two-2026-studies-kane-a/adaylar/scene_049/aday_4.jpg",
+      "nasa_id": "SVS-5443",
+      "title": "Heliophysics Sentinels 2024",
+      "center": "NASA SVS",
+      "date": "2024-12-17",
+      "description": "There have been some changes since the 2022 Heliophysics Fleet. AIM and ICON have been decommissioned while two other instruments have been added. AWE is an instrument mounted on the ISS, and RAD is a particle detector on the Curiosity Mars rover. As of Winter 2024, here's a tour of the NASA Helioph",
+      "links": [
+        "https://svs.gsfc.nasa.gov/vis/a000000/a005400/a005443/Sentinels2024.NearEarth.GSE.AU.clockSlate_CRTT.HD1080.02400_print.jpg"
+      ],
+      "media": "video",
+      "source": "svs",
+      "video_url": "https://svs.gsfc.nasa.gov/vis/a000000/a005400/a005443/Sentinels2024.NearEarth.GSE.AU.clockSlate_CRTT.UHD3840_2160p30.mp4",
+      "duration_s": 80.6,
+      "width": 3840,
+      "height": 2160,
+      "credit_line": "NASA's Scientific Visualization Studio",
+      "page": "https://svs.gsfc.nasa.gov/5443/"
+    },
+    {
+      "index": 5,
+      "file": "bolumler/2026-12-01-did-venus-eat-its-own-moon-two-2026-studies-kane-a/adaylar/scene_049/aday_5.jpg",
+      "nasa_id": "KSC-20180419-PH_KLS01_0054",
+      "title": "Parker Solar Probe Antenna Deployment",
+      "center": "KSC",
+      "date": "2018-04-19",
+      "description": "Antenna's on NASA's Parker Solar Probe are deployed for testing at the Astrotech processing facility in Titusville, Florida, near NASA's Kennedy Space Center on Thursday, April 19, 2018. The Parker Solar Probe will launch on a United Launch Alliance Delta IV Heavy rocket from Space Launch Complex 37",
+      "links": [
+        "https://images-assets.nasa.gov/image/KSC-20180419-PH_KLS01_0054/KSC-20180419-PH_KLS01_0054~medium.jpg",
+        "https://images-assets.nasa.gov/image/KSC-20180419-PH_KLS01_0054/KSC-20180419-PH_KLS01_0054~small.jpg",
+        "https://images-assets.nasa.gov/image/KSC-20180419-PH_KLS01_0054/KSC-20180419-PH_KLS01_0054~thumb.jpg",
+        "https://images-assets.nasa.gov/image/KSC-20180419-PH_KLS01_0054/KSC-20180419-PH_KLS01_0054~large.jpg",
+        "https://images-assets.nasa.gov/image/KSC-20180419-PH_KLS01_0054/KSC-20180419-PH_KLS01_0054~orig.jpg"
+      ],
+      "media": "photo",
+      "source": "nasa"
+    },
+    {
+      "index": 6,
+      "file": "bolumler/2026-12-01-did-venus-eat-its-own-moon-two-2026-studies-kane-a/adaylar/scene_049/aday_6.jpg",
+      "nasa_id": "KSC-20180419-PH_KLS01_0047",
+      "title": "Parker Solar Probe Antenna Deployment",
+      "center": "KSC",
+      "date": "2018-04-19",
+      "description": "Antenna's on NASA's Parker Solar Probe are deployed for testing at the Astrotech processing facility in Titusville, Florida, near NASA's Kennedy Space Center on Thursday, April 19, 2018. The Parker Solar Probe will launch on a United Launch Alliance Delta IV Heavy rocket from Space Launch Complex 37",
+      "links": [
+        "https://images-assets.nasa.gov/image/KSC-20180419-PH_KLS01_0047/KSC-20180419-PH_KLS01_0047~medium.jpg",
+        "https://images-assets.nasa.gov/image/KSC-20180419-PH_KLS01_0047/KSC-20180419-PH_KLS01_0047~small.jpg",
+        "https://images-assets.nasa.gov/image/KSC-20180419-PH_KLS01_0047/KSC-20180419-PH_KLS01_0047~thumb.jpg",
+        "https://images-assets.nasa.gov/image/KSC-20180419-PH_KLS01_0047/KSC-20180419-PH_KLS01_0047~large.jpg",
+        "https://images-assets.nasa.gov/image/KSC-20180419-PH_KLS01_0047/KSC-20180419-PH_KLS01_0047~orig.jpg"
+      ],
+      "media": "photo",
+      "source": "nasa"
+    }
+  ]
+}

@@ -1,0 +1,171 @@
+{
+  "scene_id": 43,
+  "media": "video",
+  "scene_duration_s": 8.0,
+  "narration": "Variations on the impact idea have also been proposed. Simulations say these routes are physically possible.",
+  "visual_brief": "Cosmic cutaway: colourful protoplanetary collision debris cloud animation.",
+  "purpose": "cutaway",
+  "nasa_query": "planet formation",
+  "candidates": [
+    {
+      "index": 0,
+      "file": "bolumler/2026-12-01-did-venus-eat-its-own-moon-two-2026-studies-kane-a/adaylar/scene_043/aday_0.jpg",
+      "nasa_id": "GSFC_20100722_Hubble_m10619_Exoplanets",
+      "title": "20 Years of Hubble Science: Exoplanets",
+      "center": "GSFC",
+      "date": "2010-07-22",
+      "description": "This video series focuses on two areas of science that the Hubble Space Telescope has helped advance: thee formation and evolution of galaxies and detection of extrasolar planets.",
+      "links": [
+        "https://images-assets.nasa.gov/video/GSFC_20100722_Hubble_m10619_Exoplanets/GSFC_20100722_Hubble_m10619_Exoplanets~large.jpg",
+        "https://images-assets.nasa.gov/video/GSFC_20100722_Hubble_m10619_Exoplanets/GSFC_20100722_Hubble_m10619_Exoplanets~medium.jpg",
+        "https://images-assets.nasa.gov/video/GSFC_20100722_Hubble_m10619_Exoplanets/GSFC_20100722_Hubble_m10619_Exoplanets~small.jpg",
+        "https://images-assets.nasa.gov/video/GSFC_20100722_Hubble_m10619_Exoplanets/GSFC_20100722_Hubble_m10619_Exoplanets~thumb.jpg"
+      ],
+      "media": "video",
+      "source": "nasa-video",
+      "mp4": [
+        "http://images-assets.nasa.gov/video/GSFC_20100722_Hubble_m10619_Exoplanets/GSFC_20100722_Hubble_m10619_Exoplanets~large.mp4",
+        "http://images-assets.nasa.gov/video/GSFC_20100722_Hubble_m10619_Exoplanets/GSFC_20100722_Hubble_m10619_Exoplanets~medium.mp4",
+        "http://images-assets.nasa.gov/video/GSFC_20100722_Hubble_m10619_Exoplanets/GSFC_20100722_Hubble_m10619_Exoplanets~mobile.mp4",
+        "http://images-assets.nasa.gov/video/GSFC_20100722_Hubble_m10619_Exoplanets/GSFC_20100722_Hubble_m10619_Exoplanets~small.mp4",
+        "http://images-assets.nasa.gov/video/GSFC_20100722_Hubble_m10619_Exoplanets/GSFC_20100722_Hubble_m10619_Exoplanets~preview.mp4",
+        "http://images-assets.nasa.gov/video/GSFC_20100722_Hubble_m10619_Exoplanets/GSFC_20100722_Hubble_m10619_Exoplanets~orig.mp4"
+      ],
+      "duration_s": 193.9,
+      "width": 1280,
+      "height": 720
+    },
+    {
+      "index": 1,
+      "file": "bolumler/2026-12-01-did-venus-eat-its-own-moon-two-2026-studies-kane-a/adaylar/scene_043/aday_1.jpg",
+      "nasa_id": "JPL-20220429-EMITf-0001-EMIT Mission Overview",
+      "title": "What Is NASA’s Earth Surface Mineral Dust Source Investigation (EMIT)? (Mission Overview)",
+      "center": "JPL",
+      "date": "2022-04-29",
+      "description": "Soon to be operating from the International Space Station, NASA’s Earth Surface Mineral Dust Source Investigation (EMIT) mission will comprehensively measure the mineral composition of Earth’s mineral dust source regions to help scientists understand how dust particles carried by wind heat or cool o",
+      "links": [
+        "https://images-assets.nasa.gov/video/JPL-20220429-EMITf-0001-EMIT Mission Overview/JPL-20220429-EMITf-0001-EMIT Mission Overview~large.jpg",
+        "https://images-assets.nasa.gov/video/JPL-20220429-EMITf-0001-EMIT Mission Overview/JPL-20220429-EMITf-0001-EMIT Mission Overview~medium.jpg",
+        "https://images-assets.nasa.gov/video/JPL-20220429-EMITf-0001-EMIT Mission Overview/JPL-20220429-EMITf-0001-EMIT Mission Overview~small.jpg",
+        "https://images-assets.nasa.gov/video/JPL-20220429-EMITf-0001-EMIT Mission Overview/JPL-20220429-EMITf-0001-EMIT Mission Overview~thumb.jpg"
+      ],
+      "media": "video",
+      "source": "nasa-video",
+      "mp4": [
+        "http://images-assets.nasa.gov/video/JPL-20220429-EMITf-0001-EMIT Mission Overview/JPL-20220429-EMITf-0001-EMIT Mission Overview~large.mp4",
+        "http://images-assets.nasa.gov/video/JPL-20220429-EMITf-0001-EMIT Mission Overview/JPL-20220429-EMITf-0001-EMIT Mission Overview~medium.mp4",
+        "http://images-assets.nasa.gov/video/JPL-20220429-EMITf-0001-EMIT Mission Overview/JPL-20220429-EMITf-0001-EMIT Mission Overview~mobile.mp4",
+        "http://images-assets.nasa.gov/video/JPL-20220429-EMITf-0001-EMIT Mission Overview/JPL-20220429-EMITf-0001-EMIT Mission Overview~small.mp4",
+        "http://images-assets.nasa.gov/video/JPL-20220429-EMITf-0001-EMIT Mission Overview/JPL-20220429-EMITf-0001-EMIT Mission Overview~preview.mp4",
+        "http://images-assets.nasa.gov/video/JPL-20220429-EMITf-0001-EMIT Mission Overview/JPL-20220429-EMITf-0001-EMIT Mission Overview~orig.mp4"
+      ],
+      "duration_s": 179.0,
+      "width": 3840,
+      "height": 2160
+    },
+    {
+      "index": 2,
+      "file": "bolumler/2026-12-01-did-venus-eat-its-own-moon-two-2026-studies-kane-a/adaylar/scene_043/aday_2.jpg",
+      "nasa_id": "ARC-20221004-AAV3443-MoonOrigin-Social-NASAWeb-1080p",
+      "title": "New Supercomputer Simulation Sheds Light on Moon’s Origin",
+      "center": "ARC",
+      "date": "2022-10-04",
+      "description": "A new NASA and Durham University simulation puts forth a different theory of the Moon’s origin – the Moon may have formed in a matter of hours, when material from the Earth and a Mars sized-body were launched directly into orbit after the impact. The simulations used in this research are some of the",
+      "links": [
+        "https://images-assets.nasa.gov/video/ARC-20221004-AAV3443-MoonOrigin-Social-NASAWeb-1080p/ARC-20221004-AAV3443-MoonOrigin-Social-NASAWeb-1080p~large.jpg",
+        "https://images-assets.nasa.gov/video/ARC-20221004-AAV3443-MoonOrigin-Social-NASAWeb-1080p/ARC-20221004-AAV3443-MoonOrigin-Social-NASAWeb-1080p~medium.jpg",
+        "https://images-assets.nasa.gov/video/ARC-20221004-AAV3443-MoonOrigin-Social-NASAWeb-1080p/ARC-20221004-AAV3443-MoonOrigin-Social-NASAWeb-1080p~small.jpg",
+        "https://images-assets.nasa.gov/video/ARC-20221004-AAV3443-MoonOrigin-Social-NASAWeb-1080p/ARC-20221004-AAV3443-MoonOrigin-Social-NASAWeb-1080p~thumb.jpg"
+      ],
+      "media": "video",
+      "source": "nasa-video",
+      "mp4": [
+        "http://images-assets.nasa.gov/video/ARC-20221004-AAV3443-MoonOrigin-Social-NASAWeb-1080p/ARC-20221004-AAV3443-MoonOrigin-Social-NASAWeb-1080p~large.mp4",
+        "http://images-assets.nasa.gov/video/ARC-20221004-AAV3443-MoonOrigin-Social-NASAWeb-1080p/ARC-20221004-AAV3443-MoonOrigin-Social-NASAWeb-1080p~medium.mp4",
+        "http://images-assets.nasa.gov/video/ARC-20221004-AAV3443-MoonOrigin-Social-NASAWeb-1080p/ARC-20221004-AAV3443-MoonOrigin-Social-NASAWeb-1080p~mobile.mp4",
+        "http://images-assets.nasa.gov/video/ARC-20221004-AAV3443-MoonOrigin-Social-NASAWeb-1080p/ARC-20221004-AAV3443-MoonOrigin-Social-NASAWeb-1080p~small.mp4",
+        "http://images-assets.nasa.gov/video/ARC-20221004-AAV3443-MoonOrigin-Social-NASAWeb-1080p/ARC-20221004-AAV3443-MoonOrigin-Social-NASAWeb-1080p~preview.mp4",
+        "http://images-assets.nasa.gov/video/ARC-20221004-AAV3443-MoonOrigin-Social-NASAWeb-1080p/ARC-20221004-AAV3443-MoonOrigin-Social-NASAWeb-1080p~orig.mp4"
+      ],
+      "duration_s": 110.9,
+      "width": 1920,
+      "height": 1080
+    },
+    {
+      "index": 3,
+      "file": "bolumler/2026-12-01-did-venus-eat-its-own-moon-two-2026-studies-kane-a/adaylar/scene_043/aday_3.jpg",
+      "nasa_id": "SVS-13948",
+      "title": "Designing Lucy’s Path to the Trojan Asteroids",
+      "center": "NASA SVS",
+      "date": "2021-10-05",
+      "description": "Explore Lucy’s journey to one main-belt asteroid and seven Jupiter Trojans.Complete transcript available.Universal Production Music: “Ocean Simulation” & “The Sequencer Paradox” by Laetitia Frenod; “The Chess Game” by David James Elliott & Martin Gratton; “Tale of Time” by Markus GleissnerWatch this",
+      "links": [
+        "https://svs.gsfc.nasa.gov/vis/a010000/a013900/a013948/DesigningLucyPreview_print.jpg"
+      ],
+      "media": "video",
+      "source": "svs",
+      "video_url": "https://svs.gsfc.nasa.gov/vis/a010000/a013900/a013948/13948_Designing_Lucy_YouTube.mp4",
+      "duration_s": 387.9,
+      "width": 3840,
+      "height": 2160,
+      "credit_line": "NASA's Scientific Visualization Studio",
+      "page": "https://svs.gsfc.nasa.gov/13948/"
+    },
+    {
+      "index": 4,
+      "file": "bolumler/2026-12-01-did-venus-eat-its-own-moon-two-2026-studies-kane-a/adaylar/scene_043/aday_4.jpg",
+      "nasa_id": "SVS-4317",
+      "title": "Exoplanet Disks In Formation",
+      "center": "NASA SVS",
+      "date": "2015-06-25",
+      "description": "This visualization provides a full 360-degree rotating tour of the disk, face-on to edge-on and back. || NesvoldDiskMergeOrtho.brightness_orbit.0000_print.jpg (1024x576) [108.8 KB] || NesvoldDiskMergeOrtho.brightness_orbit.0000_searchweb.png (320x180) [41.0 KB] || NesvoldDiskMergeOrtho.brightness_or",
+      "links": [
+        "https://svs.gsfc.nasa.gov/vis/a000000/a004300/a004317/NesvoldDiskMergeOrtho.brightness_orbit.0000_print.jpg"
+      ],
+      "media": "video",
+      "source": "svs",
+      "video_url": "https://svs.gsfc.nasa.gov/vis/a000000/a004300/a004317/NesvoldDiskMergeOrtho_1080p30.mp4",
+      "duration_s": 20.0,
+      "width": 1920,
+      "height": 1080,
+      "credit_line": "NASA's Scientific Visualization Studio",
+      "page": "https://svs.gsfc.nasa.gov/4317/"
+    },
+    {
+      "index": 5,
+      "file": "bolumler/2026-12-01-did-venus-eat-its-own-moon-two-2026-studies-kane-a/adaylar/scene_043/aday_5.jpg",
+      "nasa_id": "PIA16212",
+      "title": "Scenarios for the Evolution of Asteroid Belts",
+      "center": "JPL",
+      "date": "2012-11-01",
+      "description": "This illustration shows three possible scenarios for the evolution of asteroid belts. At the top, a Jupiter-size planet migrates through the asteroid belt, scattering material and inhibiting the formation of life on planets.",
+      "links": [
+        "https://images-assets.nasa.gov/image/PIA16212/PIA16212~medium.jpg",
+        "https://images-assets.nasa.gov/image/PIA16212/PIA16212~small.jpg",
+        "https://images-assets.nasa.gov/image/PIA16212/PIA16212~thumb.jpg",
+        "https://images-assets.nasa.gov/image/PIA16212/PIA16212~large.jpg",
+        "https://images-assets.nasa.gov/image/PIA16212/PIA16212~orig.jpg"
+      ],
+      "media": "photo",
+      "source": "nasa"
+    },
+    {
+      "index": 6,
+      "file": "bolumler/2026-12-01-did-venus-eat-its-own-moon-two-2026-studies-kane-a/adaylar/scene_043/aday_6.jpg",
+      "nasa_id": "PIA03048",
+      "title": "Sowing the Seeds of Planets? Artist Concept",
+      "center": "JPL",
+      "date": "2005-10-20",
+      "description": "This artist concept shows microscopic crystals in the dusty disk surrounding a brown dwarf, or failed star. The crystals, made up of a green mineral found on Earth called olivine, are thought to help seed the formation of planets.",
+      "links": [
+        "https://images-assets.nasa.gov/image/PIA03048/PIA03048~medium.jpg",
+        "https://images-assets.nasa.gov/image/PIA03048/PIA03048~small.jpg",
+        "https://images-assets.nasa.gov/image/PIA03048/PIA03048~thumb.jpg",
+        "https://images-assets.nasa.gov/image/PIA03048/PIA03048~large.jpg",
+        "https://images-assets.nasa.gov/image/PIA03048/PIA03048~orig.jpg"
+      ],
+      "media": "photo",
+      "source": "nasa"
+    }
+  ]
+}

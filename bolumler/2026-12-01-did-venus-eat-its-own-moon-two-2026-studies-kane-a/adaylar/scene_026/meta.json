@@ -1,0 +1,80 @@
+{
+  "scene_id": 26,
+  "media": "photo",
+  "scene_duration_s": 9.0,
+  "narration": "One note: despite the headlines, this is a single paper, first posted as a preprint, later published in The Astrophysical Journal.",
+  "visual_brief": "Document-style schematic: one paper icon, arrow from preprint to journal, drawn in hairlines over a dim Venus backdrop.",
+  "purpose": "explain",
+  "nasa_query": "Pioneer Venus orbiter",
+  "candidates": [
+    {
+      "index": 0,
+      "file": "bolumler/2026-12-01-did-venus-eat-its-own-moon-two-2026-studies-kane-a/adaylar/scene_026/aday_0.jpg",
+      "nasa_id": "ARC-1977-AC77-0475-11",
+      "title": "ARC-1977-AC77-0475-11",
+      "center": "ARC",
+      "date": "1977-04-01",
+      "description": "Art By Don Davis Pioneer Venus orbiter in orbit around Venus",
+      "links": [
+        "https://images-assets.nasa.gov/image/ARC-1977-AC77-0475-11/ARC-1977-AC77-0475-11~medium.jpg",
+        "https://images-assets.nasa.gov/image/ARC-1977-AC77-0475-11/ARC-1977-AC77-0475-11~small.jpg",
+        "https://images-assets.nasa.gov/image/ARC-1977-AC77-0475-11/ARC-1977-AC77-0475-11~thumb.jpg",
+        "https://images-assets.nasa.gov/image/ARC-1977-AC77-0475-11/ARC-1977-AC77-0475-11~large.jpg",
+        "https://images-assets.nasa.gov/image/ARC-1977-AC77-0475-11/ARC-1977-AC77-0475-11~orig.jpg"
+      ],
+      "media": "photo",
+      "source": "nasa"
+    },
+    {
+      "index": 1,
+      "file": "bolumler/2026-12-01-did-venus-eat-its-own-moon-two-2026-studies-kane-a/adaylar/scene_026/aday_1.jpg",
+      "nasa_id": "ARC-1981-AC81-0787",
+      "title": "ARC-1981-AC81-0787",
+      "center": "ARC",
+      "date": "1981-12-08",
+      "description": "Artist: Paul Hudson Pioneer Venus Orbiter expected to orbit the planet from 1978 to 1992 when the spacecraft will enter and be destroyed in Venus' upper atmosphere",
+      "links": [
+        "https://images-assets.nasa.gov/image/ARC-1981-AC81-0787/ARC-1981-AC81-0787~thumb.jpg",
+        "https://images-assets.nasa.gov/image/ARC-1981-AC81-0787/ARC-1981-AC81-0787~orig.jpg"
+      ],
+      "media": "photo",
+      "source": "nasa"
+    },
+    {
+      "index": 2,
+      "file": "bolumler/2026-12-01-did-venus-eat-its-own-moon-two-2026-studies-kane-a/adaylar/scene_026/aday_2.jpg",
+      "nasa_id": "ARC-1982-AC82-0178",
+      "title": "ARC-1982-AC82-0178",
+      "center": "ARC",
+      "date": "1982-03-11",
+      "description": "Artist: Fornalski Pioneer Spacecraft Composite 'The Pioneer Family' Probes 6-9, 10, 11 and Venus Orbiter and Multiprobe or Bus (12-13)",
+      "links": [
+        "https://images-assets.nasa.gov/image/ARC-1982-AC82-0178/ARC-1982-AC82-0178~medium.jpg",
+        "https://images-assets.nasa.gov/image/ARC-1982-AC82-0178/ARC-1982-AC82-0178~small.jpg",
+        "https://images-assets.nasa.gov/image/ARC-1982-AC82-0178/ARC-1982-AC82-0178~thumb.jpg",
+        "https://images-assets.nasa.gov/image/ARC-1982-AC82-0178/ARC-1982-AC82-0178~large.jpg",
+        "https://images-assets.nasa.gov/image/ARC-1982-AC82-0178/ARC-1982-AC82-0178~orig.jpg"
+      ],
+      "media": "photo",
+      "source": "nasa"
+    },
+    {
+      "index": 3,
+      "file": "bolumler/2026-12-01-did-venus-eat-its-own-moon-two-2026-studies-kane-a/adaylar/scene_026/aday_3.jpg",
+      "nasa_id": "ARC-1978-A78-0238",
+      "title": "ARC-1978-A78-0238",
+      "center": "ARC",
+      "date": "1978-03-20",
+      "description": "Artist: Rick Guidice Pioneer Venus Mission Artwork: An artist concept of the orbiter and multiprobe approaching Venus are shown here shortly after probes release - Top to bottom - night probe, day probe sounder probe, North probe, followed by the bus (Note: this original painting's orientation is up",
+      "links": [
+        "https://images-assets.nasa.gov/image/ARC-1978-A78-0238/ARC-1978-A78-0238~medium.jpg",
+        "https://images-assets.nasa.gov/image/ARC-1978-A78-0238/ARC-1978-A78-0238~small.jpg",
+        "https://images-assets.nasa.gov/image/ARC-1978-A78-0238/ARC-1978-A78-0238~thumb.jpg",
+        "https://images-assets.nasa.gov/image/ARC-1978-A78-0238/ARC-1978-A78-0238~large.jpg",
+        "https://images-assets.nasa.gov/image/ARC-1978-A78-0238/ARC-1978-A78-0238~orig.jpg"
+      ],
+      "media": "photo",
+      "source": "nasa"
+    }
+  ]
+}

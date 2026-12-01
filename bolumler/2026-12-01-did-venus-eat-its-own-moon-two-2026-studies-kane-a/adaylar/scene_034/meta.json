@@ -1,0 +1,83 @@
+{
+  "scene_id": 34,
+  "media": "photo",
+  "scene_duration_s": 7.0,
+  "narration": "Even today, the spin is not steady. Radar measurements from Goldstone, between 2006 and 2020,",
+  "visual_brief": "The Goldstone Deep Space Network radio dish pointing at the sky, real hardware photo.",
+  "purpose": "evidence",
+  "nasa_query": "Goldstone Deep Space Network",
+  "candidates": [
+    {
+      "index": 0,
+      "file": "bolumler/2026-12-01-did-venus-eat-its-own-moon-two-2026-studies-kane-a/adaylar/scene_034/aday_0.jpg",
+      "nasa_id": "PIA23214",
+      "title": "NASA's Deep Space Network Goldstone Complex",
+      "center": "JPL",
+      "date": "2020-02-11",
+      "description": "Antenna dishes at NASA's Deep Space Network complex in Goldstone, California, photographed on Feb. 11, 2020. https://photojournal.jpl.nasa.gov/catalog/PIA23214",
+      "links": [
+        "https://images-assets.nasa.gov/image/PIA23214/PIA23214~medium.jpg",
+        "https://images-assets.nasa.gov/image/PIA23214/PIA23214~small.jpg",
+        "https://images-assets.nasa.gov/image/PIA23214/PIA23214~thumb.jpg",
+        "https://images-assets.nasa.gov/image/PIA23214/PIA23214~large.jpg",
+        "https://images-assets.nasa.gov/image/PIA23214/PIA23214~orig.jpg"
+      ],
+      "media": "photo",
+      "source": "nasa"
+    },
+    {
+      "index": 1,
+      "file": "bolumler/2026-12-01-did-venus-eat-its-own-moon-two-2026-studies-kane-a/adaylar/scene_034/aday_1.jpg",
+      "nasa_id": "PIA13562",
+      "title": "Old Elevation Bearings",
+      "center": "JPL",
+      "date": "2010-11-03",
+      "description": "The giant Mars antenna at NASA Deep Space Network Goldstone Deep Space Communications Complex replaced four elevation bearings as part of a major refurbishment.",
+      "links": [
+        "https://images-assets.nasa.gov/image/PIA13562/PIA13562~medium.jpg",
+        "https://images-assets.nasa.gov/image/PIA13562/PIA13562~small.jpg",
+        "https://images-assets.nasa.gov/image/PIA13562/PIA13562~thumb.jpg",
+        "https://images-assets.nasa.gov/image/PIA13562/PIA13562~large.jpg",
+        "https://images-assets.nasa.gov/image/PIA13562/PIA13562~orig.jpg"
+      ],
+      "media": "photo",
+      "source": "nasa"
+    },
+    {
+      "index": 2,
+      "file": "bolumler/2026-12-01-did-venus-eat-its-own-moon-two-2026-studies-kane-a/adaylar/scene_034/aday_2.jpg",
+      "nasa_id": "PIA13430",
+      "title": "Checking on the Jacks",
+      "center": "JPL",
+      "date": "2010-11-03",
+      "description": "Workers at NASA Deep Space Network Goldstone Deep Space Communications Complex check on a set of jacks used to raise the upper part of the giant Mars antenna. ",
+      "links": [
+        "https://images-assets.nasa.gov/image/PIA13430/PIA13430~medium.jpg",
+        "https://images-assets.nasa.gov/image/PIA13430/PIA13430~small.jpg",
+        "https://images-assets.nasa.gov/image/PIA13430/PIA13430~thumb.jpg",
+        "https://images-assets.nasa.gov/image/PIA13430/PIA13430~large.jpg",
+        "https://images-assets.nasa.gov/image/PIA13430/PIA13430~orig.jpg"
+      ],
+      "media": "photo",
+      "source": "nasa"
+    },
+    {
+      "index": 3,
+      "file": "bolumler/2026-12-01-did-venus-eat-its-own-moon-two-2026-studies-kane-a/adaylar/scene_034/aday_3.jpg",
+      "nasa_id": "PIA13558",
+      "title": "Stringer Box Going In",
+      "center": "JPL",
+      "date": "2010-11-03",
+      "description": "As part of a major refurbishment for the giant Mars antenna at NASA Deep Space Network Goldstone Deep Space Communications Complex, a stringer box is lowered into place.",
+      "links": [
+        "https://images-assets.nasa.gov/image/PIA13558/PIA13558~medium.jpg",
+        "https://images-assets.nasa.gov/image/PIA13558/PIA13558~small.jpg",
+        "https://images-assets.nasa.gov/image/PIA13558/PIA13558~thumb.jpg",
+        "https://images-assets.nasa.gov/image/PIA13558/PIA13558~large.jpg",
+        "https://images-assets.nasa.gov/image/PIA13558/PIA13558~orig.jpg"
+      ],
+      "media": "photo",
+      "source": "nasa"
+    }
+  ]
+}

@@ -1,0 +1,165 @@
+{
+  "scene_id": 47,
+  "media": "video",
+  "scene_duration_s": 8.0,
+  "narration": "But in that region, tides alone can do the job. No later catastrophic stripping event has to be added.",
+  "visual_brief": "Calm timelapse of Earth tides and ocean glow, slow patient forces.",
+  "purpose": "cutaway",
+  "nasa_query": "Earth ocean currents",
+  "candidates": [
+    {
+      "index": 0,
+      "file": "bolumler/2026-12-01-did-venus-eat-its-own-moon-two-2026-studies-kane-a/adaylar/scene_047/aday_0.jpg",
+      "nasa_id": "GSFC_20170526_ElNino_m12601_3D",
+      "title": "A 3D Look at the 2015 El Niño",
+      "center": "GSFC",
+      "date": "2017-05-26",
+      "description": "El Niño is a recurring climate pattern characterized by warmer than usual ocean temperatures in the equatorial Pacific. Two back-to-back 3-D visualizations track the changes in ocean temperatures and currents, respectively, throughout the life cycle of the 2015-2016 El Niño event, chronicling its in",
+      "links": [
+        "https://images-assets.nasa.gov/video/GSFC_20170526_ElNino_m12601_3D/GSFC_20170526_ElNino_m12601_3D~large.jpg",
+        "https://images-assets.nasa.gov/video/GSFC_20170526_ElNino_m12601_3D/GSFC_20170526_ElNino_m12601_3D~medium.jpg",
+        "https://images-assets.nasa.gov/video/GSFC_20170526_ElNino_m12601_3D/GSFC_20170526_ElNino_m12601_3D~small.jpg",
+        "https://images-assets.nasa.gov/video/GSFC_20170526_ElNino_m12601_3D/GSFC_20170526_ElNino_m12601_3D~thumb.jpg"
+      ],
+      "media": "video",
+      "source": "nasa-video",
+      "mp4": [
+        "http://images-assets.nasa.gov/video/GSFC_20170526_ElNino_m12601_3D/GSFC_20170526_ElNino_m12601_3D~large.mp4",
+        "http://images-assets.nasa.gov/video/GSFC_20170526_ElNino_m12601_3D/GSFC_20170526_ElNino_m12601_3D~medium.mp4",
+        "http://images-assets.nasa.gov/video/GSFC_20170526_ElNino_m12601_3D/GSFC_20170526_ElNino_m12601_3D~mobile.mp4",
+        "http://images-assets.nasa.gov/video/GSFC_20170526_ElNino_m12601_3D/GSFC_20170526_ElNino_m12601_3D~small.mp4",
+        "http://images-assets.nasa.gov/video/GSFC_20170526_ElNino_m12601_3D/GSFC_20170526_ElNino_m12601_3D~preview.mp4",
+        "http://images-assets.nasa.gov/video/GSFC_20170526_ElNino_m12601_3D/GSFC_20170526_ElNino_m12601_3D~orig.mp4"
+      ],
+      "duration_s": 79.0,
+      "width": 3840,
+      "height": 2160
+    },
+    {
+      "index": 1,
+      "file": "bolumler/2026-12-01-did-venus-eat-its-own-moon-two-2026-studies-kane-a/adaylar/scene_047/aday_1.jpg",
+      "nasa_id": "GSFC_20111012_BF_m10849_Bottom_Ocean",
+      "title": "Meanwhile, At the Bottom of the Ocean",
+      "center": "GSFC",
+      "date": "2011-10-12",
+      "description": "The Ben Franklin mission has been forgotten by time, overshadowed by the concurrent Apollo 11 mission. However, the scientific findings obtained by the six aquanauts has provided a foundation for understanding the Gulf Stream and ocean currents.",
+      "links": [
+        "https://images-assets.nasa.gov/video/GSFC_20111012_BF_m10849_Bottom_Ocean/GSFC_20111012_BF_m10849_Bottom_Ocean~large.jpg",
+        "https://images-assets.nasa.gov/video/GSFC_20111012_BF_m10849_Bottom_Ocean/GSFC_20111012_BF_m10849_Bottom_Ocean~medium.jpg",
+        "https://images-assets.nasa.gov/video/GSFC_20111012_BF_m10849_Bottom_Ocean/GSFC_20111012_BF_m10849_Bottom_Ocean~small.jpg",
+        "https://images-assets.nasa.gov/video/GSFC_20111012_BF_m10849_Bottom_Ocean/GSFC_20111012_BF_m10849_Bottom_Ocean~thumb.jpg"
+      ],
+      "media": "video",
+      "source": "nasa-video",
+      "mp4": [
+        "http://images-assets.nasa.gov/video/GSFC_20111012_BF_m10849_Bottom_Ocean/GSFC_20111012_BF_m10849_Bottom_Ocean~medium.mp4",
+        "http://images-assets.nasa.gov/video/GSFC_20111012_BF_m10849_Bottom_Ocean/GSFC_20111012_BF_m10849_Bottom_Ocean~mobile.mp4",
+        "http://images-assets.nasa.gov/video/GSFC_20111012_BF_m10849_Bottom_Ocean/GSFC_20111012_BF_m10849_Bottom_Ocean~small.mp4",
+        "http://images-assets.nasa.gov/video/GSFC_20111012_BF_m10849_Bottom_Ocean/GSFC_20111012_BF_m10849_Bottom_Ocean~preview.mp4",
+        "http://images-assets.nasa.gov/video/GSFC_20111012_BF_m10849_Bottom_Ocean/GSFC_20111012_BF_m10849_Bottom_Ocean~orig.mp4"
+      ],
+      "duration_s": 240.0,
+      "width": 1280,
+      "height": 720
+    },
+    {
+      "index": 2,
+      "file": "bolumler/2026-12-01-did-venus-eat-its-own-moon-two-2026-studies-kane-a/adaylar/scene_047/aday_2.jpg",
+      "nasa_id": "ksc_050504_pollution",
+      "title": "KSC-04-S-00162",
+      "center": "KSC",
+      "date": "2004-05-06",
+      "description": "Wind currents from Asia and India can carry ozone smog and pollution thousands of miles away to the southern Atlantic Ocean. During certain seasons researchers believe the build-up of ozone levels is caused by pollutants being carried on a train track of air current from the Indian Ocean. NASA's sat",
+      "links": [
+        "https://images-assets.nasa.gov/video/ksc_050504_pollution/ksc_050504_pollution~small.jpg",
+        "https://images-assets.nasa.gov/video/ksc_050504_pollution/ksc_050504_pollution~thumb.jpg"
+      ],
+      "media": "video",
+      "source": "nasa-video",
+      "mp4": [
+        "http://images-assets.nasa.gov/video/ksc_050504_pollution/ksc_050504_pollution~mobile.mp4",
+        "http://images-assets.nasa.gov/video/ksc_050504_pollution/ksc_050504_pollution~preview.mp4",
+        "http://images-assets.nasa.gov/video/ksc_050504_pollution/ksc_050504_pollution~orig.mp4"
+      ],
+      "duration_s": 57.5,
+      "width": 320,
+      "height": 212
+    },
+    {
+      "index": 3,
+      "file": "bolumler/2026-12-01-did-venus-eat-its-own-moon-two-2026-studies-kane-a/adaylar/scene_047/aday_3.jpg",
+      "nasa_id": "SVS-4821",
+      "title": "Barotropic Global Ocean Tides",
+      "center": "NASA SVS",
+      "date": "2020-11-05",
+      "description": "This animation with voiceover narration shows the barotropic global ocean tides as a complex system of rotating and trapped waves with a mixture of frequencies.Complete transcript available.This video is also available on our YouTube channel. || tides04_final_HD_voiceoverVer04.01000_print.jpg (1024x",
+      "links": [
+        "https://svs.gsfc.nasa.gov/vis/a000000/a004800/a004821/tides01_final_HD.5000_print.jpg"
+      ],
+      "media": "video",
+      "source": "svs",
+      "video_url": "https://svs.gsfc.nasa.gov/vis/a000000/a004800/a004821/tides01_final_4k.mp4",
+      "duration_s": 133.4,
+      "width": 3840,
+      "height": 2160,
+      "credit_line": "NASA's Scientific Visualization Studio",
+      "page": "https://svs.gsfc.nasa.gov/4821/"
+    },
+    {
+      "index": 4,
+      "file": "bolumler/2026-12-01-did-venus-eat-its-own-moon-two-2026-studies-kane-a/adaylar/scene_047/aday_4.jpg",
+      "nasa_id": "SVS-12477",
+      "title": "Marine Magnetism",
+      "center": "NASA SVS",
+      "date": "2017-05-15",
+      "description": "A new method uses Earth's magnetic field to detect changes in the heat stored in the ocean. || TidalMagFL_frames_30fps.0272.png (1920x1080) [4.1 MB] || TidalMagFL_frames_30fps.0272_1024x576.jpg (1024x576) [183.8 KB] || TidalMagFL_frames_30fps.0272_1280x720.jpg (1280x720) [291.4 KB] || TidalMagFL_fra",
+      "links": [
+        "https://svs.gsfc.nasa.gov/vis/a010000/a012400/a012477/TidalMagFL_frames_30fps.0272.png"
+      ],
+      "media": "video",
+      "source": "svs",
+      "video_url": "https://svs.gsfc.nasa.gov/vis/a010000/a012400/a012477/12450_Tidal_Magnetic_Animation_high.mp4",
+      "duration_s": 53.8,
+      "width": 1280,
+      "height": 720,
+      "credit_line": "NASA's Scientific Visualization Studio",
+      "page": "https://svs.gsfc.nasa.gov/12477/"
+    },
+    {
+      "index": 5,
+      "file": "bolumler/2026-12-01-did-venus-eat-its-own-moon-two-2026-studies-kane-a/adaylar/scene_047/aday_5.jpg",
+      "nasa_id": "sl4-137-3655",
+      "title": "Island wake produced by Antipodes Islands south of New Zealand",
+      "center": "JSC",
+      "date": "1973-12-16",
+      "description": "SL4-137-3655 (16 Dec. 1973) --- An island wake produced by the Antipodes Islands in the ocean current south of New Zealand is seen in this photograph taken from the Skylab space station in Earth orbit. A Skylab 4 crewmen took the picture with a hand-held 70mm Hasselblad camera. The bow wave pattern ",
+      "links": [
+        "https://images-assets.nasa.gov/image/sl4-137-3655/sl4-137-3655~medium.jpg",
+        "https://images-assets.nasa.gov/image/sl4-137-3655/sl4-137-3655~small.jpg",
+        "https://images-assets.nasa.gov/image/sl4-137-3655/sl4-137-3655~thumb.jpg",
+        "https://images-assets.nasa.gov/image/sl4-137-3655/sl4-137-3655~large.jpg",
+        "https://images-assets.nasa.gov/image/sl4-137-3655/sl4-137-3655~orig.jpg"
+      ],
+      "media": "photo",
+      "source": "nasa"
+    },
+    {
+      "index": 6,
+      "file": "bolumler/2026-12-01-did-venus-eat-its-own-moon-two-2026-studies-kane-a/adaylar/scene_047/aday_6.jpg",
+      "nasa_id": "S44-79-077",
+      "title": "Internal Waves, Western Indian Ocean",
+      "center": "JSC",
+      "date": "1991-12-01",
+      "description": "STS044-79-077 (24 Nov.-1 Dec. 1991) --- This photograph, captured from the Earth-orbiting Space Shuttle Atlantis, shows sunglint pattern in the western tropical Indian Ocean. Several large internal waves reflect around a shallow area on the sea floor. NASA scientists studying the STS-44 photography ",
+      "links": [
+        "https://images-assets.nasa.gov/image/S44-79-077/S44-79-077~medium.jpg",
+        "https://images-assets.nasa.gov/image/S44-79-077/S44-79-077~small.jpg",
+        "https://images-assets.nasa.gov/image/S44-79-077/S44-79-077~thumb.jpg",
+        "https://images-assets.nasa.gov/image/S44-79-077/S44-79-077~large.jpg",
+        "https://images-assets.nasa.gov/image/S44-79-077/S44-79-077~orig.jpg"
+      ],
+      "media": "photo",
+      "source": "nasa"
+    }
+  ]
+}

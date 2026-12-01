@@ -1,0 +1,31 @@
+{
+  "scene_id": 35,
+  "media": "video",
+  "scene_duration_s": 4.0,
+  "narration": "put one turn at about two hundred and forty-three days.",
+  "visual_brief": "Single number 243 DAYS beside a turning Venus radar globe.",
+  "purpose": "explain",
+  "nasa_query": "Venus radar Magellan rotation",
+  "candidates": [
+    {
+      "index": 0,
+      "file": "bolumler/2026-12-01-did-venus-eat-its-own-moon-two-2026-studies-kane-a/adaylar/scene_035/aday_0.jpg",
+      "nasa_id": "SVS-116",
+      "title": "The HoloGlobe Project (Version 2)",
+      "center": "NASA SVS",
+      "date": "1996-10-25",
+      "description": "This animation was produced for the Smithsonian Institution's HoloGlobe Exhibit which opened to the public on August 10, 1996. The various orthographic data sets showing progressive global change were mapped onto a rotating globe and projected into space to create a holographic image of the Earth. S",
+      "links": [
+        "https://svs.gsfc.nasa.gov/vis/a000000/a000100/a000116/hologlobe_v2_pre.jpg"
+      ],
+      "media": "video",
+      "source": "svs",
+      "video_url": "https://svs.gsfc.nasa.gov/vis/a000000/a000100/a000116/a000116.mp4",
+      "duration_s": 372.4,
+      "width": 640,
+      "height": 480,
+      "credit_line": "NASA's Scientific Visualization Studio",
+      "page": "https://svs.gsfc.nasa.gov/116/"
+    }
+  ]
+}

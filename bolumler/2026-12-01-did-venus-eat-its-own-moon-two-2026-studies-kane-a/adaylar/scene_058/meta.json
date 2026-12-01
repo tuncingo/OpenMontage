@@ -1,0 +1,80 @@
+{
+  "scene_id": 58,
+  "media": "photo",
+  "scene_duration_s": 8.0,
+  "narration": "But a direct measure of how Venus's interior handles tides would narrow the range of possible stories.",
+  "visual_brief": "The wide parameter bracket shrinking into a narrower one, drawn range.",
+  "purpose": "explain",
+  "nasa_query": "Venus gravity map",
+  "candidates": [
+    {
+      "index": 0,
+      "file": "bolumler/2026-12-01-did-venus-eat-its-own-moon-two-2026-studies-kane-a/adaylar/scene_058/aday_0.jpg",
+      "nasa_id": "PIA18175",
+      "title": "Magellan Orbit Artist Concept",
+      "center": "JPL",
+      "date": "1990-08-10",
+      "description": "An artist's concept of the Magellan spacecraft making a radar map of Venus. Magellan mapped 98 percent of Venus' surface at a resolution of 100 to 150 meters (about the length of a football or soccer field), using synthetic aperture radar, a technique that simulates the use of a much larger radar an",
+      "links": [
+        "https://images-assets.nasa.gov/image/PIA18175/PIA18175~thumb.jpg",
+        "https://images-assets.nasa.gov/image/PIA18175/PIA18175~orig.jpg"
+      ],
+      "media": "photo",
+      "source": "nasa"
+    },
+    {
+      "index": 1,
+      "file": "bolumler/2026-12-01-did-venus-eat-its-own-moon-two-2026-studies-kane-a/adaylar/scene_058/aday_1.jpg",
+      "nasa_id": "PIA25838",
+      "title": "VERITAS Mission Uses Iceland as Venus Stand-in",
+      "center": "JPL",
+      "date": "2023-09-19",
+      "description": "To lay the groundwork for NASA's VERITAS mission (Venus Emissivity, Radio science, InSAR, Topography, And Spectroscopy), members of the mission's international science team traveled in August 2023 to Iceland, using the island as a stand-in, or analog, for Venus. Using several techniques, the team st",
+      "links": [
+        "https://images-assets.nasa.gov/image/PIA25838/PIA25838~medium.jpg",
+        "https://images-assets.nasa.gov/image/PIA25838/PIA25838~small.jpg",
+        "https://images-assets.nasa.gov/image/PIA25838/PIA25838~thumb.jpg",
+        "https://images-assets.nasa.gov/image/PIA25838/PIA25838~large.jpg",
+        "https://images-assets.nasa.gov/image/PIA25838/PIA25838~orig.jpg"
+      ],
+      "media": "photo",
+      "source": "nasa"
+    },
+    {
+      "index": 2,
+      "file": "bolumler/2026-12-01-did-venus-eat-its-own-moon-two-2026-studies-kane-a/adaylar/scene_058/aday_2.jpg",
+      "nasa_id": "KSC-04pd1348",
+      "title": "KSC-04pd1348",
+      "center": "KSC",
+      "date": "2004-06-25",
+      "description": "KENNEDY SPACE CENTER, FLA. - At right, technicians at Astrotech in Titusville, Fla., guide into place the second solar panel to be installed on NASA’s MESSENGER spacecraft. At left is the first panel already installed. The two large solar panels, supplemented with a nickel-hydrogen battery, will pro",
+      "links": [
+        "https://images-assets.nasa.gov/image/KSC-04pd1348/KSC-04pd1348~medium.jpg",
+        "https://images-assets.nasa.gov/image/KSC-04pd1348/KSC-04pd1348~small.jpg",
+        "https://images-assets.nasa.gov/image/KSC-04pd1348/KSC-04pd1348~thumb.jpg",
+        "https://images-assets.nasa.gov/image/KSC-04pd1348/KSC-04pd1348~large.jpg",
+        "https://images-assets.nasa.gov/image/KSC-04pd1348/KSC-04pd1348~orig.jpg"
+      ],
+      "media": "photo",
+      "source": "nasa"
+    },
+    {
+      "index": 3,
+      "file": "bolumler/2026-12-01-did-venus-eat-its-own-moon-two-2026-studies-kane-a/adaylar/scene_058/aday_3.jpg",
+      "nasa_id": "KSC-04pd1345",
+      "title": "KSC-04pd1345",
+      "center": "KSC",
+      "date": "2004-06-25",
+      "description": "KENNEDY SPACE CENTER, FLA. - At Astrotech in Titusville, Fla., technicians maneuver a second solar panel to a vertical position to move it toward NASA’s MESSENGER spacecraft for installation. The two large solar panels, supplemented with a nickel-hydrogen battery, will provide MESSENGER’s power. MES",
+      "links": [
+        "https://images-assets.nasa.gov/image/KSC-04pd1345/KSC-04pd1345~medium.jpg",
+        "https://images-assets.nasa.gov/image/KSC-04pd1345/KSC-04pd1345~small.jpg",
+        "https://images-assets.nasa.gov/image/KSC-04pd1345/KSC-04pd1345~thumb.jpg",
+        "https://images-assets.nasa.gov/image/KSC-04pd1345/KSC-04pd1345~large.jpg",
+        "https://images-assets.nasa.gov/image/KSC-04pd1345/KSC-04pd1345~orig.jpg"
+      ],
+      "media": "photo",
+      "source": "nasa"
+    }
+  ]
+}

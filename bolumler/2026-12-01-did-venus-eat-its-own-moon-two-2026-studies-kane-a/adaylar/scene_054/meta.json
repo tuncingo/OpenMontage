@@ -1,0 +1,80 @@
+{
+  "scene_id": 54,
+  "media": "photo",
+  "scene_duration_s": 9.0,
+  "narration": "It does not mean someone else has repeated it. The result also depends on how Venus's interior dissipates tidal energy.",
+  "visual_brief": "Cutaway of the interior of Venus with heat dissipating as tidal energy, schematic.",
+  "purpose": "explain",
+  "nasa_query": "Venus core mantle",
+  "candidates": [
+    {
+      "index": 0,
+      "file": "bolumler/2026-12-01-did-venus-eat-its-own-moon-two-2026-studies-kane-a/adaylar/scene_054/aday_0.jpg",
+      "nasa_id": "PIA22320",
+      "title": "Cutaway of SEIS (Artist's Concept)",
+      "center": "JPL",
+      "date": "2018-04-09",
+      "description": "This artist's rendering shows a cutaway of the Seismic Experiment for Interior Structure instrument, or SEIS, which will fly as part of NASA's Mars InSight lander. SEIS is a highly sensitive seismometer that will be used to detect marsquakes from the Red Planet's surface for the first time. There ar",
+      "links": [
+        "https://images-assets.nasa.gov/image/PIA22320/PIA22320~small.jpg",
+        "https://images-assets.nasa.gov/image/PIA22320/PIA22320~thumb.jpg",
+        "https://images-assets.nasa.gov/image/PIA22320/PIA22320~orig.jpg"
+      ],
+      "media": "photo",
+      "source": "nasa"
+    },
+    {
+      "index": 1,
+      "file": "bolumler/2026-12-01-did-venus-eat-its-own-moon-two-2026-studies-kane-a/adaylar/scene_054/aday_1.jpg",
+      "nasa_id": "ET62-0205",
+      "title": "Cutaway drawing of the North American X-15",
+      "center": "AFRC",
+      "date": "1962-01-20",
+      "description": "Cutaway drawing of the North American X-15.",
+      "links": [
+        "https://images-assets.nasa.gov/image/ET62-0205/ET62-0205~medium.jpg",
+        "https://images-assets.nasa.gov/image/ET62-0205/ET62-0205~small.jpg",
+        "https://images-assets.nasa.gov/image/ET62-0205/ET62-0205~thumb.jpg",
+        "https://images-assets.nasa.gov/image/ET62-0205/ET62-0205~large.jpg",
+        "https://images-assets.nasa.gov/image/ET62-0205/ET62-0205~orig.jpg"
+      ],
+      "media": "photo",
+      "source": "nasa"
+    },
+    {
+      "index": 2,
+      "file": "bolumler/2026-12-01-did-venus-eat-its-own-moon-two-2026-studies-kane-a/adaylar/scene_054/aday_2.jpg",
+      "nasa_id": "E62-7893",
+      "title": "Cutaway drawing of the North American X-15",
+      "center": "AFRC",
+      "date": "1962-01-20",
+      "description": "Cutaway drawing of the North American X-15.",
+      "links": [
+        "https://images-assets.nasa.gov/image/E62-7893/E62-7893~medium.jpg",
+        "https://images-assets.nasa.gov/image/E62-7893/E62-7893~small.jpg",
+        "https://images-assets.nasa.gov/image/E62-7893/E62-7893~thumb.jpg",
+        "https://images-assets.nasa.gov/image/E62-7893/E62-7893~large.jpg",
+        "https://images-assets.nasa.gov/image/E62-7893/E62-7893~orig.jpg"
+      ],
+      "media": "photo",
+      "source": "nasa"
+    },
+    {
+      "index": 3,
+      "file": "bolumler/2026-12-01-did-venus-eat-its-own-moon-two-2026-studies-kane-a/adaylar/scene_054/aday_3.jpg",
+      "nasa_id": "PIA01478",
+      "title": "Callisto Cutaway with Ocean Artist Concept",
+      "center": "JPL",
+      "date": "1998-10-21",
+      "description": "This artist concept, a cutaway view of Jupiter moon Callisto, is based on recent data from NASA Galileo spacecraft which indicates a salty ocean may lie beneath Callisto icy crust.",
+      "links": [
+        "https://images-assets.nasa.gov/image/PIA01478/PIA01478~medium.jpg",
+        "https://images-assets.nasa.gov/image/PIA01478/PIA01478~small.jpg",
+        "https://images-assets.nasa.gov/image/PIA01478/PIA01478~thumb.jpg",
+        "https://images-assets.nasa.gov/image/PIA01478/PIA01478~orig.jpg"
+      ],
+      "media": "photo",
+      "source": "nasa"
+    }
+  ]
+}

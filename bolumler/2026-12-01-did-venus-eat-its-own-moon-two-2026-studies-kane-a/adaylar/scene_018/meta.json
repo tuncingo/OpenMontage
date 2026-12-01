@@ -1,0 +1,112 @@
+{
+  "scene_id": 18,
+  "media": "video",
+  "scene_duration_s": 9.0,
+  "narration": "Tides. A moon raises tides on its planet, and the planet's spin and the moon's orbit slowly trade energy.",
+  "visual_brief": "Diagram of a planet and moon with two arrows swapping energy between spin and orbit, over Earth-Moon animation.",
+  "purpose": "evidence",
+  "nasa_query": "Earth Moon tides",
+  "candidates": [
+    {
+      "index": 0,
+      "file": "bolumler/2026-12-01-did-venus-eat-its-own-moon-two-2026-studies-kane-a/adaylar/scene_018/aday_0.jpg",
+      "nasa_id": "GSFC_20121221_GPM_m11165_ESA_Water_Cycle",
+      "title": "GPM Presentation Resources: Water Cycle",
+      "center": "GSFC",
+      "date": "2012-12-21",
+      "description": "Water cycle diagram by ESA.",
+      "links": [
+        "https://images-assets.nasa.gov/video/GSFC_20121221_GPM_m11165_ESA_Water_Cycle/GSFC_20121221_GPM_m11165_ESA_Water_Cycle~large.jpg",
+        "https://images-assets.nasa.gov/video/GSFC_20121221_GPM_m11165_ESA_Water_Cycle/GSFC_20121221_GPM_m11165_ESA_Water_Cycle~medium.jpg",
+        "https://images-assets.nasa.gov/video/GSFC_20121221_GPM_m11165_ESA_Water_Cycle/GSFC_20121221_GPM_m11165_ESA_Water_Cycle~small.jpg",
+        "https://images-assets.nasa.gov/video/GSFC_20121221_GPM_m11165_ESA_Water_Cycle/GSFC_20121221_GPM_m11165_ESA_Water_Cycle~thumb.jpg"
+      ],
+      "media": "video",
+      "source": "nasa-video",
+      "mp4": [
+        "http://images-assets.nasa.gov/video/GSFC_20121221_GPM_m11165_ESA_Water_Cycle/GSFC_20121221_GPM_m11165_ESA_Water_Cycle~medium.mp4",
+        "http://images-assets.nasa.gov/video/GSFC_20121221_GPM_m11165_ESA_Water_Cycle/GSFC_20121221_GPM_m11165_ESA_Water_Cycle~mobile.mp4",
+        "http://images-assets.nasa.gov/video/GSFC_20121221_GPM_m11165_ESA_Water_Cycle/GSFC_20121221_GPM_m11165_ESA_Water_Cycle~small.mp4",
+        "http://images-assets.nasa.gov/video/GSFC_20121221_GPM_m11165_ESA_Water_Cycle/GSFC_20121221_GPM_m11165_ESA_Water_Cycle~preview.mp4",
+        "http://images-assets.nasa.gov/video/GSFC_20121221_GPM_m11165_ESA_Water_Cycle/GSFC_20121221_GPM_m11165_ESA_Water_Cycle~orig.mp4"
+      ],
+      "duration_s": 16.3,
+      "width": 1280,
+      "height": 720
+    },
+    {
+      "index": 1,
+      "file": "bolumler/2026-12-01-did-venus-eat-its-own-moon-two-2026-studies-kane-a/adaylar/scene_018/aday_1.jpg",
+      "nasa_id": "SVS-4821",
+      "title": "Barotropic Global Ocean Tides",
+      "center": "NASA SVS",
+      "date": "2020-11-05",
+      "description": "This animation with voiceover narration shows the barotropic global ocean tides as a complex system of rotating and trapped waves with a mixture of frequencies.Complete transcript available.This video is also available on our YouTube channel. || tides04_final_HD_voiceoverVer04.01000_print.jpg (1024x",
+      "links": [
+        "https://svs.gsfc.nasa.gov/vis/a000000/a004800/a004821/tides01_final_HD.5000_print.jpg"
+      ],
+      "media": "video",
+      "source": "svs",
+      "video_url": "https://svs.gsfc.nasa.gov/vis/a000000/a004800/a004821/tides01_final_4k.mp4",
+      "duration_s": 133.4,
+      "width": 3840,
+      "height": 2160,
+      "credit_line": "NASA's Scientific Visualization Studio",
+      "page": "https://svs.gsfc.nasa.gov/4821/"
+    },
+    {
+      "index": 2,
+      "file": "bolumler/2026-12-01-did-venus-eat-its-own-moon-two-2026-studies-kane-a/adaylar/scene_018/aday_2.jpg",
+      "nasa_id": "SVS-12477",
+      "title": "Marine Magnetism",
+      "center": "NASA SVS",
+      "date": "2017-05-15",
+      "description": "A new method uses Earth's magnetic field to detect changes in the heat stored in the ocean. || TidalMagFL_frames_30fps.0272.png (1920x1080) [4.1 MB] || TidalMagFL_frames_30fps.0272_1024x576.jpg (1024x576) [183.8 KB] || TidalMagFL_frames_30fps.0272_1280x720.jpg (1280x720) [291.4 KB] || TidalMagFL_fra",
+      "links": [
+        "https://svs.gsfc.nasa.gov/vis/a010000/a012400/a012477/TidalMagFL_frames_30fps.0272.png"
+      ],
+      "media": "video",
+      "source": "svs",
+      "video_url": "https://svs.gsfc.nasa.gov/vis/a010000/a012400/a012477/12450_Tidal_Magnetic_Animation_high.mp4",
+      "duration_s": 53.8,
+      "width": 1280,
+      "height": 720,
+      "credit_line": "NASA's Scientific Visualization Studio",
+      "page": "https://svs.gsfc.nasa.gov/12477/"
+    },
+    {
+      "index": 3,
+      "file": "bolumler/2026-12-01-did-venus-eat-its-own-moon-two-2026-studies-kane-a/adaylar/scene_018/aday_3.jpg",
+      "nasa_id": "PIA04433",
+      "title": "Jupiter Torus Diagram",
+      "center": "JPL",
+      "date": "2003-02-27",
+      "description": "Jupiter Torus Diagram",
+      "links": [
+        "https://images-assets.nasa.gov/image/PIA04433/PIA04433~small.jpg",
+        "https://images-assets.nasa.gov/image/PIA04433/PIA04433~thumb.jpg",
+        "https://images-assets.nasa.gov/image/PIA04433/PIA04433~orig.jpg"
+      ],
+      "media": "photo",
+      "source": "nasa"
+    },
+    {
+      "index": 4,
+      "file": "bolumler/2026-12-01-did-venus-eat-its-own-moon-two-2026-studies-kane-a/adaylar/scene_018/aday_4.jpg",
+      "nasa_id": "S88-47977",
+      "title": "Diagrams of Crew Escape System Partial Pressure Suits, dated July, 1988.",
+      "center": "JSC",
+      "date": "1988-09-22",
+      "description": "Diagrams of Crew Escape System Partial Pressure Suits, dated July, 1988.",
+      "links": [
+        "https://images-assets.nasa.gov/image/S88-47977/S88-47977~medium.jpg",
+        "https://images-assets.nasa.gov/image/S88-47977/S88-47977~small.jpg",
+        "https://images-assets.nasa.gov/image/S88-47977/S88-47977~thumb.jpg",
+        "https://images-assets.nasa.gov/image/S88-47977/S88-47977~large.jpg",
+        "https://images-assets.nasa.gov/image/S88-47977/S88-47977~orig.jpg"
+      ],
+      "media": "photo",
+      "source": "nasa"
+    }
+  ]
+}

@@ -1,0 +1,83 @@
+{
+  "scene_id": 42,
+  "media": "photo",
+  "scene_duration_s": 8.0,
+  "narration": "with friction inside the planet and the pull of the Sun, could slowly brake a spin and even reverse it.",
+  "visual_brief": "Diagram of three braking forces on a spinning planet: atmosphere tides, interior friction and the Sun, spin arrow slowing and flipping.",
+  "purpose": "explain",
+  "nasa_query": "Venus interior",
+  "candidates": [
+    {
+      "index": 0,
+      "file": "bolumler/2026-12-01-did-venus-eat-its-own-moon-two-2026-studies-kane-a/adaylar/scene_042/aday_0.jpg",
+      "nasa_id": "PIA00218",
+      "title": "Venus - Interior of Ovda Regio",
+      "center": "JPL",
+      "date": "1996-09-20",
+      "description": "This image from NASA Magellan shows part of the interior of Ovda Regio, one of the large highlands ringing the equator of Venus. Several tectonic events formed this complex block fractured terrain. http://photojournal.jpl.nasa.gov/catalog/PIA00218",
+      "links": [
+        "https://images-assets.nasa.gov/image/PIA00218/PIA00218~medium.jpg",
+        "https://images-assets.nasa.gov/image/PIA00218/PIA00218~small.jpg",
+        "https://images-assets.nasa.gov/image/PIA00218/PIA00218~thumb.jpg",
+        "https://images-assets.nasa.gov/image/PIA00218/PIA00218~large.jpg",
+        "https://images-assets.nasa.gov/image/PIA00218/PIA00218~orig.jpg"
+      ],
+      "media": "photo",
+      "source": "nasa"
+    },
+    {
+      "index": 1,
+      "file": "bolumler/2026-12-01-did-venus-eat-its-own-moon-two-2026-studies-kane-a/adaylar/scene_042/aday_1.jpg",
+      "nasa_id": "PIA25838",
+      "title": "VERITAS Mission Uses Iceland as Venus Stand-in",
+      "center": "JPL",
+      "date": "2023-09-19",
+      "description": "To lay the groundwork for NASA's VERITAS mission (Venus Emissivity, Radio science, InSAR, Topography, And Spectroscopy), members of the mission's international science team traveled in August 2023 to Iceland, using the island as a stand-in, or analog, for Venus. Using several techniques, the team st",
+      "links": [
+        "https://images-assets.nasa.gov/image/PIA25838/PIA25838~medium.jpg",
+        "https://images-assets.nasa.gov/image/PIA25838/PIA25838~small.jpg",
+        "https://images-assets.nasa.gov/image/PIA25838/PIA25838~thumb.jpg",
+        "https://images-assets.nasa.gov/image/PIA25838/PIA25838~large.jpg",
+        "https://images-assets.nasa.gov/image/PIA25838/PIA25838~orig.jpg"
+      ],
+      "media": "photo",
+      "source": "nasa"
+    },
+    {
+      "index": 2,
+      "file": "bolumler/2026-12-01-did-venus-eat-its-own-moon-two-2026-studies-kane-a/adaylar/scene_042/aday_2.jpg",
+      "nasa_id": "KSC-04pd1531",
+      "title": "KSC-04pd1531",
+      "center": "KSC",
+      "date": "2004-07-21",
+      "description": "KENNEDY SPACE CENTER, FLA. - MESSENGER, a NASA Discovery mission. The MESSENGER (MErcury Surface, Space ENvironment, GEochemistry, and Ranging) mission is a scientific investigation of the planet Mercury. MESSENGER will be launched in the summer of 2004 and will enter Mercury orbit in March of 2011,",
+      "links": [
+        "https://images-assets.nasa.gov/image/KSC-04pd1531/KSC-04pd1531~medium.jpg",
+        "https://images-assets.nasa.gov/image/KSC-04pd1531/KSC-04pd1531~small.jpg",
+        "https://images-assets.nasa.gov/image/KSC-04pd1531/KSC-04pd1531~thumb.jpg",
+        "https://images-assets.nasa.gov/image/KSC-04pd1531/KSC-04pd1531~large.jpg",
+        "https://images-assets.nasa.gov/image/KSC-04pd1531/KSC-04pd1531~orig.jpg"
+      ],
+      "media": "photo",
+      "source": "nasa"
+    },
+    {
+      "index": 3,
+      "file": "bolumler/2026-12-01-did-venus-eat-its-own-moon-two-2026-studies-kane-a/adaylar/scene_042/aday_3.jpg",
+      "nasa_id": "PIA25835",
+      "title": "VERITAS Science Team Members Begin Iceland Campaign",
+      "center": "JPL",
+      "date": "2023-08-10",
+      "description": "Members of the VERITAS science team pause for a photograph on July 31, 2023, after arriving in Iceland to begin a two-week campaign to study the volcanic island's geology to help the team prepare for NASA's VERITAS (short for Venus Emissivity, Radio science, InSAR, Topography, And Spectroscopy) miss",
+      "links": [
+        "https://images-assets.nasa.gov/image/PIA25835/PIA25835~medium.jpg",
+        "https://images-assets.nasa.gov/image/PIA25835/PIA25835~small.jpg",
+        "https://images-assets.nasa.gov/image/PIA25835/PIA25835~thumb.jpg",
+        "https://images-assets.nasa.gov/image/PIA25835/PIA25835~large.jpg",
+        "https://images-assets.nasa.gov/image/PIA25835/PIA25835~orig.jpg"
+      ],
+      "media": "photo",
+      "source": "nasa"
+    }
+  ]
+}
