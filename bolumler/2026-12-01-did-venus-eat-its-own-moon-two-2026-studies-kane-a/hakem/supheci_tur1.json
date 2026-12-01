@@ -1,0 +1,61 @@
+{
+  "score": 7,
+  "verdict": "revise",
+  "summary": "Metin genel olarak dürüst: 'iki çalışma' hatasını düzeltiyor, tek modelleme makalesi olduğunu ve uydunun varsayımsal olduğunu açıkça söylüyor. Ancak 'gün yıldan uzun' ifadesi araştırmanın uyardığı yanılgıyı tekrarlıyor, başlangıç dönüş hızı kesin bir olgu gibi anlatılıyor ve 'kimse çarpmadı' sonucu makalenin desteklediğinden fazlasını söylüyor.",
+  "issues": [
+    {
+      "severity": "major",
+      "quote": "On Venus, a single day lasts longer than a year.",
+      "problem": "Araştırma notları bunu açıkça yaygın yanılgı olarak işaretliyor: 243 gün yıldız günü (sidereal) dönüş süresi; gün doğumundan gün doğumuna geçen süre yaklaşık 117 gün ve yıldan kısa. Metin 117 günden hiç söz etmiyor. Üstelik satır 58'de 243 güne 'length of a Venus day' deniyor ve 'radar-measured' diye sunuluyor. Bu kanca yanıltıcı kalıyor.",
+      "fix": "Keep the hook but qualify it once: 'Venus takes longer to turn once on its axis than to go around the Sun' and add a line: 'Oddly, because it spins backwards, sunrise to sunrise is only about 117 Earth days.' In line 58 say 'rotation period' instead of 'length of a Venus day'."
+    },
+    {
+      "severity": "major",
+      "quote": "But the early Venus did not stay fast. And that is where things go wrong.",
+      "problem": "Venüs'ün başlangıçta hızlı döndüğü bilinmiyor; bu, modelin parametre taramasındaki bir senaryo. Makalede 5-100 saat arası dönüş periyotları başlangıç koşulu olarak test ediliyor. Metin bunu tarihsel bir olgu gibi anlatıyor. Bir sonraki cümle ('If Venus slowed to a day of around fifteen hours') de 15 saat+ eşiğini bir yavaşlama sürecinin ara durağı gibi sunuyor; oysa notlarda bu, 'yavaş dönen' başlangıç senaryosu.",
+      "fix": "Rephrase as a scenario: 'We don't know how fast young Venus spun. So the team tried both. If it started slower, with a day of about fifteen hours or more, or if the moon was heavy...' Remove 'did not stay fast' as a statement of fact."
+    },
+    {
+      "severity": "major",
+      "quote": "So think about the old question, \"who hit us?\" For Venus, the honest answer may be, nobody. Slow, patient tides could be enough.",
+      "problem": "Aşırı genelleme. Makale yalnızca uydunun yok olması için ikinci bir çarpışmanın gerekmediğini söylüyor. Senaryo hâlâ başlangıçta hızlı dönen bir Venüs'e ve bir uydunun oluşmasına ihtiyaç duyuyor; bunun en olası kaynağı da büyük bir çarpışma (metnin kendisi satır 74'te dev çarpışma simülasyonlarından söz ediyor). Ters dönüşün nedeni de hâlâ açık. 'Kimse çarpmadı' ifadesi izleyiciye çarpışmanın tamamen dışlandığını düşündürür.",
+      "fix": "Narrow the claim: 'For the moon's disappearance, the honest answer may be: no second hit was needed. Slow, patient tides could finish the job. What made the moon, and what flipped the spin, is still open.'"
+    },
+    {
+      "severity": "major",
+      "quote": "How big? The tube is about a kilometre across. The roof is at least a hundred and fifty metres thick. The empty space is at least three hundred and seventy-five metres high.",
+      "problem": "Bu boyutlar varsayılan bir lav tüpü (pyroduct) için radar yorumundan çıkarılan değerler, ölçülmüş kesin boyutlar değil. Uyarı iki cümle sonra geliyor ama sayılar kesin olgu gibi veriliyor. Kanıtın gücü ancak sonradan veriliyor.",
+      "fix": "Hedge inline: 'If it is a lava tube, the radar suggests it is about a kilometre across, with a roof at least 150 metres thick and a void at least 375 metres high.'"
+    },
+    {
+      "severity": "minor",
+      "quote": "The model behind the new paper says a moon is not only possible. Under the right conditions, it could have lasted for more than a billion years before it was destroyed.",
+      "problem": "Bu kanca, aralığın en uç değerini (1,7 milyar yıl, düşük kütleli uydu, tek tidal model) öne çıkarıyor. Daha ağır uydular için sürenin yalnızca on milyonlarca yıl olduğu kısa da olsa burada söylenmiyor. Ayrıca makale uydunun 'mümkün' olduğunu değil, 'dışlanamayacağını' söylüyor.",
+      "fix": "Change to: 'The model says a moon can't be ruled out, and in its most generous case, a small moon could have lasted over a billion years. A heavier one, only tens of millions.'"
+    },
+    {
+      "severity": "minor",
+      "quote": "So this is a plausible story. It is not a verdict.",
+      "problem": "Senaryonun yalnızca dar bir parametre bölgesinde işlediği (satır 66) ve sonucun ölçülmemiş tidal sönümlemeye duyarlı olduğu düşünülürse, 'plausible' (makul) kelimesi kanıtın gücünü bir miktar abartıyor.",
+      "fix": "Use 'a possible story that works only under narrow conditions. It is not a verdict.'"
+    },
+    {
+      "severity": "minor",
+      "quote": "Our Moon is about three hundred and eighty-four thousand kilometres away. [S4]",
+      "problem": "Kaynak hatası. S4, Venüs uydusu hakkında bir haber; Dünya-Ay mesafesi ve '22 kat' hesabı (satır 47) yazarın kendi aritmetiği. Ayrıca 17.000 km'lik Roche sınırı ikincil bir rapordan geliyor, notlarda ise 17.250 km hesaplanmış.",
+      "fix": "Cite a NASA Moon fact sheet for 384,400 km, mark the 22x and 11,000 km figures as derived (no source tag, or 'roughly'), and keep 'about seventeen thousand' as is."
+    },
+    {
+      "severity": "minor",
+      "quote": "Simulations say both routes are physically possible. There is no consensus. [S16] [S17]",
+      "problem": "Notlarda üçüncü bir seçenek de var: geç ve enerjik bir çarpışma hızlı dönüş verir, ardından tidal etkilerle yavaşlar (2023). Bu seçenek doğrudan Kane senaryosunun 'başlangıçta hızlı dönen Venüs' varsayımını besliyor ama atlanmış. Ayrıca kapanıştaki üç seçenek arasında uydunun bir çarpışmayla kaybedilmesi yer almıyor.",
+      "fix": "Add one clause: 'A third version has a late impact spin Venus up, then tides brake it.' In the closing, add 'or lost it some other way, such as an impact'."
+    },
+    {
+      "severity": "minor",
+      "quote": "a team at the University of Trento, led by Lorenzo Bruzzone's group",
+      "problem": "Makalenin ilk yazarı Carrer; Bruzzone son yazar. 'Led by' ifadesi atfı çarpıtabilir.",
+      "fix": "Say 'a University of Trento team (Carrer, Diana and Bruzzone)'."
+    }
+  ]
+}

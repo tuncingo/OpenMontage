@@ -1,0 +1,402 @@
+{
+  "history": [
+    {
+      "round": 1,
+      "avg": 6.83,
+      "min": 6.5,
+      "critical": 0,
+      "decision": "revise",
+      "reviews": [
+        {
+          "role": "dogrulayici",
+          "name": "Doğrulayıcı",
+          "score": 7.0,
+          "verdict": "revise",
+          "summary": "Senaryo genel olarak arastirmaya ve arXiv ozetine sadik; 'iki calisma' duzeltmesi dogru. Ancak preprint tarihi (v1 25 Agustos) yanlis veriliyor, birkac atif (S1/S4) cumleyi desteklemiyor ve bazi ifadeler modeli fazla kesin sunuyor.",
+          "claims": {
+            "verified": 24,
+            "disputed": 1,
+            "unsupported": 5
+          },
+          "issues": [
+            {
+              "severity": "major",
+              "quote": "posted a paper called \"Tidal Demise\" to the arXiv in early September 2026. [S1]",
+              "problem": "arXiv sayfasina gore v1 25 Agustos 2026'da gonderildi; 2 Eylul v2, 21 Eylul v3 tarihidir. Arastirma notu da 2 Eylul'u ilk gonderim sanmis. 'Erken Eylul' yanlis.",
+              "fix": "Say 'posted ... to the arXiv in late August 2026' or just 'in late summer 2026', and avoid an exact day."
+            },
+            {
+              "severity": "major",
+              "quote": "The model behind the new paper says a moon is not only possible.",
+              "problem": "Makale ay'in var olduguna dair bir sey soylemiyor; sadece hayatta kalabilecegini modelliyor. 'Not only possible' ifadesi ve hemen ardindan 'could have lasted' hook'u, sonraki caveat ile celisen kesinlik izlenimi verir.",
+              "fix": "Rewrite: 'The model behind the new paper says a hypothetical moon could survive for over a billion years under some conditions, before being destroyed.'"
+            },
+            {
+              "severity": "minor",
+              "quote": "Our Moon is about three hundred and eighty-four thousand kilometres away. [S4]",
+              "problem": "S4 (spacedaily Venus Roche makalesi) Ay'in mesafesini desteklemiyor; arastirma notunda genel bilgi/aritmetik olarak geciyor.",
+              "fix": "Remove the [S4] tag here or cite a NASA Moon fact sheet."
+            },
+            {
+              "severity": "minor",
+              "quote": "the Solar System is about four and a half billion years old. [S1]",
+              "problem": "arXiv ozetinde Ggünes Sistemi yasi sayisal olarak verilmiyor; atif desteklemiyor.",
+              "fix": "Drop [S1] from this sentence or cite NASA (about 4.6 billion years)."
+            },
+            {
+              "severity": "minor",
+              "quote": "But the early Venus did not stay fast.",
+              "problem": "Venus'un erken donemde hizli dondugu kanitlanmis bir gerceklik degil, makalenin varsayimi ('initially rapid rotator'). Kesin olgu gibi sunuluyor.",
+              "fix": "Say 'In the paper's scenario, early Venus did not stay fast.'"
+            },
+            {
+              "severity": "minor",
+              "quote": "A lighter one lasts longer. That one point seven billion is the upper end of a single model run.",
+              "problem": "0.03-1.7 Gyr araligi kutleye ve donme hizina birlikte baglidir; 'hafif ay daha uzun yasar' basitlestirmesi ve 'half lunar mass' bilgisi ikincil kaynaklardan; calisma icin belirsiz.",
+              "fix": "Say 'the range depends on the moon's mass and Venus's spin, and 1.7 billion years is the upper end in the constant-Q model.'"
+            },
+            {
+              "severity": "minor",
+              "quote": "published a result in Nature Communications. They reprocessed radar data ... led by Lorenzo Bruzzone's group",
+              "problem": "Arastirma notu yazarlari Carrer, Diana, Bruzzone olarak veriyor; 'Bruzzone liderligindeki grup' ve 'University of Trento' ifadesi notta tam dogrulanmis degil (Bruzzone son yazar/kidemli olabilir).",
+              "fix": "Say 'a team at the University of Trento' without naming a leader, or name Carrer as lead author after checking the paper."
+            },
+            {
+              "severity": "minor",
+              "quote": "That is roughly eleven thousand kilometres above the cloud tops. [S4]",
+              "problem": "17,250 - 6,052 km yuzeyin (yaricap) ustundur; bulut tepeleri yaklasik 60-70 km yukaridadir. Fark ihmal edilebilir ama ifade teknik olarak yuzeye gore hesap; ayrica bu aritmetik S4'te yok.",
+              "fix": "Say 'roughly eleven thousand kilometres above the surface'."
+            },
+            {
+              "severity": "minor",
+              "quote": "That is a useful point for exoplanets. A world without a moon is not necessarily a dead world.",
+              "problem": "Kane alintisi 'habitability icin gerekli degil' diyor; 'exoplanet' cikarimi ve 'dead world' yorumu kaynakta yok.",
+              "fix": "Mark it as the narrator's gloss or trim to 'Kane notes a moon is not required for habitability.'"
+            },
+            {
+              "severity": "minor",
+              "quote": "Now, one more Venus story from this year.",
+              "problem": "Sunum tarihi Aralik 2026; Subat 2026 'bu yil' olarak dogru, ancak 'new paper' ifadesi Eylul calismasi icin 2.5 ay sonra hala kabul edilebilir; sorun yok ama 'in September' netlik saglar.",
+              "fix": "Optionally say 'A paper from this September' instead of 'a new paper from 2026'."
+            }
+          ]
+        },
+        {
+          "role": "supheci",
+          "name": "Şüpheci Hakem",
+          "score": 7.0,
+          "verdict": "revise",
+          "summary": "Metin genel olarak dürüst: 'iki çalışma' hatasını düzeltiyor, tek modelleme makalesi olduğunu ve uydunun varsayımsal olduğunu açıkça söylüyor. Ancak 'gün yıldan uzun' ifadesi araştırmanın uyardığı yanılgıyı tekrarlıyor, başlangıç dönüş hızı kesin bir olgu gibi anlatılıyor ve 'kimse çarpmadı' sonucu makalenin desteklediğinden fazlasını söylüyor.",
+          "issues": [
+            {
+              "severity": "major",
+              "quote": "On Venus, a single day lasts longer than a year.",
+              "problem": "Araştırma notları bunu açıkça yaygın yanılgı olarak işaretliyor: 243 gün yıldız günü (sidereal) dönüş süresi; gün doğumundan gün doğumuna geçen süre yaklaşık 117 gün ve yıldan kısa. Metin 117 günden hiç söz etmiyor. Üstelik satır 58'de 243 güne 'length of a Venus day' deniyor ve 'radar-measured' diye sunuluyor. Bu kanca yanıltıcı kalıyor.",
+              "fix": "Keep the hook but qualify it once: 'Venus takes longer to turn once on its axis than to go around the Sun' and add a line: 'Oddly, because it spins backwards, sunrise to sunrise is only about 117 Earth days.' In line 58 say 'rotation period' instead of 'length of a Venus day'."
+            },
+            {
+              "severity": "major",
+              "quote": "But the early Venus did not stay fast. And that is where things go wrong.",
+              "problem": "Venüs'ün başlangıçta hızlı döndüğü bilinmiyor; bu, modelin parametre taramasındaki bir senaryo. Makalede 5-100 saat arası dönüş periyotları başlangıç koşulu olarak test ediliyor. Metin bunu tarihsel bir olgu gibi anlatıyor. Bir sonraki cümle ('If Venus slowed to a day of around fifteen hours') de 15 saat+ eşiğini bir yavaşlama sürecinin ara durağı gibi sunuyor; oysa notlarda bu, 'yavaş dönen' başlangıç senaryosu.",
+              "problem_note": "",
+              "fix": "Rephrase as a scenario: 'We don't know how fast young Venus spun. So the team tried both. If it started slower, with a day of about fifteen hours or more, or if the moon was heavy...' Remove 'did not stay fast' as a statement of fact."
+            },
+            {
+              "severity": "major",
+              "quote": "So think about the old question, \"who hit us?\" For Venus, the honest answer may be, nobody. Slow, patient tides could be enough.",
+              "problem": "Aşırı genelleme. Makale yalnızca uydunun yok olması için ikinci bir çarpışmanın gerekmediğini söylüyor. Senaryo hâlâ başlangıçta hızlı dönen bir Venüs'e ve bir uydunun oluşmasına ihtiyaç duyuyor; bunun en olası kaynağı da büyük bir çarpışma (metnin kendisi satır 74'te dev çarpışma simülasyonlarından söz ediyor). Ters dönüşün nedeni de hâlâ açık. 'Kimse çarpmadı' ifadesi izleyiciye çarpışmanın tamamen dışlandığını düşündürür.",
+              "fix": "Narrow the claim: 'For the moon's disappearance, the honest answer may be: no second hit was needed. Slow, patient tides could finish the job. What made the moon, and what flipped the spin, is still open.'"
+            },
+            {
+              "severity": "major",
+              "quote": "How big? The tube is about a kilometre across. The roof is at least a hundred and fifty metres thick. The empty space is at least three hundred and seventy-five metres high.",
+              "problem": "Bu boyutlar varsayılan bir lav tüpü (pyroduct) için radar yorumundan çıkarılan değerler, ölçülmüş kesin boyutlar değil. Uyarı iki cümle sonra geliyor ama sayılar kesin olgu gibi veriliyor. Kanıtın gücü ancak sonradan veriliyor.",
+              "fix": "Hedge inline: 'If it is a lava tube, the radar suggests it is about a kilometre across, with a roof at least 150 metres thick and a void at least 375 metres high.'"
+            },
+            {
+              "severity": "minor",
+              "quote": "The model behind the new paper says a moon is not only possible. Under the right conditions, it could have lasted for more than a billion years before it was destroyed.",
+              "problem": "Bu kanca, aralığın en uç değerini (1,7 milyar yıl, düşük kütleli uydu, tek tidal model) öne çıkarıyor. Daha ağır uydular için sürenin yalnızca on milyonlarca yıl olduğu kısa da olsa burada söylenmiyor. Ayrıca makale uydunun 'mümkün' olduğunu değil, 'dışlanamayacağını' söylüyor.",
+              "fix": "Change to: 'The model says a moon can't be ruled out, and in its most generous case, a small moon could have lasted over a billion years. A heavier one, only tens of millions.'"
+            },
+            {
+              "severity": "minor",
+              "quote": "So this is a plausible story. It is not a verdict.",
+              "problem": "Senaryonun yalnızca dar bir parametre bölgesinde işlediği (satır 66) ve sonucun ölçülmemiş tidal sönümlemeye duyarlı olduğu düşünülürse, 'plausible' (makul) kelimesi kanıtın gücünü bir miktar abartıyor.",
+              "fix": "Use 'a possible story that works only under narrow conditions. It is not a verdict.'"
+            },
+            {
+              "severity": "minor",
+              "quote": "Our Moon is about three hundred and eighty-four thousand kilometres away. [S4]",
+              "problem": "Kaynak hatası. S4, Venüs uydusu hakkında bir haber; Dünya-Ay mesafesi ve '22 kat' hesabı (satır 47) yazarın kendi aritmetiği. Ayrıca 17.000 km'lik Roche sınırı ikincil bir rapordan geliyor, notlarda ise 17.250 km hesaplanmış.",
+              "fix": "Cite a NASA Moon fact sheet for 384,400 km, mark the 22x and 11,000 km figures as derived (no source tag, or 'roughly'), and keep 'about seventeen thousand' as is."
+            },
+            {
+              "severity": "minor",
+              "quote": "Simulations say both routes are physically possible. There is no consensus. [S16] [S17]",
+              "problem": "Notlarda üçüncü bir seçenek de var: geç ve enerjik bir çarpışma hızlı dönüş verir, ardından tidal etkilerle yavaşlar (2023). Bu seçenek doğrudan Kane senaryosunun 'başlangıçta hızlı dönen Venüs' varsayımını besliyor ama atlanmış. Ayrıca kapanıştaki üç seçenek arasında uydunun bir çarpışmayla kaybedilmesi yer almıyor.",
+              "fix": "Add one clause: 'A third version has a late impact spin Venus up, then tides brake it.' In the closing, add 'or lost it some other way, such as an impact'."
+            },
+            {
+              "severity": "minor",
+              "quote": "a team at the University of Trento, led by Lorenzo Bruzzone's group",
+              "problem": "Makalenin ilk yazarı Carrer; Bruzzone son yazar. 'Led by' ifadesi atfı çarpıtabilir.",
+              "fix": "Say 'a University of Trento team (Carrer, Diana and Bruzzone)'."
+            }
+          ]
+        },
+        {
+          "role": "hikaye",
+          "name": "Hikâye Editörü",
+          "score": 6.5,
+          "verdict": "revise",
+          "summary": "Açılış (gün yıldan uzun, Güneş batıdan doğar, ay yok) sağlam ve dürüst; ancak 30-60 sn penceresi tarih anlatısı ve 'iki çalışma' düzeltmesiyle yavaşlıyor, ikinci kanca zayıf. Orta bölüm jargonlu, sonda ilgisiz lav tüpü kolu izleyiciyi dağıtıyor.",
+          "issues": [
+            {
+              "severity": "major",
+              "quote": "Humans have been staring at this planet for a very long time. A Babylonian tablet records its comings and goings as omens.",
+              "problem": "İkinci kanca (30-60 sn) eksik/zayıf: tam bu pencerede yeni bir risk ve yeni görsel ipucu yok, Babil ve Maya tarih dersi var. Gerçek dönüş ('But here is where the story turns') 60. saniyeye yakın ve hemen ardından kaynak düzeltmesi geliyor. İzleyicinin ilk büyük kopuş noktası burası.",
+              "fix": "Cut the Babylon/Maya paragraph to one short sentence or move it later. Right after 'a moon that it later lost?' insert the re-hook: 'But that's not the strangest part. The model says a moon could have survived over a billion years, and then something quietly tore it apart. Not a collision.' Pair it with a new visual (a ghost moon orbit appearing around Venus, then shattering into a ring)."
+            },
+            {
+              "severity": "major",
+              "quote": "First, a correction, because the headlines were messy.",
+              "problem": "Üç ardışık savunma bloğu (iki çalışma düzeltmesi, 'big caveat', 'keep that in mind') 1. dakikadan sonra tempoyu öldürüyor; ana iddia henüz tam kurulmadan izleyici ön koşullarla boğuluyor. Aynı uyarı ('ay olduğunu göstermiyor', 'verdict değil', 'kanıtlayamaz') en az 4 kez tekrarlanıyor.",
+              "fix": "Compress the preprint correction into two sentences and merge it with the caveat into one block. Keep one strong caveat early and one in the 'should we trust that' section; trim the repeats in the ending."
+            },
+            {
+              "severity": "major",
+              "quote": "Now, one more Venus story from this year. It has nothing to do with the moon. We will not pretend otherwise.",
+              "problem": "Ana gerilim (ay nasıl yok oldu, Venüs neden ters döndü) çözüldükten sonra ilgisiz lav tüpü bölümü ~1.5 dk sürüyor. Bu, büyük olasılıkla ikinci büyük kopuş noktası; 'thread connecting' cümlesi zorlama.",
+              "fix": "Either cut the lava tube section to about 30 seconds and tie it to the ending ('Venus keeps hiding things in old data'), or tease it in the hook as a promised bonus so it is an expected payoff rather than a detour."
+            },
+            {
+              "severity": "minor",
+              "quote": "In the constant-Q model, somewhere between thirty million and one point seven billion years.",
+              "problem": "Uzman olmayan izleyici için 'constant-Q model', 'synchronous radius', 'dissipates tidal energy' açıklanmıyor; netlik düşüyor.",
+              "fix": "Replace with plain wording: 'In one of their tidal models, a moon lasts anywhere from thirty million to one point seven billion years.' Explain synchronous radius as 'the distance where the moon would hover over one spot'."
+            },
+            {
+              "severity": "minor",
+              "quote": "And that is where things go wrong.",
+              "problem": "Hızlı/yavaş dönüş eşikleri (12 saat, 15 saat, 2 kütle) art arda sayı yığıyor; sayı yoğunluğu TTS'te takip edilmesi zor.",
+              "fix": "Keep the two key thresholds (about twelve hours survives, about fifteen or more destroys), drop the tested ranges sentence or move it to a graphic."
+            },
+            {
+              "severity": "minor",
+              "quote": "If this kind of origin mystery is your thing, subscribe to Rebel Minds: Cosmos. Tell us in the comments: a lost moon, or never a moon at all?",
+              "problem": "Kapanış yansıtıcı bir zirveye ulaşmadan doğrudan CTA'ya geçiyor ve açılıştaki 'ay yok' imgesine geri dönmüyor; çift CTA (abone + yorum) biraz kalabalık.",
+              "fix": "End on the opening image: 'A planet with no moon, a day longer than its year. Maybe the quietest thing about Venus is what it lost.' Then one CTA only, the comment question."
+            },
+            {
+              "severity": "minor",
+              "quote": "And our sister planet has no moon at all.",
+              "problem": "Kanal verisine göre Ay konulu içerikler düşük izlenmede; bu bölümün çerçevesi 'Ay' yerine 'ölü/paradoks' dünyası ve eylem fiili ile kurulmalı. Başlık/küçük resim için not: soru biçimli uzun metin kaybettiriyor.",
+              "fix": "Package with a 2-4 word statement such as 'VENUS LOST ITS MOON' (with 'may' in the title) or 'TIDES ATE IT'; avoid the long question 'Did Venus eat its own moon?' on the thumbnail."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "round": 2,
+      "avg": 7.0,
+      "min": 7.0,
+      "critical": 0,
+      "decision": "needs_human",
+      "reviews": [
+        {
+          "role": "dogrulayici",
+          "name": "Doğrulayıcı",
+          "score": 7.0,
+          "verdict": "revise",
+          "summary": "Taslak büyük ölçüde doğru ve iyi hedge edilmiş; ancak ikinci kancadaki 'en cömert durum / küçük ay / ağır olan sadece on milyonlarca yıl' cümlesi makaleyle çelişiyor ve bir iki atıf zayıf.",
+          "claims": {
+            "verified": 24,
+            "disputed": 1,
+            "unsupported": 3
+          },
+          "issues": [
+            {
+              "severity": "major",
+              "quote": "In the model's most generous case, a small moon could have survived for more than a billion years. A heavier one, only tens of millions. [S1]",
+              "problem": "Makale özetine göre hızlı dönen Venüs'te Ay kütleli bir ay Güneş Sistemi yaşı boyunca hayatta kalıyor; yani 'en cömert durum' 1.7 milyar yıl değil. 0.03-1.7 Gyr aralığı yalnızca yok olan senaryolar için (constant-Q). 'Küçük ay' ve 'ağır olan sadece on milyonlarca yıl' ifadeleri özette yok (ikincil kaynaktan geliyor).",
+              "fix": "Rewrite: 'In the cases where the moon is destroyed, the model gives anywhere from about thirty million to one point seven billion years.' Drop 'most generous', 'small moon' and the heavier-moon-only-tens-of-millions claim, or soften to 'depending on mass and spin'."
+            },
+            {
+              "severity": "minor",
+              "quote": "A third version has a late impact spin Venus up first, then tides brake it. [S17]",
+              "problem": "Araştırma notunda bu 2023 çalışması S17 (Laskar sayfası) ile değil, belirsiz bir kaynakla bağlanmış; atıf desteği doğrulanmadı.",
+              "fix": "Cite the actual 2023 study or remove [S17] from this sentence; keep [S16] only if it covers it."
+            },
+            {
+              "severity": "minor",
+              "quote": "which mapped Venus from 1990 to 1992. [S7] [S12]",
+              "problem": "Magellan görevi 1990-1994 sürdü; 1990-92 radar haritalama dönemidir. Notlar iki tarihi de veriyor.",
+              "fix": "Say 'mapped Venus by radar from 1990 to 1992' or 'between 1990 and 1994'."
+            },
+            {
+              "severity": "minor",
+              "quote": "Earth's Moon sits about twenty-two times farther out from Earth.",
+              "problem": "Kaynaksız türetilmiş oran (384,400 / ~17,250); belirsiz karşılaştırma ve atıfsız.",
+              "fix": "Either state 'about three hundred eighty-four thousand kilometres, roughly twenty-two times the distance of Venus's Roche limit' or drop it."
+            },
+            {
+              "severity": "minor",
+              "quote": "Oddly, because it spins backwards, the Sun rises and rises again about every one hundred and seventeen Earth days. [S14]",
+              "problem": "Kısaltma doğru, ama 117 gün Güneş'in yörüngesel hareketi ile retrograd dönmenin birleşiminin sonucu; 'because it spins backwards' hafif eksik.",
+              "fix": "Say 'because it spins backwards while orbiting, the Sun rises about every 117 days'."
+            },
+            {
+              "severity": "minor",
+              "quote": "A paper published this September",
+              "problem": "Yayın tarihi kaynaklarda 14-20 Eylül arasında değişiyor; v3 21 Eylül. 'This September' bugünün tarihine (1 Aralık 2026) göre doğru ama 'this year' ile birlikte düşünülürse kabul edilebilir. Not: araştırma notundaki '2 Eylül' arXiv'de v2; v1 25 Ağustos, script'teki 'late August' doğru.",
+              "fix": "Keep; optionally say 'a paper published in September'."
+            }
+          ]
+        },
+        {
+          "role": "supheci",
+          "name": "Şüpheci Hakem",
+          "score": 7.0,
+          "verdict": "revise",
+          "summary": "İkinci taslak büyük ölçüde dürüst: tek makale düzeltmesi, 'varsayımsal ay' uyarısı ve rakip spin hipotezleri doğru veriliyor. Ancak kanca bölümü modelin en uzun yıkım süresini 'en cömert durum' diye yanlış çerçeveliyor ve uyarıdan önce ayın parçalandığını olgu gibi anlatıyor; bir yerde makalenin senaryo içi koşulu genel bir zorunluluk gibi sunuluyor.",
+          "issues": [
+            {
+              "severity": "major",
+              "quote": "In the model's most generous case, a small moon could have survived for more than a billion years.",
+              "problem": "Yanlış çerçeve. Modelin en cömert durumu hızlı dönen Venüs'tür ve orada ay Güneş Sistemi'nin yaşı boyunca hayatta kalır. 1,7 milyar yıl, yalnızca yok olan aylar arasında ve yalnızca sabit-Q modelinde görülen üst sınırdır. Ayrıca '1,7 milyar yıl için yarım ay kütlesi' bilgisi araştırma notlarına göre ikincil kaynaklardan geliyor; 'small moon' ifadesi makalenin kendisine dayanmıyor.",
+              "fix": "Rewrite as: \"In the scenarios where the moon was doomed, the longest-lived could have lasted well over a billion years. A heavier one, only tens of millions.\" Avoid calling it the 'most generous case', and add 'in one tidal model' here or rely on the later clarification."
+            },
+            {
+              "severity": "major",
+              "quote": "And then something quietly tore it apart. Not a collision. Tides.",
+              "problem": "Uyarı paragrafından önce gelen bu cümle, varsayımsal bir ayın gerçekten var olup parçalandığını olgu gibi anlatıyor. Kanca izleyicinin aklında 'Venüs ayını yedi' kesinliği bırakıyor, dürüstlük uyarısı ise iki paragraf sonra geliyor. Kanalın 'asi ama dürüst' çizgisine göre kancanın kendisi de koşullu olmalı.",
+              "fix": "Make it conditional: \"And if it existed, the model says what could have torn it apart was not a collision. Tides.\" Alternatively, move the one-line caveat (\"nothing of such a moon is left to test\") before this beat."
+            },
+            {
+              "severity": "major",
+              "quote": "To explain Venus as we see it, you need to lose a moon and slow an initially fast spinner.",
+              "problem": "Bu, makalenin kendi senaryosu içindeki koşulu (Venüs'ün bir ayı vardı ve başta hızlı dönüyordu) genel bir zorunluluk gibi sunuyor. Bu, senaryonun kendi söylediği 'hiç ayı olmamış olabilir' ve 'atmosfer gelgitleri yavaş bir başlangıç dönüşünü tersine çevirebilir' alternatifleriyle çelişiyor.",
+              "fix": "Rewrite as: \"In this scenario, where Venus once had a moon, explaining today's Venus means both losing that moon and slowing an initially fast spinner.\""
+            },
+            {
+              "severity": "minor",
+              "quote": "Kane and colleagues posted \"Tidal Demise\" to the arXiv in late August 2026, as a preprint.",
+              "problem": "Araştırma notları ön baskının 2 Eylül 2026'da yayımlandığını söylüyor. Senaryo 'late August' diyor ve revizyon notunda bunun gerekçesi yok (arXiv numarası Ağustos gönderimini ima etse bile). Kaynak notu ile metin birbirini tutmuyor.",
+              "fix": "Either say \"in early September 2026\" per the research notes, or \"at the end of the summer\" if the August submission date has been verified; then update research.md to match."
+            },
+            {
+              "severity": "minor",
+              "quote": "So this is a possible story that works only under narrow conditions. It is not a verdict.",
+              "problem": "Kanıtın gücü tam aktarılmıyor. Bu, tek bir ekibin tek bir modelleme çalışması. Hakemli olsa da bağımsız bir grup henüz yeniden üretmedi. Ayrıca sayıların bir kısmı yalnızca arama özetlerinden okunan ikincil haberlerden geliyor. İzleyici 'hakemli dergi' ile 'doğrulanmış' arasındaki farkı göremeyebilir.",
+              "fix": "Add one line: \"It is one modelling study from one team. It passed peer review, but no independent group has tested it yet.\""
+            },
+            {
+              "severity": "minor",
+              "quote": "Earth spins quickly, and that pushes the Moon gradually outward. A fast-spinning planet keeps its moon.",
+              "problem": "Aşırı genelleme. Ayın dışarı itilmesi, ayın eşzamanlı yarıçapın dışında ve dönüş yönünde (prograde) yörüngede olmasına bağlıdır. Ayrıca makalenin hayatta kalma sonucu 'dairesel yörünge' koşuluna da bağlıdır. 'Keeps its moon' cümlesi koşulsuz bir kural gibi okunuyor.",
+              "fix": "Rewrite as: \"Earth spins faster than the Moon orbits, so tides push the Moon gradually outward. In that situation, a planet tends to keep its moon.\""
+            },
+            {
+              "severity": "minor",
+              "quote": "Only the cavity near the skylight is confirmed, and sharper radar is needed.",
+              "problem": "'Confirmed' kelimesi, hemen önceki 'radar interpretation, not a photograph' cümlesiyle çelişiyor. Yorumlanmış tek bir radar imzası 'doğrulanmış' sayılmaz.",
+              "fix": "Rewrite as: \"The data only support a cavity near the skylight, and sharper radar is needed to test the rest.\""
+            },
+            {
+              "severity": "minor",
+              "quote": "So here is the question. Why would Venus slow down at all?\n\n[EVIDENCE: Venus spins backwards]\nBecause today Venus does not just spin slowly. It spins backwards.",
+              "problem": "Mantık boşluğu. 'Venüs neden yavaşladı?' sorusuna verilen 'çünkü geriye dönüyor' cevabı bir açıklama değil, sorunun kendisini büyütüyor. Bu, izleyiciye yavaşlamanın nedeni bulunmuş gibi bir izlenim verebilir.",
+              "fix": "Rewrite as: \"And it is not just slow. It spins backwards. Nobody knows for sure why.\""
+            },
+            {
+              "severity": "minor",
+              "quote": "A third version has a late impact spin Venus up first, then tides brake it. [S17]",
+              "problem": "Araştırma notları bu üçüncü hipotezi kaynaksız bir '2023 çalışması'na bağlıyor. S17 (Laskar'ın genel izleyici sayfası) bu iddiayı içeriyor mu belli değil, bu yüzden atıf uyuşmazlığı riski var.",
+              "fix": "Verify that S17 states this, or cite the actual 2023 study; if neither can be done, drop the [S17] tag and soften to \"Others have suggested...\"."
+            },
+            {
+              "severity": "minor",
+              "quote": "Kane notes that a moon has benefits, but is not required for habitability. [S4]",
+              "problem": "Bağlamsız bir alıntı. Yaşanabilirlik bölümde hiç tartışılmıyor ve alıntı ikincil bir haber özetinden geliyor. Uyarı paragrafının sonunda durunca kanıt gibi okunabiliyor.",
+              "fix": "Either drop it, or frame it explicitly as the author's broader view: \"Kane adds, as a wider point, that...\" and move it out of the 'should we trust that' section."
+            }
+          ]
+        },
+        {
+          "role": "hikaye",
+          "name": "Hikâye Editörü",
+          "score": 7.0,
+          "verdict": "revise",
+          "summary": "Açılış kancası güçlü ve 30-60 sn aralığında ikinci kanca (\"not the strangest part... Tides\") var; ancak düzeltme paragrafı, yoğun jargon bloğu ve Trento sapması izleyiciyi kaybettirir, sonuna doğru tempo düşer.",
+          "issues": [
+            {
+              "severity": "major",
+              "quote": "Now a short detour, because Venus has been busy this year. It has nothing to do with the moon. We will not pretend otherwise.",
+              "problem": "Ana hikaye çözülmeye başlamışken ve final yaklaşırken konuyla ilgisiz bir sapma geliyor; en büyük terk noktası burası. Anlatıcı da izleyiciye bunun alakasız olduğunu söyleyerek bırakma izni veriyor. Açık döngü yok.",
+              "fix": "Cut the Trento lava-tube section from this episode (save it for its own Short or video), or move it to the very end as a short teaser after the conclusion. If kept, open with a hook: 'Venus hid something else too, and it was sitting in thirty-year-old radar data.' and trim to four sentences."
+            },
+            {
+              "severity": "major",
+              "quote": "The link between the moon and the tunnel is simple. Venus keeps hiding things, and thirty-year-old data can still surprise us.",
+              "problem": "Zayıf, zorlama bağ cümlesi; öncesindeki 'alakasız' itirafıyla çelişiyor ve ana tezin gücünü seyreltiyor.",
+              "fix": "Delete the bridge line, or replace with a genuine thematic link only if the detour stays: 'Both stories are about what a planet leaves behind, and what we can still read from far away.'"
+            },
+            {
+              "severity": "major",
+              "quote": "First, a quick correction, because the headlines were messy. You may have seen \"two studies\". There is one paper, in two versions.",
+              "problem": "Hook ve ikinci kancanın hemen ardından gelen basın/arXiv düzeltmesi yaklaşık 1:00-1:20 civarında merak çizgisini kırıyor; izleyici başlıkları görmemiş olabilir, bu bilgi onun için önemsiz.",
+              "fix": "Shorten to two sentences and delay it: 'One note: despite the headlines, this is a single paper, first posted as a preprint in August, later published in The Astrophysical Journal.' Place it after the 'Tides' explanation, or into the end caveat."
+            },
+            {
+              "severity": "minor",
+              "quote": "In the model's most generous case, a small moon could have survived for more than a billion years. A heavier one, only tens of millions.",
+              "problem": "İkinci kancada 'the model' henüz tanıtılmadı ve iki sayı belirsiz; uzman olmayan izleyici 'generous case' ifadesini anlamayabilir. Kanca yeni bir sahne/risk vermeli ama bulanık.",
+              "fix": "Rewrite: 'The paper's answer is that a small moon could have lasted over a billion years. A heavy one, only tens of millions. And what killed it was not a collision. It was tides.' Pair with a new visual cue (moon spiralling toward the planet)."
+            },
+            {
+              "severity": "major",
+              "quote": "If it started slower, with a day of about fifteen hours or more, or if the moon was heavy, about two lunar masses or more, the balance flips. [S1] There is a distance where a moon would hover over one spot on the planet. It is called the synchronous radius.",
+              "problem": "Bu bölüm sayı ve terim yığını (12 saat, 15 saat, iki ay kütlesi, synchronous radius); TTS ile dinlerken izleyici izleyemez ve bırakır. 'Overtakes the moon's orbit' soyut.",
+              "fix": "Cut to one rule: 'Fast spin, the moon is pushed away and survives. Slow spin, the moon is pulled in.' Keep only the twelve-versus-fifteen-hour contrast, drop the 'two lunar masses' clause (or move to on-screen graphic), and explain synchronous radius with an image: 'a point where the moon would seem to hang still over one spot'."
+            },
+            {
+              "severity": "major",
+              "quote": "Why backwards? One old idea says a giant impact flipped Venus over. A 2025 preprint says that is possible, but no obvious impact scar has been found.",
+              "problem": "Üç ayrı hipotez ve dört kaynak art arda; tekrarlı 'possible' dili ve kaynak yığını tempo düşürüyor, izleyici hangisinin neden önemli olduğunu kaybediyor. Bu bölüm yaklaşık 2:30-3:30 arasında ikinci büyük terk riski.",
+              "fix": "Compress to three short sentences: 'Maybe a giant impact flipped it, but no scar has been found. Maybe tides in the thick atmosphere slowly reversed it. Maybe both. Nobody knows.' Move the 21-minute wobble to a Short or cut."
+            },
+            {
+              "severity": "minor",
+              "quote": "Oddly, because it spins backwards, the Sun rises and rises again about every one hundred and seventeen Earth days.",
+              "problem": "'rises and rises again' TTS'de garip; 'Oddly' dolgu. Hook paragrafında rakam sayısı (243, 225, 117) zaten yüksek.",
+              "fix": "Write: 'Because it spins backwards, one sunrise to the next takes about one hundred and seventeen Earth days.'"
+            },
+            {
+              "severity": "minor",
+              "quote": "Kane notes that a moon has benefits, but is not required for habitability.",
+              "problem": "Belirsiz; hangi faydalar? Açık bırakılan merak boşluğu karşılanmıyor, finalden hemen önce anlamsız bir ek.",
+              "fix": "Either state one concrete benefit with its source, or cut the sentence and end the caveat on 'It is not a verdict.'"
+            },
+            {
+              "severity": "minor",
+              "quote": "Maybe the quietest thing about Venus is what it lost.\n\nTell us in the comments: a lost moon, or never a moon at all?",
+              "problem": "Kapanış iyi bir döngü kuruyor ama özet paragrafı (A planet with no moon... may have had... may never...) önceki bölümleri tekrar ediyor; CTA şiirsel kapanıştan sonra enerjiyi düşürüyor.",
+              "fix": "Trim the recap to two sentences, and put the comment question before the final line so the video ends on 'Maybe the quietest thing about Venus is what it lost.' echoing the cold open."
+            },
+            {
+              "severity": "minor",
+              "quote": "Earth spins quickly, and that pushes the Moon gradually outward. A fast-spinning planet keeps its moon.",
+              "problem": "Konu bilgisi doğru ama aşırı basit; ayrıca kanal verisine göre Ay konulu videolar yorgunluk yaratıyor. Başlık/küçük resim 'moon' vurgusunu açık bir eylem fiiliyle ('ATE', 'TORE APART') taşımalı, soru olarak değil.",
+              "fix": "Frame the thumbnail/title as a short statement ('VENUS ATE ITS MOON?' at most, or 'TIDES TORE IT APART'); keep the Earth-Moon analogy to one sentence with a visual."
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "round": 2,
+  "decision": "needs_human",
+  "avg": 7.0
+}

@@ -1,0 +1,67 @@
+{
+  "score": 7,
+  "verdict": "revise",
+  "summary": "İkinci taslak büyük ölçüde dürüst: tek makale düzeltmesi, 'varsayımsal ay' uyarısı ve rakip spin hipotezleri doğru veriliyor. Ancak kanca bölümü modelin en uzun yıkım süresini 'en cömert durum' diye yanlış çerçeveliyor ve uyarıdan önce ayın parçalandığını olgu gibi anlatıyor; bir yerde makalenin senaryo içi koşulu genel bir zorunluluk gibi sunuluyor.",
+  "issues": [
+    {
+      "severity": "major",
+      "quote": "In the model's most generous case, a small moon could have survived for more than a billion years.",
+      "problem": "Yanlış çerçeve. Modelin en cömert durumu hızlı dönen Venüs'tür ve orada ay Güneş Sistemi'nin yaşı boyunca hayatta kalır. 1,7 milyar yıl, yalnızca yok olan aylar arasında ve yalnızca sabit-Q modelinde görülen üst sınırdır. Ayrıca '1,7 milyar yıl için yarım ay kütlesi' bilgisi araştırma notlarına göre ikincil kaynaklardan geliyor; 'small moon' ifadesi makalenin kendisine dayanmıyor.",
+      "fix": "Rewrite as: \"In the scenarios where the moon was doomed, the longest-lived could have lasted well over a billion years. A heavier one, only tens of millions.\" Avoid calling it the 'most generous case', and add 'in one tidal model' here or rely on the later clarification."
+    },
+    {
+      "severity": "major",
+      "quote": "And then something quietly tore it apart. Not a collision. Tides.",
+      "problem": "Uyarı paragrafından önce gelen bu cümle, varsayımsal bir ayın gerçekten var olup parçalandığını olgu gibi anlatıyor. Kanca izleyicinin aklında 'Venüs ayını yedi' kesinliği bırakıyor, dürüstlük uyarısı ise iki paragraf sonra geliyor. Kanalın 'asi ama dürüst' çizgisine göre kancanın kendisi de koşullu olmalı.",
+      "fix": "Make it conditional: \"And if it existed, the model says what could have torn it apart was not a collision. Tides.\" Alternatively, move the one-line caveat (\"nothing of such a moon is left to test\") before this beat."
+    },
+    {
+      "severity": "major",
+      "quote": "To explain Venus as we see it, you need to lose a moon and slow an initially fast spinner.",
+      "problem": "Bu, makalenin kendi senaryosu içindeki koşulu (Venüs'ün bir ayı vardı ve başta hızlı dönüyordu) genel bir zorunluluk gibi sunuyor. Bu, senaryonun kendi söylediği 'hiç ayı olmamış olabilir' ve 'atmosfer gelgitleri yavaş bir başlangıç dönüşünü tersine çevirebilir' alternatifleriyle çelişiyor.",
+      "fix": "Rewrite as: \"In this scenario, where Venus once had a moon, explaining today's Venus means both losing that moon and slowing an initially fast spinner.\""
+    },
+    {
+      "severity": "minor",
+      "quote": "Kane and colleagues posted \"Tidal Demise\" to the arXiv in late August 2026, as a preprint.",
+      "problem": "Araştırma notları ön baskının 2 Eylül 2026'da yayımlandığını söylüyor. Senaryo 'late August' diyor ve revizyon notunda bunun gerekçesi yok (arXiv numarası Ağustos gönderimini ima etse bile). Kaynak notu ile metin birbirini tutmuyor.",
+      "fix": "Either say \"in early September 2026\" per the research notes, or \"at the end of the summer\" if the August submission date has been verified; then update research.md to match."
+    },
+    {
+      "severity": "minor",
+      "quote": "So this is a possible story that works only under narrow conditions. It is not a verdict.",
+      "problem": "Kanıtın gücü tam aktarılmıyor. Bu, tek bir ekibin tek bir modelleme çalışması. Hakemli olsa da bağımsız bir grup henüz yeniden üretmedi. Ayrıca sayıların bir kısmı yalnızca arama özetlerinden okunan ikincil haberlerden geliyor. İzleyici 'hakemli dergi' ile 'doğrulanmış' arasındaki farkı göremeyebilir.",
+      "fix": "Add one line: \"It is one modelling study from one team. It passed peer review, but no independent group has tested it yet.\""
+    },
+    {
+      "severity": "minor",
+      "quote": "Earth spins quickly, and that pushes the Moon gradually outward. A fast-spinning planet keeps its moon.",
+      "problem": "Aşırı genelleme. Ayın dışarı itilmesi, ayın eşzamanlı yarıçapın dışında ve dönüş yönünde (prograde) yörüngede olmasına bağlıdır. Ayrıca makalenin hayatta kalma sonucu 'dairesel yörünge' koşuluna da bağlıdır. 'Keeps its moon' cümlesi koşulsuz bir kural gibi okunuyor.",
+      "fix": "Rewrite as: \"Earth spins faster than the Moon orbits, so tides push the Moon gradually outward. In that situation, a planet tends to keep its moon.\""
+    },
+    {
+      "severity": "minor",
+      "quote": "Only the cavity near the skylight is confirmed, and sharper radar is needed.",
+      "problem": "'Confirmed' kelimesi, hemen önceki 'radar interpretation, not a photograph' cümlesiyle çelişiyor. Yorumlanmış tek bir radar imzası 'doğrulanmış' sayılmaz.",
+      "fix": "Rewrite as: \"The data only support a cavity near the skylight, and sharper radar is needed to test the rest.\""
+    },
+    {
+      "severity": "minor",
+      "quote": "So here is the question. Why would Venus slow down at all?\n\n[EVIDENCE: Venus spins backwards]\nBecause today Venus does not just spin slowly. It spins backwards.",
+      "problem": "Mantık boşluğu. 'Venüs neden yavaşladı?' sorusuna verilen 'çünkü geriye dönüyor' cevabı bir açıklama değil, sorunun kendisini büyütüyor. Bu, izleyiciye yavaşlamanın nedeni bulunmuş gibi bir izlenim verebilir.",
+      "fix": "Rewrite as: \"And it is not just slow. It spins backwards. Nobody knows for sure why.\""
+    },
+    {
+      "severity": "minor",
+      "quote": "A third version has a late impact spin Venus up first, then tides brake it. [S17]",
+      "problem": "Araştırma notları bu üçüncü hipotezi kaynaksız bir '2023 çalışması'na bağlıyor. S17 (Laskar'ın genel izleyici sayfası) bu iddiayı içeriyor mu belli değil, bu yüzden atıf uyuşmazlığı riski var.",
+      "fix": "Verify that S17 states this, or cite the actual 2023 study; if neither can be done, drop the [S17] tag and soften to \"Others have suggested...\"."
+    },
+    {
+      "severity": "minor",
+      "quote": "Kane notes that a moon has benefits, but is not required for habitability. [S4]",
+      "problem": "Bağlamsız bir alıntı. Yaşanabilirlik bölümde hiç tartışılmıyor ve alıntı ikincil bir haber özetinden geliyor. Uyarı paragrafının sonunda durunca kanıt gibi okunabiliyor.",
+      "fix": "Either drop it, or frame it explicitly as the author's broader view: \"Kane adds, as a wider point, that...\" and move it out of the 'should we trust that' section."
+    }
+  ]
+}
