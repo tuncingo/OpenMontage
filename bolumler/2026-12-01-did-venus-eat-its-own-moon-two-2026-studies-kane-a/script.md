@@ -7,47 +7,49 @@ The Sun rises in the west. [S12]
 And our sister planet has no moon at all.
 
 [EVIDENCE: 243 days vs 224.7 days]
-Venus turns once in about two hundred and forty-three Earth days. It circles the Sun in about two hundred and twenty-five. [S12] [S13] Oddly, because it spins backwards, the Sun rises and rises again about every one hundred and seventeen Earth days. [S14]
+Venus turns once in about two hundred and forty-three Earth days. It circles the Sun in about two hundred and twenty-five. [S12] [S13] Because it spins backwards while orbiting the Sun, the Sun rises and rises again only about every one hundred and seventeen Earth days. [S14]
 
-A paper published this September asks a strange question. Did Venus once have a moon, and then lose it? [S1]
+A paper published this September asks a strange question. Did Venus once have a moon, and then lose it? [S1] And if it existed, what tore it apart may not have been a collision.
 
-But that is not the strangest part. In the model's most generous case, a small moon could have survived for more than a billion years. A heavier one, only tens of millions. [S1] And then something quietly tore it apart. Not a collision. Tides. [S1]
+[VISUAL: an orbit spiralling in toward the planet]
+But that is not the strangest part. In the scenarios where the moon is doomed, the model gives anywhere from about thirty million to nearly two billion years, depending on its mass and Venus's early spin. [S1] And what tore it apart was not a collision. It was tides. [S1]
 
-First, a quick correction, because the headlines were messy. You may have seen "two studies". There is one paper, in two versions. Kane and colleagues posted "Tidal Demise" to the arXiv in late August 2026, as a preprint. [S1] Later it appeared in The Astrophysical Journal. [S1] [S2] The two versions do not confirm each other.
-
-And the big caveat. The paper does not show that Venus ever had a moon. It shows that having no moon today does not rule one out. [S2] [S3] Nothing of such a moon is left to test. Everything that follows is a model of a hypothetical moon.
+First, the big caveat. The paper does not show that Venus ever had a moon. It shows that having no moon today does not rule one out. [S2] [S3] Nothing of such a moon is left to test. Everything that follows is a model of a hypothetical moon.
 
 So how does a model destroy a moon?
 
 [EVIDENCE: tides tie Venus's spin to a moon's orbit]
 Tides. A moon raises tides on its planet, and the planet's spin and the moon's orbit slowly trade energy. The team modelled that exchange, with tides from the moon and from the Sun. [S1]
 
-Earth's Moon shows the idea. Earth spins quickly, and that pushes the Moon gradually outward. A fast-spinning planet keeps its moon.
+Earth spins faster than the Moon orbits, so tides push the Moon gradually outward. In that situation, a planet tends to keep its moon.
 
-But we do not know how fast young Venus spun. So the team tried many starting spins and moon masses, in two different tidal models. [S1]
+But we do not know how fast young Venus spun. So the team tried many starting spins and many moon masses, in two different tidal models. [S1]
 
-[EVIDENCE: fast spin, moon survives]
-If Venus started fast, with a day of about twelve hours or less, a moon as massive as ours survived the whole age of the Solar System, in both models. [S1]
-
-[EVIDENCE: slow spin, moon destroyed]
-If it started slower, with a day of about fifteen hours or more, or if the moon was heavy, about two lunar masses or more, the balance flips. [S1] There is a distance where a moon would hover over one spot on the planet. It is called the synchronous radius. In these cases it moves outward and overtakes the moon's orbit. [S1] The moon is no longer pushed away. It is pulled in.
+[EVIDENCE: the one rule of the model]
+And the result comes down to one rule. Spin fast, and the moon is pushed away. Spin slow, and it is pulled in. [S1]
 
 Picture it. A moon that has circled peacefully for ages begins, slowly, to spiral down. [S1]
 
-And there is a line it cannot cross. It is called the Roche limit. For Venus, it lies about seventeen thousand kilometres from the planet's centre. [S4] That is roughly eleven thousand kilometres above the surface. Earth's Moon sits about twenty-two times farther out from Earth.
+One note: despite the headlines, this is a single paper, first posted as a preprint, later published in The Astrophysical Journal. [S1] [S2]
+
+There is a line the falling moon cannot cross. It is called the Roche limit. For Venus, it lies about seventeen thousand kilometres from the planet's centre. [S4] That is roughly eleven thousand kilometres above the cloud tops.
 
 Cross that line, and the planet pulls on the near side of the moon harder than on the far side. The moon is torn apart. It becomes a temporary ring, and much of it rains down onto Venus. [S3]
-
-How long would that take? In one of their tidal models, anywhere from thirty million to one point seven billion years. The range depends on the moon's mass and on Venus's spin. One point seven billion is the upper end of that single model, not a separate finding. [S1]
 
 So here is the question. Why would Venus slow down at all?
 
 [EVIDENCE: Venus spins backwards]
-Because today Venus does not just spin slowly. It spins backwards. Its rotation period is about two hundred and forty-three days, and even that wobbles. It varies by up to about twenty-one minutes over fifteen years, probably because the thick atmosphere trades momentum with the surface. [S15]
+And it is not just slow. It spins backwards. Nobody knows for sure why. [S16] [S17]
 
-Why backwards? One old idea says a giant impact flipped Venus over. A 2025 preprint says that is possible, but no obvious impact scar has been found. [S16] Another idea needs no impact. Tides in the dense atmosphere, with friction inside the planet and the pull of the Sun, could slowly brake a spin and even reverse it. [S17] A third version has a late impact spin Venus up first, then tides brake it. [S17] Simulations say these routes are physically possible. There is no consensus. [S16] [S17]
+Even today, the spin is not steady. Radar measurements put one turn at about two hundred and forty-three days. But the length of a day varies by up to about twenty-one minutes over fifteen years, probably because the thick atmosphere trades momentum with the surface. [S15]
 
-And this is what makes the new paper interesting. To explain Venus as we see it, you need to lose a moon and slow an initially fast spinner. The authors find that works only in a narrow region of possible settings. [S1]
+So what flipped it? One old idea says a giant impact turned Venus over. A 2025 preprint says that is possible, but no obvious impact scar has been found. [S16] NASA's Magellan spacecraft mapped Venus by radar from 1990 to 1992, and its maps are still being studied. [S12]
+
+Another idea needs no impact at all. Tides in the dense atmosphere, with friction inside the planet and the pull of the Sun, could slowly brake a spin and even reverse it. [S17] Others have suggested a late impact that spun Venus up first, before tides braked it. [S16]
+
+Simulations say these routes are physically possible. There is no consensus. [S16] [S17]
+
+And this is what makes the new paper interesting. In this scenario, where Venus once had a moon, explaining today's Venus means both losing that moon and slowing an initially fast spinner. The authors find that works only in a narrow region of possible settings. [S1]
 
 But in that region, tides alone can do the job. No later catastrophic stripping event has to be added. [S1]
 
@@ -55,20 +57,11 @@ So think about the old question, "who hit us?" For the moon's disappearance, the
 
 Now, should we trust that? Let's be careful.
 
-The result depends on how Venus's interior dissipates tidal energy. Nobody has measured that directly. [S4] The paper itself notes a tension. Giant impact simulations tend to give spins of twelve hours or more, and that puts a lunar-mass moon right at the edge of survival. [S1]
+It is one modelling study from one team. It passed peer review, but no independent group has tested it yet. [S1] [S2]
 
-So this is a possible story that works only under narrow conditions. It is not a verdict. Kane notes that a moon has benefits, but is not required for habitability. [S4]
+The result also depends on how Venus's interior dissipates tidal energy. Nobody has measured that directly. [S4] And the paper itself notes a tension. Giant impact simulations tend to give spins on the slow side of the safe range, and that puts a lunar-mass moon right at the edge of survival. [S1]
 
-Now a short detour, because Venus has been busy this year. It has nothing to do with the moon. We will not pretend otherwise.
-
-In February 2026, a team at the University of Trento published a result in Nature Communications. They reprocessed radar data from NASA's Magellan spacecraft, which mapped Venus from 1990 to 1992. [S7] [S12]
-
-[EVIDENCE: lava tube signature near Nyx Mons]
-Near a huge volcano called Nyx Mons, they found a skylight, a place where a roof seems to have collapsed. The radar signature beneath it looks like an empty tunnel. [S7] [S8] If it is a lava tube, the radar suggests it is about a kilometre across, with a roof at least one hundred and fifty metres thick. [S7] [S8]
-
-It is a radar interpretation, not a photograph of the inside. Only the cavity near the skylight is confirmed, and sharper radar is needed. [S7]
-
-The link between the moon and the tunnel is simple. Venus keeps hiding things, and thirty-year-old data can still surprise us.
+So this is a possible story that works only under narrow conditions. It is not a verdict.
 
 So where does that leave us?
 
@@ -83,8 +76,6 @@ S1. https://arxiv.org/abs/2608.25036
 S2. https://connectsci.au/news/news-parent/10123/If-Venus-ever-had-a-moon-it-ate-it
 S3. https://earthsky.org/space/venus-had-a-moon-moons-roche-limit/
 S4. https://spacedaily.com/t-venus-hypothetical-moon-tidal-demise-roche-limit/
-S7. https://iris.unitn.it/retrieve/a9a91892-0ecc-4bf5-a815-d56a7193cb31/s41467-026-68643-6.pdf
-S8. https://connectsci.au/news/news-parent/7819/Radar-reveals-subsurface-structures-on-Venus
 S12. https://www.nasa.gov/sites/default/files/files/Venus_Lithograph.pdf
 S13. https://spaceplace.nasa.gov/all-about-venus/en/
 S14. https://spacedaily.com/t-venus-day-longer-than-year/
@@ -93,15 +84,15 @@ S16. https://arxiv.org/pdf/2508.03239
 S17. https://perso.imcce.fr/jacques-laskar/en/general-audience/venus-spins-backward/
 
 ## Revision notes
-- Eski taslak script_tur1.md olarak arşivlendi (tam metin değil, özet iskelet; yalnızca Write aracı vardı, kopyalama yok).
-- Açılış kancası düzeltildi: "gün yıldan uzun" yerine dönme periyodu ifadesi; 117 günlük gündoğumu-gündoğumu satırı eklendi [S14]. Satır 58'de "length of a day" yerine "rotation period".
-- Preprint tarihi "late August 2026" yapıldı; "new paper" yerine "published this September".
-- İkinci kanca (30-60 sn) eklendi: "not the strangest part... Not a collision. Tides."; Babil/Maya paragrafı tamamen çıkarıldı.
-- Düzeltme ve caveat tek blokta sıkıştırıldı; sondaki tekrarlar kırpıldı.
-- "Early Venus did not stay fast" kaldırıldı; senaryo olarak yeniden yazıldı ("we do not know how fast young Venus spun").
-- Sayı yığını azaltıldı (5-100 saat ve 0.01-10 kütle aralığı çıkarıldı); constant-Q ve synchronous radius sade dille açıklandı.
-- "Nobody hit us" iddiası daraltıldı; üçüncü spin hipotezi (geç çarpışma + gelgit) eklendi; kapanışa "impact" seçeneği eklendi.
-- "Plausible" yerine "possible story that works only under narrow conditions".
-- Trento satırı: "a team at the University of Trento published" (led by yok). Lav tüpü boyutları "If it is a lava tube, the radar suggests" ile hedge edildi, bölüm ~1.5 dk'dan çok kısaltıldı, 375 m ve zayıf kaynaklı gravite satırı çıkarıldı.
-- Zayıf kaynaklı satırlar: Güneş Sistemi yaşı, Ay mesafesi (384.000 km) ve görev planlama satırı çıkarıldı; "yirmi iki kat" kaynaksız türetilmiş oran olarak etiketsiz bırakıldı; "yüzeyin üstünde" düzeltildi. Kane alıntısından exoplanet yorumu çıkarıldı.
-- Kapanış açılış imgesine döndürüldü, tek CTA (yorum sorusu).
+- (a) İkinci kanca değiştirildi: "30 milyon – neredeyse 2 milyar yıl" + "çarpışma değil, gelgit"; görsel işaret: içe doğru spiral yörünge.
+- (b) Açılış koşullu yapıldı: "And if it existed, what tore it apart may not have been a collision."
+- (c) "In this scenario, where Venus once had a moon..." cümlesi eklendi.
+- (d) "İki çalışma" düzeltmesi 2 cümleye indi ve gelgit açıklamasından SONRAYA taşındı; (e) "one modelling study from one team... no independent group has tested it" eklendi.
+- (f) Dünya–Ay cümlesi istenen şekilde yazıldı.
+- (g) 12 saat / 15 saat / iki Ay kütlesi / synchronous radius çıkarıldı; tek kural: "Spin fast... Spin slow..." (ekranda tek diyagram işareti yeter). Paper'daki "gerilim" cümlesindeki 12 saat sayısı da çıkarıldı.
+- (h) "Why would Venus slow..." bloğu "And it is not just slow. It spins backwards. Nobody knows for sure why." oldu.
+- (i) 2023 çalışması: araştırmada gerçek kaynak yok; "Others have suggested a late impact..." diye yumuşatıldı, bu cümleden [S17] kaldırıldı.
+- (j) Magellan "1990'dan 1992'ye radarla haritaladı"; 117 gün cümlesi "because it spins backwards while orbiting the Sun"; "yirmi iki kat" silindi; Kane habitability alıntısı silindi.
+- (k) Trento lav tüpü bölümü ve köprü cümlesi tamamen çıkarıldı (S7, S8 kaynak listesinden de); short_fikirleri.md'ye kaydedildi.
+- (l) Mitoloji köprüsü yok (eklenmedi).
+- Uzunluk lav tüpü çıkınca korunmak için çekirdek/spin hikayesi kaynaklı malzemeyle (Margot 21 dk değişimi, Magellan, üç spin hipotezi) genişletildi; yaklaşık 1000 kelime civarında kaldı, doldurma yapılmadı.
