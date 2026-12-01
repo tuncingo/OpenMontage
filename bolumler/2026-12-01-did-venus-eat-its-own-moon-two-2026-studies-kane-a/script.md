@@ -6,6 +6,8 @@ The Sun rises in the west. [S12]
 
 And our sister planet has no moon at all.
 
+People have watched Venus for millennia. The Venus Tablet of Ammisaduqa, a Babylonian record of its appearances kept as omens, survives in copies from the seventh century BC. [S18] The Maya Dresden Codex has a table tracking Venus as morning star, with auguries. [S19] They tracked its appearances. Its spin, and its missing moon, are a modern puzzle.
+
 [EVIDENCE: 243 days vs 224.7 days]
 Venus turns once in about two hundred and forty-three Earth days. It circles the Sun in about two hundred and twenty-five. [S12] [S13] Because it spins backwards while orbiting the Sun, the Sun rises and rises again only about every one hundred and seventeen Earth days. [S14]
 
@@ -41,11 +43,15 @@ So here is the question. Why would Venus slow down at all?
 [EVIDENCE: Venus spins backwards]
 And it is not just slow. It spins backwards. Nobody knows for sure why. [S16] [S17]
 
-Even today, the spin is not steady. Radar measurements put one turn at about two hundred and forty-three days. But the length of a day varies by up to about twenty-one minutes over fifteen years, probably because the thick atmosphere trades momentum with the surface. [S15]
+Even today, the spin is not steady. Radar measurements from Goldstone, between 2006 and 2020, put one turn at about two hundred and forty-three days. But the length of a day varies by up to about twenty-one minutes over fifteen years, probably because the thick atmosphere trades momentum with the surface. [S15]
 
-So what flipped it? One old idea says a giant impact turned Venus over. A 2025 preprint says that is possible, but no obvious impact scar has been found. [S16] NASA's Magellan spacecraft mapped Venus by radar from 1990 to 1992, and its maps are still being studied. [S12]
+So what flipped it? There are rival stories.
 
-Another idea needs no impact at all. Tides in the dense atmosphere, with friction inside the planet and the pull of the Sun, could slowly brake a spin and even reverse it. [S17] Others have suggested a late impact that spun Venus up first, before tides braked it. [S16]
+The first is a giant impact that turned Venus over. A 2025 preprint says that is possible, but no obvious impact scar has been found. [S16] NASA's Magellan spacecraft mapped Venus by radar from 1990 to 1992, and those maps are still being studied. [S12]
+
+The second needs no impact at all. Tides in the dense atmosphere, with friction inside the planet and the pull of the Sun, could slowly brake a spin and even reverse it. [S17]
+
+Variations on the impact idea have also been proposed. [S16]
 
 Simulations say these routes are physically possible. There is no consensus. [S16] [S17]
 
@@ -59,7 +65,11 @@ Now, should we trust that? Let's be careful.
 
 It is one modelling study from one team. It passed peer review, but no independent group has tested it yet. [S1] [S2]
 
+Here is why the preprint and journal versions matter. A preprint is posted before peer review. The journal version has been through it. Review means experts checked the work. It does not mean someone else has repeated it. [S1] [S2]
+
 The result also depends on how Venus's interior dissipates tidal energy. Nobody has measured that directly. [S4] And the paper itself notes a tension. Giant impact simulations tend to give spins on the slow side of the safe range, and that puts a lunar-mass moon right at the edge of survival. [S1]
+
+So what could test it? Not a moon. There is none to find. But a direct measure of how Venus's interior handles tides would narrow the range of possible stories. Missions to Venus are in development, though their launch dates are not firmly confirmed. [S4] [S21]
 
 So this is a possible story that works only under narrow conditions. It is not a verdict.
 
@@ -82,17 +92,17 @@ S14. https://spacedaily.com/t-venus-day-longer-than-year/
 S15. https://newsroom.ucla.edu/releases/cracking-the-mysteries-of-venus
 S16. https://arxiv.org/pdf/2508.03239
 S17. https://perso.imcce.fr/jacques-laskar/en/general-audience/venus-spins-backward/
+S18. https://en.wikipedia.org/wiki/Venus_tablet_of_Ammisaduqa
+S19. https://user.tu-berlin.de/fuls/Homepage/mayaeng/venus.htm
+S21. https://www.esa.int/Science_Exploration/Space_Science/We_re_heading_for_Venus_ESA_approves_EnVision
 
 ## Revision notes
-- (a) İkinci kanca değiştirildi: "30 milyon – neredeyse 2 milyar yıl" + "çarpışma değil, gelgit"; görsel işaret: içe doğru spiral yörünge.
-- (b) Açılış koşullu yapıldı: "And if it existed, what tore it apart may not have been a collision."
+- (a) İkinci kanca: "30 milyon – neredeyse 2 milyar yıl" + "çarpışma değil, gelgit"; görsel işaret [VISUAL:] ayrı satırda.
+- (b) Açılış koşullu: "And if it existed, what tore it apart may not have been a collision."
 - (c) "In this scenario, where Venus once had a moon..." cümlesi eklendi.
-- (d) "İki çalışma" düzeltmesi 2 cümleye indi ve gelgit açıklamasından SONRAYA taşındı; (e) "one modelling study from one team... no independent group has tested it" eklendi.
-- (f) Dünya–Ay cümlesi istenen şekilde yazıldı.
-- (g) 12 saat / 15 saat / iki Ay kütlesi / synchronous radius çıkarıldı; tek kural: "Spin fast... Spin slow..." (ekranda tek diyagram işareti yeter). Paper'daki "gerilim" cümlesindeki 12 saat sayısı da çıkarıldı.
-- (h) "Why would Venus slow..." bloğu "And it is not just slow. It spins backwards. Nobody knows for sure why." oldu.
-- (i) 2023 çalışması: araştırmada gerçek kaynak yok; "Others have suggested a late impact..." diye yumuşatıldı, bu cümleden [S17] kaldırıldı.
-- (j) Magellan "1990'dan 1992'ye radarla haritaladı"; 117 gün cümlesi "because it spins backwards while orbiting the Sun"; "yirmi iki kat" silindi; Kane habitability alıntısı silindi.
-- (k) Trento lav tüpü bölümü ve köprü cümlesi tamamen çıkarıldı (S7, S8 kaynak listesinden de); short_fikirleri.md'ye kaydedildi.
-- (l) Mitoloji köprüsü yok (eklenmedi).
-- Uzunluk lav tüpü çıkınca korunmak için çekirdek/spin hikayesi kaynaklı malzemeyle (Margot 21 dk değişimi, Magellan, üç spin hipotezi) genişletildi; yaklaşık 1000 kelime civarında kaldı, doldurma yapılmadı.
+- (d) "İki çalışma" düzeltmesi 2 cümle, gelgit açıklamasından SONRA; (e) "one modelling study... no independent group has tested it" eklendi.
+- (f) Dünya–Ay cümlesi istenen şekilde; (g) sayı/terim yığını tek kurala indi; (h) "It spins backwards. Nobody knows for sure why."
+- (i) 2023 çalışması kaynaksız olduğu için tamamen çıkarıldı; yerine S16 ile uyumlu kaçınmacı "Variations on the impact idea have also been proposed." (S16'nın özetinin sadece dev-çarpışma tartışmasını desteklediği doğrulanabildi; geç çarpışma+gelgit detayı kaynakta teyit edilmediği için yazılmadı).
+- (j) Magellan 1990-1992; 117 gün "because it spins backwards while orbiting the Sun"; "yirmi iki kat" ve Kane habitability alıntısı silindi.
+- (k) Lav tüpü tamamen çıkarıldı (short_fikirleri.md'de). (l) Mitoloji köprüsü eklendi, ~25 sn: yalnızca Venus Tablet (7. yy MÖ kopyalar, kehanet kaydı; tarihleme tartışmalı olduğu için kayıt tarihi verilmedi) ve Dresden Kodeksi (sabah yıldızı tablosu, kehanetler). Ishtar ve Yunan atfı yok. Not: S18 ikincil kaynak (Wikipedia); British Museum ile teyit önerilir.
+- Genişletme: preprint–dergi farkının anlamı, iki rakip spin hikayesi, Goldstone radar ölçümü/21 dk değişim, Magellan bağlamı, "ne test edebilir" bölümü (S4: gelgit yutulması ölçülmedi; S21: görev tarihleri teyitsiz, görevlerin bunu ölçeceği iddia edilmedi). Kelime sayısı yaklaşık 1130.

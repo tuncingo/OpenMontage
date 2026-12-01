@@ -106,68 +106,72 @@ Tell us in the comments: a lost moon, or never a moon at all?"
   - Öneri: Frame the thumbnail/title as a short statement ('VENUS ATE ITS MOON?' at most, or 'TIDES TORE IT APART'); keep the Earth-Moon analogy to one sentence with a visual.
 
 ## Stratejist
-**Önerilen başlık:** Venus May Have Lost a Moon. Tides Could Explain How
+**Önerilen başlık:** Venus May Have Eaten Its Own Moon
 
 **Alternatifler:**
-- Venus May Have Lost a Moon. Tides Could Explain How
-- Venus Has No Moon. A New Model Asks Why
-- Venus Spins Backwards and Has No Moon. Linked?
-- Did Tides Tear Apart a Moon of Venus?
+- Venus May Have Eaten Its Own Moon
+- Venus May Have Eaten Its Moon. No Impact Needed
+- Venus Has No Moon. Tides May Be Why
 - A Day Longer Than Its Year, and No Moon: Venus
+- Venus Spins Backwards. Did It Eat a Moon?
 
-**Thumbnail:** "VENUS LOST A MOON?" — Yakin plan Venus, solda sicak turuncu #FF6A00 bir yay: parcalanan, halkaya donusen kucuk bir ay. Teal ok Venus'a dogru akan parcalari gosterir. Ana gorsel Venus + dagilan ay (illustration), arka plan #05070C. Soru isareti gerekli cunku ayin varligi kanitlanmis degil; baslik dogru ve temkinli. Ay (Moon) gorseli kullanilmiyor: Ay yorgunlugu verisi var, Dunya'nin Ay'i degil Venus'un hayali ayi.
+**Thumbnail:** "IT ATE ITS MOON?" — Paradoks/iddia formati: 'ate' eylem fiili, soru isareti ve baslikta 'may' ile temkin korunuyor (ay'in varligi kanitlanmadi, makale sadece disarlamiyor). Gorsel: sagda bulutlarla sarili Venus yakin plan, solda kucuk gri kayaç bir ay Roche sinirini gecip turuncu (#FF6A00) ince bir halka/enkaz yayina donusuyor ve Venus'a dogru akiyor; teal (#22D3EE) ince bir ok parcalarin yonunu gosteriyor. Zemin #05070C. Metin beyaz, buyuk harf, 'MOON' turuncu vurgulu. Kose etiketi: 'Illustration'. Ay (Dunya'nin Ay'i) goruntusu YOK: Ay yorgunlugu verisi var; hayali bir Venus ayi gosteriliyor. Daha once yayinlanan hicbir kapakta Dunya kuresi veya ayni ana gorsel tekrarlanmiyor.
 
 **Özgünlük:** 7/10 · risk: **low**
-Konu yeni (Venus, kanalda ilk). Onceki Ay bolumleriyle cekirdek soru farkli; sadece 'who hit us?' geri cagrisi var. Kitle yaygin haber videolarindan ayrisiyor: 'iki calisma' haberinin aslinda tek makalenin iki surumu oldugunu duzeltiyor, belirsizligi ve sinirlari acikca soyluyor, kaynakli. Risk dusuk. Zayif nokta: Nyx Mons lav tupu ara bolumu konuyla gevsek bagli, senaryo bunu dürüstçe soyluyor. Sablon/tekrar riski yok, ama gorsellerin (Venus + ay + Roche) genel stok gibi gorunmemesi icin cizim/illustration etiketleri ve gercek NASA goruntuleri kullanilmali.
+KONU TEKRARI YOK: Venus kanalda ilk; Ay bolumlerinden cekirdek soru farkli (Venus'un hayali ayi ve ters donusu vs. Dunya'nin Ay'inin kokeni). Yalnizca 'who hit us?' geri cagrisi var. FARKLILASMA: haberlerde 'iki calisma' diye gecen sonucun aslinda tek makalenin preprint ve dergi surumu oldugunu aciklar; modelin dar bir parametre bolgesinde calistigini, olculmeyen ic dissipasyonuna bagli oldugunu ve neyin test edebilecegini acikca soyler; Venus Tablet/Dresden Kodeksi koprusu ve Goldstone radar olcumu (21 dk degisim) ile tipik 'Venus had a moon' haber ozetinden ayrisir. PARA KAZANMA (inauthentic/mass-produced content) RISKI DUSUK: senaryo ozgun, kaynakli, her bolumde yorum ve sinirlar var; sablon degil. Dikkat edilecekler: (1) Gorseller genel stok gibi gorunmesin: gercek NASA/ESA (Magellan radar haritalari, Venus goruntuleri) kullan, cizim sahneleri 'Illustration' etiketli olsun; ay hic gozlenmedigi icin ay'i gosteren her sey illustration. (2) 'Ate' basligi mecaz ve 'may' ile korunuyor; scriptte ay'in dustugu ve cogunun Venus'a yagdigi (S3) soyleniyor, ama hipotetik. (3) S18 (Venus Tablet) ve S19 ikincil kaynak; British Museum teyidi onerilir. (4) Baslikta 'Moon' gecmesi: ogrenilenler.md Ay yorgunlugunu not ediyor; bu video Ay degil Venus, ama kapakta Dunya'nin Ay goruntusu kullanma, Venus ana gorsel olsun. (5) TTS anlatici tum kanalda ayni; senaryonun ozgunlugu bunu dengeliyor. Genel risk: dusuk.
 
-Benzediği: 7 Nov 2026 Moon origin (ayni 'who hit us' cercevesi, kasitli geri cagrisi), Genel 'Venus had a moon' haber/clickbait videolari
+Benzediği: 7 Nov 2026 Moon origin ('who hit us' geri cagrisi, kasitli), Genel 'Venus had a moon' haber ozeti videolari ve 'Venus ate its moon' baslikli kisa haber kanallari
 
-**Yayın notları:** ZAMANLAMA (varsayim, olcum degil; kanalin kendi verisi henuz yok): Onerilen yayin Carsamba 2 Aralik 2026, TR 22:00 = ET 14:00 (UTC-5) = PT 11:00 (UTC-8) = UK 19:00 (UTC+0). Turkiye UTC+3. ABD tatili yok (Thanksgiving 26 Kasim gecti), Cyber Monday de gecti. Bugun (Sal 1 Aralik) yayinlamak istersen ayni saat dilimi mantigi gecerli: TR 22:00 = ET 14:00. Bu saat Turkiye icin zor degil. Kanal veri biriktirince Studio > Audience > 'When your viewers are on YouTube' ve ulke dagilimina gore guncelle.
+**Yayın notları:** ZAMANLAMA (varsayim, olcum degil; kanalin kendi verisi henuz yok): Onerilen yayin Cumartesi 5 Aralik 2026, TR 21:00 = ET 13:00 (UTC-5) = PT 10:00 (UTC-8) = UK 18:00 (UTC+0). Turkiye UTC+3, yaz saati yok. Bu saat ABD icin makul: hafta sonu ogleden sonra baslangici, Dogu'da ogle, Bati'da sabah gec; UK icin aksam. Turkiye icin de zor degil (21:00). ABD resmi tatili yok (Thanksgiving 26 Kasim gecti; Cyber Monday de gecti); Hanukkah 4 Aralik aksami baslar, kanal icin onemli bir etkisi beklenmiyor. Aralikta ABD ve UK saat degisikligi yok, farklar sabit. Kanal veri biriktirince Studio > Audience > 'When your viewers are on YouTube' ve ulke dagilimina gore guncelle.
+
+BASLIK/KAPAK: Baslik 'Venus May Have Eaten Its Own Moon' (33 karakter), paradoks/iddia formati; 'may' korunuyor. Kapak metni 2-4 kelime, eylem fiili ve soru isaretli ('IT ATE ITS MOON?'). Uzun soru basliklari kaybetti, bu yuzden soru sadece 4 kelimelik kapakta ve iddia temkinli. 3 kapak konsepti (sayi: IT FELL 17,000 KM?; gizem: IT ATE ITS MOON?; temiz: TIDES ATE ITS MOON?) ayni mantikta. Hepsi buyuk harf yazilacak (Canva'da case transform kullanma). Palet: beyaz bilgi, turuncu #FF6A00 olay, teal #22D3EE yon, zemin #05070C. Ay yorgunlugu: Dunya'nin Ay'i veya Dunya kuresi kullanma.
 
 SABITLENMIS YORUM (Ingilizce, aynen yapistir):
-Venus may have lost a moon to slow tides, or it may never have had one. The paper cannot tell which, because nothing is left to test. Which do you find more likely, and why? Sources are listed in the description.
+A paper this year suggests Venus may once have had a moon and lost it to slow tides, with no second impact needed. But it is one modelling study, and nothing is left to test. Which do you find more likely: a lost moon, or never a moon at all? Sources are listed in the description.
 
-BASLIK/KAPAK: ogrenilenler.md'ye gore uzun soru basliklari kaybetti; kapak icin 'VENUS LOST A MOON?' (4 kelime, soru isaretli cunku kanitlanmamis) veya 'A MOON, THEN NONE?'. Ay yorgunlugu: Ay goruntusu kullanma, Venus bulut ustu ve kirilan parcalar. Ayni ana gorseli (Dunya kuresi gibi) baska kapakta tekrar etme.
+SHORTS FIKIRLERI (bu bolumden kesilecek; zaman damgalari script kelime sayisindan TAHMINIDIR, /shorts sahne planindan netlestirilecek; cumle basinda basla, cumle sonunda bitir, 20-55 sn):
+1) ~00:00-00:45 'THE SUN RISES IN THE WEST' - gun yildan uzun, ters donus, Babil/Maya kopru (en guclu).
+2) ~01:35-02:10 'IT WASN'T A COLLISION' - 30 milyon-2 milyar yil, carpisma degil gelgit (ikinci kanca).
+3) ~03:35-04:25 'THE 17,000 KM LINE' - Roche siniri, ay'in yirtilip halka olmasi.
+Sure yetmezse veya cumle sinirina uymazsa 4. aday: ~06:50-07:35 'ONE PAPER. NOT TESTED YET.' (guven sinirlari). Her Short'un ilk karesi 2-4 kelimelik buyuk ifade; 2-5 sn'de goruntu degismeli.
+NOT: Lav tupu fikri bu bolumun konusu degil; short_fikirleri.md'deki ayri bir Short fikri olarak ayri takvimle yayinlanabilir, bu bolumun kesimlerine, aciklamaya, etiketlere dahil degil.
 
-SHORTS FIKIRLERI (zaman damgalari tahmini, /shorts sahne planindan netlestirilecek):
-1) ~00:00-00:50 'THE SUN RISES IN THE WEST' - Venus'un gunu yilindan uzun, ters donus (en guclu).
-2) ~03:20-04:20 'TIDES PULLED IT IN' - hizli/yavas donus, ayin spiral cizerek dusmesi, Roche siniri 17.000 km.
-3) ~08:30-09:30 'A TUNNEL ON VENUS?' - Nyx Mons lav tupu radar yorumu (guclu konu: 'dead world is alive' kategorisi).
-Her Short sentence baslangicinda baslamali, cumle sonunda bitmeli; ilk 2 sn buyuk 2-4 kelimelik ifade, 2-5 sn'de goruntu degismeli.
-
-TAKVIM (TR + ET): Ana video Car 2 Aralik TR 22:00 / ET 14:00. Short 1: Per 3 Aralik TR 20:00 / ET 12:00. Short 2: Cmt 5 Aralik TR 20:00 / ET 12:00. Short 3: Sal 8 Aralik TR 20:00 / ET 12:00. Tum saatler UTC-5 (ET), UTC-8 (PT), UTC+0 (UK) varsayimiyla; ABD-UK saat degisikligi Aralik'ta yok. Bunlar varsayimdir; Shorts icin Studio verisi gelince ayarla.
+TAKVIM (TR + ET; UTC+3 / UTC-5; PT UTC-8; UK UTC+0): Ana video Cmt 5 Aralik TR 21:00 / ET 13:00 / PT 10:00 / UK 18:00. Short 1: Paz 6 Aralik TR 20:00 / ET 12:00 / PT 09:00 / UK 17:00. Short 2: Sal 8 Aralik TR 20:00 / ET 12:00 / PT 09:00 / UK 17:00. Short 3: Per 10 Aralik TR 20:00 / ET 12:00 / PT 09:00 / UK 17:00. Tum saatler varsayimdir; Shorts icin Studio verisi gelince ayarla. Ana videodan once Short yayinlamak istersen (ornek: Per 3 Aralik) ayni saatleri kullan ama Short sonu 'Full episode on the channel' kartinda henuz video yayinda olmayacagi icin onerilmez.
 
 ### Açıklama
 
-A 2026 paper asks whether Venus once had a moon and lost it to tides, with no collision needed. It is a model of a hypothetical moon, not proof that one existed.
+A 2026 paper asks whether Venus once had a moon and then lost it to tides, with no collision needed. It is a model of a hypothetical moon, not proof that one existed.
 Here is what the study shows, what it cannot show, and why Venus spins backwards.
 
 Chapters
 00:00 A day longer than a year
-00:50 The paper, and a correction about the headlines
-02:15 How tides could destroy a moon
-03:20 Fast spin vs slow spin
-04:20 The Roche limit
-05:50 Why does Venus spin backwards?
-07:00 No second hit needed?
-07:50 How far to trust it
-08:30 A detour: a possible lava tube near Nyx Mons
-09:40 A planet that lost something
+00:15 People have watched Venus for millennia
+00:45 Did Venus once have a moon?
+01:35 Tides, not a collision
+02:10 The big caveat
+02:35 How tides can destroy a moon
+03:35 The Roche limit
+04:25 Why does Venus spin backwards?
+05:50 No second hit needed?
+06:50 How far to trust it
+07:55 What could test it
+08:25 A planet that lost something, or never had it
 
 Sources
-S1. Kane et al., Tidal Demise (arXiv): https://arxiv.org/abs/2608.25036
+S1. Tidal demise of a hypothetical Venusian moon (arXiv): https://arxiv.org/abs/2608.25036
 S2. https://connectsci.au/news/news-parent/10123/If-Venus-ever-had-a-moon-it-ate-it
 S3. https://earthsky.org/space/venus-had-a-moon-moons-roche-limit/
 S4. https://spacedaily.com/t-venus-hypothetical-moon-tidal-demise-roche-limit/
-S7. https://iris.unitn.it/retrieve/a9a91892-0ecc-4bf5-a815-d56a7193cb31/s41467-026-68643-6.pdf
-S8. https://connectsci.au/news/news-parent/7819/Radar-reveals-subsurface-structures-on-Venus
 S12. https://www.nasa.gov/sites/default/files/files/Venus_Lithograph.pdf
 S13. https://spaceplace.nasa.gov/all-about-venus/en/
 S14. https://spacedaily.com/t-venus-day-longer-than-year/
 S15. https://newsroom.ucla.edu/releases/cracking-the-mysteries-of-venus
 S16. https://arxiv.org/pdf/2508.03239
 S17. https://perso.imcce.fr/jacques-laskar/en/general-audience/venus-spins-backward/
+S18. https://en.wikipedia.org/wiki/Venus_tablet_of_Ammisaduqa
+S19. https://user.tu-berlin.de/fuls/Homepage/mayaeng/venus.htm
+S21. https://www.esa.int/Science_Exploration/Space_Science/We_re_heading_for_Venus_ESA_approves_EnVision
 
-Images and video: NASA/ESA (credited in the video). Music: Sir Cubworth - The Long Voyage to Outer Space (YouTube Audio Library)
+Images and video: NASA/ESA (credited in the video). Drawn scenes are labelled as illustrations. Music: Sir Cubworth - The Long Voyage to Outer Space (YouTube Audio Library)
 
-**Etiketler:** Venus, Venus moon, Roche limit, tidal forces, Venus retrograde rotation, Venus lava tube, Nyx Mons, Magellan radar, planetary science, astronomy, space science, solar system
+**Etiketler:** Venus, Venus moon, Did Venus have a moon, Roche limit, tidal forces, Venus retrograde rotation, Venus day longer than year, Venus Tablet of Ammisaduqa, Dresden Codex, Magellan radar, planetary science, astronomy, space science, solar system
