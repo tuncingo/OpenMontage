@@ -1,0 +1,22 @@
+{
+  "covers": [
+    {
+      "n": 1,
+      "headline": "VENUS SPINS BACKWARDS",
+      "canva_brief": "Create a 1080x1920 portrait cover. Ground colour near-black #05070C. Base image: upload a real NASA Mariner 10 ultraviolet image of Venus's swirling cloud deck (NASA image library, nasa_id PIA23791; if that id does not open the Mariner 10 Venus image, search 'Mariner 10 Venus ultraviolet' and pick the frame with the clearest cloud swirl), scaled so the cloud swirl fills the central band, darkened at the edges toward #05070C. Add one thin teal #62C2CF hairline curved arrow wrapping the planet's limb to show the turning direction (the action: a spin), plus a tiny muted amber #D9A25B tick on the rim. Type the headline directly in capitals, in Inter Medium: 'VENUS SPINS' in ice-white #F2F5FF, large, in the upper-middle band, and 'BACKWARDS' beneath it as the one glowing italic keyword in orange #FF6A00 with a soft outer glow; it must stay readable at phone size. Keep all key content away from the bottom 600 px and the right 180 px, where the app UI covers the picture. Mood: restless motion in a quiet, sober frame. No extra text, no logos, no faces, no Moon imagery, no look-alike of a real mission image.",
+      "accuracy_note": "Kapak Venus'un retrograd (ters) donusune dayanir: yaklasik 243 Dunya gunuluk donus, Gunes batidan dogar; senaryo ve NASA Venus bilgi sayfasiyla uyumlu."
+    },
+    {
+      "n": 2,
+      "headline": "TORN INTO A RING?",
+      "canva_brief": "Create a 1080x1920 portrait cover. Ground colour near-black #05070C. Base image: upload a real NASA Cassini image of Saturn's rings seen at an angle (NASA image library; search 'Cassini Saturn rings' and choose a dark, high-contrast frame, for example nasa_id PIA08389 if it shows the ring plane), cropped so a sweeping ring arc crosses the central band diagonally with lots of dark space around it. This is a stand-in for the ring idea only, so do not present it as Venus; no Venus ring has been observed. Add a thin dashed amber #D9A25B hairline circle at one end of the arc (the Roche limit, hypothetical) and a thin teal #62C2CF arrow pointing inward. Type the headline directly in capitals, Inter Medium: 'TORN INTO' in ice-white #F2F5FF in the upper-middle band, and 'A RING?' beneath it, with 'TORN' as the one glowing italic keyword in orange #FF6A00 with a soft glow; keep it readable at phone size. Keep all key content away from the bottom 600 px and the right 180 px. Mood: tension and an open question, a partial reveal, no threat. No extra text, no logos, no faces, no Moon imagery, no AI-generated look-alike of a real image.",
+      "accuracy_note": "Kapak 2026 tek makalenin (preprint, sonra Astrophysical Journal) hipotetik Venus ayi modeline dayanir: Roche siniri ~17.000 km; ay gozlenmedi, soru isareti bu yuzden korundu. Saturn gorseli yalnizca halka fikri icin, Venus halkasi degil."
+    },
+    {
+      "n": 3,
+      "headline": "SUNRISE EVERY 117 DAYS",
+      "canva_brief": "Create a 1080x1920 portrait cover. Ground colour near-black #05070C. Base image: upload a real NASA Magellan radar global view of Venus (NASA image library, nasa_id PIA00271; if the id does not match, search 'Magellan Venus global view'), placed in the central band as a partly cropped golden-orange globe, darkened at the edges. Draw one thin teal #62C2CF hairline arc sweeping over the limb to show a sunrise marker advancing, with a small muted amber #D9A25B dot at its end. Type the headline directly in capitals, Inter Medium: 'SUNRISE EVERY' in ice-white #F2F5FF in the upper-middle band, with '117' as the one glowing italic keyword in orange #FF6A00, very large (at least 220 px tall) with a soft glow, and 'DAYS' beneath it in ice-white; it must stay readable at phone size. Keep all key content away from the bottom 600 px and the right 180 px. Mood: calm, exact, a strange fact stated plainly. No extra text, no logos, no faces, no Moon imagery, no look-alike of a real mission image.",
+      "accuracy_note": "Kapak, Venus'ta Gunes'in yaklasik her 117 Dunya gununde bir dogmasina dayanir (243 gunluk ters donus ile ~225 gunluk yorungenin birlesimi); rakam senaryoda ve NASA verisinde var."
+    }
+  ]
+}

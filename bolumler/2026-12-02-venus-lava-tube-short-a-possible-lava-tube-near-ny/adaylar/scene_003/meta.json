@@ -1,0 +1,76 @@
+{
+  "scene_id": 3,
+  "media": "photo",
+  "scene_duration_s": 8.0,
+  "narration": "The Corona lava tube on Lanzarote, which the paper uses for comparison, is up to about twenty-eight metres wide.",
+  "visual_brief": "Width comparison drawn as two brackets on one axis: up to about 28 m for the Lanzarote tube against about 1 km for the Venus feature, shown as a range, not to scale.",
+  "purpose": "evidence",
+  "nasa_query": "lava tube",
+  "candidates": [
+    {
+      "index": 0,
+      "file": "bolumler/2026-12-02-venus-lava-tube-short-a-possible-lava-tube-near-ny/adaylar/scene_003/aday_0.jpg",
+      "nasa_id": "PIA07055",
+      "title": "Lava Tube Collapse Pits",
+      "center": "JPL",
+      "date": "2004-11-15",
+      "description": "Lava Tube Collapse Pits",
+      "links": [
+        "https://images-assets.nasa.gov/image/PIA07055/PIA07055~medium.jpg",
+        "https://images-assets.nasa.gov/image/PIA07055/PIA07055~small.jpg",
+        "https://images-assets.nasa.gov/image/PIA07055/PIA07055~thumb.jpg",
+        "https://images-assets.nasa.gov/image/PIA07055/PIA07055~orig.jpg"
+      ],
+      "media": "photo",
+      "source": "nasa"
+    },
+    {
+      "index": 1,
+      "file": "bolumler/2026-12-02-venus-lava-tube-short-a-possible-lava-tube-near-ny/adaylar/scene_003/aday_1.jpg",
+      "nasa_id": "PIA05710",
+      "title": "Lava Tubes of Olympus",
+      "center": "JPL",
+      "date": "2004-04-05",
+      "description": "Lava Tubes of Olympus",
+      "links": [
+        "https://images-assets.nasa.gov/image/PIA05710/PIA05710~thumb.jpg",
+        "https://images-assets.nasa.gov/image/PIA05710/PIA05710~orig.jpg"
+      ],
+      "media": "photo",
+      "source": "nasa"
+    },
+    {
+      "index": 2,
+      "file": "bolumler/2026-12-02-venus-lava-tube-short-a-possible-lava-tube-near-ny/adaylar/scene_003/aday_2.jpg",
+      "nasa_id": "PIA12954",
+      "title": "Marius Hills Pit -- Lava Tube Skylight?",
+      "center": "JPL",
+      "date": "2010-03-01",
+      "description": "The Marius Hills pit is a possible skylight in a lava tube in an ancient volcanic region of the Moon called the Marius Hills. This image was taken by NASA Lunar Reconnaissance Orbiter.",
+      "links": [
+        "https://images-assets.nasa.gov/image/PIA12954/PIA12954~small.jpg",
+        "https://images-assets.nasa.gov/image/PIA12954/PIA12954~thumb.jpg",
+        "https://images-assets.nasa.gov/image/PIA12954/PIA12954~orig.jpg"
+      ],
+      "media": "photo",
+      "source": "nasa"
+    },
+    {
+      "index": 3,
+      "file": "bolumler/2026-12-02-venus-lava-tube-short-a-possible-lava-tube-near-ny/adaylar/scene_003/aday_3.jpg",
+      "nasa_id": "PIA02154",
+      "title": "Collapse Tubes",
+      "center": "JPL",
+      "date": "2006-02-01",
+      "description": "The discontinuous channels in this image are collapsed lava tubes",
+      "links": [
+        "https://images-assets.nasa.gov/image/PIA02154/PIA02154~medium.jpg",
+        "https://images-assets.nasa.gov/image/PIA02154/PIA02154~small.jpg",
+        "https://images-assets.nasa.gov/image/PIA02154/PIA02154~thumb.jpg",
+        "https://images-assets.nasa.gov/image/PIA02154/PIA02154~orig.jpg"
+      ],
+      "media": "photo",
+      "source": "nasa"
+    }
+  ]
+}

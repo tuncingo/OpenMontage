@@ -110,7 +110,8 @@
   "layout": "v_moon",
   "mode": "roche",
   "label": "THE ROCHE LIMIT",
-  "credit": "Source: arXiv 2608.25036"
+  "credit": "Source: arXiv 2608.25036",
+  "sub": "ROCHE LIMIT: ABOUT 17,000 KM FROM THE CENTRE"
  },
  "30": {
   "layout": "v_moon",

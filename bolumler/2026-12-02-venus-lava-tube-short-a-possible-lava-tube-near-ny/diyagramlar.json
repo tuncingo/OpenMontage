@@ -1,0 +1,43 @@
+{
+ "2": {
+  "layout": "v_tube",
+  "mode": "width",
+  "label": "THE ESTIMATE",
+  "illustration": true
+ },
+ "3": {
+  "layout": "v_tube",
+  "mode": "compare",
+  "label": "AN EARTH COMPARISON",
+  "illustration": true
+ },
+ "5": {
+  "layout": "v_paper",
+  "kicker": "NATURE COMMUNICATIONS",
+  "caption": "FEBRUARY 2026",
+  "label": "THE PAPER"
+ },
+ "6": {
+  "layout": "v_radar",
+  "label": "HOW WE KNOW",
+  "illustration": true
+ },
+ "7": {
+  "layout": "v_tube",
+  "mode": "section",
+  "label": "WHAT IS CONFIRMED",
+  "illustration": true
+ },
+ "8": {
+  "layout": "v_tube",
+  "mode": "dyke",
+  "label": "AN ALTERNATIVE",
+  "illustration": true
+ },
+ "10": {
+  "layout": "planet_question",
+  "mark": "?",
+  "label": "A CAVE ON VENUS?",
+  "sub": "MAYBE."
+ }
+}

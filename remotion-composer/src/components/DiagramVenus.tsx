@@ -129,18 +129,18 @@ const Tablet: React.FC<{ spec: VSpec }> = ({ spec }) => {
     return (
       <>
         {cells.map((i) => {
-          const cx = gx + (i % cols) * cw, cy = 600 + Math.floor(i / cols) * ch;
+          const cx = gx + (i % cols) * cw, cy = 570 + Math.floor(i / cols) * ch;
           const hi = i === 6;
           return <rect key={i} x={cx} y={cy} width={cw - 16} height={ch - 16} fill={hi ? AMBER : "none"} fillOpacity={0.25} stroke={hi ? AMBER : GREY} strokeWidth={hi ? 4 : 2} opacity={prog(f, 4 + i * 4, 14)} />;
         })}
-        <line x1={192} y1={520} x2={1728} y2={520} stroke={GREY} strokeWidth={2} opacity={prog(f, 4, 20)} />
+        <line x1={192} y1={500} x2={1728} y2={500} stroke={GREY} strokeWidth={2} opacity={prog(f, 4, 20)} />
         {(() => {
           const t = prog(f, 20, 70);
           const x = 330 + t * 1260;
-          const y = 520 - Math.sin(t * Math.PI) * 130;
+          const y = 500 - Math.sin(t * Math.PI) * 120;
           return <circle cx={x} cy={y} r={14} fill={TEAL} opacity={prog(f, 20, 10)} />;
         })()}
-        <Txt x={960} y={1000} anchor="middle" fill={WHITE} weight={400} tracking={5} opacity={prog(f, 60, 16)}>MORNING STAR TABLE</Txt>
+        <Txt x={960} y={1010} anchor="middle" fill={WHITE} weight={400} tracking={5} opacity={prog(f, 60, 16)}>MORNING STAR TABLE</Txt>
       </>
     );
   }
@@ -218,9 +218,9 @@ const Moon: React.FC<{ spec: VSpec }> = ({ spec }) => {
     return (
       <>
         {panel(520, true, 4)}
-        <Txt x={560} y={960} anchor="middle" fill={AMBER} tracking={4} opacity={prog(f, 40, 16)}>SPIN FAST: PUSHED AWAY</Txt>
+        <Txt x={600} y={880} anchor="middle" fill={AMBER} tracking={4} opacity={prog(f, 40, 16)}>SPIN FAST: PUSHED AWAY</Txt>
         {panel(1280, false, 60)}
-        <Txt x={1320} y={960} anchor="middle" fill={AMBER} tracking={4} opacity={prog(f, 100, 16)}>SPIN SLOW: PULLED IN</Txt>
+        <Txt x={1360} y={880} anchor="middle" fill={AMBER} tracking={4} opacity={prog(f, 100, 16)}>SPIN SLOW: PULLED IN</Txt>
       </>
     );
   }
@@ -238,16 +238,16 @@ const Moon: React.FC<{ spec: VSpec }> = ({ spec }) => {
     );
   }
   if (mode === "roche") {
-    const cx = 960, cy = 700, R = 190;
+    const cx = 700, cy = 700, R = 190;
     return (
       <>
         <Circle cx={cx} cy={cy} r={R} p={prog(f, 2, 24)} />
         <Circle cx={cx} cy={cy} r={R + 18} color={GREY} width={2} opacity={prog(f, 12, 16) * 0.8} />
-        <Circle cx={cx} cy={cy} r={360} dash="16 12" color={AMBER} opacity={prog(f, 24, 24)} />
-        <line x1={cx + R + 18} y1={cy} x2={cx + 360} y2={cy} stroke={WHITE} strokeWidth={3} opacity={prog(f, 50, 14)} />
-        <Txt x={cx + R + 30} y={cy - 24} fill={WHITE} weight={400} size={36} tracking={2} opacity={prog(f, 54, 14)}>ABOUT 11,000 KM</Txt>
-        <Txt x={cx} y={cy + 470} anchor="middle" fill={AMBER} tracking={5} opacity={prog(f, 40, 16)}>ROCHE LIMIT · ABOUT 17,000 KM FROM THE CENTRE</Txt>
-        <Txt x={1728} y={1010} anchor="end" fill={GREY} weight={400} size={30} tracking={3} opacity={prog(f, 60, 14)}>NOT TO SCALE</Txt>
+        <Circle cx={cx} cy={cy} r={330} dash="16 12" color={AMBER} opacity={prog(f, 24, 24)} />
+        <line x1={cx + R + 18} y1={cy} x2={cx + 330} y2={cy} stroke={WHITE} strokeWidth={3} opacity={prog(f, 50, 14)} />
+        <Txt x={cx + 360} y={cy - 6} fill={WHITE} weight={400} size={38} tracking={2} opacity={prog(f, 54, 14)}>ABOUT 11,000 KM</Txt>
+        <Txt x={cx + 360} y={cy + 40} fill={WHITE} weight={400} size={38} tracking={2} opacity={prog(f, 58, 14)}>ABOVE THE CLOUD TOPS</Txt>
+        <Txt x={192} y={1010} fill={GREY} weight={400} size={30} tracking={3} opacity={prog(f, 60, 14)}>NOT TO SCALE</Txt>
       </>
     );
   }
@@ -277,10 +277,10 @@ const Moon: React.FC<{ spec: VSpec }> = ({ spec }) => {
           const t = prog(f, 20, 50);
           return <circle cx={860 + 160 * t} cy={560 - 70 * t} r={34} fill="none" stroke={AMBER} strokeWidth={4} strokeDasharray="10 8" opacity={1 - 0.6 * t} />;
         })()}
-        <Txt x={760} y={960} anchor="middle" fill={AMBER} tracking={6} opacity={prog(f, 40, 16)}>LOSE THE MOON</Txt>
+        <Txt x={760} y={890} anchor="middle" fill={AMBER} tracking={6} opacity={prog(f, 40, 16)}>LOSE THE MOON</Txt>
         <Circle cx={1400} cy={720} r={120} p={prog(f, 60, 22)} />
         <ArcArrow cx={1400} cy={720} r={170} a0={-2.4} a1={-2.4 + 4.2 - 2.6 * prog(f, 84, 40)} opacity={prog(f, 70, 16)} />
-        <Txt x={1400} y={960} anchor="middle" fill={AMBER} tracking={6} opacity={prog(f, 100, 16)}>SLOW THE SPIN</Txt>
+        <Txt x={1400} y={890} anchor="middle" fill={AMBER} tracking={6} opacity={prog(f, 100, 16)}>SLOW THE SPIN</Txt>
       </>
     );
   }
@@ -341,7 +341,7 @@ const Wiggle: React.FC<{ spec: VSpec }> = ({ spec }) => {
 // v_atmos: a thick atmosphere trades momentum with the surface -----------------------------------------------------------
 const Atmos: React.FC<{ spec: VSpec }> = ({ spec }) => {
   const f = useCurrentFrame();
-  const cx = 960, cy = 1560, R = 700;
+  const cx = 960, cy = 1400, R = 620;
   const off = (f * 2) % 160;
   const arcPt = (a: number, r: number): [number, number] => [cx + r * Math.cos(a), cy + r * Math.sin(a)];
   return (
@@ -360,7 +360,7 @@ const Atmos: React.FC<{ spec: VSpec }> = ({ spec }) => {
         const [x2, y2] = arcPt(-Math.PI / 2 + 0.28, R - 30);
         return <Arrow x1={x} y1={y} x2={x2} y2={y2} p={prog(f, 60, 20)} color={GREY} width={5} />;
       })()}
-      <Txt x={960} y={480} anchor="middle" fill={AMBER} tracking={6} opacity={prog(f, 70, 16)}>MOMENTUM SWAPPED</Txt>
+      <Txt x={960} y={600} anchor="middle" fill={AMBER} tracking={6} opacity={prog(f, 70, 16)}>MOMENTUM SWAPPED</Txt>
     </>
   );
 };
@@ -368,7 +368,7 @@ const Atmos: React.FC<{ spec: VSpec }> = ({ spec }) => {
 // v_forces: layered planet, three things push on its spin; "heat" shows the interior's tidal heating ---------------------
 const Forces: React.FC<{ spec: VSpec }> = ({ spec }) => {
   const f = useCurrentFrame();
-  const cx = 960, cy = 700;
+  const cx = 960, cy = 590;
   const heat = s(spec, "mode") === "heat";
   const flip = prog(f, 70, 40);
   return (
@@ -381,14 +381,14 @@ const Forces: React.FC<{ spec: VSpec }> = ({ spec }) => {
             const k = ((f + i * 28) % 84) / 84;
             return <circle key={i} cx={cx} cy={cy} r={36 + k * 194} fill="none" stroke={AMBER} strokeWidth={3} opacity={(1 - k) * 0.9 * prog(f, 20, 16)} />;
           })}
-          <Txt x={cx} y={cy + 350} anchor="middle" fill={AMBER} tracking={6} opacity={prog(f, 40, 16)}>HOW THE INTERIOR DISSIPATES TIDES</Txt>
+          <Txt x={cx} y={cy + 330} anchor="middle" fill={AMBER} tracking={6} opacity={prog(f, 40, 16)}>HOW THE INTERIOR DISSIPATES TIDES</Txt>
         </>
       ) : (
         <>
           <Arrow x1={cx - 560} y1={cy - 150} x2={cx - 250} y2={cy - 70} p={prog(f, 24, 24)} color={TEAL} />
           <Txt x={cx - 560} y={cy - 190} fill={TEAL} weight={400} tracking={4} opacity={prog(f, 24, 16)}>ATMOSPHERE TIDES</Txt>
-          <Arrow x1={cx} y1={cy + 440} x2={cx} y2={cy + 250} p={prog(f, 40, 24)} color={AMBER} />
-          <Txt x={cx} y={cy + 496} anchor="middle" fill={AMBER} weight={400} tracking={4} opacity={prog(f, 40, 16)}>INTERIOR FRICTION</Txt>
+          <Arrow x1={cx} y1={cy + 340} x2={cx} y2={cy + 250} p={prog(f, 40, 24)} color={AMBER} />
+          <Txt x={cx} y={cy + 395} anchor="middle" fill={AMBER} weight={400} tracking={4} opacity={prog(f, 40, 16)}>INTERIOR FRICTION</Txt>
           <Arrow x1={cx + 600} y1={cy - 110} x2={cx + 260} y2={cy - 40} p={prog(f, 56, 24)} color={WHITE} />
           <Txt x={cx + 600} y={cy - 150} anchor="end" fill={WHITE} weight={400} tracking={4} opacity={prog(f, 56, 16)}>THE SUN</Txt>
           <g transform={`translate(${cx} ${cy}) scale(${1 - 2 * flip} 1)`} opacity={prog(f, 66, 14)}>
@@ -421,7 +421,7 @@ const Grid: React.FC<{ spec: VSpec }> = ({ spec }) => {
         return <circle key={i} cx={x0 + c * dx} cy={y0 + r * dy} r={inBand ? 16 : 11} fill={inBand ? AMBER : TEAL} opacity={lit * (band ? 0.25 + 0.75 * (inBand ? prog(f, 50, 20) : 1 - 0.75 * prog(f, 50, 20)) : dim)} />;
       })}
       {band ? <rect x={x0 + 6 * dx - 40} y={y0 + dy - 38} width={2 * dx + 80} height={2 * dy + 76} fill="none" stroke={AMBER} strokeWidth={3} strokeDasharray="12 9" opacity={prog(f, 56, 18)} /> : null}
-      <Txt x={1728} y={1010} anchor="end" fill={band ? AMBER : WHITE} weight={400} tracking={5} opacity={prog(f, 40, 16)}>{s(spec, "caption")}</Txt>
+      <Txt x={x0 - 50} y={430} fill={band ? AMBER : WHITE} weight={400} tracking={5} opacity={prog(f, 40, 16)}>{s(spec, "caption")}</Txt>
     </>
   );
 };
@@ -529,6 +529,108 @@ const Range: React.FC<{ spec: VSpec }> = ({ spec }) => {
   );
 };
 
+// v_tube: lava tube drawings (width, comparison, cross-section, dyke alternative) -----------------------------------------
+const Tube: React.FC<{ spec: VSpec }> = ({ spec }) => {
+  const f = useCurrentFrame();
+  const mode = s(spec, "mode", "width");
+  const bracket = (x1: number, x2: number, y: number, color: string, p: number) => (
+    <g opacity={p}>
+      <path d={`M ${x1} ${y - 24} L ${x1} ${y + 24} M ${x2} ${y - 24} L ${x2} ${y + 24} M ${x1} ${y} L ${x2} ${y}`} stroke={color} strokeWidth={5} fill="none" />
+    </g>
+  );
+  if (mode === "width") {
+    const r = 150;
+    return (
+      <>
+        <Circle cx={960} cy={680} r={r} p={prog(f, 4, 30)} />
+        {bracket(960 - r, 960 + r, 940 - 0, AMBER, prog(f, 30, 24))}
+        <Txt x={960} y={1010} anchor="middle" fill={WHITE} weight={300} size={64} tracking={4} opacity={prog(f, 44, 18)}>ABOUT 1 KM WIDE</Txt>
+        <Txt x={960} y={420} anchor="middle" fill={GREY} weight={400} tracking={6} opacity={prog(f, 54, 16)}>IF IT IS A LAVA TUBE</Txt>
+      </>
+    );
+  }
+  if (mode === "compare") {
+    return (
+      <>
+        <line x1={192} y1={720} x2={1728} y2={720} stroke={GREY} strokeWidth={3} strokeDasharray="1536" strokeDashoffset={1536 * (1 - prog(f, 2, 26))} />
+        {bracket(192, 262, 600, TEAL, prog(f, 14, 20))}
+        <Txt x={192} y={520} fill={TEAL} weight={400} size={42} tracking={3} opacity={prog(f, 22, 16)}>UP TO ABOUT 28 M · LANZAROTE</Txt>
+        <g opacity={prog(f, 44, 14)}>
+          <path d="M 292 590 l 14 20 l 14 -20" stroke={GREY} strokeWidth={4} fill="none" />
+        </g>
+        {bracket(340, 1728 * 1.0 - 0, 840, AMBER, prog(f, 40, 36))}
+        <Txt x={340} y={940} fill={AMBER} weight={400} size={42} tracking={3} opacity={prog(f, 60, 16)}>ABOUT 1 KM · THE HYPOTHESISED VENUS TUBE</Txt>
+        <Txt x={1728} y={1010} anchor="end" fill={GREY} weight={400} size={30} tracking={3} opacity={prog(f, 70, 14)}>NOT TO SCALE · SOURCE: THE PAPER</Txt>
+      </>
+    );
+  }
+  const surfY = 560;
+  const surface = "M 192 560 L 760 560 L 800 640 L 880 640 L 920 560 L 1728 560";
+  if (mode === "dyke") {
+    return (
+      <>
+        <path d={surface} fill="none" stroke={GREY} strokeWidth={4} pathLength={1} strokeDasharray="1 1" strokeDashoffset={1 - prog(f, 2, 24)} />
+        <Circle cx={1260} cy={800} r={110} dash="10 10" color={TEAL} opacity={0.5 * prog(f, 14, 20)} />
+        <rect x={1000 - 4} y={surfY + 20} width={50 * prog(f, 30, 24)} height={380} fill={AMBER} opacity={0.2} stroke={AMBER} strokeWidth={4} strokeDasharray="14 10" />
+        <Txt x={960} y={1010} anchor="middle" fill={AMBER} weight={400} size={52} tracking={6} opacity={prog(f, 56, 16)}>OR A DYKE</Txt>
+      </>
+    );
+  }
+  // section: surface, collapsed pit, roof, void; only the cavity next to the pit is confirmed
+  return (
+    <>
+      <path d={surface} fill="none" stroke={GREY} strokeWidth={4} pathLength={1} strokeDasharray="1 1" strokeDashoffset={1 - prog(f, 2, 24)} />
+      <path d="M 880 640 C 920 760 940 820 940 840 L 1500 840" fill="none" stroke={TEAL} strokeWidth={4} opacity={prog(f, 14, 20)} />
+      <ellipse cx={1180} cy={820} rx={300} ry={120} fill="none" stroke={TEAL} strokeWidth={4} strokeDasharray="14 10" opacity={prog(f, 16, 24)} />
+      <ellipse cx={1180} cy={820} rx={300} ry={120} fill={AMBER} opacity={0.18 * prog(f, 40, 20)} />
+      <path d="M 880 640 C 900 760 950 790 960 800" fill="none" stroke={AMBER} strokeWidth={6} opacity={prog(f, 40, 20)} />
+      <Txt x={1180} y={1010} anchor="middle" fill={AMBER} weight={400} size={44} tracking={4} opacity={prog(f, 52, 16)}>ONLY THE CAVITY NEXT TO THE PIT IS CONFIRMED</Txt>
+      <Txt x={860} y={520} anchor="end" fill={GREY} weight={400} tracking={5} opacity={prog(f, 30, 16)}>COLLAPSED PIT</Txt>
+    </>
+  );
+};
+
+// v_paper: a paper outline with a highlighted line -------------------------------------------------------------------------
+const Paper: React.FC<{ spec: VSpec }> = ({ spec }) => {
+  const f = useCurrentFrame();
+  return (
+    <>
+      <rect x={700} y={420} width={520} height={560} rx={12} fill="none" stroke={GREY} strokeWidth={3} opacity={prog(f, 2, 18)} />
+      <rect x={740} y={460} width={440} height={36} fill={TEAL} opacity={0.4 * prog(f, 12, 16)} />
+      {Array.from({ length: 9 }, (_, i) => (
+        <line key={i} x1={740} y1={550 + i * 46} x2={740 + (i % 3 === 2 ? 300 : 440) * prog(f, 18 + i * 5, 14)} y2={550 + i * 46} stroke={i === 4 ? AMBER : GREY} strokeWidth={i === 4 ? 6 : 3} />
+      ))}
+      <Txt x={960} y={380} anchor="middle" fill={WHITE} weight={400} tracking={6} opacity={prog(f, 40, 16)}>{s(spec, "kicker", "NATURE COMMUNICATIONS")}</Txt>
+      <Txt x={960} y={1030} anchor="middle" fill={AMBER} weight={300} size={64} tracking={4} opacity={prog(f, 54, 16)}>{s(spec, "caption", "FEBRUARY 2026")}</Txt>
+    </>
+  );
+};
+
+// v_radar: an orbiter's radar pulses and echo, not a camera ---------------------------------------------------------------
+const Radar: React.FC<{ spec: VSpec }> = ({ spec }) => {
+  const f = useCurrentFrame();
+  const pulse = ((f % 60) / 60);
+  return (
+    <>
+      <path d="M 192 860 L 1728 860" stroke={GREY} strokeWidth={3} opacity={prog(f, 2, 16)} />
+      <g transform="translate(960 480)" opacity={prog(f, 4, 16)} fill="none" stroke={TEAL} strokeWidth={4}>
+        <rect x={-40} y={-24} width={80} height={48} />
+        <line x1={-110} y1={0} x2={-40} y2={0} /><line x1={40} y1={0} x2={110} y2={0} />
+      </g>
+      {[-120, 0, 120].map((dx, i) => (
+        <line key={i} x1={960} y1={520} x2={960 + dx * 1.6} y2={860} stroke={TEAL} strokeWidth={3} strokeDasharray="12 12" opacity={prog(f, 16, 16) * (0.4 + 0.6 * (1 - pulse))} />
+      ))}
+      <path d="M 700 860 Q 800 800 880 840 T 1040 800 T 1220 850" fill="none" stroke={AMBER} strokeWidth={5} opacity={prog(f, 30, 24)} />
+      <g opacity={prog(f, 44, 16)}>
+        <rect x={1360} y={560} width={150} height={100} rx={10} fill="none" stroke={GREY} strokeWidth={4} />
+        <circle cx={1435} cy={610} r={26} fill="none" stroke={GREY} strokeWidth={4} />
+        <line x1={1340} y1={680} x2={1530} y2={540} stroke={AMBER} strokeWidth={6} />
+      </g>
+      <Txt x={960} y={1010} anchor="middle" fill={WHITE} weight={400} size={48} tracking={5} opacity={prog(f, 54, 16)}>RADAR, NOT A PHOTOGRAPH</Txt>
+    </>
+  );
+};
+
 export const DiagramVenus: React.FC<{ spec: VSpec }> = ({ spec }) => {
   const L = spec.layout;
   return (
@@ -545,6 +647,9 @@ export const DiagramVenus: React.FC<{ spec: VSpec }> = ({ spec }) => {
       {L === "v_steps" ? <Steps spec={spec} /> : null}
       {L === "v_bracket" ? <Bracket spec={spec} /> : null}
       {L === "v_range" ? <Range spec={spec} /> : null}
+      {L === "v_tube" ? <Tube spec={spec} /> : null}
+      {L === "v_paper" ? <Paper spec={spec} /> : null}
+      {L === "v_radar" ? <Radar spec={spec} /> : null}
     </>
   );
 };

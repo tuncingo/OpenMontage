@@ -1,0 +1,85 @@
+{
+  "scene_id": 10,
+  "media": "video",
+  "scene_duration_s": 3.0,
+  "narration": "So, a cave on Venus? Maybe.",
+  "visual_brief": "Colourful ultraviolet cloud view of Venus, calm and open, echoing the first question.",
+  "purpose": "outro",
+  "nasa_query": "Venus Akatsuki clouds",
+  "candidates": [
+    {
+      "index": 0,
+      "file": "bolumler/2026-12-02-venus-lava-tube-short-a-possible-lava-tube-near-ny/adaylar/scene_010/aday_0.jpg",
+      "nasa_id": "SVS-10809",
+      "title": "NASA Spacecraft Track Solar Storms From Sun To Earth",
+      "center": "NASA SVS",
+      "date": "2011-08-18",
+      "description": "NASA's STEREO spacecraft and new data processing techniques have succeeded in tracking space weather events from their origin in the Sun's ultrahot corona to impact with the Earth 93 million miles away, resolving a 40-year mystery about the structure of the structures that cause space weather: how t",
+      "links": [
+        "https://svs.gsfc.nasa.gov/vis/a010000/a010800/a010809/Main_Science_Still_2.jpg"
+      ],
+      "media": "video",
+      "source": "svs",
+      "video_url": "https://svs.gsfc.nasa.gov/vis/a010000/a010800/a010809/10809_STEREO_CME_Tracking_MPEG4_1280X720_29.97.mp4",
+      "duration_s": 180.7,
+      "width": 1280,
+      "height": 720,
+      "credit_line": "NASA's Scientific Visualization Studio",
+      "page": "https://svs.gsfc.nasa.gov/10809/"
+    },
+    {
+      "index": 1,
+      "file": "bolumler/2026-12-02-venus-lava-tube-short-a-possible-lava-tube-near-ny/adaylar/scene_010/aday_1.jpg",
+      "nasa_id": "SVS-3595",
+      "title": "Sentinels of the Heliosphere",
+      "center": "NASA SVS",
+      "date": "2009-07-27",
+      "description": "Heliophysics is a term to describe the study of the Sun, its atmosphere or the heliosphere, and the planets within it as a system. As a result, it encompasses the study of planetary atmospheres and their magnetic environment, or magnetospheres. These environments are important in the study of space ",
+      "links": [
+        "https://svs.gsfc.nasa.gov/vis/a000000/a003500/a003595/Sentinels01500.jpg"
+      ],
+      "media": "video",
+      "source": "svs",
+      "video_url": "https://svs.gsfc.nasa.gov/vis/a000000/a003500/a003595/Sentinels_Final-H264-1080-29.97fps.mp4",
+      "duration_s": 428.3,
+      "width": 1920,
+      "height": 1080,
+      "credit_line": "NASA's Scientific Visualization Studio",
+      "page": "https://svs.gsfc.nasa.gov/3595/"
+    },
+    {
+      "index": 2,
+      "file": "bolumler/2026-12-02-venus-lava-tube-short-a-possible-lava-tube-near-ny/adaylar/scene_010/aday_2.jpg",
+      "nasa_id": "hubble-sees-a-dying-stars-final-moments_20149292766_o",
+      "title": "The long goodbye",
+      "center": "GSFC",
+      "date": "2015-07-27",
+      "description": "A dying star’s final moments are captured in this image from the NASA/ESA Hubble Space Telescope. The death throes of this star may only last mere moments on a cosmological timescale, but this star’s demise is still quite lengthy by our standards, lasting tens of thousands of years! The star’s agony",
+      "links": [
+        "https://images-assets.nasa.gov/image/hubble-sees-a-dying-stars-final-moments_20149292766_o/hubble-sees-a-dying-stars-final-moments_20149292766_o~small.jpg",
+        "https://images-assets.nasa.gov/image/hubble-sees-a-dying-stars-final-moments_20149292766_o/hubble-sees-a-dying-stars-final-moments_20149292766_o~thumb.jpg",
+        "https://images-assets.nasa.gov/image/hubble-sees-a-dying-stars-final-moments_20149292766_o/hubble-sees-a-dying-stars-final-moments_20149292766_o~orig.jpg"
+      ],
+      "media": "photo",
+      "source": "nasa"
+    },
+    {
+      "index": 3,
+      "file": "bolumler/2026-12-02-venus-lava-tube-short-a-possible-lava-tube-near-ny/adaylar/scene_010/aday_3.jpg",
+      "nasa_id": "GSFC_20171208_Archive_e002063",
+      "title": "Hubble Snaps Sharp Image Of Cosmic Concoction",
+      "center": "GSFC",
+      "date": "2017-12-08",
+      "description": "NASA image release July 13, 2010 To view a video of this image go to: <a href=\"http://www.flickr.com/photos/gsfc/4790394066/\">www.flickr.com/photos/gsfc/4790394066/</a> and here: <a href=\"http://www.flickr.com/photos/gsfc/4789786191/\">www.flickr.com/photos/gsfc/4789786191/</a> A colourful star-formi",
+      "links": [
+        "https://images-assets.nasa.gov/image/GSFC_20171208_Archive_e002063/GSFC_20171208_Archive_e002063~medium.jpg",
+        "https://images-assets.nasa.gov/image/GSFC_20171208_Archive_e002063/GSFC_20171208_Archive_e002063~small.jpg",
+        "https://images-assets.nasa.gov/image/GSFC_20171208_Archive_e002063/GSFC_20171208_Archive_e002063~thumb.jpg",
+        "https://images-assets.nasa.gov/image/GSFC_20171208_Archive_e002063/GSFC_20171208_Archive_e002063~large.jpg",
+        "https://images-assets.nasa.gov/image/GSFC_20171208_Archive_e002063/GSFC_20171208_Archive_e002063~orig.jpg"
+      ],
+      "media": "photo",
+      "source": "nasa"
+    }
+  ]
+}

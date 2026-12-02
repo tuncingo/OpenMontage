@@ -1,0 +1,113 @@
+{
+  "scene_id": 4,
+  "media": "video",
+  "scene_duration_s": 8.0,
+  "narration": "A University of Trento team found the sign in NASA's Magellan radar data from 1990 to 1992, near Nyx Mons.",
+  "visual_brief": "Magellan radar view of Venus's volcanic highlands, the real spacecraft data; moving flight over radar terrain.",
+  "purpose": "cutaway",
+  "nasa_query": "Magellan spacecraft Venus",
+  "candidates": [
+    {
+      "index": 0,
+      "file": "bolumler/2026-12-02-venus-lava-tube-short-a-possible-lava-tube-near-ny/adaylar/scene_004/aday_0.jpg",
+      "nasa_id": "The Crew-3 Astronauts Return From the Space Station on This Week @NASA – May 6, 2022",
+      "title": "The Crew-3 Astronauts Return From the Space Station on This Week @NASA – May 6, 2022",
+      "center": "HQ",
+      "date": "2022-05-06",
+      "description": "The Crew-3 astronauts return from the space station, the spacecraft for another commercial crew mission is on the move, and discussing NASA’s budget … a few of the stories to tell you about – This Week at NASA!",
+      "links": [
+        "https://images-assets.nasa.gov/video/The Crew-3 Astronauts Return From the Space Station on This Week @NASA – May 6, 2022/The Crew-3 Astronauts Return From the Space Station on This Week @NASA – May 6, 2022~large.jpg",
+        "https://images-assets.nasa.gov/video/The Crew-3 Astronauts Return From the Space Station on This Week @NASA – May 6, 2022/The Crew-3 Astronauts Return From the Space Station on This Week @NASA – May 6, 2022~medium.jpg",
+        "https://images-assets.nasa.gov/video/The Crew-3 Astronauts Return From the Space Station on This Week @NASA – May 6, 2022/The Crew-3 Astronauts Return From the Space Station on This Week @NASA – May 6, 2022~small.jpg",
+        "https://images-assets.nasa.gov/video/The Crew-3 Astronauts Return From the Space Station on This Week @NASA – May 6, 2022/The Crew-3 Astronauts Return From the Space Station on This Week @NASA – May 6, 2022~thumb.jpg"
+      ],
+      "media": "video",
+      "source": "nasa-video",
+      "mp4": [
+        "http://images-assets.nasa.gov/video/The Crew-3 Astronauts Return From the Space Station on This Week @NASA – May 6, 2022/The Crew-3 Astronauts Return From the Space Station on This Week @NASA – May 6, 2022~large.mp4",
+        "http://images-assets.nasa.gov/video/The Crew-3 Astronauts Return From the Space Station on This Week @NASA – May 6, 2022/The Crew-3 Astronauts Return From the Space Station on This Week @NASA – May 6, 2022~medium.mp4",
+        "http://images-assets.nasa.gov/video/The Crew-3 Astronauts Return From the Space Station on This Week @NASA – May 6, 2022/The Crew-3 Astronauts Return From the Space Station on This Week @NASA – May 6, 2022~mobile.mp4",
+        "http://images-assets.nasa.gov/video/The Crew-3 Astronauts Return From the Space Station on This Week @NASA – May 6, 2022/The Crew-3 Astronauts Return From the Space Station on This Week @NASA – May 6, 2022~small.mp4",
+        "http://images-assets.nasa.gov/video/The Crew-3 Astronauts Return From the Space Station on This Week @NASA – May 6, 2022/The Crew-3 Astronauts Return From the Space Station on This Week @NASA – May 6, 2022~preview.mp4",
+        "http://images-assets.nasa.gov/video/The Crew-3 Astronauts Return From the Space Station on This Week @NASA – May 6, 2022/The Crew-3 Astronauts Return From the Space Station on This Week @NASA – May 6, 2022~orig.mp4"
+      ],
+      "duration_s": 223.0,
+      "width": 1920,
+      "height": 1080
+    },
+    {
+      "index": 1,
+      "file": "bolumler/2026-12-02-venus-lava-tube-short-a-possible-lava-tube-near-ny/adaylar/scene_004/aday_1.jpg",
+      "nasa_id": "SVS-10904",
+      "title": "Love's Terrain",
+      "center": "NASA SVS",
+      "date": "2012-02-14",
+      "description": "Over centuries, the planet second closest to the sun was known by many names: Ishtar, Ouaiti, Hesperus, Aphrodite. But just as with the heart's memory one name prevails. In honor of Valentine's Day, homage is paid to the celestial sphere that personifies the mythological goddess of love and beauty—V",
+      "links": [
+        "https://svs.gsfc.nasa.gov/vis/a010000/a010900/a010904/COVER_1024x576.jpg"
+      ],
+      "media": "video",
+      "source": "svs",
+      "video_url": "https://svs.gsfc.nasa.gov/vis/a010000/a010900/a010904/3728_Venus_music-540-MASTER_high.mp4",
+      "duration_s": 60.0,
+      "width": 960,
+      "height": 540,
+      "credit_line": "NASA's Scientific Visualization Studio",
+      "page": "https://svs.gsfc.nasa.gov/10904/"
+    },
+    {
+      "index": 2,
+      "file": "bolumler/2026-12-02-venus-lava-tube-short-a-possible-lava-tube-near-ny/adaylar/scene_004/aday_2.jpg",
+      "nasa_id": "SVS-3728",
+      "title": "Magellan: Venus False-Color Terrain",
+      "center": "NASA SVS",
+      "date": "2010-06-17",
+      "description": "This animation is a brief tour of the global terrain of the planet Venus as revealed by radar onboard the Magellan spacecraft. The height of the terrain is color-coded, with blues and greens representing low altitudes and reds representing high altitudes. Highlighted are two large \"continents,\" or h",
+      "links": [
+        "https://svs.gsfc.nasa.gov/vis/a000000/a003700/a003728/venus.0760.jpg"
+      ],
+      "media": "video",
+      "source": "svs",
+      "video_url": "https://svs.gsfc.nasa.gov/vis/a000000/a003700/a003728/venus_topo_720p.mp4",
+      "duration_s": 60.0,
+      "width": 1280,
+      "height": 720,
+      "credit_line": "NASA's Scientific Visualization Studio",
+      "page": "https://svs.gsfc.nasa.gov/3728/"
+    },
+    {
+      "index": 3,
+      "file": "bolumler/2026-12-02-venus-lava-tube-short-a-possible-lava-tube-near-ny/adaylar/scene_004/aday_3.jpg",
+      "nasa_id": "S91-50688",
+      "title": "Global view of Venus from Magellan, Pioneer, and Venera data",
+      "center": "JSC",
+      "date": "1991-10-29",
+      "description": "This global view of Venus, centered at 270 degrees east longitude, is a compilation of data from several sources. Magellan synthetic aperature radar mosaics from the first cycle of Magellan mapping are mapped onto a computer-simulated globe to create the image. Data gaps are filled with Pioneer-Venu",
+      "links": [
+        "https://images-assets.nasa.gov/image/S91-50688/S91-50688~medium.jpg",
+        "https://images-assets.nasa.gov/image/S91-50688/S91-50688~small.jpg",
+        "https://images-assets.nasa.gov/image/S91-50688/S91-50688~thumb.jpg",
+        "https://images-assets.nasa.gov/image/S91-50688/S91-50688~large.jpg",
+        "https://images-assets.nasa.gov/image/S91-50688/S91-50688~orig.jpg"
+      ],
+      "media": "photo",
+      "source": "nasa"
+    },
+    {
+      "index": 4,
+      "file": "bolumler/2026-12-02-venus-lava-tube-short-a-possible-lava-tube-near-ny/adaylar/scene_004/aday_4.jpg",
+      "nasa_id": "PIA00248",
+      "title": "Venus - Aphrodite Terra",
+      "center": "JPL",
+      "date": "1996-03-14",
+      "description": "Landslides on Venus! The image on the left was taken in late November of 1990 during Magellan first trip around Venus. The image on the right was taken July 23, as the Magellan spacecraft passed over the region for the second time. http://photojournal.jpl.nasa.gov/catalog/PIA00248",
+      "links": [
+        "https://images-assets.nasa.gov/image/PIA00248/PIA00248~small.jpg",
+        "https://images-assets.nasa.gov/image/PIA00248/PIA00248~thumb.jpg",
+        "https://images-assets.nasa.gov/image/PIA00248/PIA00248~orig.jpg"
+      ],
+      "media": "photo",
+      "source": "nasa"
+    }
+  ]
+}

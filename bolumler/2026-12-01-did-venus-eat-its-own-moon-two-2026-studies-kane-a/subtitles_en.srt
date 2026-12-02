@@ -1,0 +1,539 @@
+1
+00:00:00,000 --> 00:00:03,008
+Venus takes longer to turn once on its
+axis
+
+2
+00:00:04,000 --> 00:00:06,221
+than to travel once around the Sun.
+
+3
+00:00:08,000 --> 00:00:10,113
+The Sun rises in the west.
+
+4
+00:00:10,483 --> 00:00:13,429
+And our sister planet has no moon at all.
+
+5
+00:00:15,000 --> 00:00:17,284
+People have watched Venus for millennia.
+
+6
+00:00:19,000 --> 00:00:24,616
+The Venus Tablet of Ammisaduqa, a
+Babylonian record of its appearances kept
+
+7
+00:00:24,636 --> 00:00:28,900
+as omens, survives in copies from the
+seventh century BC.
+
+8
+00:00:29,270 --> 00:00:34,571
+The Maya Dresden Codex has a table
+tracking Venus as morning star, with
+
+9
+00:00:34,591 --> 00:00:35,245
+auguries.
+
+10
+00:00:35,615 --> 00:00:37,579
+They tracked its appearances.
+
+11
+00:00:37,949 --> 00:00:41,342
+Its spin, and its missing moon, are a
+modern puzzle.
+
+12
+00:00:42,615 --> 00:00:47,011
+Venus turns once in about two hundred and
+forty-three Earth days.
+
+13
+00:00:47,381 --> 00:00:51,030
+It circles the Sun in about two hundred
+and twenty-five.
+
+14
+00:00:51,615 --> 00:00:57,148
+Because it spins backwards while orbiting
+the Sun, the Sun rises and rises again
+
+15
+00:00:57,168 --> 00:01:00,896
+only about every one hundred and seventeen
+Earth days.
+
+16
+00:01:01,616 --> 00:01:05,393
+A paper published this September asks a
+strange question.
+
+17
+00:01:05,763 --> 00:01:08,709
+Did Venus once have a moon, and then lose
+it?
+
+18
+00:01:09,616 --> 00:01:13,692
+And if it existed, what tore it apart may
+not have been a collision.
+
+19
+00:01:14,616 --> 00:01:19,713
+But that is not the strangest part. In the
+scenarios where the moon is doomed,
+
+20
+00:01:20,616 --> 00:01:26,027
+the model gives anywhere from about thirty
+million to nearly two billion years,
+
+21
+00:01:26,047 --> 00:01:29,120
+depending on its mass and Venus's early
+spin.
+
+22
+00:01:29,616 --> 00:01:32,369
+And what tore it apart was not a
+collision.
+
+23
+00:01:32,739 --> 00:01:33,914
+It was tides.
+
+24
+00:01:34,634 --> 00:01:36,363
+First, the big caveat.
+
+25
+00:01:36,733 --> 00:01:40,148
+The paper does not show that Venus ever
+had a moon.
+
+26
+00:01:41,634 --> 00:01:45,497
+It shows that having no moon today does
+not rule one out.
+
+27
+00:01:45,867 --> 00:01:48,364
+Nothing of such a moon is left to test.
+
+28
+00:01:50,634 --> 00:01:54,710
+Everything that follows is a model of a
+hypothetical moon.
+
+29
+00:01:55,080 --> 00:01:57,535
+So how does a model destroy a moon?
+
+30
+00:01:58,634 --> 00:01:59,382
+Tides.
+
+31
+00:01:59,752 --> 00:02:05,625
+A moon raises tides on its planet, and the
+planet's spin and the moon's orbit slowly
+
+32
+00:02:05,645 --> 00:02:06,537
+trade energy.
+
+33
+00:02:07,634 --> 00:02:12,371
+The team modelled that exchange, with
+tides from the moon and from the Sun.
+
+34
+00:02:13,634 --> 00:02:19,097
+Earth spins faster than the Moon orbits,
+so tides push the Moon gradually outward.
+
+35
+00:02:19,634 --> 00:02:23,134
+In that situation, a planet tends to keep
+its moon.
+
+36
+00:02:23,854 --> 00:02:26,821
+But we do not know how fast young Venus
+spun.
+
+37
+00:02:27,854 --> 00:02:33,554
+So the team tried many starting spins and
+many moon masses, in two different tidal
+
+38
+00:02:33,574 --> 00:02:34,042
+models.
+
+39
+00:02:34,854 --> 00:02:37,373
+And the result comes down to one rule.
+
+40
+00:02:37,743 --> 00:02:40,560
+Spin fast, and the moon is pushed away.
+
+41
+00:02:40,930 --> 00:02:43,278
+Spin slow, and it is pulled in.
+
+42
+00:02:43,998 --> 00:02:44,874
+Picture it.
+
+43
+00:02:45,244 --> 00:02:50,877
+A moon that has circled peacefully for
+ages begins, slowly, to spiral down.
+
+44
+00:02:51,597 --> 00:02:57,398
+One note: despite the headlines, this is a
+single paper, first posted as a preprint,
+
+45
+00:02:57,418 --> 00:03:00,516
+later published in The Astrophysical
+Journal.
+
+46
+00:03:01,236 --> 00:03:04,117
+There is a line the falling moon cannot
+cross.
+
+47
+00:03:04,487 --> 00:03:06,451
+It is called the Roche limit.
+
+48
+00:03:08,236 --> 00:03:13,038
+For Venus, it lies about seventeen
+thousand kilometres from the planet's
+
+49
+00:03:13,058 --> 00:03:13,507
+centre.
+
+50
+00:03:14,236 --> 00:03:18,589
+That is roughly eleven thousand kilometres
+above the cloud tops.
+
+51
+00:03:19,309 --> 00:03:24,436
+Cross that line, and the planet pulls on
+the near side of the moon harder than on
+
+52
+00:03:24,456 --> 00:03:25,262
+the far side.
+
+53
+00:03:26,309 --> 00:03:28,102
+The moon is torn apart.
+
+54
+00:03:28,472 --> 00:03:32,826
+It becomes a temporary ring, and much of
+it rains down onto Venus.
+
+55
+00:03:34,309 --> 00:03:36,166
+So here is the question.
+
+56
+00:03:36,536 --> 00:03:38,714
+Why would Venus slow down at all?
+
+57
+00:03:39,434 --> 00:03:41,057
+And it is not just slow.
+
+58
+00:03:41,427 --> 00:03:42,964
+It spins backwards.
+
+59
+00:03:43,334 --> 00:03:45,298
+Nobody knows for sure why.
+
+60
+00:03:46,018 --> 00:03:53,438
+Even today, the spin is not steady. Radar
+measurements from Goldstone, between 2006
+
+61
+00:03:53,458 --> 00:03:54,245
+and 2020,
+
+62
+00:03:54,265 --> 00:03:58,807
+put one turn at about two hundred and
+forty-three days.
+
+63
+00:03:59,177 --> 00:04:04,072
+But the length of a day varies by up to
+about twenty-one minutes over fifteen
+
+64
+00:04:04,092 --> 00:04:04,455
+years,
+
+65
+00:04:05,177 --> 00:04:09,737
+probably because the thick atmosphere
+trades momentum with the surface.
+
+66
+00:04:10,456 --> 00:04:11,759
+So what flipped it?
+
+67
+00:04:12,129 --> 00:04:13,709
+There are rival stories.
+
+68
+00:04:14,079 --> 00:04:17,835
+The first is a giant impact that turned
+Venus over.
+
+69
+00:04:18,456 --> 00:04:25,263
+A 2025 preprint says that is possible, but
+no obvious impact scar has been found.
+
+70
+00:04:25,633 --> 00:04:34,079
+NASA's Magellan spacecraft mapped Venus by
+radar from 1990 to 1992, and those maps
+
+71
+00:04:34,099 --> 00:04:36,557
+are still being studied.
+
+72
+00:04:37,277 --> 00:04:41,574
+The second needs no impact at all. Tides
+in the dense atmosphere,
+
+73
+00:04:42,277 --> 00:04:48,140
+with friction inside the planet and the
+pull of the Sun, could slowly brake a spin
+
+74
+00:04:48,160 --> 00:04:49,575
+and even reverse it.
+
+75
+00:04:50,295 --> 00:04:54,691
+Variations on the impact idea have also
+been proposed.
+
+76
+00:04:55,061 --> 00:04:58,497
+Simulations say these routes are
+physically possible.
+
+77
+00:04:58,867 --> 00:05:00,554
+There is no consensus.
+
+78
+00:05:00,924 --> 00:05:04,104
+And this is what makes the new paper
+interesting.
+
+79
+00:05:04,867 --> 00:05:10,593
+In this scenario, where Venus once had a
+moon, explaining today's Venus means both
+
+80
+00:05:10,613 --> 00:05:14,447
+losing that moon and slowing an initially
+fast spinner.
+
+81
+00:05:14,867 --> 00:05:19,626
+The authors find that works only in a
+narrow region of possible settings.
+
+82
+00:05:20,867 --> 00:05:24,175
+But in that region, tides alone can do the
+job.
+
+83
+00:05:24,545 --> 00:05:28,194
+No later catastrophic stripping event has
+to be added.
+
+84
+00:05:28,915 --> 00:05:34,324
+So think about the old question, "who hit
+us?" For the moon's disappearance, the
+
+85
+00:05:34,344 --> 00:05:37,514
+honest answer may be: no second hit was
+needed.
+
+86
+00:05:38,915 --> 00:05:41,839
+Slow, patient tides could finish the job.
+
+87
+00:05:42,209 --> 00:05:45,901
+What made the moon, and what flipped the
+spin, is still open.
+
+88
+00:05:47,915 --> 00:05:49,559
+Now, should we trust that?
+
+89
+00:05:49,929 --> 00:05:51,210
+Let's be careful.
+
+90
+00:05:51,930 --> 00:05:54,811
+It is one modelling study from one team.
+
+91
+00:05:55,181 --> 00:05:59,727
+It passed peer review, but no independent
+group has tested it yet.
+
+92
+00:06:00,930 --> 00:06:04,579
+Here is why the preprint and journal
+versions matter.
+
+93
+00:06:04,949 --> 00:06:08,108
+A preprint is posted before peer review.
+
+94
+00:06:08,478 --> 00:06:10,911
+The journal version has been through it.
+
+95
+00:06:11,281 --> 00:06:13,800
+Review means experts checked the work.
+
+96
+00:06:14,478 --> 00:06:17,423
+It does not mean someone else has repeated
+it.
+
+97
+00:06:17,793 --> 00:06:23,341
+The result also depends on how Venus's
+interior dissipates tidal energy.
+
+98
+00:06:23,711 --> 00:06:26,102
+Nobody has measured that directly.
+
+99
+00:06:26,472 --> 00:06:29,033
+And the paper itself notes a tension.
+
+100
+00:06:29,711 --> 00:06:35,130
+Giant impact simulations tend to give
+spins on the slow side of the safe range,
+
+101
+00:06:35,150 --> 00:06:39,398
+and that puts a lunar-mass moon right at
+the edge of survival.
+
+102
+00:06:40,118 --> 00:06:41,634
+So what could test it?
+
+103
+00:06:42,004 --> 00:06:43,008
+Not a moon.
+
+104
+00:06:43,378 --> 00:06:44,915
+There is none to find.
+
+105
+00:06:45,285 --> 00:06:50,746
+But a direct measure of how Venus's
+interior handles tides would narrow the
+
+106
+00:06:50,766 --> 00:06:52,646
+range of possible stories.
+
+107
+00:06:53,285 --> 00:06:58,333
+Missions to Venus are in development,
+though their launch dates are not firmly
+
+108
+00:06:58,353 --> 00:06:58,982
+confirmed.
+
+109
+00:07:00,285 --> 00:07:04,873
+So this is a possible story that works
+only under narrow conditions.
+
+110
+00:07:05,243 --> 00:07:06,951
+It is not a verdict.
+
+111
+00:07:08,285 --> 00:07:10,078
+So where does that leave us?
+
+112
+00:07:10,448 --> 00:07:14,311
+A planet with no moon, and a day longer
+than its year.
+
+113
+00:07:15,285 --> 00:07:18,806
+Venus may have had a moon and lost it to
+slow tides.
+
+114
+00:07:19,176 --> 00:07:21,162
+It may never have had one.
+
+115
+00:07:22,285 --> 00:07:25,956
+Or it may have lost it some other way,
+such as an impact.
+
+116
+00:07:26,326 --> 00:07:30,850
+The paper cannot tell us which, because
+there is nothing left to examine.
+
+117
+00:07:32,285 --> 00:07:35,870
+Maybe the quietest thing about Venus is
+what it lost.
+
+118
+00:07:37,285 --> 00:07:41,340
+Tell us in the comments: a lost moon, or
+never a moon at all?

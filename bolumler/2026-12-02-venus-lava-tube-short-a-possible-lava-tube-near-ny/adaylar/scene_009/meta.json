@@ -1,0 +1,150 @@
+{
+  "scene_id": 9,
+  "media": "video",
+  "scene_duration_s": 4.0,
+  "narration": "Confirming it needs sharper radar from future orbiters.",
+  "visual_brief": "A NASA Venus orbiter radar-mapping mission animation: a spacecraft gliding over Venus with radar swath. No launch dates shown.",
+  "purpose": "cutaway",
+  "nasa_query": "VERITAS Venus mission",
+  "candidates": [
+    {
+      "index": 0,
+      "file": "bolumler/2026-12-02-venus-lava-tube-short-a-possible-lava-tube-near-ny/adaylar/scene_009/aday_0.jpg",
+      "nasa_id": "NASA's Return to Venus",
+      "title": "NASA's Return to Venus",
+      "center": "HQ",
+      "date": "2021-06-02",
+      "description": "Venus, our planetary neighbor, is a hot, hellish unforgiving world and NASA has selected two bold new missions to study this inferno-like planet: DAVINCI+ and VERITAS. Are Venus and Earth fundamentally unique worlds? Or are the differences between these ‘twins’ only cosmetic? Answering this question",
+      "links": [
+        "https://images-assets.nasa.gov/video/NASA's Return to Venus/NASA's Return to Venus~large.jpg",
+        "https://images-assets.nasa.gov/video/NASA's Return to Venus/NASA's Return to Venus~medium.jpg",
+        "https://images-assets.nasa.gov/video/NASA's Return to Venus/NASA's Return to Venus~small.jpg",
+        "https://images-assets.nasa.gov/video/NASA's Return to Venus/NASA's Return to Venus~thumb.jpg"
+      ],
+      "media": "video",
+      "source": "nasa-video",
+      "mp4": [
+        "http://images-assets.nasa.gov/video/NASA's Return to Venus/NASA's Return to Venus~large.mp4",
+        "http://images-assets.nasa.gov/video/NASA's Return to Venus/NASA's Return to Venus~medium.mp4",
+        "http://images-assets.nasa.gov/video/NASA's Return to Venus/NASA's Return to Venus~mobile.mp4",
+        "http://images-assets.nasa.gov/video/NASA's Return to Venus/NASA's Return to Venus~small.mp4",
+        "http://images-assets.nasa.gov/video/NASA's Return to Venus/NASA's Return to Venus~preview.mp4",
+        "http://images-assets.nasa.gov/video/NASA's Return to Venus/NASA's Return to Venus~orig.mp4"
+      ],
+      "duration_s": 91.8,
+      "width": 1920,
+      "height": 1080
+    },
+    {
+      "index": 1,
+      "file": "bolumler/2026-12-02-venus-lava-tube-short-a-possible-lava-tube-near-ny/adaylar/scene_009/aday_1.jpg",
+      "nasa_id": "GSFC_20210603_NSL_Ep33",
+      "title": "NASA Science Live: We’re Going to Venus [Episode 33]",
+      "center": "GSFC",
+      "date": "2021-06-03",
+      "description": "Venus, our planetary neighbor, is a hot, hellish unforgiving world. Its toxic atmosphere and sweltering surface make it a challenging place to study, and it’s been over 3 decades since NASA visited Earth’s evil twin...until now! NASA is sending two bold new missions to study this inferno-like world:",
+      "links": [
+        "https://images-assets.nasa.gov/video/GSFC_20210603_NSL_Ep33/GSFC_20210603_NSL_Ep33~large.jpg",
+        "https://images-assets.nasa.gov/video/GSFC_20210603_NSL_Ep33/GSFC_20210603_NSL_Ep33~medium.jpg",
+        "https://images-assets.nasa.gov/video/GSFC_20210603_NSL_Ep33/GSFC_20210603_NSL_Ep33~small.jpg",
+        "https://images-assets.nasa.gov/video/GSFC_20210603_NSL_Ep33/GSFC_20210603_NSL_Ep33~thumb.jpg"
+      ],
+      "media": "video",
+      "source": "nasa-video",
+      "mp4": [
+        "http://images-assets.nasa.gov/video/GSFC_20210603_NSL_Ep33/GSFC_20210603_NSL_Ep33~medium.mp4",
+        "http://images-assets.nasa.gov/video/GSFC_20210603_NSL_Ep33/GSFC_20210603_NSL_Ep33~mobile.mp4",
+        "http://images-assets.nasa.gov/video/GSFC_20210603_NSL_Ep33/GSFC_20210603_NSL_Ep33~small.mp4",
+        "http://images-assets.nasa.gov/video/GSFC_20210603_NSL_Ep33/GSFC_20210603_NSL_Ep33~preview.mp4",
+        "http://images-assets.nasa.gov/video/GSFC_20210603_NSL_Ep33/GSFC_20210603_NSL_Ep33~orig.mp4"
+      ],
+      "duration_s": 3539.0,
+      "width": 1280,
+      "height": 720
+    },
+    {
+      "index": 2,
+      "file": "bolumler/2026-12-02-venus-lava-tube-short-a-possible-lava-tube-near-ny/adaylar/scene_009/aday_2.jpg",
+      "nasa_id": "New Venus Missions Announced on This Week @ NASA - June 4, 2021",
+      "title": "New Venus Missions Announced on This Week @ NASA - June 4, 2021",
+      "center": "HQ",
+      "date": "2021-06-04",
+      "description": "Learn about two new future missions to Venus and other reasons why the State of NASA is strong and exciting, launching supplies to the space station, and more good news for OSIRIS-REx … a few of the stories to tell you about – This Week at NASA!",
+      "links": [
+        "https://images-assets.nasa.gov/video/New Venus Missions Announced on This Week @ NASA - June 4, 2021/New Venus Missions Announced on This Week @ NASA - June 4, 2021~large.jpg",
+        "https://images-assets.nasa.gov/video/New Venus Missions Announced on This Week @ NASA - June 4, 2021/New Venus Missions Announced on This Week @ NASA - June 4, 2021~medium.jpg",
+        "https://images-assets.nasa.gov/video/New Venus Missions Announced on This Week @ NASA - June 4, 2021/New Venus Missions Announced on This Week @ NASA - June 4, 2021~small.jpg",
+        "https://images-assets.nasa.gov/video/New Venus Missions Announced on This Week @ NASA - June 4, 2021/New Venus Missions Announced on This Week @ NASA - June 4, 2021~thumb.jpg"
+      ],
+      "media": "video",
+      "source": "nasa-video",
+      "mp4": [
+        "http://images-assets.nasa.gov/video/New Venus Missions Announced on This Week @ NASA - June 4, 2021/New Venus Missions Announced on This Week @ NASA - June 4, 2021~large.mp4",
+        "http://images-assets.nasa.gov/video/New Venus Missions Announced on This Week @ NASA - June 4, 2021/New Venus Missions Announced on This Week @ NASA - June 4, 2021~medium.mp4",
+        "http://images-assets.nasa.gov/video/New Venus Missions Announced on This Week @ NASA - June 4, 2021/New Venus Missions Announced on This Week @ NASA - June 4, 2021~mobile.mp4",
+        "http://images-assets.nasa.gov/video/New Venus Missions Announced on This Week @ NASA - June 4, 2021/New Venus Missions Announced on This Week @ NASA - June 4, 2021~small.mp4",
+        "http://images-assets.nasa.gov/video/New Venus Missions Announced on This Week @ NASA - June 4, 2021/New Venus Missions Announced on This Week @ NASA - June 4, 2021~preview.mp4",
+        "http://images-assets.nasa.gov/video/New Venus Missions Announced on This Week @ NASA - June 4, 2021/New Venus Missions Announced on This Week @ NASA - June 4, 2021~orig.mp4"
+      ],
+      "duration_s": 196.7,
+      "width": 1920,
+      "height": 1080
+    },
+    {
+      "index": 3,
+      "file": "bolumler/2026-12-02-venus-lava-tube-short-a-possible-lava-tube-near-ny/adaylar/scene_009/aday_3.jpg",
+      "nasa_id": "SVS-14741",
+      "title": "Parker Solar Probe: Humanity’s Closest Encounter with the Sun",
+      "center": "NASA SVS",
+      "date": "2024-12-27",
+      "description": "Controllers have confirmed NASA’s mission to “touch” the Sun survived its record-breaking closest approach to the solar surface on Dec. 24, 2024.Breaking its previous record by flying just 3.8 million miles above the surface of the Sun, NASA’s Parker Solar Probe hurtled through the solar atmosphere ",
+      "links": [
+        "https://svs.gsfc.nasa.gov/vis/a010000/a014700/a014741/PSP_AcrossAcutalSun_H264.00001_print.jpg"
+      ],
+      "media": "video",
+      "source": "svs",
+      "video_url": "https://svs.gsfc.nasa.gov/vis/a010000/a014700/a014741/14741_ParkerMessage_NicolaFox_H264.mp4",
+      "duration_s": 56.0,
+      "width": 3840,
+      "height": 2160,
+      "credit_line": "NASA's Scientific Visualization Studio",
+      "page": "https://svs.gsfc.nasa.gov/14741/"
+    },
+    {
+      "index": 4,
+      "file": "bolumler/2026-12-02-venus-lava-tube-short-a-possible-lava-tube-near-ny/adaylar/scene_009/aday_4.jpg",
+      "nasa_id": "PIA25838",
+      "title": "VERITAS Mission Uses Iceland as Venus Stand-in",
+      "center": "JPL",
+      "date": "2023-09-19",
+      "description": "To lay the groundwork for NASA's VERITAS mission (Venus Emissivity, Radio science, InSAR, Topography, And Spectroscopy), members of the mission's international science team traveled in August 2023 to Iceland, using the island as a stand-in, or analog, for Venus. Using several techniques, the team st",
+      "links": [
+        "https://images-assets.nasa.gov/image/PIA25838/PIA25838~medium.jpg",
+        "https://images-assets.nasa.gov/image/PIA25838/PIA25838~small.jpg",
+        "https://images-assets.nasa.gov/image/PIA25838/PIA25838~thumb.jpg",
+        "https://images-assets.nasa.gov/image/PIA25838/PIA25838~large.jpg",
+        "https://images-assets.nasa.gov/image/PIA25838/PIA25838~orig.jpg"
+      ],
+      "media": "photo",
+      "source": "nasa"
+    },
+    {
+      "index": 5,
+      "file": "bolumler/2026-12-02-venus-lava-tube-short-a-possible-lava-tube-near-ny/adaylar/scene_009/aday_5.jpg",
+      "nasa_id": "PIA25835",
+      "title": "VERITAS Science Team Members Begin Iceland Campaign",
+      "center": "JPL",
+      "date": "2023-08-10",
+      "description": "Members of the VERITAS science team pause for a photograph on July 31, 2023, after arriving in Iceland to begin a two-week campaign to study the volcanic island's geology to help the team prepare for NASA's VERITAS (short for Venus Emissivity, Radio science, InSAR, Topography, And Spectroscopy) miss",
+      "links": [
+        "https://images-assets.nasa.gov/image/PIA25835/PIA25835~medium.jpg",
+        "https://images-assets.nasa.gov/image/PIA25835/PIA25835~small.jpg",
+        "https://images-assets.nasa.gov/image/PIA25835/PIA25835~thumb.jpg",
+        "https://images-assets.nasa.gov/image/PIA25835/PIA25835~large.jpg",
+        "https://images-assets.nasa.gov/image/PIA25835/PIA25835~orig.jpg"
+      ],
+      "media": "photo",
+      "source": "nasa"
+    }
+  ]
+}

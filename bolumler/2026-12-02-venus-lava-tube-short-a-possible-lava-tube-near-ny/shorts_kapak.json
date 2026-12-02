@@ -1,0 +1,10 @@
+{
+  "covers": [
+    {
+      "n": 1,
+      "headline": "A CAVE ON VENUS?",
+      "canva_brief": "Create a 1080x1920 portrait cover. Ground colour near-black #05070C. Base image: upload the real NASA Magellan radar global view of Venus, nasa_id S91-50688 (Global view of Venus from Magellan, Pioneer, and Venera data, NASA/JSC), from the NASA image library; never generate or paint a look-alike, and use no Moon imagery. Place the Venus globe as the single focal subject in the central band, roughly 45 to 60 percent down the frame, cropped slightly, darkened at the edges, with one thin teal #62C2CF hairline ring around it and one small muted amber #D9A25B hairline tick marking a spot on its surface (a hint of the possible lava tube, not a drawn cave). Write the headline 'A CAVE ON VENUS?' directly in capitals (do not use a case transform), ice-white #F2F5FF, Inter Medium, in two or three very large lines in the upper-middle band, with the word 'VENUS?' in glowing italic amber; keep the question mark and make it readable at phone size on a soft dark scrim. Add a small letter-spaced teal caps line 'A RADAR INTERPRETATION' beneath the headline. Keep all key content away from the bottom 600 px and the right 180 px, where the app UI covers the picture. Mood: quiet, curious, scientific, lots of dark space, an open question and no threat. No extra text, no logos, no faces.",
+      "accuracy_note": "Kapak, Magellan radar verisinde (1990-92) Nyx Mons yakininda olasi bir lav tupu isaretine dayanir; bu bir radar yorumudur, fotograf degildir. Dyke aciklamasi tam olarak elenemez."
+    }
+  ]
+}

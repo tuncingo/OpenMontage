@@ -20,7 +20,7 @@ export type DiagramLayout =
   | "table" | "orbiter_camera" | "layers" | "orbiters_beside" | "laser" | "outline_compare" | "tick"
   | "hollow_shift" | "orbiters_apart" | "labels3"
   | "pie" | "growth3" | "timeline" | "trenches" | "contract" | "two_frames" | "planet_question" | "cone"
-  | "v_spin" | "v_bars" | "v_tablet" | "v_moon" | "v_wiggle" | "v_atmos" | "v_forces" | "v_grid" | "v_dots" | "v_steps" | "v_bracket" | "v_range";
+  | "v_spin" | "v_bars" | "v_tablet" | "v_moon" | "v_wiggle" | "v_atmos" | "v_forces" | "v_grid" | "v_dots" | "v_steps" | "v_bracket" | "v_range" | "v_tube" | "v_paper" | "v_radar";
 
 export interface DiagramSpec {
   kind: "diagram";

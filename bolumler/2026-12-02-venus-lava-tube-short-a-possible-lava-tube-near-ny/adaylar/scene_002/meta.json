@@ -1,0 +1,169 @@
+{
+  "scene_id": 2,
+  "media": "video",
+  "scene_duration_s": 4.0,
+  "narration": "It could be about one kilometre wide.",
+  "visual_brief": "NEW image at the second-hook point: a moving flight over Magellan radar lava plains and volcanoes, the scale of the terrain enlarged; a bracket marks about one kilometre.",
+  "purpose": "hook",
+  "nasa_query": "Venus volcano Magellan",
+  "candidates": [
+    {
+      "index": 0,
+      "file": "bolumler/2026-12-02-venus-lava-tube-short-a-possible-lava-tube-near-ny/adaylar/scene_002/aday_0.jpg",
+      "nasa_id": "GSFC_20190808_HST_m13279_Jupiter",
+      "title": "Hubble’s Brand New Image of Jupiter",
+      "center": "GSFC",
+      "date": "2019-08-08",
+      "description": "This new Hubble Space Telescope view of Jupiter, taken on June 27, 2019, reveals the giant planet's trademark Great Red Spot, and a more intense color palette in the clouds swirling in Jupiter's turbulent atmosphere than seen in previous years. The colors, and their changes, provide important clues ",
+      "links": [
+        "https://images-assets.nasa.gov/video/GSFC_20190808_HST_m13279_Jupiter/GSFC_20190808_HST_m13279_Jupiter~large.jpg",
+        "https://images-assets.nasa.gov/video/GSFC_20190808_HST_m13279_Jupiter/GSFC_20190808_HST_m13279_Jupiter~medium.jpg",
+        "https://images-assets.nasa.gov/video/GSFC_20190808_HST_m13279_Jupiter/GSFC_20190808_HST_m13279_Jupiter~small.jpg",
+        "https://images-assets.nasa.gov/video/GSFC_20190808_HST_m13279_Jupiter/GSFC_20190808_HST_m13279_Jupiter~thumb.jpg"
+      ],
+      "media": "video",
+      "source": "nasa-video",
+      "mp4": [
+        "http://images-assets.nasa.gov/video/GSFC_20190808_HST_m13279_Jupiter/GSFC_20190808_HST_m13279_Jupiter~large.mp4",
+        "http://images-assets.nasa.gov/video/GSFC_20190808_HST_m13279_Jupiter/GSFC_20190808_HST_m13279_Jupiter~medium.mp4",
+        "http://images-assets.nasa.gov/video/GSFC_20190808_HST_m13279_Jupiter/GSFC_20190808_HST_m13279_Jupiter~mobile.mp4",
+        "http://images-assets.nasa.gov/video/GSFC_20190808_HST_m13279_Jupiter/GSFC_20190808_HST_m13279_Jupiter~small.mp4",
+        "http://images-assets.nasa.gov/video/GSFC_20190808_HST_m13279_Jupiter/GSFC_20190808_HST_m13279_Jupiter~preview.mp4",
+        "http://images-assets.nasa.gov/video/GSFC_20190808_HST_m13279_Jupiter/GSFC_20190808_HST_m13279_Jupiter~orig.mp4"
+      ],
+      "duration_s": 147.5,
+      "width": 1920,
+      "height": 1080
+    },
+    {
+      "index": 1,
+      "file": "bolumler/2026-12-02-venus-lava-tube-short-a-possible-lava-tube-near-ny/adaylar/scene_002/aday_1.jpg",
+      "nasa_id": "GSFC_20190701_HST_m13244_Eta_Carinae",
+      "title": "Hubble’s Brand New Image of Eta Carinae",
+      "center": "GSFC",
+      "date": "2019-07-01",
+      "description": "In the mid-1800s, mariners sailing the southern seas navigated at night by a brilliant star in the constellation Carina. The star, named Eta Carinae, was the second brightest star in the sky for more than a decade. Those mariners could hardly have imagined that by the mid-1860s the brilliant orb wou",
+      "links": [
+        "https://images-assets.nasa.gov/video/GSFC_20190701_HST_m13244_Eta_Carinae/GSFC_20190701_HST_m13244_Eta_Carinae~large.jpg",
+        "https://images-assets.nasa.gov/video/GSFC_20190701_HST_m13244_Eta_Carinae/GSFC_20190701_HST_m13244_Eta_Carinae~medium.jpg",
+        "https://images-assets.nasa.gov/video/GSFC_20190701_HST_m13244_Eta_Carinae/GSFC_20190701_HST_m13244_Eta_Carinae~small.jpg",
+        "https://images-assets.nasa.gov/video/GSFC_20190701_HST_m13244_Eta_Carinae/GSFC_20190701_HST_m13244_Eta_Carinae~thumb.jpg"
+      ],
+      "media": "video",
+      "source": "nasa-video",
+      "mp4": [
+        "http://images-assets.nasa.gov/video/GSFC_20190701_HST_m13244_Eta_Carinae/GSFC_20190701_HST_m13244_Eta_Carinae~large.mp4",
+        "http://images-assets.nasa.gov/video/GSFC_20190701_HST_m13244_Eta_Carinae/GSFC_20190701_HST_m13244_Eta_Carinae~medium.mp4",
+        "http://images-assets.nasa.gov/video/GSFC_20190701_HST_m13244_Eta_Carinae/GSFC_20190701_HST_m13244_Eta_Carinae~mobile.mp4",
+        "http://images-assets.nasa.gov/video/GSFC_20190701_HST_m13244_Eta_Carinae/GSFC_20190701_HST_m13244_Eta_Carinae~small.mp4",
+        "http://images-assets.nasa.gov/video/GSFC_20190701_HST_m13244_Eta_Carinae/GSFC_20190701_HST_m13244_Eta_Carinae~preview.mp4",
+        "http://images-assets.nasa.gov/video/GSFC_20190701_HST_m13244_Eta_Carinae/GSFC_20190701_HST_m13244_Eta_Carinae~orig.mp4"
+      ],
+      "duration_s": 143.0,
+      "width": 1920,
+      "height": 1080
+    },
+    {
+      "index": 2,
+      "file": "bolumler/2026-12-02-venus-lava-tube-short-a-possible-lava-tube-near-ny/adaylar/scene_002/aday_2.jpg",
+      "nasa_id": "sonify_galactic_all",
+      "title": "Sounds from Around the Milky Way",
+      "center": "MSFC",
+      "date": "2020-09-22",
+      "description": "A new project using sonification turns astronomical images from NASA's Chandra X-Ray Observatory and other telescopes into sound. This allows users to \"listen\" to the center of the Milky Way as observed in X-ray, optical, and infrared light. As the cursor moves across the image, sounds represent the",
+      "links": [
+        "https://images-assets.nasa.gov/video/sonify_galactic_all/sonify_galactic_all~large.jpg",
+        "https://images-assets.nasa.gov/video/sonify_galactic_all/sonify_galactic_all~medium.jpg",
+        "https://images-assets.nasa.gov/video/sonify_galactic_all/sonify_galactic_all~small.jpg",
+        "https://images-assets.nasa.gov/video/sonify_galactic_all/sonify_galactic_all~thumb.jpg"
+      ],
+      "media": "video",
+      "source": "nasa-video",
+      "mp4": [
+        "http://images-assets.nasa.gov/video/sonify_galactic_all/sonify_galactic_all~large.mp4",
+        "http://images-assets.nasa.gov/video/sonify_galactic_all/sonify_galactic_all~medium.mp4",
+        "http://images-assets.nasa.gov/video/sonify_galactic_all/sonify_galactic_all~mobile.mp4",
+        "http://images-assets.nasa.gov/video/sonify_galactic_all/sonify_galactic_all~small.mp4",
+        "http://images-assets.nasa.gov/video/sonify_galactic_all/sonify_galactic_all~preview.mp4",
+        "http://images-assets.nasa.gov/video/sonify_galactic_all/sonify_galactic_all~orig.mp4"
+      ],
+      "duration_s": 64.0,
+      "width": 2269,
+      "height": 1080
+    },
+    {
+      "index": 3,
+      "file": "bolumler/2026-12-02-venus-lava-tube-short-a-possible-lava-tube-near-ny/adaylar/scene_002/aday_3.jpg",
+      "nasa_id": "SVS-15120",
+      "title": "How Far Away Is Voyager 1? One Light-Day, Explained",
+      "center": "NASA SVS",
+      "date": "2026-11-12",
+      "description": "NASA’s **Voyager 1** spacecraft is approaching a historic milestone. On November 18, 2026, the spacecraft will reach a distance of one light-day from Earth.",
+      "links": [
+        "https://svs.gsfc.nasa.gov/vis/a010000/a015100/a015120/1LD Key Art_Orientation 3_1080.jpeg"
+      ],
+      "media": "video",
+      "source": "svs",
+      "video_url": "https://svs.gsfc.nasa.gov/vis/a010000/a015100/a015120/20261104 Voyager 1LD EXPLAINER Video_Final_9x16.mp4",
+      "duration_s": 84.1,
+      "width": 1080,
+      "height": 1920,
+      "credit_line": "NASA's Scientific Visualization Studio",
+      "page": "https://svs.gsfc.nasa.gov/15120/"
+    },
+    {
+      "index": 4,
+      "file": "bolumler/2026-12-02-venus-lava-tube-short-a-possible-lava-tube-near-ny/adaylar/scene_002/aday_4.jpg",
+      "nasa_id": "SVS-5690",
+      "title": "Global Ocean Color from PACE: Apparent Visible Wavelength (AVW) – Updated Daily",
+      "center": "NASA SVS",
+      "date": "2026-11-10",
+      "description": "Visualizations showing global ocean color using apparent visible wavelength (AVW) data from NASA's PACE mission. The animation tracks changes in ocean color over time, providing a continuously updated view of patterns associated with phytoplankton across Earth's oceans.",
+      "links": [
+        "https://svs.gsfc.nasa.gov/vis/a000000/a005600/a005690/avw_most_recent_preview.jpg"
+      ],
+      "media": "video",
+      "source": "svs",
+      "video_url": "https://svs.gsfc.nasa.gov/vis/a000000/a005600/a005690/avw_2048x1024_2x1_30p.mp4",
+      "duration_s": 30.0,
+      "width": 2048,
+      "height": 1024,
+      "credit_line": "NASA's Scientific Visualization Studio",
+      "page": "https://svs.gsfc.nasa.gov/5690/"
+    },
+    {
+      "index": 5,
+      "file": "bolumler/2026-12-02-venus-lava-tube-short-a-possible-lava-tube-near-ny/adaylar/scene_002/aday_5.jpg",
+      "nasa_id": "PIA00208",
+      "title": "Venus - Rhea Mons Volcano",
+      "center": "JPL",
+      "date": "1996-02-05",
+      "description": "Two mosaiced pieces of NASA Magellan image strips display the area east of the Rhea Mons volcano on Venus. http://photojournal.jpl.nasa.gov/catalog/PIA00208",
+      "links": [
+        "https://images-assets.nasa.gov/image/PIA00208/PIA00208~medium.jpg",
+        "https://images-assets.nasa.gov/image/PIA00208/PIA00208~small.jpg",
+        "https://images-assets.nasa.gov/image/PIA00208/PIA00208~thumb.jpg",
+        "https://images-assets.nasa.gov/image/PIA00208/PIA00208~large.jpg",
+        "https://images-assets.nasa.gov/image/PIA00208/PIA00208~orig.jpg"
+      ],
+      "media": "photo",
+      "source": "nasa"
+    },
+    {
+      "index": 6,
+      "file": "bolumler/2026-12-02-venus-lava-tube-short-a-possible-lava-tube-near-ny/adaylar/scene_002/aday_6.jpg",
+      "nasa_id": "PIA00487",
+      "title": "Venus - Volcanic Domes on Flank of Volcanic Maat in East Ovda Region",
+      "center": "JPL",
+      "date": "1996-11-14",
+      "description": "This image from NASA Magellan spacecraft is from the eastern Ovda region of Venus. The image shows some small volcanic domes on the flank of the volcano Maat. ",
+      "links": [
+        "https://images-assets.nasa.gov/image/PIA00487/PIA00487~small.jpg",
+        "https://images-assets.nasa.gov/image/PIA00487/PIA00487~thumb.jpg",
+        "https://images-assets.nasa.gov/image/PIA00487/PIA00487~orig.jpg"
+      ],
+      "media": "photo",
+      "source": "nasa"
+    }
+  ]
+}

@@ -1,0 +1,82 @@
+{
+  "scene_id": 6,
+  "media": "photo",
+  "scene_duration_s": 4.0,
+  "narration": "But this is a radar interpretation, not a photograph.",
+  "visual_brief": "Schematic of radar pulses from an orbiter bouncing off the surface and returning as an echo trace, contrasted with a crossed-out camera: an interpretation of echoes.",
+  "purpose": "explain",
+  "nasa_query": "Magellan radar Venus",
+  "candidates": [
+    {
+      "index": 0,
+      "file": "bolumler/2026-12-02-venus-lava-tube-short-a-possible-lava-tube-near-ny/adaylar/scene_006/aday_0.jpg",
+      "nasa_id": "PIA00220",
+      "title": "Venus - Comparison of Initial Magellan Radar Test and Data Acquired in 4/91",
+      "center": "JPL",
+      "date": "1996-02-01",
+      "description": "This image compares NASA Magellan data acquired in August 1990 during the initial test of the radar system black and white insets with data acquired by the spacecraft in April 1991 color background. The area is in the southern hemisphere of Venus. http://photojournal.jpl.nasa.gov/catalog/PIA00220",
+      "links": [
+        "https://images-assets.nasa.gov/image/PIA00220/PIA00220~medium.jpg",
+        "https://images-assets.nasa.gov/image/PIA00220/PIA00220~small.jpg",
+        "https://images-assets.nasa.gov/image/PIA00220/PIA00220~thumb.jpg",
+        "https://images-assets.nasa.gov/image/PIA00220/PIA00220~orig.jpg"
+      ],
+      "media": "photo",
+      "source": "nasa"
+    },
+    {
+      "index": 1,
+      "file": "bolumler/2026-12-02-venus-lava-tube-short-a-possible-lava-tube-near-ny/adaylar/scene_006/aday_1.jpg",
+      "nasa_id": "S91-50688",
+      "title": "Global view of Venus from Magellan, Pioneer, and Venera data",
+      "center": "JSC",
+      "date": "1991-10-29",
+      "description": "This global view of Venus, centered at 270 degrees east longitude, is a compilation of data from several sources. Magellan synthetic aperature radar mosaics from the first cycle of Magellan mapping are mapped onto a computer-simulated globe to create the image. Data gaps are filled with Pioneer-Venu",
+      "links": [
+        "https://images-assets.nasa.gov/image/S91-50688/S91-50688~medium.jpg",
+        "https://images-assets.nasa.gov/image/S91-50688/S91-50688~small.jpg",
+        "https://images-assets.nasa.gov/image/S91-50688/S91-50688~thumb.jpg",
+        "https://images-assets.nasa.gov/image/S91-50688/S91-50688~large.jpg",
+        "https://images-assets.nasa.gov/image/S91-50688/S91-50688~orig.jpg"
+      ],
+      "media": "photo",
+      "source": "nasa"
+    },
+    {
+      "index": 2,
+      "file": "bolumler/2026-12-02-venus-lava-tube-short-a-possible-lava-tube-near-ny/adaylar/scene_006/aday_2.jpg",
+      "nasa_id": "PIA00008",
+      "title": "Hemispheric View of Venus Centered at the South Pole",
+      "center": "JPL",
+      "date": "1996-06-03",
+      "description": "This hemispheric view of Venus, as revealed by more than a decade of radar investigations culminating in the 1990-1994 Magellan mission, is centered on the North Pole. NASA Magellan spacecraft imaged more than 98% of Venus. http://photojournal.jpl.nasa.gov/catalog/PIA00008",
+      "links": [
+        "https://images-assets.nasa.gov/image/PIA00008/PIA00008~medium.jpg",
+        "https://images-assets.nasa.gov/image/PIA00008/PIA00008~small.jpg",
+        "https://images-assets.nasa.gov/image/PIA00008/PIA00008~thumb.jpg",
+        "https://images-assets.nasa.gov/image/PIA00008/PIA00008~large.jpg",
+        "https://images-assets.nasa.gov/image/PIA00008/PIA00008~orig.jpg"
+      ],
+      "media": "photo",
+      "source": "nasa"
+    },
+    {
+      "index": 3,
+      "file": "bolumler/2026-12-02-venus-lava-tube-short-a-possible-lava-tube-near-ny/adaylar/scene_006/aday_3.jpg",
+      "nasa_id": "PIA00207",
+      "title": "Venus - Magellan and Arecibo Comparison",
+      "center": "JPL",
+      "date": "1996-02-05",
+      "description": "This image shows a comparison between NASA Magellan image right and the highest resolution Earth-based Arecibo radar image of Venus. http://photojournal.jpl.nasa.gov/catalog/PIA00207",
+      "links": [
+        "https://images-assets.nasa.gov/image/PIA00207/PIA00207~medium.jpg",
+        "https://images-assets.nasa.gov/image/PIA00207/PIA00207~small.jpg",
+        "https://images-assets.nasa.gov/image/PIA00207/PIA00207~thumb.jpg",
+        "https://images-assets.nasa.gov/image/PIA00207/PIA00207~large.jpg",
+        "https://images-assets.nasa.gov/image/PIA00207/PIA00207~orig.jpg"
+      ],
+      "media": "photo",
+      "source": "nasa"
+    }
+  ]
+}

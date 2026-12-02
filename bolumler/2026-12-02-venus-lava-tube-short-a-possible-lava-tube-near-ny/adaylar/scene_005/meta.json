@@ -1,0 +1,80 @@
+{
+  "scene_id": 5,
+  "media": "photo",
+  "scene_duration_s": 5.0,
+  "narration": "Their paper came out in Nature Communications in February 2026.",
+  "visual_brief": "Document-style schematic of a journal paper page with a title bar and lines of text, drawn in hairlines; no archive photo is claimed.",
+  "purpose": "explain",
+  "nasa_query": "Venus Magellan radar map",
+  "candidates": [
+    {
+      "index": 0,
+      "file": "bolumler/2026-12-02-venus-lava-tube-short-a-possible-lava-tube-near-ny/adaylar/scene_005/aday_0.jpg",
+      "nasa_id": "PIA00252",
+      "title": "Venus - Computer Simulated Global View of Northern Hemisphere",
+      "center": "JPL",
+      "date": "1996-03-14",
+      "description": "The northern hemisphere is displayed in this global view of the surface of Venus. NASA Magellan synthetic aperture radar mosaics from the first cycle of Magellan mapping were mapped onto a computer-simulated globe to create this image. http://photojournal.jpl.nasa.gov/catalog/PIA00252",
+      "links": [
+        "https://images-assets.nasa.gov/image/PIA00252/PIA00252~medium.jpg",
+        "https://images-assets.nasa.gov/image/PIA00252/PIA00252~small.jpg",
+        "https://images-assets.nasa.gov/image/PIA00252/PIA00252~thumb.jpg",
+        "https://images-assets.nasa.gov/image/PIA00252/PIA00252~large.jpg",
+        "https://images-assets.nasa.gov/image/PIA00252/PIA00252~orig.jpg"
+      ],
+      "media": "photo",
+      "source": "nasa"
+    },
+    {
+      "index": 1,
+      "file": "bolumler/2026-12-02-venus-lava-tube-short-a-possible-lava-tube-near-ny/adaylar/scene_005/aday_1.jpg",
+      "nasa_id": "PIA00257",
+      "title": "Venus - Computer Simulated Global View Centered at 0 Degrees East Longitude",
+      "center": "JPL",
+      "date": "1996-03-14",
+      "description": "This global view of the surface of Venus is centered at 0 degrees east longitude. NASA Magellan synthetic aperture radar mosaics from the first cycle of Magellan mapping were mapped onto a computer-simulated globe to create this image. http://photojournal.jpl.nasa.gov/catalog/PIA00257",
+      "links": [
+        "https://images-assets.nasa.gov/image/PIA00257/PIA00257~medium.jpg",
+        "https://images-assets.nasa.gov/image/PIA00257/PIA00257~small.jpg",
+        "https://images-assets.nasa.gov/image/PIA00257/PIA00257~thumb.jpg",
+        "https://images-assets.nasa.gov/image/PIA00257/PIA00257~large.jpg",
+        "https://images-assets.nasa.gov/image/PIA00257/PIA00257~orig.jpg"
+      ],
+      "media": "photo",
+      "source": "nasa"
+    },
+    {
+      "index": 2,
+      "file": "bolumler/2026-12-02-venus-lava-tube-short-a-possible-lava-tube-near-ny/adaylar/scene_005/aday_2.jpg",
+      "nasa_id": "PIA18175",
+      "title": "Magellan Orbit Artist Concept",
+      "center": "JPL",
+      "date": "1990-08-10",
+      "description": "An artist's concept of the Magellan spacecraft making a radar map of Venus. Magellan mapped 98 percent of Venus' surface at a resolution of 100 to 150 meters (about the length of a football or soccer field), using synthetic aperture radar, a technique that simulates the use of a much larger radar an",
+      "links": [
+        "https://images-assets.nasa.gov/image/PIA18175/PIA18175~thumb.jpg",
+        "https://images-assets.nasa.gov/image/PIA18175/PIA18175~orig.jpg"
+      ],
+      "media": "photo",
+      "source": "nasa"
+    },
+    {
+      "index": 3,
+      "file": "bolumler/2026-12-02-venus-lava-tube-short-a-possible-lava-tube-near-ny/adaylar/scene_005/aday_3.jpg",
+      "nasa_id": "PIA00478",
+      "title": "Venus - Global View Centered at 180 degrees",
+      "center": "JPL",
+      "date": "1996-11-26",
+      "description": "This global view of the surface of Venus is centered at 180 degrees east longitude. Magellan synthetic aperture radar mosaics from the first cycle of Magellan mapping, and a 5 degree latitude-longitude grid, are mapped onto a computer-simulated globe to create this image. Data gaps are filled with P",
+      "links": [
+        "https://images-assets.nasa.gov/image/PIA00478/PIA00478~medium.jpg",
+        "https://images-assets.nasa.gov/image/PIA00478/PIA00478~small.jpg",
+        "https://images-assets.nasa.gov/image/PIA00478/PIA00478~thumb.jpg",
+        "https://images-assets.nasa.gov/image/PIA00478/PIA00478~large.jpg",
+        "https://images-assets.nasa.gov/image/PIA00478/PIA00478~orig.jpg"
+      ],
+      "media": "photo",
+      "source": "nasa"
+    }
+  ]
+}

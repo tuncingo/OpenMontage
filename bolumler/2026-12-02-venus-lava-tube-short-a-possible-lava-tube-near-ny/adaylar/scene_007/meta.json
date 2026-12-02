@@ -1,0 +1,56 @@
+{
+  "scene_id": 7,
+  "media": "photo",
+  "scene_duration_s": 4.0,
+  "narration": "Only the cavity beside a collapsed pit is confirmed.",
+  "visual_brief": "Cross-section of a possible lava tube: a surface line, a collapsed pit, and a circular void with its roof beside it, the confirmed cavity highlighted.",
+  "purpose": "explain",
+  "nasa_query": "Venus lava channel",
+  "candidates": [
+    {
+      "index": 0,
+      "file": "bolumler/2026-12-02-venus-lava-tube-short-a-possible-lava-tube-near-ny/adaylar/scene_007/aday_0.jpg",
+      "nasa_id": "PIA00219",
+      "title": "Venus - Lada Terra Region",
+      "center": "JPL",
+      "date": "1996-02-01",
+      "description": "This NASA Magellan radar image mosaic is of part of Venus, centered at 51 degrees south latitude, 21 degrees east longitude. Running from west to east across the center of the image is part of a wide lava channel in the Lada Terra region of Venus. http://photojournal.jpl.nasa.gov/catalog/PIA00219",
+      "links": [
+        "https://images-assets.nasa.gov/image/PIA00219/PIA00219~thumb.jpg",
+        "https://images-assets.nasa.gov/image/PIA00219/PIA00219~orig.jpg"
+      ],
+      "media": "photo",
+      "source": "nasa"
+    },
+    {
+      "index": 1,
+      "file": "bolumler/2026-12-02-venus-lava-tube-short-a-possible-lava-tube-near-ny/adaylar/scene_007/aday_1.jpg",
+      "nasa_id": "PIA00467",
+      "title": "Venus - Lavinia Region",
+      "center": "JPL",
+      "date": "1996-10-23",
+      "description": "This image from NASA Magellan spacecraft is centered at approximately 29.6 degrees south latitude and 341 degrees east longitude in the Lavinia Region of Venus. Volcanic vent areas in this part of the plains west of Alpha Regio consist of domes and pits up to nearly 3 kilometers across. Extending ea",
+      "links": [
+        "https://images-assets.nasa.gov/image/PIA00467/PIA00467~thumb.jpg",
+        "https://images-assets.nasa.gov/image/PIA00467/PIA00467~orig.jpg"
+      ],
+      "media": "photo",
+      "source": "nasa"
+    },
+    {
+      "index": 2,
+      "file": "bolumler/2026-12-02-venus-lava-tube-short-a-possible-lava-tube-near-ny/adaylar/scene_007/aday_2.jpg",
+      "nasa_id": "PIA18175",
+      "title": "Magellan Orbit Artist Concept",
+      "center": "JPL",
+      "date": "1990-08-10",
+      "description": "An artist's concept of the Magellan spacecraft making a radar map of Venus. Magellan mapped 98 percent of Venus' surface at a resolution of 100 to 150 meters (about the length of a football or soccer field), using synthetic aperture radar, a technique that simulates the use of a much larger radar an",
+      "links": [
+        "https://images-assets.nasa.gov/image/PIA18175/PIA18175~thumb.jpg",
+        "https://images-assets.nasa.gov/image/PIA18175/PIA18175~orig.jpg"
+      ],
+      "media": "photo",
+      "source": "nasa"
+    }
+  ]
+}

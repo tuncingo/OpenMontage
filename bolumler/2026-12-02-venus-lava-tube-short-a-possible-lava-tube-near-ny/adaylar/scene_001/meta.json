@@ -1,0 +1,66 @@
+{
+  "scene_id": 1,
+  "media": "video",
+  "scene_duration_s": 3.0,
+  "narration": "Old radar data may show a cave on Venus.",
+  "visual_brief": "Colourful golden-orange Magellan radar globe of Venus, big and close, slowly turning: the old radar data.",
+  "purpose": "hook",
+  "nasa_query": "Magellan Venus radar",
+  "candidates": [
+    {
+      "index": 0,
+      "file": "bolumler/2026-12-02-venus-lava-tube-short-a-possible-lava-tube-near-ny/adaylar/scene_001/aday_0.jpg",
+      "nasa_id": "SVS-10192",
+      "title": "Venus: Long Time, No See",
+      "center": "NASA SVS",
+      "date": "2008-03-31",
+      "description": "The last U.S. spacecraft mission to Venus was in 1989 with the launch of Magellan. Even though Magellan spent the next five years radar mapping the surface and gathering high resolution gravity data, much remains a mystery about our so-called sister planet. Did Venus experience a run-a-way greenhous",
+      "links": [
+        "https://svs.gsfc.nasa.gov/vis/a010000/a010100/a010192/VenusPromo640mpg100127_print.jpg"
+      ],
+      "media": "video",
+      "source": "svs",
+      "video_url": "https://svs.gsfc.nasa.gov/vis/a010000/a010100/a010192/VenusPromo640mp4.mp4",
+      "duration_s": 71.1,
+      "width": 640,
+      "height": 480,
+      "credit_line": "NASA's Scientific Visualization Studio",
+      "page": "https://svs.gsfc.nasa.gov/10192/"
+    },
+    {
+      "index": 1,
+      "file": "bolumler/2026-12-02-venus-lava-tube-short-a-possible-lava-tube-near-ny/adaylar/scene_001/aday_1.jpg",
+      "nasa_id": "PIA00220",
+      "title": "Venus - Comparison of Initial Magellan Radar Test and Data Acquired in 4/91",
+      "center": "JPL",
+      "date": "1996-02-01",
+      "description": "This image compares NASA Magellan data acquired in August 1990 during the initial test of the radar system black and white insets with data acquired by the spacecraft in April 1991 color background. The area is in the southern hemisphere of Venus. http://photojournal.jpl.nasa.gov/catalog/PIA00220",
+      "links": [
+        "https://images-assets.nasa.gov/image/PIA00220/PIA00220~medium.jpg",
+        "https://images-assets.nasa.gov/image/PIA00220/PIA00220~small.jpg",
+        "https://images-assets.nasa.gov/image/PIA00220/PIA00220~thumb.jpg",
+        "https://images-assets.nasa.gov/image/PIA00220/PIA00220~orig.jpg"
+      ],
+      "media": "photo",
+      "source": "nasa"
+    },
+    {
+      "index": 2,
+      "file": "bolumler/2026-12-02-venus-lava-tube-short-a-possible-lava-tube-near-ny/adaylar/scene_001/aday_2.jpg",
+      "nasa_id": "S91-50688",
+      "title": "Global view of Venus from Magellan, Pioneer, and Venera data",
+      "center": "JSC",
+      "date": "1991-10-29",
+      "description": "This global view of Venus, centered at 270 degrees east longitude, is a compilation of data from several sources. Magellan synthetic aperature radar mosaics from the first cycle of Magellan mapping are mapped onto a computer-simulated globe to create the image. Data gaps are filled with Pioneer-Venu",
+      "links": [
+        "https://images-assets.nasa.gov/image/S91-50688/S91-50688~medium.jpg",
+        "https://images-assets.nasa.gov/image/S91-50688/S91-50688~small.jpg",
+        "https://images-assets.nasa.gov/image/S91-50688/S91-50688~thumb.jpg",
+        "https://images-assets.nasa.gov/image/S91-50688/S91-50688~large.jpg",
+        "https://images-assets.nasa.gov/image/S91-50688/S91-50688~orig.jpg"
+      ],
+      "media": "photo",
+      "source": "nasa"
+    }
+  ]
+}

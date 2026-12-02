@@ -1,0 +1,95 @@
+{
+  "scene_id": 8,
+  "media": "video",
+  "scene_duration_s": 3.0,
+  "narration": "And a dyke cannot be fully ruled out.",
+  "visual_brief": "Moving radar view of Venus lava channels and volcanic flows, with a faint dashed amber vertical dyke line as the alternative.",
+  "purpose": "cutaway",
+  "nasa_query": "Venus lava flows radar",
+  "candidates": [
+    {
+      "index": 0,
+      "file": "bolumler/2026-12-02-venus-lava-tube-short-a-possible-lava-tube-near-ny/adaylar/scene_008/aday_0.jpg",
+      "nasa_id": "GSFC_20170920_GPM_m12723_JoseMaria",
+      "title": "NASA Catches Hurricanes Jose and Maria",
+      "center": "GSFC",
+      "date": "2017-09-20",
+      "description": "The Global Precipitation Measurement (GPM) mission shows the rainfall distribution for two major storms churning in the Atlantic and Caribbean basins. The visualization shows Hurricane Jose as it continues to slowly move northward off the US East Coast east of the Outer Banks of North Carolina. At o",
+      "links": [
+        "https://images-assets.nasa.gov/video/GSFC_20170920_GPM_m12723_JoseMaria/GSFC_20170920_GPM_m12723_JoseMaria~large.jpg",
+        "https://images-assets.nasa.gov/video/GSFC_20170920_GPM_m12723_JoseMaria/GSFC_20170920_GPM_m12723_JoseMaria~medium.jpg",
+        "https://images-assets.nasa.gov/video/GSFC_20170920_GPM_m12723_JoseMaria/GSFC_20170920_GPM_m12723_JoseMaria~small.jpg",
+        "https://images-assets.nasa.gov/video/GSFC_20170920_GPM_m12723_JoseMaria/GSFC_20170920_GPM_m12723_JoseMaria~thumb.jpg"
+      ],
+      "media": "video",
+      "source": "nasa-video",
+      "mp4": [
+        "http://images-assets.nasa.gov/video/GSFC_20170920_GPM_m12723_JoseMaria/GSFC_20170920_GPM_m12723_JoseMaria~large.mp4",
+        "http://images-assets.nasa.gov/video/GSFC_20170920_GPM_m12723_JoseMaria/GSFC_20170920_GPM_m12723_JoseMaria~medium.mp4",
+        "http://images-assets.nasa.gov/video/GSFC_20170920_GPM_m12723_JoseMaria/GSFC_20170920_GPM_m12723_JoseMaria~mobile.mp4",
+        "http://images-assets.nasa.gov/video/GSFC_20170920_GPM_m12723_JoseMaria/GSFC_20170920_GPM_m12723_JoseMaria~small.mp4",
+        "http://images-assets.nasa.gov/video/GSFC_20170920_GPM_m12723_JoseMaria/GSFC_20170920_GPM_m12723_JoseMaria~preview.mp4",
+        "http://images-assets.nasa.gov/video/GSFC_20170920_GPM_m12723_JoseMaria/GSFC_20170920_GPM_m12723_JoseMaria~orig.mp4"
+      ],
+      "duration_s": 57.0,
+      "width": 1920,
+      "height": 1080
+    },
+    {
+      "index": 1,
+      "file": "bolumler/2026-12-02-venus-lava-tube-short-a-possible-lava-tube-near-ny/adaylar/scene_008/aday_1.jpg",
+      "nasa_id": "SVS-10904",
+      "title": "Love's Terrain",
+      "center": "NASA SVS",
+      "date": "2012-02-14",
+      "description": "Over centuries, the planet second closest to the sun was known by many names: Ishtar, Ouaiti, Hesperus, Aphrodite. But just as with the heart's memory one name prevails. In honor of Valentine's Day, homage is paid to the celestial sphere that personifies the mythological goddess of love and beauty—V",
+      "links": [
+        "https://svs.gsfc.nasa.gov/vis/a010000/a010900/a010904/COVER_1024x576.jpg"
+      ],
+      "media": "video",
+      "source": "svs",
+      "video_url": "https://svs.gsfc.nasa.gov/vis/a010000/a010900/a010904/3728_Venus_music-540-MASTER_high.mp4",
+      "duration_s": 60.0,
+      "width": 960,
+      "height": 540,
+      "credit_line": "NASA's Scientific Visualization Studio",
+      "page": "https://svs.gsfc.nasa.gov/10904/"
+    },
+    {
+      "index": 2,
+      "file": "bolumler/2026-12-02-venus-lava-tube-short-a-possible-lava-tube-near-ny/adaylar/scene_008/aday_2.jpg",
+      "nasa_id": "PIA00486",
+      "title": "Venus - System of Lava Flows and Ridge Belt",
+      "center": "JPL",
+      "date": "1996-11-14",
+      "description": "This radar image mosaic of Venus from NASA Magellan spacecraft, is in the Lada region. The mosaic shows a system of east-trending radar-bright and dark lava flows encountering and breaching a north-trending ridge belt left of center. ",
+      "links": [
+        "https://images-assets.nasa.gov/image/PIA00486/PIA00486~medium.jpg",
+        "https://images-assets.nasa.gov/image/PIA00486/PIA00486~small.jpg",
+        "https://images-assets.nasa.gov/image/PIA00486/PIA00486~thumb.jpg",
+        "https://images-assets.nasa.gov/image/PIA00486/PIA00486~large.jpg",
+        "https://images-assets.nasa.gov/image/PIA00486/PIA00486~orig.jpg"
+      ],
+      "media": "photo",
+      "source": "nasa"
+    },
+    {
+      "index": 3,
+      "file": "bolumler/2026-12-02-venus-lava-tube-short-a-possible-lava-tube-near-ny/adaylar/scene_008/aday_3.jpg",
+      "nasa_id": "PIA00272",
+      "title": "Venus - Simulated Color of Ushas Mons",
+      "center": "JPL",
+      "date": "1996-07-19",
+      "description": "Ushas Mons, a volcano in the southern hemisphere of Venus is shown in this radar image from NASA Magellan spacecraft. The volcano is marked by numerous bright lava flows and a set of north-south trending fractures. http://photojournal.jpl.nasa.gov/catalog/PIA00272",
+      "links": [
+        "https://images-assets.nasa.gov/image/PIA00272/PIA00272~medium.jpg",
+        "https://images-assets.nasa.gov/image/PIA00272/PIA00272~small.jpg",
+        "https://images-assets.nasa.gov/image/PIA00272/PIA00272~thumb.jpg",
+        "https://images-assets.nasa.gov/image/PIA00272/PIA00272~large.jpg",
+        "https://images-assets.nasa.gov/image/PIA00272/PIA00272~orig.jpg"
+      ],
+      "media": "photo",
+      "source": "nasa"
+    }
+  ]
+}
