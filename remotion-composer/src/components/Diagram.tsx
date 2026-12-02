@@ -2,9 +2,10 @@ import React from "react";
 import { AbsoluteFill, useCurrentFrame, useVideoConfig } from "remotion";
 import { AMBER, GREY, INK, TEAL, WHITE, Txt as BaseTxt, prog } from "./Schematic";
 import { DiagramVenus } from "./DiagramVenus";
+import { QuietCtx } from "./diagramCtx";
 
 /** When true (vertical Shorts) the small in-diagram labels are not drawn: the headline is set big by DiagramVertical. */
-const QuietCtx = React.createContext(false);
+
 const Txt: React.FC<React.ComponentProps<typeof BaseTxt>> = (p) => (React.useContext(QuietCtx) ? null : <BaseTxt {...p} />);
 
 /**
@@ -589,7 +590,7 @@ const BIG = 64;
 export const DiagramVertical: React.FC<{ spec: DiagramSpec }> = ({ spec }) => {
   const f = useCurrentFrame();
   const L = spec.layout;
-  const head = (spec.label as string | undefined) ?? "";
+  const head = ((spec.short_label as string | undefined) ?? (spec.label as string | undefined)) ?? "";
   const o = prog(f, 4, 18);
   const shadow: React.CSSProperties = { filter: "drop-shadow(0 0 14px rgba(5,7,12,0.85))" };
   if (L === "table") {

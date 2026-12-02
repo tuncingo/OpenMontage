@@ -1,0 +1,61 @@
+1
+00:00:00,000 --> 00:00:03,479
+Old radar data may show a cave on Venus.
+
+2
+00:00:04,199 --> 00:00:06,632
+It could be about one kilometre wide.
+
+3
+00:00:08,199 --> 00:00:14,052
+The Corona lava tube on Lanzarote, which
+the paper uses for comparison, is up to
+
+4
+00:00:14,072 --> 00:00:16,328
+about twenty-eight metres wide.
+
+5
+00:00:17,048 --> 00:00:26,181
+A University of Trento team found the sign
+in NASA's Magellan radar data from 1990 to
+
+6
+00:00:26,201 --> 00:00:28,335
+1992, near Nyx Mons.
+
+7
+00:00:29,055 --> 00:00:35,115
+Their paper came out in Nature
+Communications in February 2026.
+
+8
+00:00:35,835 --> 00:00:39,612
+But this is a radar interpretation, not a
+photograph.
+
+9
+00:00:40,332 --> 00:00:44,067
+Only the cavity beside a collapsed pit is
+confirmed.
+
+10
+00:00:44,787 --> 00:00:47,434
+And a dyke cannot be fully ruled out.
+
+11
+00:00:48,153 --> 00:00:51,952
+Confirming it needs sharper radar from
+future orbiters.
+
+12
+00:00:52,322 --> 00:00:54,265
+So, a cave on Venus?
+
+13
+00:00:54,635 --> 00:00:55,383
+Maybe.
+
+14
+00:00:55,753 --> 00:00:57,525
+We still need a better look.

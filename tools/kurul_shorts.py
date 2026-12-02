@@ -148,8 +148,14 @@ def cmd(kod, n, sh, prod, ar, props_only, concurrency, narration_file=None):
         cues, kaynak_adi = sahne_metninden(props, prod), "sahne metni"
     hook = dict(sh.get("hook") or {})
     props.update({"hook": {"text": hook.get("text", ""), **({"sub": hook["sub"]} if hook.get("sub") else {})},
-                  "captions": altyazilar(cues, toplam), "endCard": "Full episode on the channel",
+                  "captions": altyazilar(cues, toplam), "endCard": sh.get("end_card") or "Full episode on the channel",
                   "hookSeconds": 2, "endSeconds": 2})
+    # overlays (lower thirds etc.) must not run into the end card
+    son_s = toplam - 2.1
+    for sc_ in props["scenes"]:
+        for ov_ in sc_.get("overlays", []):
+            ov_["out_s"] = max(0.0, min(float(ov_["out_s"]), son_s - sc_["start_s"]))
+        sc_["overlays"] = [o for o in sc_.get("overlays", []) if o["out_s"] - float(o["in_s"]) > 0.4]
     # iki satırdan fazlası olmamalı (parcala bunu garanti eder; yine de doğrula)
     assert all(c["text"].count("\n") < MAX_LINES for c in props["captions"])
     with open(props_path, "w", encoding="utf-8") as f:

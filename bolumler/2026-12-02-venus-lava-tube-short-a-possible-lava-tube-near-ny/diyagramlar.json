@@ -3,13 +3,15 @@
   "layout": "v_tube",
   "mode": "width",
   "label": "THE ESTIMATE",
-  "illustration": true
+  "illustration": true,
+  "short_label": "ABOUT 1 KM WIDE"
  },
  "3": {
   "layout": "v_tube",
   "mode": "compare",
   "label": "AN EARTH COMPARISON",
-  "illustration": true
+  "illustration": true,
+  "short_label": "28 M VS 1 KM"
  },
  "5": {
   "layout": "v_paper",

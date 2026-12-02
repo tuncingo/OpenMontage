@@ -1,6 +1,9 @@
 import React from "react";
 import { useCurrentFrame } from "remotion";
-import { AMBER, GREY, TEAL, WHITE, Txt, prog } from "./Schematic";
+import { AMBER, GREY, TEAL, WHITE, Txt as BaseTxt, prog } from "./Schematic";
+import { QuietCtx } from "./diagramCtx";
+
+const Txt: React.FC<React.ComponentProps<typeof BaseTxt>> = (p) => (React.useContext(QuietCtx) ? null : <BaseTxt {...p} />);
 
 /**
  * Venus episode diagram layouts (spec.layout starts with "v_"), drawn inside Diagram.tsx's Frame.

@@ -37,7 +37,8 @@
     "color": "teal"
    }
   ],
-  "credit": "Source: NASA Venus fact sheet"
+  "credit": "Source: NASA Venus fact sheet",
+  "short_label": "243 VS 225 DAYS"
  },
  "9": {
   "layout": "v_spin",
@@ -46,7 +47,8 @@
   "numeral": "117",
   "caption": "DAYS BETWEEN SUNRISES",
   "illustration": true,
-  "credit": "Source: NASA Venus fact sheet"
+  "credit": "Source: NASA Venus fact sheet",
+  "short_label": "117 DAYS APART"
  },
  "11": {
   "layout": "v_moon",
@@ -111,7 +113,8 @@
   "mode": "roche",
   "label": "THE ROCHE LIMIT",
   "credit": "Source: arXiv 2608.25036",
-  "sub": "ROCHE LIMIT: ABOUT 17,000 KM FROM THE CENTRE"
+  "sub": "ROCHE LIMIT: ABOUT 17,000 KM FROM THE CENTRE",
+  "short_label": "17,000 KM OUT"
  },
  "30": {
   "layout": "v_moon",
@@ -133,7 +136,8 @@
   "numeral": "243",
   "caption": "DAYS PER TURN",
   "label": "TODAY",
-  "credit": "Source: NASA Venus fact sheet"
+  "credit": "Source: NASA Venus fact sheet",
+  "short_label": "243 DAYS PER TURN"
  },
  "36": {
   "layout": "v_wiggle",
