@@ -337,7 +337,8 @@ const Hook: React.FC<{ text: string; sub?: string; durationInFrames: number }> =
 
 const Caption: React.FC<{ text: string; durationInFrames: number }> = ({ text, durationInFrames }) => {
   const frame = useCurrentFrame();
-  const o = interpolate(frame, [0, 4, durationInFrames - 4, durationInFrames], [0, 1, 1, 0], CL);
+  const fd = Math.max(1, Math.min(4, Math.floor((durationInFrames - 1) / 2)));
+  const o = interpolate(frame, [0, fd, Math.max(fd + 1, durationInFrames - fd), Math.max(fd + 2, durationInFrames)], [0, 1, 1, 0], CL);
   return (
     <div style={{ position: "absolute", left: CAPTION_LEFT, width: CAPTION_W, top: CAPTION_CENTER_Y - 90, height: 180, display: "flex", alignItems: "center", justifyContent: "center", opacity: o }}>
       <div style={{ fontFamily: "Inter, sans-serif", fontWeight: 500, fontSize: 48, lineHeight: 1.2, textAlign: "center", color: ICE, whiteSpace: "pre-line", padding: "10px 18px", borderRadius: 10, background: "rgba(5,7,12,0.55)", textShadow: "0 2px 12px rgba(5,7,12,0.9)" }}>{text}</div>
