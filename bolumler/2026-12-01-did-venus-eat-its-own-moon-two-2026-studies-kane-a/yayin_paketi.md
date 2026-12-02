@@ -1,8 +1,11 @@
-# Yayın Paketi — Did Venus eat its own moon? Two 2026 studies (Kane, Astrophysical Journal Sept 2026: slow rotation made a moon spiral in and crash; UCR+Bordeaux arXiv preprint Sept 2026: a moon may have lasted ~2 billion years, then torn into a ring) plus Venus' backwards 243-day spin and the giant lava tube found in Magellan data (Nature Communications, Feb 2026)
+# Yayın Paketi — Venus May Have Eaten Its Own Moon
 
 Bölüm kodu: `2026-12-01-did-venus-eat-its-own-moon-two-2026-studies-kane-a`. Kod blokları yapıştırmaya hazır; hepsi İngilizce, ABD izleyicisi için yazılmış. Türkçe notlar yalnızca sana.
 
 ## 1. Ana video
+
+**Yayın zamanı:** Cumartesi 5 Aralık 2026, 21:00 TR · 13:00 ET · 10:00 PT · 18:00 UK (kanalın kendi verisi olmadığı için varsayım; Studio verisi gelince güncelle).
+**Dosya:** `bolumler/2026-12-01-did-venus-eat-its-own-moon-two-2026-studies-kane-a/yayin/venus_final.mp4` (1080p, iki geçişli sıkıştırma, 95 MB altı).
 
 ### Başlık
 ```
@@ -51,8 +54,6 @@ Image & video credits:
 NASA's Scientific Visualization Studio — SVS-31348
 NASA's Scientific Visualization Studio — SVS-3728
 NASA's Scientific Visualization Studio — SVS-4317
-NASA/ARC — ARC-1977-AC77-0475-11
-NASA/GSFC — GSFC_20171208_Archive_e000687
 NASA/GSFC — GSFC_20181217_Saturn_m12672_Rings
 NASA/GSFC — GSFC_20190207_LRO_m13144_Impacts
 NASA/JPL — PIA00008
@@ -129,8 +130,19 @@ _Bilimsel doğruluk notu:_ Gelgit (carpisma degil) ayi parcalayabilir: tek makal
 
 ## 2. Shorts
 
+**Yayın takvimi** (hepsi 20:00 TR · 12:00 ET · 09:00 PT · 17:00 UK):
+
+| Gün | Short | İlk kare |
+|---|---|---|
+| Pzt 6 Aralık 2026 | Short 1 | VENUS SPINS BACKWARDS |
+| Sal 7 Aralık 2026 | Short 3 | SUNRISE EVERY 117 DAYS |
+| Çar 8 Aralık 2026 | Short 2 | A MOON, TORN INTO A RING? |
+| Per 9 Aralık 2026 | Short 4 (lav tüneli, bağımsız) | A CAVE ON VENUS? |
+
+Dosyalar `bolumler/2026-12-01-did-venus-eat-its-own-moon-two-2026-studies-kane-a/yayin/` altında (95 MB altı): `venus_short1_backwards.mp4`, `venus_short3_117days.mp4`, `venus_short2_ring.mp4`, `venus_short4_lava_tube.mp4`.
+
 ### Short 1
-Dosya: `bolumler/2026-12-01-did-venus-eat-its-own-moon-two-2026-studies-kane-a/shorts/short_1.mp4` · sahneler 1-7 · bölümde yaklaşık 00:00–00:42
+Dosya: `bolumler/2026-12-01-did-venus-eat-its-own-moon-two-2026-studies-kane-a/yayin/venus_short1_backwards.mp4` · sahneler 1-7 · bölümde yaklaşık 00:00–00:42
 
 Kanca (ilk 2 sn): **VENUS SPINS BACKWARDS**
 
@@ -167,7 +179,7 @@ Create a 1080x1920 portrait cover. Ground colour near-black #05070C. Base image:
 ```
 
 ### Short 2
-Dosya: `bolumler/2026-12-01-did-venus-eat-its-own-moon-two-2026-studies-kane-a/shorts/short_2.mp4` · sahneler 27-31 · bölümde yaklaşık 02:58–03:31
+Dosya: `bolumler/2026-12-01-did-venus-eat-its-own-moon-two-2026-studies-kane-a/yayin/venus_short2_ring.mp4` · sahneler 27-31 · bölümde yaklaşık 02:58–03:31
 
 Kanca (ilk 2 sn): **A MOON, TORN INTO A RING?**
 
@@ -204,7 +216,7 @@ Create a 1080x1920 portrait cover. Ground colour near-black #05070C. Base image:
 ```
 
 ### Short 3
-Dosya: `bolumler/2026-12-01-did-venus-eat-its-own-moon-two-2026-studies-kane-a/shorts/short_3.mp4` · sahneler 8-10 · bölümde yaklaşık 00:42–01:08
+Dosya: `bolumler/2026-12-01-did-venus-eat-its-own-moon-two-2026-studies-kane-a/yayin/venus_short3_117days.mp4` · sahneler 8-10 · bölümde yaklaşık 00:42–01:08
 
 Kanca (ilk 2 sn): **SUNRISE EVERY 117 DAYS**
 
@@ -240,3 +252,43 @@ SUNRISE EVERY 117 DAYS
 Create a 1080x1920 portrait cover. Ground colour near-black #05070C. Base image: upload a real NASA Magellan radar global view of Venus (NASA image library, nasa_id PIA00271; if the id does not match, search 'Magellan Venus global view'), placed in the central band as a partly cropped golden-orange globe, darkened at the edges. Draw one thin teal #62C2CF hairline arc sweeping over the limb to show a sunrise marker advancing, with a small muted amber #D9A25B dot at its end. Type the headline directly in capitals, Inter Medium: 'SUNRISE EVERY' in ice-white #F2F5FF in the upper-middle band, with '117' as the one glowing italic keyword in orange #FF6A00, very large (at least 220 px tall) with a soft glow, and 'DAYS' beneath it in ice-white; it must stay readable at phone size. Keep all key content away from the bottom 600 px and the right 180 px. Mood: calm, exact, a strange fact stated plainly. No extra text, no logos, no faces, no Moon imagery, no look-alike of a real mission image.
 ```
 
+### Short 4 — Lav tüneli (bağımsız Short, ana videoyla ilgisi yok)
+Dosya: `bolumler/2026-12-01-did-venus-eat-its-own-moon-two-2026-studies-kane-a/yayin/venus_short4_lava_tube.mp4` · kaynak klasör: `bolumler/2026-12-02-venus-lava-tube-short-a-possible-lava-tube-near-ny/` · yaklaşık 59 sn
+
+Kanca (ilk 2 sn): **A CAVE ON VENUS?** (A RADAR INTERPRETATION)
+
+_Neden bu kesim:_ Tek parça, 49 sn planlı süre (55 altında); Venüs'te mağara sorusu güçlü bir kanca, 2. sahnede yeni rakam (yaklaşık 1 km) ile re-hook var ve son cümle ilk soruya dönüyor; 'radar yorumu, fotoğraf değil' uyarısı dürüstlüğü koruyor.
+
+_Editör notu:_ Kanca "A CAVE ON VENUS?" — soru işareti bilerek korundu (radar yorumu, fotoğraf değil). "Dünyadaki her lav tüpünden büyük" iddiası makalede desteklenmediği için KULLANILMADI; makalenin kendi karşılaştırması kullanıldı (Lanzarote'deki Corona tüpü, en fazla ~28 m genişlik, karşısında yaklaşık 1 km). Bitiş kartı: "More space science on the channel". Tam metin PubMed Central'dan okundu; Nature ve Trento sayfaları bu ortamdan açılamadı.
+
+**Başlık:**
+```
+A Possible Lava Tube on Venus, Seen Only in Old Radar Data
+```
+**Açıklama (kredilerle):**
+```
+Old NASA Magellan radar data (1990-92) may show a giant lava tube on Venus, about one kilometre wide, near Nyx Mons.
+This is a radar interpretation, not a photograph: only the cavity beside a collapsed pit is confirmed, and a dyke cannot be fully ruled out.
+Source: Carrer, Diana and Bruzzone (University of Trento), "Radar-based observation of a lava tube on Venus", Nature Communications, Feb 2026, DOI 10.1038/s41467-026-68643-6. Data: NASA Magellan, 1990-92.
+#Shorts
+
+Credits: NASA's Scientific Visualization Studio; NASA/JPL; NASA/JSC
+Music: Sir Cubworth - The Long Voyage to Outer Space (YouTube Audio Library)
+```
+**Sabitlenmiş yorum:**
+```
+If future radar orbiters can't settle it, what other kind of evidence would convince you there is a lava tube on Venus?
+```
+**Etiketler:**
+```
+Venus, lava tube, Magellan, Nyx Mons, planetary science, Nature Communications
+```
+**Dikey kapak (1080×1920) başlığı:**
+```
+A CAVE ON VENUS?
+```
+**Canva görsel tarifi:**
+```
+Create a 1080x1920 portrait cover. Ground colour near-black #05070C. Base image: upload the real NASA Magellan radar global view of Venus, nasa_id S91-50688 (Global view of Venus from Magellan, Pioneer, and Venera data, NASA/JSC), from the NASA image library; never generate or paint a look-alike, and use no Moon imagery. Place the Venus globe as the single focal subject in the central band, roughly 45 to 60 percent down the frame, cropped slightly, darkened at the edges, with one thin teal #62C2CF hairline ring around it and one small muted amber #D9A25B hairline tick marking a spot on its surface (a hint of the possible lava tube, not a drawn cave). Write the headline 'A CAVE ON VENUS?' directly in capitals (do not use a case transform), ice-white #F2F5FF, Inter Medium, in two or three very large lines in the upper-middle band, with the word 'VENUS?' in glowing italic amber; keep the question mark and make it readable at phone size on a soft dark scrim. Add a small letter-spaced teal caps line 'A RADAR INTERPRETATION' beneath the headline. Keep all key content away from the bottom 600 px and the right 180 px, where the app UI covers the picture. Mood: quiet, curious, scientific, lots of dark space, an open question and no threat. No extra text, no logos, no faces.
+```
+_Doğruluk notu:_ Kapak, Magellan radar verisinde (1990-92) Nyx Mons yakininda olasi bir lav tupu isaretine dayanir; bu bir radar yorumudur, fotograf degildir. Dyke aciklamasi tam olarak elenemez.
