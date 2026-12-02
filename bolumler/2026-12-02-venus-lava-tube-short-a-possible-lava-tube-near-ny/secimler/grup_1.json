@@ -1,13 +1,120 @@
-{"selections": [
-  {"scene_id": 1, "chosen": 2, "focus_x": 0.5, "fit_score": 7, "reason": "Magellan radar globesi renkli ve buyuk, hook icin uygun; ancak video adayi yeterli cozunurlukte degil (SVS 640x480), bu yuzden 1280 px genisligindeki foto kullanildi.", "issues": ["Video adayi 1280x720 altinda; foto kullanildi, kamera hareketi yok."]},
-  {"scene_id": 2, "chosen": -1, "focus_x": 0.5, "fit_score": 2, "reason": "Magellan radar ovalarinin ucus gorseli bulunamadi; galaktik sonifikasyon klibi ve diger adaylar konu disi, metinli veya dusuk cozunurluklu.", "issues": ["Jupiter, Eta Carinae, Voyager ve PACE adaylarinda buyuk metin/tarih var.", "Sonifikasyon klibi Venus ile ilgisiz.", "Radar foto adaylari 640 px genisliginde."]},
-  {"scene_id": 3, "chosen": -1, "focus_x": 0.5, "fit_score": 2, "reason": "Tum adaylar 1280 px'den dar ve brief bir olcek semasi istiyor; gercek bir gorsel dogru bir karsilastirma saglamiyor.", "issues": ["Tum fotolar 1280 px altinda.", "Brief sema istiyor."]},
-  {"scene_id": 4, "chosen": 2, "focus_x": 0.5, "start_s": 0, "fit_score": 7, "reason": "Magellan verisinden turetilmis renkli Venus yuksek arazi videosu, brief'teki volkanik yukseklikler ile uyumlu ve 60 sn sure yeterli.", "issues": ["Klip kuresel bir gorunum, ucus hareketi yok; sahnede kisa kullanilacak."]},
-  {"scene_id": 5, "chosen": -1, "focus_x": 0.5, "fit_score": 2, "reason": "Brief bir makale sayfasi semasi istiyor; Magellan globe fotograflari bu anlati icin dogru degil.", "issues": ["Brief sema istiyor, arsiv gorseli iddia edilmiyor."]},
-  {"scene_id": 6, "chosen": -1, "focus_x": 0.5, "fit_score": 2, "reason": "Radar darbesi ve yanki izi semasi isteniyor; adaylar gercek radar haritalari, sema yerine gecmiyor.", "issues": ["Brief sema istiyor."]},
-  {"scene_id": 7, "chosen": -1, "focus_x": 0.5, "fit_score": 2, "reason": "Kesit semasi isteniyor; Lavinia ve Lada adaylari bu kesit anlatimini gostermiyor ve 1280 px altinda.", "issues": ["Brief sema istiyor.", "Foto genisligi 1280 altinda."]},
-  {"scene_id": 8, "chosen": -1, "focus_x": 0.5, "fit_score": 3, "reason": "Lava akisi fotolari (PIA00486, PIA00272) konuyla uyumlu ama 1280 px'den dar; video adaylari (GPM firtinasi, Love's Terrain 960 px) uygun degil.", "issues": ["Lava akisi adaylari 1280 px altinda.", "GPM klibinda tarih ve metin var."]},
-  {"scene_id": 9, "chosen": 0, "focus_x": 0.5, "start_s": 6, "fit_score": 5, "reason": "NASA Venus gorev videosu (DAVINCI+ ve VERITAS) 1920x1080 ve uzun; baslangictaki Venus baslik kartindan sonra orbiter animasyonu baslayabilir.", "issues": ["Onizleme baslik karti gosteriyor; orbiter animasyonu start_s sonrasinda dogrulanmali.", "Baslik karti buyuk metin iceriyor, start_s ile kaciriliyor."]},
-  {"scene_id": 10, "chosen": -1, "focus_x": 0.5, "fit_score": 3, "reason": "Akatsuki benzeri renkli UV bulut klibi yok; Hubble nebulasi renkli ama Venus ile ilgisiz, STEREO ve Sentinels klipleri veri paneli ya da tarih damgasi iceriyor.", "issues": ["Akatsuki klibi yok.", "Sentinels klibinda tarih ve etiketler var.", "Hubble nebulasi (s10 aday 3) Venus ile ilgisiz; yedek olarak dusunulebilir."]},
-  {"scene_id": 11, "chosen": 0, "focus_x": 0.54, "start_s": 0, "fit_score": 6, "reason": "Venus Express'ten gelen renkli iyonosfer gorseli, gezegenin disari dogru uzaklasmasi icin uygun; 1280x720 ve 200 sn sure yeterli.", "issues": ["Klip iyonosfer gorsellestirmesi; gezegenin tam uzaklasma hareketi onizlemeden dogrulanamadi."]}
-]}
+{
+ "selections": [
+  {
+   "scene_id": 1,
+   "chosen": 2,
+   "focus_x": 0.5,
+   "fit_score": 7,
+   "reason": "Magellan radar globesi renkli ve buyuk, hook icin uygun; ancak video adayi yeterli cozunurlukte degil (SVS 640x480), bu yuzden 1280 px genisligindeki foto kullanildi.",
+   "issues": [
+    "Video adayi 1280x720 altinda; foto kullanildi, kamera hareketi yok."
+   ]
+  },
+  {
+   "scene_id": 2,
+   "chosen": -1,
+   "focus_x": 0.5,
+   "fit_score": 2,
+   "reason": "Magellan radar ovalarinin ucus gorseli bulunamadi; galaktik sonifikasyon klibi ve diger adaylar konu disi, metinli veya dusuk cozunurluklu.",
+   "issues": [
+    "Jupiter, Eta Carinae, Voyager ve PACE adaylarinda buyuk metin/tarih var.",
+    "Sonifikasyon klibi Venus ile ilgisiz.",
+    "Radar foto adaylari 640 px genisliginde."
+   ]
+  },
+  {
+   "scene_id": 3,
+   "chosen": -1,
+   "focus_x": 0.5,
+   "fit_score": 2,
+   "reason": "Tum adaylar 1280 px'den dar ve brief bir olcek semasi istiyor; gercek bir gorsel dogru bir karsilastirma saglamiyor.",
+   "issues": [
+    "Tum fotolar 1280 px altinda.",
+    "Brief sema istiyor."
+   ]
+  },
+  {
+   "scene_id": 4,
+   "chosen": 2,
+   "focus_x": 0.5,
+   "start_s": 0,
+   "fit_score": 7,
+   "reason": "Magellan verisinden turetilmis renkli Venus yuksek arazi videosu, brief'teki volkanik yukseklikler ile uyumlu ve 60 sn sure yeterli.",
+   "issues": [
+    "Klip kuresel bir gorunum, ucus hareketi yok; sahnede kisa kullanilacak."
+   ]
+  },
+  {
+   "scene_id": 5,
+   "chosen": -1,
+   "focus_x": 0.5,
+   "fit_score": 2,
+   "reason": "Brief bir makale sayfasi semasi istiyor; Magellan globe fotograflari bu anlati icin dogru degil.",
+   "issues": [
+    "Brief sema istiyor, arsiv gorseli iddia edilmiyor."
+   ]
+  },
+  {
+   "scene_id": 6,
+   "chosen": -1,
+   "focus_x": 0.5,
+   "fit_score": 2,
+   "reason": "Radar darbesi ve yanki izi semasi isteniyor; adaylar gercek radar haritalari, sema yerine gecmiyor.",
+   "issues": [
+    "Brief sema istiyor."
+   ]
+  },
+  {
+   "scene_id": 7,
+   "chosen": -1,
+   "focus_x": 0.5,
+   "fit_score": 2,
+   "reason": "Kesit semasi isteniyor; Lavinia ve Lada adaylari bu kesit anlatimini gostermiyor ve 1280 px altinda.",
+   "issues": [
+    "Brief sema istiyor.",
+    "Foto genisligi 1280 altinda."
+   ]
+  },
+  {
+   "scene_id": 8,
+   "chosen": -1,
+   "focus_x": 0.5,
+   "fit_score": 3,
+   "reason": "Lava akisi fotolari (PIA00486, PIA00272) konuyla uyumlu ama 1280 px'den dar; video adaylari (GPM firtinasi, Love's Terrain 960 px) uygun degil.",
+   "issues": [
+    "Lava akisi adaylari 1280 px altinda.",
+    "GPM klibinda tarih ve metin var."
+   ]
+  },
+  {
+   "scene_id": 9,
+   "chosen": 6,
+   "focus_x": 0.5,
+   "start_s": 6,
+   "fit_score": 5,
+   "reason": "Editör: gömülü yazılı klip yerine temiz Magellan görseli",
+   "issues": []
+  },
+  {
+   "scene_id": 10,
+   "chosen": -1,
+   "focus_x": 0.5,
+   "fit_score": 3,
+   "reason": "Akatsuki benzeri renkli UV bulut klibi yok; Hubble nebulasi renkli ama Venus ile ilgisiz, STEREO ve Sentinels klipleri veri paneli ya da tarih damgasi iceriyor.",
+   "issues": [
+    "Akatsuki klibi yok.",
+    "Sentinels klibinda tarih ve etiketler var.",
+    "Hubble nebulasi (s10 aday 3) Venus ile ilgisiz; yedek olarak dusunulebilir."
+   ]
+  },
+  {
+   "scene_id": 11,
+   "chosen": 6,
+   "focus_x": 0.54,
+   "start_s": 0,
+   "fit_score": 6,
+   "reason": "Editör: gömülü yazılı klip yerine temiz Magellan görseli",
+   "issues": []
+  }
+ ]
+}

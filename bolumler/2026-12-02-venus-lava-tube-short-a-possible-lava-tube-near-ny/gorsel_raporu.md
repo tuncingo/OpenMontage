@@ -1,7 +1,7 @@
 # Görsel Kurulu Raporu — 2026-12-02-venus-lava-tube-short-a-possible-lava-tube-near-ny
 
 **Sahne:** 11 · **Tahmini süre:** 0 dk 49 sn
-**Görsel kaynağı:** 4 NASA/SVS arşivi (3 video klibi, 1 fotoğraf) · 7 sahne şematik grafikle çizilecek · 0 sahne AI promptlu (eski) · 0 sahne BOŞ
+**Görsel kaynağı:** 4 NASA/SVS arşivi (1 video klibi, 3 fotoğraf) · 7 sahne şematik grafikle çizilecek · 0 sahne AI promptlu (eski) · 0 sahne BOŞ
 **Müzik:** kanal/muzik/long_voyage_to_outer_space.mp3
 
 ## Yönetmen notu
@@ -25,7 +25,7 @@ Arka plan promptu:
 - Sahne 10: Diagram: teal hairline planet with an amber question mark; kicker A CAVE ON VENUS? and sub MAYBE.
 
 ## Zayıf eşleşmeler (uyum < 6)
-- Sahne 9 (5/10): NASA Venus gorev videosu (DAVINCI+ ve VERITAS) 1920x1080 ve uzun; baslangictaki Venus baslik kartindan sonra orbiter animasyonu baslayabilir.
+- Sahne 9 (5/10): Editör: gömülü yazılı klip yerine temiz Magellan görseli
 
 ## Render için
 `production.json` + `assets/` render hattına hazır. `schematic` alanı dolu sahneler kod ile çizilen şematik grafiktir (kanal stil rehberi: zemin #05070C, teal #62C2CF, amber #D9A25B, Inter, etiket ≥36px, hafif hareketli kozmik doku); `ai_prompt` alanı dolu (eski biçim) sahneler için görseli ücretsiz araçlarınla üret.

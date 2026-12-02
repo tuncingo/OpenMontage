@@ -48,36 +48,32 @@ S21. https://www.esa.int/Science_Exploration/Space_Science/We_re_heading_for_Ven
 Images and video: NASA/ESA (credited in the video). Drawn scenes are labelled as illustrations. Music: Sir Cubworth - The Long Voyage to Outer Space (YouTube Audio Library)
 
 Image & video credits:
-NASA's Scientific Visualization Studio — SVS-12735
-NASA's Scientific Visualization Studio — SVS-12740
-NASA's Scientific Visualization Studio — SVS-13805
-NASA's Scientific Visualization Studio — SVS-14095
-NASA's Scientific Visualization Studio — SVS-14658
-NASA's Scientific Visualization Studio — SVS-20308
 NASA's Scientific Visualization Studio — SVS-31348
 NASA's Scientific Visualization Studio — SVS-3728
 NASA's Scientific Visualization Studio — SVS-4317
-NASA's Scientific Visualization Studio — SVS-4821
-NASA's Scientific Visualization Studio — SVS-5534
 NASA/ARC — ARC-1977-AC77-0475-11
-NASA/GSFC — GSFC_20140911_Venus_m11440_Ionospheric
-NASA/GSFC — GSFC_20160624_SDO_m12292_DoubleEclipse
 NASA/GSFC — GSFC_20171208_Archive_e000687
-NASA/GSFC — GSFC_20171208_Archive_e001746
 NASA/GSFC — GSFC_20181217_Saturn_m12672_Rings
 NASA/GSFC — GSFC_20190207_LRO_m13144_Impacts
-NASA/HQ — Earth Views from the International Space Station
-NASA/HQ — NASA's Return to Venus
-NASA/HQ — The Webb Space Telescope’s New Look at a “Star Factory” on This Week @NASA – October 21, 2022
 NASA/JPL — PIA00008
+NASA/JPL — PIA00071
+NASA/JPL — PIA00072
+NASA/JPL — PIA00104
+NASA/JPL — PIA00106
+NASA/JPL — PIA00108
+NASA/JPL — PIA00112
 NASA/JPL — PIA00124
+NASA/JPL — PIA00200
+NASA/JPL — PIA00234
 NASA/JPL — PIA00252
+NASA/JPL — PIA00254
+NASA/JPL — PIA00257
+NASA/JPL — PIA00270
+NASA/JPL — PIA00272
 NASA/JPL — PIA00481
-NASA/JPL — PIA01544
 NASA/JPL — PIA19645
 NASA/JPL — PIA23214
 NASA/JPL — PIA23791
-NASA/JSC — S44-79-077
 NASA/JSC — S91-50686
 NASA/JSC — S91-50688
 
@@ -133,7 +129,114 @@ _Bilimsel doğruluk notu:_ Gelgit (carpisma degil) ayi parcalayabilir: tek makal
 
 ## 2. Shorts
 
-## Eksikler ve uyarılar
+### Short 1
+Dosya: `bolumler/2026-12-01-did-venus-eat-its-own-moon-two-2026-studies-kane-a/shorts/short_1.mp4` · sahneler 1-7 · bölümde yaklaşık 00:00–00:42
 
-- ⚠️ EKSİK: shorts_plani.json yok (/shorts çalıştırılmadı)
+Kanca (ilk 2 sn): **VENUS SPINS BACKWARDS**
+
+_Neden bu kesim:_ Sahne 1-7 (~42 sn): kanalin kanıtlanmış 'ifade + eylem fiili' kancası; 4. saniyede sahne 2'de görüntü değişir (yörünge animasyonu, yeni karşıtlık: dönüş > yörünge). Cevap sonda ('modern bir bilmece'), son cümle başa döner.
+
+**Başlık:**
+```
+Venus spins backwards and has no moon at all
+```
+**Açıklama (kredilerle):**
+```
+On Venus, one turn on its axis takes about 243 Earth days, longer than its 225-day trip around the Sun. The Sun rises in the west, and our sister planet has no moon. Ancient skywatchers tracked Venus closely; its spin and its missing moon are a modern puzzle.
+Full episode on the channel.
+#Shorts
+
+Credits: NASA/JPL; NASA/JSC
+Music: Sir Cubworth - The Long Voyage to Outer Space (YouTube Audio Library)
+```
+**Sabitlenmiş yorum:**
+```
+Venus turns once in about 243 Earth days but circles the Sun in about 225. Which part of this strikes you as stranger: the backwards spin, or the missing moon?
+```
+**Etiketler:**
+```
+Venus, Venus rotation, retrograde rotation, solar system, astronomy facts, space
+```
+**Dikey kapak (1080×1920) başlığı:**
+```
+VENUS SPINS BACKWARDS
+```
+**Canva görsel tarifi:**
+```
+Create a 1080x1920 portrait cover. Ground colour near-black #05070C. Base image: upload a real NASA Mariner 10 ultraviolet image of Venus's swirling cloud deck (NASA image library, nasa_id PIA23791; if that id does not open the Mariner 10 Venus image, search 'Mariner 10 Venus ultraviolet' and pick the frame with the clearest cloud swirl), scaled so the cloud swirl fills the central band, darkened at the edges toward #05070C. Add one thin teal #62C2CF hairline curved arrow wrapping the planet's limb to show the turning direction (the action: a spin), plus a tiny muted amber #D9A25B tick on the rim. Type the headline directly in capitals, in Inter Medium: 'VENUS SPINS' in ice-white #F2F5FF, large, in the upper-middle band, and 'BACKWARDS' beneath it as the one glowing italic keyword in orange #FF6A00 with a soft outer glow; it must stay readable at phone size. Keep all key content away from the bottom 600 px and the right 180 px, where the app UI covers the picture. Mood: restless motion in a quiet, sober frame. No extra text, no logos, no faces, no Moon imagery, no look-alike of a real mission image.
+```
+
+### Short 2
+Dosya: `bolumler/2026-12-01-did-venus-eat-its-own-moon-two-2026-studies-kane-a/shorts/short_2.mp4` · sahneler 27-31 · bölümde yaklaşık 02:58–03:31
+
+Kanca (ilk 2 sn): **A MOON, TORN INTO A RING?**
+
+_Neden bu kesim:_ Sahne 27-33 sn: 'halka' görseli en güçlü görsel an; soru işareti ve 'a 2026 model' ay varsayımsal olduğu için korunuyor. Önceki sahne (26) 'Astrophysical Journal.' ile bitiyor. Yönetmen notu: 2-5 sn arasında sahne 27'nin Satürn halkasından sahne 28'in Roche-sınırı çizimine kesilmeli (yeni somut ayrıntı: 17 bin km).
+
+**Başlık:**
+```
+How a hypothetical Venus moon may have been torn into a ring
+```
+**Açıklama (kredilerle):**
+```
+A 2026 modelling paper (first a preprint, later published in The Astrophysical Journal) asks whether Venus once had a moon. In that hypothetical case, a moon spiralling inward would cross the Roche limit, about 17,000 km from the planet's centre, and could be torn into a temporary ring. No such moon has been found; this is a model, not a discovery.
+Full episode on the channel.
+#Shorts
+
+Credits: NASA/JPL; NASA/GSFC
+Music: Sir Cubworth - The Long Voyage to Outer Space (YouTube Audio Library)
+```
+**Sabitlenmiş yorum:**
+```
+The Roche limit for Venus lies about 17,000 km from its centre, roughly 11,000 km above the cloud tops. Do you think a moon that crossed it could really leave no trace, or would we expect to see something?
+```
+**Etiketler:**
+```
+Venus, Roche limit, planetary rings, hypothetical moon, astrophysics, space
+```
+**Dikey kapak (1080×1920) başlığı:**
+```
+TORN INTO A RING?
+```
+**Canva görsel tarifi:**
+```
+Create a 1080x1920 portrait cover. Ground colour near-black #05070C. Base image: upload a real NASA Cassini image of Saturn's rings seen at an angle (NASA image library; search 'Cassini Saturn rings' and choose a dark, high-contrast frame, for example nasa_id PIA08389 if it shows the ring plane), cropped so a sweeping ring arc crosses the central band diagonally with lots of dark space around it. This is a stand-in for the ring idea only, so do not present it as Venus; no Venus ring has been observed. Add a thin dashed amber #D9A25B hairline circle at one end of the arc (the Roche limit, hypothetical) and a thin teal #62C2CF arrow pointing inward. Type the headline directly in capitals, Inter Medium: 'TORN INTO' in ice-white #F2F5FF in the upper-middle band, and 'A RING?' beneath it, with 'TORN' as the one glowing italic keyword in orange #FF6A00 with a soft glow; keep it readable at phone size. Keep all key content away from the bottom 600 px and the right 180 px. Mood: tension and an open question, a partial reveal, no threat. No extra text, no logos, no faces, no Moon imagery, no AI-generated look-alike of a real image.
+```
+
+### Short 3
+Dosya: `bolumler/2026-12-01-did-venus-eat-its-own-moon-two-2026-studies-kane-a/shorts/short_3.mp4` · sahneler 8-10 · bölümde yaklaşık 00:42–01:08
+
+Kanca (ilk 2 sn): **SUNRISE EVERY 117 DAYS**
+
+_Neden bu kesim:_ Sahne 8-10 (~26 sn): somut sayı kancası (117). 2-5 sn arasında çubuklar çizilir ve 243 / 225 rakamları gelir (yeni ayrıntı), sahne 9'da 117 gün çıkar; cevap sonda ve 'ay kaybetti mi?' sorusu açık döngü olarak bölüme çağırır. Sahne 7 'puzzle.' ile bitiyor.
+
+**Başlık:**
+```
+On Venus, the Sun rises only every 117 Earth days
+```
+**Açıklama (kredilerle):**
+```
+Venus turns once in about 243 Earth days and circles the Sun in about 225. Because it spins backwards while orbiting, the Sun rises and rises again only about every 117 Earth days. A 2026 paper in The Astrophysical Journal asks whether Venus may once have had a moon, a hypothetical one, that it later lost.
+Full episode on the channel.
+#Shorts
+
+Credits: NASA/JPL
+Music: Sir Cubworth - The Long Voyage to Outer Space (YouTube Audio Library)
+```
+**Sabitlenmiş yorum:**
+```
+A sunrise every 117 Earth days, and the Sun comes up in the west. If you could stand on Venus's cloud tops, what would you want to see first?
+```
+**Etiketler:**
+```
+Venus, Venus day, sunrise, retrograde rotation, astronomy facts, space
+```
+**Dikey kapak (1080×1920) başlığı:**
+```
+SUNRISE EVERY 117 DAYS
+```
+**Canva görsel tarifi:**
+```
+Create a 1080x1920 portrait cover. Ground colour near-black #05070C. Base image: upload a real NASA Magellan radar global view of Venus (NASA image library, nasa_id PIA00271; if the id does not match, search 'Magellan Venus global view'), placed in the central band as a partly cropped golden-orange globe, darkened at the edges. Draw one thin teal #62C2CF hairline arc sweeping over the limb to show a sunrise marker advancing, with a small muted amber #D9A25B dot at its end. Type the headline directly in capitals, Inter Medium: 'SUNRISE EVERY' in ice-white #F2F5FF in the upper-middle band, with '117' as the one glowing italic keyword in orange #FF6A00, very large (at least 220 px tall) with a soft glow, and 'DAYS' beneath it in ice-white; it must stay readable at phone size. Keep all key content away from the bottom 600 px and the right 180 px. Mood: calm, exact, a strange fact stated plainly. No extra text, no logos, no faces, no Moon imagery, no look-alike of a real mission image.
+```
 
