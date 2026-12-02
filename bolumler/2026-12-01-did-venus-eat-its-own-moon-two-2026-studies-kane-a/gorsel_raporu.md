@@ -1,7 +1,7 @@
 # Görsel Kurulu Raporu — 2026-12-01-did-venus-eat-its-own-moon-two-2026-studies-kane-a
 
 **Sahne:** 65 · **Tahmini süre:** 7 dk 29 sn
-**Görsel kaynağı:** 31 NASA/SVS arşivi (16 video klibi, 15 fotoğraf) · 34 sahne şematik grafikle çizilecek · 0 sahne AI promptlu (eski) · 0 sahne BOŞ
+**Görsel kaynağı:** 28 NASA/SVS arşivi (5 video klibi, 23 fotoğraf) · 37 sahne şematik grafikle çizilecek · 0 sahne AI promptlu (eski) · 0 sahne BOŞ
 **Müzik:** kanal/muzik/long_voyage_to_outer_space.mp3
 
 ## Yönetmen notu
@@ -18,6 +18,7 @@ Arka plan promptu: Compositing brief, no AI-generated planet: real NASA/ESA imag
 
 ## Şematik grafikle çizilecek sahneler (arşivde uygun görsel yok; AI görsel YOK)
 - Sahne 1: Channel-style schematic on near-black ground #05070C with a drifting star-dust layer. A teal hairline circle (Venus, 2-3 px stroke) with one muted amber #D9A25B tick on its rim turning slowly. Small label ILLUSTRATION in grey #8A93A6, at least 36 px, letter-spaced capitals. No other numbers.
+- Sahne 2: Diagram: a planet circling the Sun on an ellipse while turning on its axis. Label ONE TRIP AROUND THE SUN.
 - Sahne 5: Document-style schematic on near-black ground #05070C with drifting star dust. Hairline (1.5-3 px) outline of a tablet in grey #8A93A6, teal #62C2CF column rules, and rows of small muted amber #D9A25B wedge ticks that draw themselves in row by row. Kicker in letter-spaced capitals, at least 36 px: 7TH CENTURY BC COPIES. Small label ILLUSTRATION (at least 36 px). Source line bottom right, pale grey: Wikipedia. No other numbers.
 - Sahne 6: Schematic on near-black ground #05070C with drifting star dust. A grid of grey hairline boxes (codex page, 1.5-3 px) filling in left to right, and a bright teal #62C2CF dot rising above a grey horizon line, with one amber #D9A25B box highlighted. Label ILLUSTRATION in letter-spaced capitals, at least 36 px. No numbers.
 - Sahne 8: Data schematic drawn over a darkened (about 25 % brightness) moving Venus clip. Two horizontal hairline bars (10 px) from a grey #8A93A6 axis: amber #D9A25B bar for the spin, longer, labelled ABOUT 243 DAYS; teal #62C2CF bar for the orbit, shorter, labelled ABOUT 225 DAYS (numerals in Inter Light counting up, labels at least 36 px in letter-spaced capitals: SPIN, ORBIT). Source line bottom right, pale grey: NASA Venus fact sheet.
@@ -26,9 +27,11 @@ Arka plan promptu: Compositing brief, no AI-generated planet: real NASA/ESA imag
 - Sahne 12: Schematic over a darkened (about 25 % brightness) moving backdrop. A teal #62C2CF hairline orbit that spirals inward toward a filled Venus disc, with a muted amber #D9A25B moon dot sliding along it. Drawn moon labelled ILLUSTRATION (letter-spaced capitals, at least 36 px). No numbers.
 - Sahne 13: Diagram: a log-style time bar from about 30 million years to nearly 2 billion years drawn as an amber bracket, labelled ABOUT 30 MILLION and NEARLY 2 BILLION YEARS. Source: Kane et al. 2026.
 - Sahne 14: Diagram: a teal hairline planet with a dashed amber moon beside it; the planet's tidal bulge drawn as two faint amber lobes pointing toward and away from the moon, drawn in slowly. Label ILLUSTRATION. Kicker TIDES. No numbers.
+- Sahne 18: Diagram: planet with a spin arrow, moon on an orbit ellipse, a double arrow between SPIN and ORBIT (tides link them). Label ILLUSTRATION.
 - Sahne 23: Diagram: a grid of small dots (rows = starting spins, columns = moon masses) lighting up one by one; caption MANY SPINS, MANY MOON MASSES. No numbers.
 - Sahne 24: Two-panel schematic on near-black ground #05070C with drifting star dust. Left panel: teal #62C2CF planet with a long fast-spin arrow and a muted amber #D9A25B arrow pointing the moon outward. Right panel: planet with a short slow-spin arrow and an amber arrow pointing the moon inward. Panels build one after another. Labels in letter-spaced capitals, at least 36 px: FAST = PUSHED AWAY, SLOW = PULLED IN. Drawn moons labelled ILLUSTRATION. No numbers.
 - Sahne 25: Diagram: a dashed amber moon on a teal hairline orbit that slowly spirals inward toward a Venus disc, drawing itself in. Label ILLUSTRATION. Kicker IT SPIRALS IN. No numbers.
+- Sahne 27: Diagram: planet with a dashed ring (the Roche limit), label THE LINE; no distances yet.
 - Sahne 29: Diagram: Venus as a teal disc with a thin cloud-top ring; a dashed amber ring (the Roche limit) outside it; a bracket between the cloud tops and the ring labelled ABOUT 11,000 KM and the ring labelled ROCHE LIMIT ABOUT 17,000 KM. Label ILLUSTRATION. Source: Kane et al. 2026.
 - Sahne 30: Schematic on near-black ground #05070C with drifting star dust. A grey #8A93A6 hairline moon circle stretching into an egg shape as it nears a teal #62C2CF planet edge; two muted amber #D9A25B arrows on the moon, the near-side arrow clearly longer than the far-side arrow. Label ILLUSTRATION in letter-spaced capitals, at least 36 px. No numbers.
 - Sahne 32: Question schematic on near-black ground #05070C with a drifting star-dust layer, or over a darkened (about 25 % brightness) moving backdrop if one is available; it must read fully without any clip. A teal #62C2CF hairline circle (Venus, 2-3 px stroke) at centre-left with a muted amber #D9A25B spin arrow curving round it that visibly slows: its dashes lengthen and space out as it turns. A grey #8A93A6 hairline leader line leads to the open question WHY SLOW DOWN? in Inter Medium, letter-spaced capitals, at least 60 px with a thin teal bar at the left. Small label ILLUSTRATION in grey, at least 36 px. No numbers.
@@ -54,23 +57,15 @@ Arka plan promptu: Compositing brief, no AI-generated planet: real NASA/ESA imag
 
 ## Zayıf eşleşmeler (uyum < 6)
 - Sahne 15 (5/10): Mariner 10 Venüs görüntüsü sakin ve gezegen odaklı; video adaylarının ya çözünürlüğü (960x540) ya da konusu uygun değil, bu yüzden fotoğraf yedeği seçildi.
-- Sahne 18 (5/10): Okyanus gelgitlerinin küresel animasyonu konuyla doğrudan ilgili; ancak gezegen-ay enerji takası diyagramının yerini tam tutmuyor.
-- Sahne 22 (5/10): Orion Bulutsusu üzerinde uçuş, renkli ve dönen gaz yapılarıyla genç yıldız bölgesi havasını veriyor.
+- Sahne 22 (5/10): Editör (son kontrol düzeltmesi): gömülü yazısız, temiz NASA/JPL Venüs görseli
 - Sahne 28 (5/10): Magellan radar verisinden oluşturulmuş turuncu Venus küresi, Venus'un gövdesini göstermek için uygun bir arka plan; ancak ölçek halkası 17.000 km gösterimi için yine de diyagram gerekir.
 - Sahne 33 (5/10): Magellan verisinden Venus kutup görünümü, sahnenin Venus'un ters dönüşünü kutup bakışıyla göstermesine uygun; uygun Venus klibi bulunamadığı için fotoğraf kullanıldı.
 - Sahne 39 (4/10): Magellan radar gorunumu (aday_0) Venus yuzeyini renkli ve 3B olarak gosteriyor, ancak sahnenin istedigi puruzsuz ve izsiz bolge yerine kraterler iceriyor; tum Magellan adaylari krater iceriyor.
-- Sahne 41 (4/10): Istenen yogun sari bulut tabakasi yerine erken Venus yuzeyi ve yanardag iceren hareketli bir SVS canlandirmasi (5044x2160, 43.9 sn) secildi; Venus temali ve video oldugu icin fotograf adaylarina tercih edildi.
-- Sahne 47 (5/10): Dalgalari ve gunes parlamasini gosteren okyanus fotografi (sakin bir gelgit temasi) yazi icermeyen tek uygun gorsel; hareketli adaylar ya bilimsel veri grafigi ya da kenarlarinda beyaz serit ve zaman damgasi iceriyor.
+- Sahne 41 (4/10): Editör (son kontrol düzeltmesi): gömülü yazısız, temiz NASA/JPL Venüs görseli
+- Sahne 47 (5/10): Editör (son kontrol düzeltmesi): gömülü yazısız, temiz NASA/JPL Venüs görseli
 - Sahne 50 (5/10): Euphrosyne asteroidinin zaman ortusu, koyu yildizli sakin bir alan sunuyor; video adaylari logo, baslik karti veya cok dusuk cozunurluk nedeniyle elendi.
 - Sahne 65 (5/10): Editör kararı (render öncesi düzeltme): yüksek çözünürlüklü Venüs fotoğrafı
 
 ## Render için
 `production.json` + `assets/` render hattına hazır. `schematic` alanı dolu sahneler kod ile çizilen şematik grafiktir (kanal stil rehberi: zemin #05070C, teal #62C2CF, amber #D9A25B, Inter, etiket ≥36px, hafif hareketli kozmik doku); `ai_prompt` alanı dolu (eski biçim) sahneler için görseli ücretsiz araçlarınla üret.
 Açıklamaya `credits.txt` içeriğini ekle.
-
-## Editör notları (render öncesi düzeltmeler)
-- **Sahne 5 (Babil Venüs Tableti):** British Museum koleksiyon sayfası bu ortamdan açılamadı (ağ ilkesi proxy'de 403 verdi), bu yüzden birincil kaynak doğrulanamadı. Şema kaynak satırı şimdilik Wikipedia; yayından önce British Museum nesne sayfası elle kontrol edilmeli.
-- **Sahne 14, 25:** kara delik ve nötron yıldızı klipleri çıkarıldı; yerine gelgit şişkinliği ve içe sarmal yörünge şemaları geldi.
-- **Sahne 29, 57:** 170x248 piksellik fotoğraf yerine şema; sahne 65 yerine 1800x1800 PIA00071 (Galileo) kullanıldı.
-- **Yinelenen görseller** (PIA00124 ×3, PIA00252 ×2, aynı Venüs klibi ×2) ayıklandı; sahne 13, 23, 61 şemaya, sahne 64 PIA00112'ye geçti.
-- **Sahne 31:** ekran etiketi "SATURN'S RINGS — FOR COMPARISON".

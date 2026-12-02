@@ -23,14 +23,12 @@
   },
   {
    "scene_id": 27,
-   "chosen": 3,
+   "chosen": -1,
    "focus_x": 0.5,
    "start_s": 0,
    "fit_score": 8,
-   "reason": "Cassini'nin son görevinden, halkaları arkadan aydınlatılmış Satürn'ü gösteren 1280x720 sinematik klip; Roche sınırı anlatımına uygun ve metin içermiyor.",
-   "issues": [
-    "Klip 220 sn olup sahneden uzun; ilk kareleri kontrol edip gerekirse başlangıç kaydırılmalı."
-   ]
+   "reason": "Editör (son kontrol düzeltmesi): şematik Diagram",
+   "issues": []
   },
   {
    "scene_id": 28,

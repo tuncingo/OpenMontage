@@ -100,7 +100,7 @@ const Spin: React.FC<{ spec: VSpec }> = ({ spec }) => {
 const Bars: React.FC<{ spec: VSpec }> = ({ spec }) => {
   const f = useCurrentFrame();
   const bars = (spec.bars as { label: string; text: string; len: number; color?: string }[]) ?? [];
-  const x0 = 192, W = 1200;
+  const x0 = 192, W = 1000;
   return (
     <>
       <line x1={x0} y1={470} x2={x0} y2={470 + bars.length * 190 - 40} stroke={GREY} strokeWidth={3} opacity={prog(f, 2, 16)} />
@@ -112,7 +112,7 @@ const Bars: React.FC<{ spec: VSpec }> = ({ spec }) => {
           <g key={i}>
             <Txt x={x0 + 20} y={y - 24} fill={c} tracking={8} opacity={prog(f, 12 + i * 26, 14)}>{bar.label}</Txt>
             <rect x={x0} y={y} width={W * bar.len * p} height={46} fill={c} opacity={0.35} stroke={c} strokeWidth={3} />
-            <Txt x={x0 + W * bar.len + 40} y={y + 36} fill={WHITE} weight={300} size={52} tracking={2} opacity={prog(f, 50 + i * 26, 16)}>{bar.text}</Txt>
+            <Txt x={x0 + W * bar.len + 36} y={y + 36} fill={WHITE} weight={300} size={46} tracking={2} opacity={prog(f, 50 + i * 26, 16)}>{bar.text}</Txt>
           </g>
         );
       })}
@@ -224,6 +224,21 @@ const Moon: React.FC<{ spec: VSpec }> = ({ spec }) => {
       </>
     );
   }
+  if (mode === "exchange") {
+    const a = f * 0.035;
+    return (
+      <>
+        <Circle cx={620} cy={700} r={150} p={prog(f, 4, 26)} />
+        <ArcArrow cx={620} cy={700} r={196} a0={-2.6} a1={0.5} color={TEAL} width={5} opacity={prog(f, 16, 18)} />
+        <Txt x={620} y={900} anchor="middle" fill={TEAL} tracking={7} opacity={prog(f, 24, 16)}>THE PLANET'S SPIN</Txt>
+        <ellipse cx={1300} cy={700} rx={330} ry={190} fill="none" stroke={GREY} strokeWidth={3} strokeDasharray="10 10" opacity={prog(f, 20, 20)} />
+        <circle cx={1300 + 330 * Math.cos(a)} cy={700 + 190 * Math.sin(a)} r={30} fill="none" stroke={AMBER} strokeWidth={5} opacity={prog(f, 24, 14)} />
+        <Txt x={1300} y={900} anchor="middle" fill={AMBER} tracking={7} opacity={prog(f, 36, 16)}>THE MOON'S ORBIT</Txt>
+        <line x1={800} y1={700} x2={960} y2={700} stroke={WHITE} strokeWidth={4} opacity={prog(f, 50, 14)} />
+        <path d="M 800 700 l 24 -16 v 32 Z M 960 700 l -24 -16 v 32 Z" fill={WHITE} opacity={prog(f, 50, 14)} />
+      </>
+    );
+  }
   if (mode === "stretch") {
     const k = prog(f, 20, 60);
     return (
@@ -244,10 +259,16 @@ const Moon: React.FC<{ spec: VSpec }> = ({ spec }) => {
         <Circle cx={cx} cy={cy} r={R} p={prog(f, 2, 24)} />
         <Circle cx={cx} cy={cy} r={R + 18} color={GREY} width={2} opacity={prog(f, 12, 16) * 0.8} />
         <Circle cx={cx} cy={cy} r={330} dash="16 12" color={AMBER} opacity={prog(f, 24, 24)} />
-        <line x1={cx + R + 18} y1={cy} x2={cx + 330} y2={cy} stroke={WHITE} strokeWidth={3} opacity={prog(f, 50, 14)} />
-        <Txt x={cx + 360} y={cy - 6} fill={WHITE} weight={400} size={38} tracking={2} opacity={prog(f, 54, 14)}>ABOUT 11,000 KM</Txt>
-        <Txt x={cx + 360} y={cy + 40} fill={WHITE} weight={400} size={38} tracking={2} opacity={prog(f, 58, 14)}>ABOVE THE CLOUD TOPS</Txt>
-        <Txt x={192} y={1010} fill={GREY} weight={400} size={30} tracking={3} opacity={prog(f, 60, 14)}>NOT TO SCALE</Txt>
+        {b(spec, "ringonly") ? (
+          <Txt x={cx + 360} y={cy + 6} fill={AMBER} weight={400} size={44} tracking={6} opacity={prog(f, 50, 16)}>THE LINE</Txt>
+        ) : (
+          <>
+            <line x1={cx + R + 18} y1={cy} x2={cx + 330} y2={cy} stroke={WHITE} strokeWidth={3} opacity={prog(f, 50, 14)} />
+            <Txt x={cx + 360} y={cy - 6} fill={WHITE} weight={400} size={38} tracking={2} opacity={prog(f, 54, 14)}>ABOUT 11,000 KM</Txt>
+            <Txt x={cx + 360} y={cy + 40} fill={WHITE} weight={400} size={38} tracking={2} opacity={prog(f, 58, 14)}>ABOVE THE CLOUD TOPS</Txt>
+            <Txt x={192} y={1010} fill={GREY} weight={400} size={30} tracking={3} opacity={prog(f, 60, 14)}>NOT TO SCALE</Txt>
+          </>
+        )}
       </>
     );
   }
@@ -310,6 +331,25 @@ const Moon: React.FC<{ spec: VSpec }> = ({ spec }) => {
       <Txt x={1360} y={556} fill={AMBER} tracking={4} opacity={prog(f, 62, 16)}>A MOON, LOST</Txt>
       <ellipse cx={1260} cy={860} rx={90} ry={34} fill="none" stroke={GREY} strokeWidth={3} strokeDasharray="12 9" opacity={prog(f, 74, 18)} />
       <Txt x={1380} y={876} fill={WHITE} weight={400} tracking={4} opacity={prog(f, 82, 16)}>NEVER A MOON</Txt>
+    </>
+  );
+};
+
+// v_orbit: a planet turning on its axis while it circles the Sun --------------------------------------------------------------
+const OrbitLoop: React.FC<{ spec: VSpec }> = ({ spec }) => {
+  const f = useCurrentFrame();
+  const cx = 960, cy = 690, rx = 520, ry = 250;
+  const a = -Math.PI / 2 + f * 0.012;
+  const px = cx + rx * Math.cos(a), py = cy + ry * Math.sin(a);
+  const sp = -f * 0.05;
+  return (
+    <>
+      <ellipse cx={cx} cy={cy} rx={rx} ry={ry} fill="none" stroke={GREY} strokeWidth={3} opacity={prog(f, 2, 24)} />
+      <circle cx={cx} cy={cy} r={34} fill={AMBER} opacity={0.9 * prog(f, 4, 18)} />
+      <Txt x={cx} y={cy + 90} anchor="middle" fill={WHITE} weight={400} tracking={6} opacity={prog(f, 12, 16)}>SUN</Txt>
+      <circle cx={px} cy={py} r={44} fill="none" stroke={TEAL} strokeWidth={4} opacity={prog(f, 10, 16)} />
+      <line x1={px} y1={py} x2={px + 44 * Math.cos(sp)} y2={py + 44 * Math.sin(sp)} stroke={AMBER} strokeWidth={5} opacity={prog(f, 14, 14)} />
+      <Txt x={192} y={1010} fill={TEAL} tracking={6} opacity={prog(f, 30, 16)}>ONE TRIP AROUND THE SUN</Txt>
     </>
   );
 };
@@ -381,7 +421,7 @@ const Forces: React.FC<{ spec: VSpec }> = ({ spec }) => {
             const k = ((f + i * 28) % 84) / 84;
             return <circle key={i} cx={cx} cy={cy} r={36 + k * 194} fill="none" stroke={AMBER} strokeWidth={3} opacity={(1 - k) * 0.9 * prog(f, 20, 16)} />;
           })}
-          <Txt x={cx} y={cy + 330} anchor="middle" fill={AMBER} tracking={6} opacity={prog(f, 40, 16)}>HOW THE INTERIOR DISSIPATES TIDES</Txt>
+          <Txt x={cx} y={cy + 300} anchor="middle" fill={AMBER} tracking={6} opacity={prog(f, 40, 16)}>HOW THE INTERIOR DISSIPATES TIDES</Txt>
         </>
       ) : (
         <>
@@ -648,6 +688,7 @@ export const DiagramVenus: React.FC<{ spec: VSpec }> = ({ spec }) => {
       {L === "v_bracket" ? <Bracket spec={spec} /> : null}
       {L === "v_range" ? <Range spec={spec} /> : null}
       {L === "v_tube" ? <Tube spec={spec} /> : null}
+      {L === "v_orbit" ? <OrbitLoop spec={spec} /> : null}
       {L === "v_paper" ? <Paper spec={spec} /> : null}
       {L === "v_radar" ? <Radar spec={spec} /> : null}
     </>

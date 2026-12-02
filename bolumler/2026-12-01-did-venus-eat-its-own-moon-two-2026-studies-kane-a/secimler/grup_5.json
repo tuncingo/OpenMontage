@@ -78,25 +78,20 @@
   },
   {
    "scene_id": 59,
-   "chosen": 0,
+   "chosen": 7,
    "focus_x": 0.5,
    "start_s": 6.0,
    "fit_score": 6,
-   "reason": "NASA'nın Venüs görevleri animasyonu (DAVINCI ve VERITAS) uzay aracının Venüs'e gidişini anlatıyor; 1920x1080, 91.8 sn.",
-   "issues": [
-    "Klibin başında 'VENUS' başlık kartı var; start_s 6 sn ile geçildi, render öncesi başlık süresi doğrulanmalı.",
-    "Videoda ilerleyen bölümde uzay aracı animasyonu olup olmadığı kontrol edilmeli."
-   ]
+   "reason": "Editör (son kontrol düzeltmesi): gömülü yazısız, temiz NASA/JPL Venüs görseli",
+   "issues": []
   },
   {
    "scene_id": 60,
-   "chosen": 0,
+   "chosen": 6,
    "focus_x": 0.55,
    "fit_score": 7,
-   "reason": "Webb 'Star Factory' klibi parlak ve renkli bir kozmik bulutsu gösteriyor; sakin tonuyla sahnenin kapanışa hazırlığına uyuyor (1920x1080, 100.9 sn).",
-   "issues": [
-    "Klip bir NASA haber programının parçası; render öncesi alt yazı veya logo olup olmadığı kontrol edilmeli."
-   ]
+   "reason": "Editör (son kontrol düzeltmesi): gömülü yazısız, temiz NASA/JPL Venüs görseli",
+   "issues": []
   },
   {
    "scene_id": 61,

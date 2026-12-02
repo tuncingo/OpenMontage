@@ -1,171 +1,185 @@
 {
-  "scene_id": 19,
-  "media": "video",
-  "scene_duration_s": 6.0,
-  "narration": "The team modelled that exchange, with tides from the moon and from the Sun.",
-  "visual_brief": "The Sun's glow and Earth tides: solar activity footage, with a diagram of two tide sources.",
-  "purpose": "explain",
-  "nasa_query": "Sun SDO",
-  "candidates": [
-    {
-      "index": 0,
-      "file": "bolumler/2026-12-01-did-venus-eat-its-own-moon-two-2026-studies-kane-a/adaylar/scene_019/aday_0.jpg",
-      "nasa_id": "GSFC_20150914_SDO_m11993_transit",
-      "title": "SDO Transit - September 2015",
-      "center": "GSFC",
-      "date": "2015-09-14",
-      "description": "On Sept. 13, 2015, as NASA’s Solar Dynamics Observatory, or SDO, kept up its constant watch on the sun, its view was photobombed not once, but twice. Just as the moon came into SDO’s field of view on a path to cross the sun, Earth entered the picture, blocking SDO’s view completely. When SDO's orbit",
-      "links": [
-        "https://images-assets.nasa.gov/video/GSFC_20150914_SDO_m11993_transit/GSFC_20150914_SDO_m11993_transit~large.jpg",
-        "https://images-assets.nasa.gov/video/GSFC_20150914_SDO_m11993_transit/GSFC_20150914_SDO_m11993_transit~medium.jpg",
-        "https://images-assets.nasa.gov/video/GSFC_20150914_SDO_m11993_transit/GSFC_20150914_SDO_m11993_transit~small.jpg",
-        "https://images-assets.nasa.gov/video/GSFC_20150914_SDO_m11993_transit/GSFC_20150914_SDO_m11993_transit~thumb.jpg"
-      ],
-      "media": "video",
-      "source": "nasa-video",
-      "mp4": [
-        "http://images-assets.nasa.gov/video/GSFC_20150914_SDO_m11993_transit/GSFC_20150914_SDO_m11993_transit~large.mp4",
-        "http://images-assets.nasa.gov/video/GSFC_20150914_SDO_m11993_transit/GSFC_20150914_SDO_m11993_transit~medium.mp4",
-        "http://images-assets.nasa.gov/video/GSFC_20150914_SDO_m11993_transit/GSFC_20150914_SDO_m11993_transit~mobile.mp4",
-        "http://images-assets.nasa.gov/video/GSFC_20150914_SDO_m11993_transit/GSFC_20150914_SDO_m11993_transit~small.mp4",
-        "http://images-assets.nasa.gov/video/GSFC_20150914_SDO_m11993_transit/GSFC_20150914_SDO_m11993_transit~preview.mp4",
-        "http://images-assets.nasa.gov/video/GSFC_20150914_SDO_m11993_transit/GSFC_20150914_SDO_m11993_transit~orig.mp4"
-      ],
-      "duration_s": 50.2,
-      "width": 1920,
-      "height": 1080
-    },
-    {
-      "index": 1,
-      "file": "bolumler/2026-12-01-did-venus-eat-its-own-moon-two-2026-studies-kane-a/adaylar/scene_019/aday_1.jpg",
-      "nasa_id": "GSFC_20160624_SDO_m12292_DoubleEclipse",
-      "title": "Solar Highlights of 2016/2017: Double Eclipse",
-      "center": "GSFC",
-      "date": "2016-06-24",
-      "description": "Early in the morning of Sept. 1, 2016, NASA’s Solar Dynamics Observatory, or SDO, caught both the Earth and moon crossing in front of the sun. SDO keeps a constant eye on the sun, but during SDO’s semiannual eclipse seasons, Earth briefly blocks SDO’s line of sight each day – a consequence of SDO’s ",
-      "links": [
-        "https://images-assets.nasa.gov/video/GSFC_20160624_SDO_m12292_DoubleEclipse/GSFC_20160624_SDO_m12292_DoubleEclipse~large.jpg",
-        "https://images-assets.nasa.gov/video/GSFC_20160624_SDO_m12292_DoubleEclipse/GSFC_20160624_SDO_m12292_DoubleEclipse~medium.jpg",
-        "https://images-assets.nasa.gov/video/GSFC_20160624_SDO_m12292_DoubleEclipse/GSFC_20160624_SDO_m12292_DoubleEclipse~small.jpg",
-        "https://images-assets.nasa.gov/video/GSFC_20160624_SDO_m12292_DoubleEclipse/GSFC_20160624_SDO_m12292_DoubleEclipse~thumb.jpg"
-      ],
-      "media": "video",
-      "source": "nasa-video",
-      "mp4": [
-        "http://images-assets.nasa.gov/video/GSFC_20160624_SDO_m12292_DoubleEclipse/GSFC_20160624_SDO_m12292_DoubleEclipse~large.mp4",
-        "http://images-assets.nasa.gov/video/GSFC_20160624_SDO_m12292_DoubleEclipse/GSFC_20160624_SDO_m12292_DoubleEclipse~medium.mp4",
-        "http://images-assets.nasa.gov/video/GSFC_20160624_SDO_m12292_DoubleEclipse/GSFC_20160624_SDO_m12292_DoubleEclipse~mobile.mp4",
-        "http://images-assets.nasa.gov/video/GSFC_20160624_SDO_m12292_DoubleEclipse/GSFC_20160624_SDO_m12292_DoubleEclipse~small.mp4",
-        "http://images-assets.nasa.gov/video/GSFC_20160624_SDO_m12292_DoubleEclipse/GSFC_20160624_SDO_m12292_DoubleEclipse~preview.mp4",
-        "http://images-assets.nasa.gov/video/GSFC_20160624_SDO_m12292_DoubleEclipse/GSFC_20160624_SDO_m12292_DoubleEclipse~orig.mp4"
-      ],
-      "duration_s": 34.0,
-      "width": 1920,
-      "height": 1080
-    },
-    {
-      "index": 2,
-      "file": "bolumler/2026-12-01-did-venus-eat-its-own-moon-two-2026-studies-kane-a/adaylar/scene_019/aday_2.jpg",
-      "nasa_id": "GSFC_20170211_SDO_m12500_Year7",
-      "title": "SDO: Year 7",
-      "center": "GSFC",
-      "date": "2017-02-11",
-      "description": "Our sun is ever-changing, and the Solar Dynamics Observatory has a front-row seat. On Feb. 11, 2010, NASA launched the Solar Dynamics Observatory, also known as SDO. SDO keeps a constant eye on the sun, helping us track everything from sunspots to solar flares to other types of space weather that ca",
-      "links": [
-        "https://images-assets.nasa.gov/video/GSFC_20170211_SDO_m12500_Year7/GSFC_20170211_SDO_m12500_Year7~large.jpg",
-        "https://images-assets.nasa.gov/video/GSFC_20170211_SDO_m12500_Year7/GSFC_20170211_SDO_m12500_Year7~medium.jpg",
-        "https://images-assets.nasa.gov/video/GSFC_20170211_SDO_m12500_Year7/GSFC_20170211_SDO_m12500_Year7~small.jpg",
-        "https://images-assets.nasa.gov/video/GSFC_20170211_SDO_m12500_Year7/GSFC_20170211_SDO_m12500_Year7~thumb.jpg"
-      ],
-      "media": "video",
-      "source": "nasa-video",
-      "mp4": [
-        "http://images-assets.nasa.gov/video/GSFC_20170211_SDO_m12500_Year7/GSFC_20170211_SDO_m12500_Year7~large.mp4",
-        "http://images-assets.nasa.gov/video/GSFC_20170211_SDO_m12500_Year7/GSFC_20170211_SDO_m12500_Year7~medium.mp4",
-        "http://images-assets.nasa.gov/video/GSFC_20170211_SDO_m12500_Year7/GSFC_20170211_SDO_m12500_Year7~mobile.mp4",
-        "http://images-assets.nasa.gov/video/GSFC_20170211_SDO_m12500_Year7/GSFC_20170211_SDO_m12500_Year7~small.mp4",
-        "http://images-assets.nasa.gov/video/GSFC_20170211_SDO_m12500_Year7/GSFC_20170211_SDO_m12500_Year7~preview.mp4",
-        "http://images-assets.nasa.gov/video/GSFC_20170211_SDO_m12500_Year7/GSFC_20170211_SDO_m12500_Year7~orig.mp4"
-      ],
-      "duration_s": 201.8,
-      "width": 3840,
-      "height": 2160
-    },
-    {
-      "index": 3,
-      "file": "bolumler/2026-12-01-did-venus-eat-its-own-moon-two-2026-studies-kane-a/adaylar/scene_019/aday_3.jpg",
-      "nasa_id": "SVS-15114",
-      "title": "Star Charts for ESCAPADE’s Earth Flyby",
-      "center": "NASA SVS",
-      "date": "2026-11-02",
-      "description": "In November 2026, each of NASA’s two **ESCAPADE** (Escape and Plasma Acceleration and Dynamics Explorers) spacecraft will perform a “powered” flyby of Earth, combining Earth’s gravity with an approximately 9-minute engine burn, to slingshot itself toward Mars.",
-      "links": [
-        "https://svs.gsfc.nasa.gov/vis/a010000/a015100/a015114/Boulder/Boulder-star-chart-Nov7.png"
-      ],
-      "media": "video",
-      "source": "svs",
-      "video_url": "https://svs.gsfc.nasa.gov/vis/a010000/a015100/a015114/Berkeley/Berkeley-star-chart-Nov7-movie.mp4",
-      "duration_s": 30.0,
-      "width": 1080,
-      "height": 1080,
-      "credit_line": "NASA's Scientific Visualization Studio",
-      "page": "https://svs.gsfc.nasa.gov/15114/"
-    },
-    {
-      "index": 4,
-      "file": "bolumler/2026-12-01-did-venus-eat-its-own-moon-two-2026-studies-kane-a/adaylar/scene_019/aday_4.jpg",
-      "nasa_id": "SVS-14892",
-      "title": "Solar Wind Animations",
-      "center": "NASA SVS",
-      "date": "2025-08-29",
-      "description": "The Sun releases a constant stream of charged particles, called the solar wind. The solar wind originates in the outermost layer of the Sun’s atmosphere, the corona, when plasma is heated to a point that the Sun’s gravity can’t hold it down. When this plasma escapes – often reaching speeds of over o",
-      "links": [
-        "https://svs.gsfc.nasa.gov/vis/a010000/a014800/a014892/14892_009_PSP_EarthSunHelioPause_4K_ProRes.00001_print.jpg"
-      ],
-      "media": "video",
-      "source": "svs",
-      "video_url": "https://svs.gsfc.nasa.gov/vis/a010000/a014800/a014892/14892_SWind_Texture_4K.mp4",
-      "duration_s": 20.0,
-      "width": 3840,
-      "height": 2160,
-      "credit_line": "NASA's Scientific Visualization Studio",
-      "page": "https://svs.gsfc.nasa.gov/14892/"
-    },
-    {
-      "index": 5,
-      "file": "bolumler/2026-12-01-did-venus-eat-its-own-moon-two-2026-studies-kane-a/adaylar/scene_019/aday_5.jpg",
-      "nasa_id": "GSFC_20171208_Archive_e000790",
-      "title": "NASA's SDO Sees Giant Filament on the Sun",
-      "center": "GSFC",
-      "date": "2017-12-08",
-      "description": "A dark line snaked across the lower half of the sun on Feb.10, 2015, as seen in this image from NASA's Solar Dynamics Observatory, or SDO. SDO shows colder material as dark and hotter material as light, so the line is, in fact, an enormous swatch of colder material hovering in the sun's atmosphere, ",
-      "links": [
-        "https://images-assets.nasa.gov/image/GSFC_20171208_Archive_e000790/GSFC_20171208_Archive_e000790~medium.jpg",
-        "https://images-assets.nasa.gov/image/GSFC_20171208_Archive_e000790/GSFC_20171208_Archive_e000790~small.jpg",
-        "https://images-assets.nasa.gov/image/GSFC_20171208_Archive_e000790/GSFC_20171208_Archive_e000790~thumb.jpg",
-        "https://images-assets.nasa.gov/image/GSFC_20171208_Archive_e000790/GSFC_20171208_Archive_e000790~large.jpg",
-        "https://images-assets.nasa.gov/image/GSFC_20171208_Archive_e000790/GSFC_20171208_Archive_e000790~orig.jpg"
-      ],
-      "media": "photo",
-      "source": "nasa"
-    },
-    {
-      "index": 6,
-      "file": "bolumler/2026-12-01-did-venus-eat-its-own-moon-two-2026-studies-kane-a/adaylar/scene_019/aday_6.jpg",
-      "nasa_id": "GSFC_20171208_Archive_e001831",
-      "title": "SDO Spots Extra Energy in the Sun's Corona",
-      "center": "GSFC",
-      "date": "2017-12-08",
-      "description": "NASA release July 27, 2011 These jets, known as spicules, were captured in an SDO image on April 25, 2010. Combined with the energy from ripples in the magnetic field, they may contain enough energy to power the solar wind that streams from the sun toward Earth at 1.5 million miles per hour. Credit:",
-      "links": [
-        "https://images-assets.nasa.gov/image/GSFC_20171208_Archive_e001831/GSFC_20171208_Archive_e001831~medium.jpg",
-        "https://images-assets.nasa.gov/image/GSFC_20171208_Archive_e001831/GSFC_20171208_Archive_e001831~small.jpg",
-        "https://images-assets.nasa.gov/image/GSFC_20171208_Archive_e001831/GSFC_20171208_Archive_e001831~thumb.jpg",
-        "https://images-assets.nasa.gov/image/GSFC_20171208_Archive_e001831/GSFC_20171208_Archive_e001831~large.jpg",
-        "https://images-assets.nasa.gov/image/GSFC_20171208_Archive_e001831/GSFC_20171208_Archive_e001831~orig.jpg"
-      ],
-      "media": "photo",
-      "source": "nasa"
-    }
-  ]
+ "scene_id": 19,
+ "media": "video",
+ "scene_duration_s": 6.0,
+ "narration": "The team modelled that exchange, with tides from the moon and from the Sun.",
+ "visual_brief": "The Sun's glow and Earth tides: solar activity footage, with a diagram of two tide sources.",
+ "purpose": "explain",
+ "nasa_query": "Sun SDO",
+ "candidates": [
+  {
+   "index": 0,
+   "file": "bolumler/2026-12-01-did-venus-eat-its-own-moon-two-2026-studies-kane-a/adaylar/scene_019/aday_0.jpg",
+   "nasa_id": "GSFC_20150914_SDO_m11993_transit",
+   "title": "SDO Transit - September 2015",
+   "center": "GSFC",
+   "date": "2015-09-14",
+   "description": "On Sept. 13, 2015, as NASA’s Solar Dynamics Observatory, or SDO, kept up its constant watch on the sun, its view was photobombed not once, but twice. Just as the moon came into SDO’s field of view on a path to cross the sun, Earth entered the picture, blocking SDO’s view completely. When SDO's orbit",
+   "links": [
+    "https://images-assets.nasa.gov/video/GSFC_20150914_SDO_m11993_transit/GSFC_20150914_SDO_m11993_transit~large.jpg",
+    "https://images-assets.nasa.gov/video/GSFC_20150914_SDO_m11993_transit/GSFC_20150914_SDO_m11993_transit~medium.jpg",
+    "https://images-assets.nasa.gov/video/GSFC_20150914_SDO_m11993_transit/GSFC_20150914_SDO_m11993_transit~small.jpg",
+    "https://images-assets.nasa.gov/video/GSFC_20150914_SDO_m11993_transit/GSFC_20150914_SDO_m11993_transit~thumb.jpg"
+   ],
+   "media": "video",
+   "source": "nasa-video",
+   "mp4": [
+    "http://images-assets.nasa.gov/video/GSFC_20150914_SDO_m11993_transit/GSFC_20150914_SDO_m11993_transit~large.mp4",
+    "http://images-assets.nasa.gov/video/GSFC_20150914_SDO_m11993_transit/GSFC_20150914_SDO_m11993_transit~medium.mp4",
+    "http://images-assets.nasa.gov/video/GSFC_20150914_SDO_m11993_transit/GSFC_20150914_SDO_m11993_transit~mobile.mp4",
+    "http://images-assets.nasa.gov/video/GSFC_20150914_SDO_m11993_transit/GSFC_20150914_SDO_m11993_transit~small.mp4",
+    "http://images-assets.nasa.gov/video/GSFC_20150914_SDO_m11993_transit/GSFC_20150914_SDO_m11993_transit~preview.mp4",
+    "http://images-assets.nasa.gov/video/GSFC_20150914_SDO_m11993_transit/GSFC_20150914_SDO_m11993_transit~orig.mp4"
+   ],
+   "duration_s": 50.2,
+   "width": 1920,
+   "height": 1080
+  },
+  {
+   "index": 1,
+   "file": "bolumler/2026-12-01-did-venus-eat-its-own-moon-two-2026-studies-kane-a/adaylar/scene_019/aday_1.jpg",
+   "nasa_id": "GSFC_20160624_SDO_m12292_DoubleEclipse",
+   "title": "Solar Highlights of 2016/2017: Double Eclipse",
+   "center": "GSFC",
+   "date": "2016-06-24",
+   "description": "Early in the morning of Sept. 1, 2016, NASA’s Solar Dynamics Observatory, or SDO, caught both the Earth and moon crossing in front of the sun. SDO keeps a constant eye on the sun, but during SDO’s semiannual eclipse seasons, Earth briefly blocks SDO’s line of sight each day – a consequence of SDO’s ",
+   "links": [
+    "https://images-assets.nasa.gov/video/GSFC_20160624_SDO_m12292_DoubleEclipse/GSFC_20160624_SDO_m12292_DoubleEclipse~large.jpg",
+    "https://images-assets.nasa.gov/video/GSFC_20160624_SDO_m12292_DoubleEclipse/GSFC_20160624_SDO_m12292_DoubleEclipse~medium.jpg",
+    "https://images-assets.nasa.gov/video/GSFC_20160624_SDO_m12292_DoubleEclipse/GSFC_20160624_SDO_m12292_DoubleEclipse~small.jpg",
+    "https://images-assets.nasa.gov/video/GSFC_20160624_SDO_m12292_DoubleEclipse/GSFC_20160624_SDO_m12292_DoubleEclipse~thumb.jpg"
+   ],
+   "media": "video",
+   "source": "nasa-video",
+   "mp4": [
+    "http://images-assets.nasa.gov/video/GSFC_20160624_SDO_m12292_DoubleEclipse/GSFC_20160624_SDO_m12292_DoubleEclipse~large.mp4",
+    "http://images-assets.nasa.gov/video/GSFC_20160624_SDO_m12292_DoubleEclipse/GSFC_20160624_SDO_m12292_DoubleEclipse~medium.mp4",
+    "http://images-assets.nasa.gov/video/GSFC_20160624_SDO_m12292_DoubleEclipse/GSFC_20160624_SDO_m12292_DoubleEclipse~mobile.mp4",
+    "http://images-assets.nasa.gov/video/GSFC_20160624_SDO_m12292_DoubleEclipse/GSFC_20160624_SDO_m12292_DoubleEclipse~small.mp4",
+    "http://images-assets.nasa.gov/video/GSFC_20160624_SDO_m12292_DoubleEclipse/GSFC_20160624_SDO_m12292_DoubleEclipse~preview.mp4",
+    "http://images-assets.nasa.gov/video/GSFC_20160624_SDO_m12292_DoubleEclipse/GSFC_20160624_SDO_m12292_DoubleEclipse~orig.mp4"
+   ],
+   "duration_s": 34.0,
+   "width": 1920,
+   "height": 1080
+  },
+  {
+   "index": 2,
+   "file": "bolumler/2026-12-01-did-venus-eat-its-own-moon-two-2026-studies-kane-a/adaylar/scene_019/aday_2.jpg",
+   "nasa_id": "GSFC_20170211_SDO_m12500_Year7",
+   "title": "SDO: Year 7",
+   "center": "GSFC",
+   "date": "2017-02-11",
+   "description": "Our sun is ever-changing, and the Solar Dynamics Observatory has a front-row seat. On Feb. 11, 2010, NASA launched the Solar Dynamics Observatory, also known as SDO. SDO keeps a constant eye on the sun, helping us track everything from sunspots to solar flares to other types of space weather that ca",
+   "links": [
+    "https://images-assets.nasa.gov/video/GSFC_20170211_SDO_m12500_Year7/GSFC_20170211_SDO_m12500_Year7~large.jpg",
+    "https://images-assets.nasa.gov/video/GSFC_20170211_SDO_m12500_Year7/GSFC_20170211_SDO_m12500_Year7~medium.jpg",
+    "https://images-assets.nasa.gov/video/GSFC_20170211_SDO_m12500_Year7/GSFC_20170211_SDO_m12500_Year7~small.jpg",
+    "https://images-assets.nasa.gov/video/GSFC_20170211_SDO_m12500_Year7/GSFC_20170211_SDO_m12500_Year7~thumb.jpg"
+   ],
+   "media": "video",
+   "source": "nasa-video",
+   "mp4": [
+    "http://images-assets.nasa.gov/video/GSFC_20170211_SDO_m12500_Year7/GSFC_20170211_SDO_m12500_Year7~large.mp4",
+    "http://images-assets.nasa.gov/video/GSFC_20170211_SDO_m12500_Year7/GSFC_20170211_SDO_m12500_Year7~medium.mp4",
+    "http://images-assets.nasa.gov/video/GSFC_20170211_SDO_m12500_Year7/GSFC_20170211_SDO_m12500_Year7~mobile.mp4",
+    "http://images-assets.nasa.gov/video/GSFC_20170211_SDO_m12500_Year7/GSFC_20170211_SDO_m12500_Year7~small.mp4",
+    "http://images-assets.nasa.gov/video/GSFC_20170211_SDO_m12500_Year7/GSFC_20170211_SDO_m12500_Year7~preview.mp4",
+    "http://images-assets.nasa.gov/video/GSFC_20170211_SDO_m12500_Year7/GSFC_20170211_SDO_m12500_Year7~orig.mp4"
+   ],
+   "duration_s": 201.8,
+   "width": 3840,
+   "height": 2160
+  },
+  {
+   "index": 3,
+   "file": "bolumler/2026-12-01-did-venus-eat-its-own-moon-two-2026-studies-kane-a/adaylar/scene_019/aday_3.jpg",
+   "nasa_id": "SVS-15114",
+   "title": "Star Charts for ESCAPADE’s Earth Flyby",
+   "center": "NASA SVS",
+   "date": "2026-11-02",
+   "description": "In November 2026, each of NASA’s two **ESCAPADE** (Escape and Plasma Acceleration and Dynamics Explorers) spacecraft will perform a “powered” flyby of Earth, combining Earth’s gravity with an approximately 9-minute engine burn, to slingshot itself toward Mars.",
+   "links": [
+    "https://svs.gsfc.nasa.gov/vis/a010000/a015100/a015114/Boulder/Boulder-star-chart-Nov7.png"
+   ],
+   "media": "video",
+   "source": "svs",
+   "video_url": "https://svs.gsfc.nasa.gov/vis/a010000/a015100/a015114/Berkeley/Berkeley-star-chart-Nov7-movie.mp4",
+   "duration_s": 30.0,
+   "width": 1080,
+   "height": 1080,
+   "credit_line": "NASA's Scientific Visualization Studio",
+   "page": "https://svs.gsfc.nasa.gov/15114/"
+  },
+  {
+   "index": 4,
+   "file": "bolumler/2026-12-01-did-venus-eat-its-own-moon-two-2026-studies-kane-a/adaylar/scene_019/aday_4.jpg",
+   "nasa_id": "SVS-14892",
+   "title": "Solar Wind Animations",
+   "center": "NASA SVS",
+   "date": "2025-08-29",
+   "description": "The Sun releases a constant stream of charged particles, called the solar wind. The solar wind originates in the outermost layer of the Sun’s atmosphere, the corona, when plasma is heated to a point that the Sun’s gravity can’t hold it down. When this plasma escapes – often reaching speeds of over o",
+   "links": [
+    "https://svs.gsfc.nasa.gov/vis/a010000/a014800/a014892/14892_009_PSP_EarthSunHelioPause_4K_ProRes.00001_print.jpg"
+   ],
+   "media": "video",
+   "source": "svs",
+   "video_url": "https://svs.gsfc.nasa.gov/vis/a010000/a014800/a014892/14892_SWind_Texture_4K.mp4",
+   "duration_s": 20.0,
+   "width": 3840,
+   "height": 2160,
+   "credit_line": "NASA's Scientific Visualization Studio",
+   "page": "https://svs.gsfc.nasa.gov/14892/"
+  },
+  {
+   "index": 5,
+   "file": "bolumler/2026-12-01-did-venus-eat-its-own-moon-two-2026-studies-kane-a/adaylar/scene_019/aday_5.jpg",
+   "nasa_id": "GSFC_20171208_Archive_e000790",
+   "title": "NASA's SDO Sees Giant Filament on the Sun",
+   "center": "GSFC",
+   "date": "2017-12-08",
+   "description": "A dark line snaked across the lower half of the sun on Feb.10, 2015, as seen in this image from NASA's Solar Dynamics Observatory, or SDO. SDO shows colder material as dark and hotter material as light, so the line is, in fact, an enormous swatch of colder material hovering in the sun's atmosphere, ",
+   "links": [
+    "https://images-assets.nasa.gov/image/GSFC_20171208_Archive_e000790/GSFC_20171208_Archive_e000790~medium.jpg",
+    "https://images-assets.nasa.gov/image/GSFC_20171208_Archive_e000790/GSFC_20171208_Archive_e000790~small.jpg",
+    "https://images-assets.nasa.gov/image/GSFC_20171208_Archive_e000790/GSFC_20171208_Archive_e000790~thumb.jpg",
+    "https://images-assets.nasa.gov/image/GSFC_20171208_Archive_e000790/GSFC_20171208_Archive_e000790~large.jpg",
+    "https://images-assets.nasa.gov/image/GSFC_20171208_Archive_e000790/GSFC_20171208_Archive_e000790~orig.jpg"
+   ],
+   "media": "photo",
+   "source": "nasa"
+  },
+  {
+   "index": 6,
+   "file": "bolumler/2026-12-01-did-venus-eat-its-own-moon-two-2026-studies-kane-a/adaylar/scene_019/aday_6.jpg",
+   "nasa_id": "GSFC_20171208_Archive_e001831",
+   "title": "SDO Spots Extra Energy in the Sun's Corona",
+   "center": "GSFC",
+   "date": "2017-12-08",
+   "description": "NASA release July 27, 2011 These jets, known as spicules, were captured in an SDO image on April 25, 2010. Combined with the energy from ripples in the magnetic field, they may contain enough energy to power the solar wind that streams from the sun toward Earth at 1.5 million miles per hour. Credit:",
+   "links": [
+    "https://images-assets.nasa.gov/image/GSFC_20171208_Archive_e001831/GSFC_20171208_Archive_e001831~medium.jpg",
+    "https://images-assets.nasa.gov/image/GSFC_20171208_Archive_e001831/GSFC_20171208_Archive_e001831~small.jpg",
+    "https://images-assets.nasa.gov/image/GSFC_20171208_Archive_e001831/GSFC_20171208_Archive_e001831~thumb.jpg",
+    "https://images-assets.nasa.gov/image/GSFC_20171208_Archive_e001831/GSFC_20171208_Archive_e001831~large.jpg",
+    "https://images-assets.nasa.gov/image/GSFC_20171208_Archive_e001831/GSFC_20171208_Archive_e001831~orig.jpg"
+   ],
+   "media": "photo",
+   "source": "nasa"
+  },
+  {
+   "index": 7,
+   "file": "",
+   "nasa_id": "PIA00234",
+   "title": "Venus - 3-D Perspective View of Gula Mons",
+   "center": "JPL",
+   "date": "1996-02-08",
+   "description": "Gula Mons is displayed in this computer-simulated view from NASA Magellan spacecraft of the surface of Venus.  http://photojournal.jpl.nasa.gov/catalog/PIA00234",
+   "links": [
+    "https://images-assets.nasa.gov/image/PIA00234/PIA00234~orig.jpg"
+   ],
+   "media": "photo",
+   "source": "nasa"
+  }
+ ]
 }

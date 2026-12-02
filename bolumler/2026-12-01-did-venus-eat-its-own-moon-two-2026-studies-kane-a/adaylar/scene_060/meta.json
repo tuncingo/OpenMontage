@@ -1,141 +1,155 @@
 {
-  "scene_id": 60,
-  "media": "video",
-  "scene_duration_s": 8.0,
-  "narration": "So this is a possible story that works only under narrow conditions. It is not a verdict.",
-  "visual_brief": "Bright cosmic cutaway: a glowing nebula, a calm tone before the close.",
-  "purpose": "explain",
-  "nasa_query": "Pillars of Creation",
-  "candidates": [
-    {
-      "index": 0,
-      "file": "bolumler/2026-12-01-did-venus-eat-its-own-moon-two-2026-studies-kane-a/adaylar/scene_060/aday_0.jpg",
-      "nasa_id": "The Webb Space Telescope’s New Look at a “Star Factory” on This Week @NASA – October 21, 2022",
-      "title": "The Webb Space Telescope’s New Look at a “Star Factory” on This Week @NASA – October 21, 2022",
-      "center": "HQ",
-      "date": "2022-10-21",
-      "description": "A new look at a “star factory,” practicing Moonwalks here on Earth, and an Earthly assist for a NASA spacecraft … a few of the stories to tell you about – This Week at NASA!",
-      "links": [
-        "https://images-assets.nasa.gov/video/The Webb Space Telescope’s New Look at a “Star Factory” on This Week @NASA – October 21, 2022/The Webb Space Telescope’s New Look at a “Star Factory” on This Week @NASA – October 21, 2022~large.jpg",
-        "https://images-assets.nasa.gov/video/The Webb Space Telescope’s New Look at a “Star Factory” on This Week @NASA – October 21, 2022/The Webb Space Telescope’s New Look at a “Star Factory” on This Week @NASA – October 21, 2022~medium.jpg",
-        "https://images-assets.nasa.gov/video/The Webb Space Telescope’s New Look at a “Star Factory” on This Week @NASA – October 21, 2022/The Webb Space Telescope’s New Look at a “Star Factory” on This Week @NASA – October 21, 2022~small.jpg",
-        "https://images-assets.nasa.gov/video/The Webb Space Telescope’s New Look at a “Star Factory” on This Week @NASA – October 21, 2022/The Webb Space Telescope’s New Look at a “Star Factory” on This Week @NASA – October 21, 2022~thumb.jpg"
-      ],
-      "media": "video",
-      "source": "nasa-video",
-      "mp4": [
-        "http://images-assets.nasa.gov/video/The Webb Space Telescope’s New Look at a “Star Factory” on This Week @NASA – October 21, 2022/The Webb Space Telescope’s New Look at a “Star Factory” on This Week @NASA – October 21, 2022~large.mp4",
-        "http://images-assets.nasa.gov/video/The Webb Space Telescope’s New Look at a “Star Factory” on This Week @NASA – October 21, 2022/The Webb Space Telescope’s New Look at a “Star Factory” on This Week @NASA – October 21, 2022~medium.mp4",
-        "http://images-assets.nasa.gov/video/The Webb Space Telescope’s New Look at a “Star Factory” on This Week @NASA – October 21, 2022/The Webb Space Telescope’s New Look at a “Star Factory” on This Week @NASA – October 21, 2022~mobile.mp4",
-        "http://images-assets.nasa.gov/video/The Webb Space Telescope’s New Look at a “Star Factory” on This Week @NASA – October 21, 2022/The Webb Space Telescope’s New Look at a “Star Factory” on This Week @NASA – October 21, 2022~small.mp4",
-        "http://images-assets.nasa.gov/video/The Webb Space Telescope’s New Look at a “Star Factory” on This Week @NASA – October 21, 2022/The Webb Space Telescope’s New Look at a “Star Factory” on This Week @NASA – October 21, 2022~preview.mp4",
-        "http://images-assets.nasa.gov/video/The Webb Space Telescope’s New Look at a “Star Factory” on This Week @NASA – October 21, 2022/The Webb Space Telescope’s New Look at a “Star Factory” on This Week @NASA – October 21, 2022~orig.mp4"
-      ],
-      "duration_s": 100.9,
-      "width": 1920,
-      "height": 1080
-    },
-    {
-      "index": 1,
-      "file": "bolumler/2026-12-01-did-venus-eat-its-own-moon-two-2026-studies-kane-a/adaylar/scene_060/aday_1.jpg",
-      "nasa_id": "JPL-20231222-SOLSYSf-0001-NASA Telescopes Reveal Hidden Universe",
-      "title": "NASA Telescopes Reveal an Invisible Infrared Universe",
-      "center": "JPL",
-      "date": "2023-12-22",
-      "description": "For 40 years, NASA has expanded our view of the universe with space telescopes that detect infrared light, which is invisible to the human eye. Observing the infrared realm helps us study the origins of planets, stars, galaxies, and even the universe itself. NASA’s James Webb Space Telescope is the ",
-      "links": [
-        "https://images-assets.nasa.gov/video/JPL-20231222-SOLSYSf-0001-NASA Telescopes Reveal Hidden Universe/JPL-20231222-SOLSYSf-0001-NASA Telescopes Reveal Hidden Universe~large.jpg",
-        "https://images-assets.nasa.gov/video/JPL-20231222-SOLSYSf-0001-NASA Telescopes Reveal Hidden Universe/JPL-20231222-SOLSYSf-0001-NASA Telescopes Reveal Hidden Universe~medium.jpg",
-        "https://images-assets.nasa.gov/video/JPL-20231222-SOLSYSf-0001-NASA Telescopes Reveal Hidden Universe/JPL-20231222-SOLSYSf-0001-NASA Telescopes Reveal Hidden Universe~small.jpg",
-        "https://images-assets.nasa.gov/video/JPL-20231222-SOLSYSf-0001-NASA Telescopes Reveal Hidden Universe/JPL-20231222-SOLSYSf-0001-NASA Telescopes Reveal Hidden Universe~thumb.jpg"
-      ],
-      "media": "video",
-      "source": "nasa-video",
-      "mp4": [
-        "http://images-assets.nasa.gov/video/JPL-20231222-SOLSYSf-0001-NASA Telescopes Reveal Hidden Universe/JPL-20231222-SOLSYSf-0001-NASA Telescopes Reveal Hidden Universe~large.mp4",
-        "http://images-assets.nasa.gov/video/JPL-20231222-SOLSYSf-0001-NASA Telescopes Reveal Hidden Universe/JPL-20231222-SOLSYSf-0001-NASA Telescopes Reveal Hidden Universe~medium.mp4",
-        "http://images-assets.nasa.gov/video/JPL-20231222-SOLSYSf-0001-NASA Telescopes Reveal Hidden Universe/JPL-20231222-SOLSYSf-0001-NASA Telescopes Reveal Hidden Universe~mobile.mp4",
-        "http://images-assets.nasa.gov/video/JPL-20231222-SOLSYSf-0001-NASA Telescopes Reveal Hidden Universe/JPL-20231222-SOLSYSf-0001-NASA Telescopes Reveal Hidden Universe~small.mp4",
-        "http://images-assets.nasa.gov/video/JPL-20231222-SOLSYSf-0001-NASA Telescopes Reveal Hidden Universe/JPL-20231222-SOLSYSf-0001-NASA Telescopes Reveal Hidden Universe~preview.mp4",
-        "http://images-assets.nasa.gov/video/JPL-20231222-SOLSYSf-0001-NASA Telescopes Reveal Hidden Universe/JPL-20231222-SOLSYSf-0001-NASA Telescopes Reveal Hidden Universe~orig.mp4",
-        "http://images-assets.nasa.gov/video/JPL-20231222-SOLSYSf-0001-NASA Telescopes Reveal Hidden Universe/JPL-20231222-SOLSYSf-0001-NASA Telescopes Reveal Hidden Universe~orig.mp4"
-      ],
-      "duration_s": 93.0,
-      "width": 1920,
-      "height": 1080
-    },
-    {
-      "index": 2,
-      "file": "bolumler/2026-12-01-did-venus-eat-its-own-moon-two-2026-studies-kane-a/adaylar/scene_060/aday_2.jpg",
-      "nasa_id": "SVS-31303",
-      "title": "25 Images for Chandra's 25th: 25 Images to Celebrate!",
-      "center": "NASA SVS",
-      "date": "2024-08-06",
-      "description": "25 images from 25 years, still image || 25th-chandra-hw_print.jpg (1024x576) [248.2 KB] || 25th-chandra-hw.png (5760x3240) [16.0 MB] || 25th-chandra-hw_searchweb.png (320x180) [92.1 KB] || 25th-chandra-hw_thm.png (80x40) [12.7 KB] || 25-images-to-celebrate-chandras-25th.hwshow [290 bytes] || ",
-      "links": [
-        "https://svs.gsfc.nasa.gov/vis/a030000/a031300/a031303/25th-chandra-hw_print.jpg"
-      ],
-      "media": "video",
-      "source": "svs",
-      "video_url": "https://svs.gsfc.nasa.gov/vis/a030000/a031300/a031303/Quick-Look-25-Images-Chandra-25th.mp4",
-      "duration_s": 45.1,
-      "width": 1280,
-      "height": 720,
-      "credit_line": "NASA's Scientific Visualization Studio",
-      "page": "https://svs.gsfc.nasa.gov/31303/"
-    },
-    {
-      "index": 3,
-      "file": "bolumler/2026-12-01-did-venus-eat-its-own-moon-two-2026-studies-kane-a/adaylar/scene_060/aday_3.jpg",
-      "nasa_id": "SVS-14618",
-      "title": "New Image to be Released from the James Webb Space Telescope July 12",
-      "center": "NASA SVS",
-      "date": "2024-07-08",
-      "description": "Behold the new image! Vivid Portrait of Interacting Galaxies Marks Webb’s Second AnniversaryClick here to find out more about the Jame Webb Space Telescope || Webb_new_image_banner.png (1782x534) [1.4 MB] || Webb_new_image_banner_print.jpg (1024x306) [107.1 KB] || Webb_new_image_banner_searchweb.png",
-      "links": [
-        "https://svs.gsfc.nasa.gov/vis/a010000/a014600/a014618/Webb_new_image_banner.png"
-      ],
-      "media": "video",
-      "source": "svs",
-      "video_url": "https://svs.gsfc.nasa.gov/vis/a010000/a014600/a014618/jwst_2_year_anniversary_live_shot_b-roll_draft_1080p.mp4",
-      "duration_s": 718.7,
-      "width": 1920,
-      "height": 1080,
-      "credit_line": "NASA's Scientific Visualization Studio",
-      "page": "https://svs.gsfc.nasa.gov/14618/"
-    },
-    {
-      "index": 4,
-      "file": "bolumler/2026-12-01-did-venus-eat-its-own-moon-two-2026-studies-kane-a/adaylar/scene_060/aday_4.jpg",
-      "nasa_id": "GSFC_20171208_Archive_e000732",
-      "title": "Pillars of Creation Revealed in 3-D",
-      "center": "GSFC",
-      "date": "2017-12-08",
-      "description": "This video clip shows a visualisation of the three-dimensional structure of the Pillars of Creation within the star formation region Messier 16 (also called the Eagle Nebula). It is based on new observations of the object using the MUSE instrument on ESO’s Very Large Telescope in Chile. The pillars ",
-      "links": [
-        "https://images-assets.nasa.gov/image/GSFC_20171208_Archive_e000732/GSFC_20171208_Archive_e000732~thumb.jpg",
-        "https://images-assets.nasa.gov/image/GSFC_20171208_Archive_e000732/GSFC_20171208_Archive_e000732~orig.jpg"
-      ],
-      "media": "photo",
-      "source": "nasa"
-    },
-    {
-      "index": 5,
-      "file": "bolumler/2026-12-01-did-venus-eat-its-own-moon-two-2026-studies-kane-a/adaylar/scene_060/aday_5.jpg",
-      "nasa_id": "GSFC_20171208_Archive_e000842",
-      "title": "Hubble Goes High Def to Revisit the Iconic 'Pillars of Creation'",
-      "center": "GSFC",
-      "date": "2017-12-08",
-      "description": "This NASA Hubble Space Telescope image, taken in near-infrared light, transforms the pillars into eerie, wispy silhouettes, which are seen against a background of myriad stars. The near-infrared light can penetrate much of the gas and dust, revealing stars behind the nebula as well as hidden away in",
-      "links": [
-        "https://images-assets.nasa.gov/image/GSFC_20171208_Archive_e000842/GSFC_20171208_Archive_e000842~medium.jpg",
-        "https://images-assets.nasa.gov/image/GSFC_20171208_Archive_e000842/GSFC_20171208_Archive_e000842~small.jpg",
-        "https://images-assets.nasa.gov/image/GSFC_20171208_Archive_e000842/GSFC_20171208_Archive_e000842~thumb.jpg",
-        "https://images-assets.nasa.gov/image/GSFC_20171208_Archive_e000842/GSFC_20171208_Archive_e000842~large.jpg",
-        "https://images-assets.nasa.gov/image/GSFC_20171208_Archive_e000842/GSFC_20171208_Archive_e000842~orig.jpg"
-      ],
-      "media": "photo",
-      "source": "nasa"
-    }
-  ]
+ "scene_id": 60,
+ "media": "video",
+ "scene_duration_s": 8.0,
+ "narration": "So this is a possible story that works only under narrow conditions. It is not a verdict.",
+ "visual_brief": "Bright cosmic cutaway: a glowing nebula, a calm tone before the close.",
+ "purpose": "explain",
+ "nasa_query": "Pillars of Creation",
+ "candidates": [
+  {
+   "index": 0,
+   "file": "bolumler/2026-12-01-did-venus-eat-its-own-moon-two-2026-studies-kane-a/adaylar/scene_060/aday_0.jpg",
+   "nasa_id": "The Webb Space Telescope’s New Look at a “Star Factory” on This Week @NASA – October 21, 2022",
+   "title": "The Webb Space Telescope’s New Look at a “Star Factory” on This Week @NASA – October 21, 2022",
+   "center": "HQ",
+   "date": "2022-10-21",
+   "description": "A new look at a “star factory,” practicing Moonwalks here on Earth, and an Earthly assist for a NASA spacecraft … a few of the stories to tell you about – This Week at NASA!",
+   "links": [
+    "https://images-assets.nasa.gov/video/The Webb Space Telescope’s New Look at a “Star Factory” on This Week @NASA – October 21, 2022/The Webb Space Telescope’s New Look at a “Star Factory” on This Week @NASA – October 21, 2022~large.jpg",
+    "https://images-assets.nasa.gov/video/The Webb Space Telescope’s New Look at a “Star Factory” on This Week @NASA – October 21, 2022/The Webb Space Telescope’s New Look at a “Star Factory” on This Week @NASA – October 21, 2022~medium.jpg",
+    "https://images-assets.nasa.gov/video/The Webb Space Telescope’s New Look at a “Star Factory” on This Week @NASA – October 21, 2022/The Webb Space Telescope’s New Look at a “Star Factory” on This Week @NASA – October 21, 2022~small.jpg",
+    "https://images-assets.nasa.gov/video/The Webb Space Telescope’s New Look at a “Star Factory” on This Week @NASA – October 21, 2022/The Webb Space Telescope’s New Look at a “Star Factory” on This Week @NASA – October 21, 2022~thumb.jpg"
+   ],
+   "media": "video",
+   "source": "nasa-video",
+   "mp4": [
+    "http://images-assets.nasa.gov/video/The Webb Space Telescope’s New Look at a “Star Factory” on This Week @NASA – October 21, 2022/The Webb Space Telescope’s New Look at a “Star Factory” on This Week @NASA – October 21, 2022~large.mp4",
+    "http://images-assets.nasa.gov/video/The Webb Space Telescope’s New Look at a “Star Factory” on This Week @NASA – October 21, 2022/The Webb Space Telescope’s New Look at a “Star Factory” on This Week @NASA – October 21, 2022~medium.mp4",
+    "http://images-assets.nasa.gov/video/The Webb Space Telescope’s New Look at a “Star Factory” on This Week @NASA – October 21, 2022/The Webb Space Telescope’s New Look at a “Star Factory” on This Week @NASA – October 21, 2022~mobile.mp4",
+    "http://images-assets.nasa.gov/video/The Webb Space Telescope’s New Look at a “Star Factory” on This Week @NASA – October 21, 2022/The Webb Space Telescope’s New Look at a “Star Factory” on This Week @NASA – October 21, 2022~small.mp4",
+    "http://images-assets.nasa.gov/video/The Webb Space Telescope’s New Look at a “Star Factory” on This Week @NASA – October 21, 2022/The Webb Space Telescope’s New Look at a “Star Factory” on This Week @NASA – October 21, 2022~preview.mp4",
+    "http://images-assets.nasa.gov/video/The Webb Space Telescope’s New Look at a “Star Factory” on This Week @NASA – October 21, 2022/The Webb Space Telescope’s New Look at a “Star Factory” on This Week @NASA – October 21, 2022~orig.mp4"
+   ],
+   "duration_s": 100.9,
+   "width": 1920,
+   "height": 1080
+  },
+  {
+   "index": 1,
+   "file": "bolumler/2026-12-01-did-venus-eat-its-own-moon-two-2026-studies-kane-a/adaylar/scene_060/aday_1.jpg",
+   "nasa_id": "JPL-20231222-SOLSYSf-0001-NASA Telescopes Reveal Hidden Universe",
+   "title": "NASA Telescopes Reveal an Invisible Infrared Universe",
+   "center": "JPL",
+   "date": "2023-12-22",
+   "description": "For 40 years, NASA has expanded our view of the universe with space telescopes that detect infrared light, which is invisible to the human eye. Observing the infrared realm helps us study the origins of planets, stars, galaxies, and even the universe itself. NASA’s James Webb Space Telescope is the ",
+   "links": [
+    "https://images-assets.nasa.gov/video/JPL-20231222-SOLSYSf-0001-NASA Telescopes Reveal Hidden Universe/JPL-20231222-SOLSYSf-0001-NASA Telescopes Reveal Hidden Universe~large.jpg",
+    "https://images-assets.nasa.gov/video/JPL-20231222-SOLSYSf-0001-NASA Telescopes Reveal Hidden Universe/JPL-20231222-SOLSYSf-0001-NASA Telescopes Reveal Hidden Universe~medium.jpg",
+    "https://images-assets.nasa.gov/video/JPL-20231222-SOLSYSf-0001-NASA Telescopes Reveal Hidden Universe/JPL-20231222-SOLSYSf-0001-NASA Telescopes Reveal Hidden Universe~small.jpg",
+    "https://images-assets.nasa.gov/video/JPL-20231222-SOLSYSf-0001-NASA Telescopes Reveal Hidden Universe/JPL-20231222-SOLSYSf-0001-NASA Telescopes Reveal Hidden Universe~thumb.jpg"
+   ],
+   "media": "video",
+   "source": "nasa-video",
+   "mp4": [
+    "http://images-assets.nasa.gov/video/JPL-20231222-SOLSYSf-0001-NASA Telescopes Reveal Hidden Universe/JPL-20231222-SOLSYSf-0001-NASA Telescopes Reveal Hidden Universe~large.mp4",
+    "http://images-assets.nasa.gov/video/JPL-20231222-SOLSYSf-0001-NASA Telescopes Reveal Hidden Universe/JPL-20231222-SOLSYSf-0001-NASA Telescopes Reveal Hidden Universe~medium.mp4",
+    "http://images-assets.nasa.gov/video/JPL-20231222-SOLSYSf-0001-NASA Telescopes Reveal Hidden Universe/JPL-20231222-SOLSYSf-0001-NASA Telescopes Reveal Hidden Universe~mobile.mp4",
+    "http://images-assets.nasa.gov/video/JPL-20231222-SOLSYSf-0001-NASA Telescopes Reveal Hidden Universe/JPL-20231222-SOLSYSf-0001-NASA Telescopes Reveal Hidden Universe~small.mp4",
+    "http://images-assets.nasa.gov/video/JPL-20231222-SOLSYSf-0001-NASA Telescopes Reveal Hidden Universe/JPL-20231222-SOLSYSf-0001-NASA Telescopes Reveal Hidden Universe~preview.mp4",
+    "http://images-assets.nasa.gov/video/JPL-20231222-SOLSYSf-0001-NASA Telescopes Reveal Hidden Universe/JPL-20231222-SOLSYSf-0001-NASA Telescopes Reveal Hidden Universe~orig.mp4",
+    "http://images-assets.nasa.gov/video/JPL-20231222-SOLSYSf-0001-NASA Telescopes Reveal Hidden Universe/JPL-20231222-SOLSYSf-0001-NASA Telescopes Reveal Hidden Universe~orig.mp4"
+   ],
+   "duration_s": 93.0,
+   "width": 1920,
+   "height": 1080
+  },
+  {
+   "index": 2,
+   "file": "bolumler/2026-12-01-did-venus-eat-its-own-moon-two-2026-studies-kane-a/adaylar/scene_060/aday_2.jpg",
+   "nasa_id": "SVS-31303",
+   "title": "25 Images for Chandra's 25th: 25 Images to Celebrate!",
+   "center": "NASA SVS",
+   "date": "2024-08-06",
+   "description": "25 images from 25 years, still image || 25th-chandra-hw_print.jpg (1024x576) [248.2 KB] || 25th-chandra-hw.png (5760x3240) [16.0 MB] || 25th-chandra-hw_searchweb.png (320x180) [92.1 KB] || 25th-chandra-hw_thm.png (80x40) [12.7 KB] || 25-images-to-celebrate-chandras-25th.hwshow [290 bytes] || ",
+   "links": [
+    "https://svs.gsfc.nasa.gov/vis/a030000/a031300/a031303/25th-chandra-hw_print.jpg"
+   ],
+   "media": "video",
+   "source": "svs",
+   "video_url": "https://svs.gsfc.nasa.gov/vis/a030000/a031300/a031303/Quick-Look-25-Images-Chandra-25th.mp4",
+   "duration_s": 45.1,
+   "width": 1280,
+   "height": 720,
+   "credit_line": "NASA's Scientific Visualization Studio",
+   "page": "https://svs.gsfc.nasa.gov/31303/"
+  },
+  {
+   "index": 3,
+   "file": "bolumler/2026-12-01-did-venus-eat-its-own-moon-two-2026-studies-kane-a/adaylar/scene_060/aday_3.jpg",
+   "nasa_id": "SVS-14618",
+   "title": "New Image to be Released from the James Webb Space Telescope July 12",
+   "center": "NASA SVS",
+   "date": "2024-07-08",
+   "description": "Behold the new image! Vivid Portrait of Interacting Galaxies Marks Webb’s Second AnniversaryClick here to find out more about the Jame Webb Space Telescope || Webb_new_image_banner.png (1782x534) [1.4 MB] || Webb_new_image_banner_print.jpg (1024x306) [107.1 KB] || Webb_new_image_banner_searchweb.png",
+   "links": [
+    "https://svs.gsfc.nasa.gov/vis/a010000/a014600/a014618/Webb_new_image_banner.png"
+   ],
+   "media": "video",
+   "source": "svs",
+   "video_url": "https://svs.gsfc.nasa.gov/vis/a010000/a014600/a014618/jwst_2_year_anniversary_live_shot_b-roll_draft_1080p.mp4",
+   "duration_s": 718.7,
+   "width": 1920,
+   "height": 1080,
+   "credit_line": "NASA's Scientific Visualization Studio",
+   "page": "https://svs.gsfc.nasa.gov/14618/"
+  },
+  {
+   "index": 4,
+   "file": "bolumler/2026-12-01-did-venus-eat-its-own-moon-two-2026-studies-kane-a/adaylar/scene_060/aday_4.jpg",
+   "nasa_id": "GSFC_20171208_Archive_e000732",
+   "title": "Pillars of Creation Revealed in 3-D",
+   "center": "GSFC",
+   "date": "2017-12-08",
+   "description": "This video clip shows a visualisation of the three-dimensional structure of the Pillars of Creation within the star formation region Messier 16 (also called the Eagle Nebula). It is based on new observations of the object using the MUSE instrument on ESO’s Very Large Telescope in Chile. The pillars ",
+   "links": [
+    "https://images-assets.nasa.gov/image/GSFC_20171208_Archive_e000732/GSFC_20171208_Archive_e000732~thumb.jpg",
+    "https://images-assets.nasa.gov/image/GSFC_20171208_Archive_e000732/GSFC_20171208_Archive_e000732~orig.jpg"
+   ],
+   "media": "photo",
+   "source": "nasa"
+  },
+  {
+   "index": 5,
+   "file": "bolumler/2026-12-01-did-venus-eat-its-own-moon-two-2026-studies-kane-a/adaylar/scene_060/aday_5.jpg",
+   "nasa_id": "GSFC_20171208_Archive_e000842",
+   "title": "Hubble Goes High Def to Revisit the Iconic 'Pillars of Creation'",
+   "center": "GSFC",
+   "date": "2017-12-08",
+   "description": "This NASA Hubble Space Telescope image, taken in near-infrared light, transforms the pillars into eerie, wispy silhouettes, which are seen against a background of myriad stars. The near-infrared light can penetrate much of the gas and dust, revealing stars behind the nebula as well as hidden away in",
+   "links": [
+    "https://images-assets.nasa.gov/image/GSFC_20171208_Archive_e000842/GSFC_20171208_Archive_e000842~medium.jpg",
+    "https://images-assets.nasa.gov/image/GSFC_20171208_Archive_e000842/GSFC_20171208_Archive_e000842~small.jpg",
+    "https://images-assets.nasa.gov/image/GSFC_20171208_Archive_e000842/GSFC_20171208_Archive_e000842~thumb.jpg",
+    "https://images-assets.nasa.gov/image/GSFC_20171208_Archive_e000842/GSFC_20171208_Archive_e000842~large.jpg",
+    "https://images-assets.nasa.gov/image/GSFC_20171208_Archive_e000842/GSFC_20171208_Archive_e000842~orig.jpg"
+   ],
+   "media": "photo",
+   "source": "nasa"
+  },
+  {
+   "index": 6,
+   "file": "",
+   "nasa_id": "PIA00106",
+   "title": "Venus - 3-D Perspective View of Maat Mons",
+   "center": "JPL",
+   "date": "1996-08-01",
+   "description": "Maat Mons is displayed in this computer generated three-dimensional perspective of the surface of Venus. This NASA's Magellan image was released on April 22, 1992.  http://photojournal.jpl.nasa.gov/catalog/PIA00106",
+   "links": [
+    "https://images-assets.nasa.gov/image/PIA00106/PIA00106~orig.jpg"
+   ],
+   "media": "photo",
+   "source": "nasa"
+  }
+ ]
 }

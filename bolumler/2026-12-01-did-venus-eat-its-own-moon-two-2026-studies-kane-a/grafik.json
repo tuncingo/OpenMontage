@@ -25,14 +25,6 @@
    "out_s": 4.5
   },
   {
-   "scene_id": 10,
-   "text": "ILLUSTRATION",
-   "position": "top",
-   "style": "label",
-   "in_s": 4.5,
-   "out_s": 7.8
-  },
-  {
    "scene_id": 15,
    "text": "A CAVEAT",
    "position": "lower-third",
@@ -49,24 +41,8 @@
    "out_s": 7.6
   },
   {
-   "scene_id": 18,
-   "text": "ILLUSTRATION",
-   "position": "bottom",
-   "style": "label",
-   "in_s": 0.5,
-   "out_s": 8.5
-  },
-  {
-   "scene_id": 27,
-   "text": "THE ROCHE LIMIT",
-   "position": "lower-third",
-   "style": "headline",
-   "in_s": 3.0,
-   "out_s": 6.8
-  },
-  {
    "scene_id": 28,
-   "text": "ABOUT 17,000 KM FROM CENTRE",
+   "text": "ABOUT 17,000 KM",
    "position": "center",
    "style": "number",
    "in_s": 1.5,
@@ -113,14 +89,6 @@
    "out_s": 6.8
   },
   {
-   "scene_id": 59,
-   "text": "ILLUSTRATION",
-   "position": "top",
-   "style": "label",
-   "in_s": 0.4,
-   "out_s": 6.8
-  },
-  {
    "scene_id": 60,
    "text": "A POSSIBLE STORY, NOT A VERDICT",
    "position": "center",
@@ -134,14 +102,6 @@
    "position": "lower-third",
    "style": "headline",
    "in_s": 5.0,
-   "out_s": 9.5
-  },
-  {
-   "scene_id": 63,
-   "text": "ILLUSTRATION",
-   "position": "top",
-   "style": "label",
-   "in_s": 0.4,
    "out_s": 9.5
   },
   {

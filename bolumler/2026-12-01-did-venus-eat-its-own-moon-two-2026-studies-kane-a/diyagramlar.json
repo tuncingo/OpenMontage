@@ -67,16 +67,16 @@
   "ticks": [
    {
     "label": "ABOUT 30 MILLION",
-    "at": 0.12
+    "at": 0.16
    },
    {
     "label": "NEARLY 2 BILLION",
-    "at": 0.88
+    "at": 0.8
    }
   ],
   "span": {
-   "from": 0.12,
-   "to": 0.88,
+   "from": 0.16,
+   "to": 0.8,
    "label": "YEARS",
    "color": "amber"
   },
@@ -270,6 +270,23 @@
   "layout": "v_moon",
   "mode": "fork",
   "label": "TWO POSSIBLE STORIES",
+  "illustration": true
+ },
+ "2": {
+  "layout": "v_orbit",
+  "label": "ONE YEAR"
+ },
+ "18": {
+  "layout": "v_moon",
+  "mode": "exchange",
+  "label": "TIDES LINK THEM",
+  "illustration": true
+ },
+ "27": {
+  "layout": "v_moon",
+  "mode": "roche",
+  "ringonly": true,
+  "label": "THE ROCHE LIMIT",
   "illustration": true
  }
 }

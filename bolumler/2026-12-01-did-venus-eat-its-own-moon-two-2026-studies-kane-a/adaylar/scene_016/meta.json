@@ -1,85 +1,99 @@
 {
-  "scene_id": 16,
-  "media": "video",
-  "scene_duration_s": 9.0,
-  "narration": "It shows that having no moon today does not rule one out. Nothing of such a moon is left to test.",
-  "visual_brief": "Venus surface seen in Magellan radar colours, empty landscape: nothing left to examine.",
-  "purpose": "explain",
-  "nasa_query": "Magellan Venus surface",
-  "candidates": [
-    {
-      "index": 0,
-      "file": "bolumler/2026-12-01-did-venus-eat-its-own-moon-two-2026-studies-kane-a/adaylar/scene_016/aday_0.jpg",
-      "nasa_id": "SVS-14346",
-      "title": "Skywatchers Delight! Venus Will Dazzle In The Night Sky Next Weekend! NASA’s Upcoming DAVINCI Mission Will Take The Plunge into Venus’s Hellish Atmosphere Live Shots",
-      "center": "NASA SVS",
-      "date": "2023-05-30",
-      "description": "Quick link to EDITED BROLL for the live shotsQuick link to pre-recorded interview with DR. JIM GARVIN / DAVINCI Principal InvestigatorAdditional still images of Venus from NASA's Magellan and Mariner missions. Credit: NASA/JPLLearn more about VENUS here!!Quick link to pre-recorded interview with MAT",
-      "links": [
-        "https://svs.gsfc.nasa.gov/vis/a010000/a014300/a014346/VENUS.jpeg"
-      ],
-      "media": "video",
-      "source": "svs",
-      "video_url": "https://svs.gsfc.nasa.gov/vis/a010000/a014300/a014346/Venus_LS_Broll.mp4",
-      "duration_s": 160.0,
-      "width": 1920,
-      "height": 1080,
-      "credit_line": "NASA's Scientific Visualization Studio",
-      "page": "https://svs.gsfc.nasa.gov/14346/"
-    },
-    {
-      "index": 1,
-      "file": "bolumler/2026-12-01-did-venus-eat-its-own-moon-two-2026-studies-kane-a/adaylar/scene_016/aday_1.jpg",
-      "nasa_id": "SVS-14095",
-      "title": "NASA’s New Views of Venus’ Surface From Space",
-      "center": "NASA SVS",
-      "date": "2022-02-09",
-      "description": "NASA’s Parker Solar Probe has taken its first visible light images of the surface of Venus from space. Smothered in thick clouds, Venus’ surface is usually shrouded from sight. But in two recent flybys of the planet, Parker used its Wide-Field Imager, or WISPR, to image the entire nightside in wavel",
-      "links": [
-        "https://svs.gsfc.nasa.gov/vis/a010000/a014000/a014095/wispr_composite_topo_project_flat_vfb4.00017_print.jpg"
-      ],
-      "media": "video",
-      "source": "svs",
-      "video_url": "https://svs.gsfc.nasa.gov/vis/a010000/a014000/a014095/14095_ParkerVenus_YouTube.mp4",
-      "duration_s": 204.9,
-      "width": 1920,
-      "height": 1080,
-      "credit_line": "NASA's Scientific Visualization Studio",
-      "page": "https://svs.gsfc.nasa.gov/14095/"
-    },
-    {
-      "index": 2,
-      "file": "bolumler/2026-12-01-did-venus-eat-its-own-moon-two-2026-studies-kane-a/adaylar/scene_016/aday_2.jpg",
-      "nasa_id": "S91-50687",
-      "title": "Magellan 3D perspective of Venus surface in western Eistla Regio",
-      "center": "JSC",
-      "date": "1991-10-29",
-      "description": "Magellan synthetic aperture radar data was used to create this three- dimensional (3D) perspective view of Venus' western Eistla Regio. This viewpoint is located at 1,310 kilometers (812 miles) southwest of Gula Mons at an elevation of 0.178 kilometers (0.48 miles). The view is of the northeast with",
-      "links": [
-        "https://images-assets.nasa.gov/image/S91-50687/S91-50687~medium.jpg",
-        "https://images-assets.nasa.gov/image/S91-50687/S91-50687~small.jpg",
-        "https://images-assets.nasa.gov/image/S91-50687/S91-50687~thumb.jpg",
-        "https://images-assets.nasa.gov/image/S91-50687/S91-50687~large.jpg",
-        "https://images-assets.nasa.gov/image/S91-50687/S91-50687~orig.jpg"
-      ],
-      "media": "photo",
-      "source": "nasa"
-    },
-    {
-      "index": 3,
-      "file": "bolumler/2026-12-01-did-venus-eat-its-own-moon-two-2026-studies-kane-a/adaylar/scene_016/aday_3.jpg",
-      "nasa_id": "PIA00109",
-      "title": "Venus - 3-D Perspective View of Idem-Kuva",
-      "center": "JPL",
-      "date": "1996-02-02",
-      "description": "A corona is displayed in this computer-simulated view from NASA's Magellan spacecraft of the surface of Venus. http://photojournal.jpl.nasa.gov/catalog/PIA00109",
-      "links": [
-        "https://images-assets.nasa.gov/image/PIA00109/PIA00109~small.jpg",
-        "https://images-assets.nasa.gov/image/PIA00109/PIA00109~thumb.jpg",
-        "https://images-assets.nasa.gov/image/PIA00109/PIA00109~orig.jpg"
-      ],
-      "media": "photo",
-      "source": "nasa"
-    }
-  ]
+ "scene_id": 16,
+ "media": "video",
+ "scene_duration_s": 9.0,
+ "narration": "It shows that having no moon today does not rule one out. Nothing of such a moon is left to test.",
+ "visual_brief": "Venus surface seen in Magellan radar colours, empty landscape: nothing left to examine.",
+ "purpose": "explain",
+ "nasa_query": "Magellan Venus surface",
+ "candidates": [
+  {
+   "index": 0,
+   "file": "bolumler/2026-12-01-did-venus-eat-its-own-moon-two-2026-studies-kane-a/adaylar/scene_016/aday_0.jpg",
+   "nasa_id": "SVS-14346",
+   "title": "Skywatchers Delight! Venus Will Dazzle In The Night Sky Next Weekend! NASA’s Upcoming DAVINCI Mission Will Take The Plunge into Venus’s Hellish Atmosphere Live Shots",
+   "center": "NASA SVS",
+   "date": "2023-05-30",
+   "description": "Quick link to EDITED BROLL for the live shotsQuick link to pre-recorded interview with DR. JIM GARVIN / DAVINCI Principal InvestigatorAdditional still images of Venus from NASA's Magellan and Mariner missions. Credit: NASA/JPLLearn more about VENUS here!!Quick link to pre-recorded interview with MAT",
+   "links": [
+    "https://svs.gsfc.nasa.gov/vis/a010000/a014300/a014346/VENUS.jpeg"
+   ],
+   "media": "video",
+   "source": "svs",
+   "video_url": "https://svs.gsfc.nasa.gov/vis/a010000/a014300/a014346/Venus_LS_Broll.mp4",
+   "duration_s": 160.0,
+   "width": 1920,
+   "height": 1080,
+   "credit_line": "NASA's Scientific Visualization Studio",
+   "page": "https://svs.gsfc.nasa.gov/14346/"
+  },
+  {
+   "index": 1,
+   "file": "bolumler/2026-12-01-did-venus-eat-its-own-moon-two-2026-studies-kane-a/adaylar/scene_016/aday_1.jpg",
+   "nasa_id": "SVS-14095",
+   "title": "NASA’s New Views of Venus’ Surface From Space",
+   "center": "NASA SVS",
+   "date": "2022-02-09",
+   "description": "NASA’s Parker Solar Probe has taken its first visible light images of the surface of Venus from space. Smothered in thick clouds, Venus’ surface is usually shrouded from sight. But in two recent flybys of the planet, Parker used its Wide-Field Imager, or WISPR, to image the entire nightside in wavel",
+   "links": [
+    "https://svs.gsfc.nasa.gov/vis/a010000/a014000/a014095/wispr_composite_topo_project_flat_vfb4.00017_print.jpg"
+   ],
+   "media": "video",
+   "source": "svs",
+   "video_url": "https://svs.gsfc.nasa.gov/vis/a010000/a014000/a014095/14095_ParkerVenus_YouTube.mp4",
+   "duration_s": 204.9,
+   "width": 1920,
+   "height": 1080,
+   "credit_line": "NASA's Scientific Visualization Studio",
+   "page": "https://svs.gsfc.nasa.gov/14095/"
+  },
+  {
+   "index": 2,
+   "file": "bolumler/2026-12-01-did-venus-eat-its-own-moon-two-2026-studies-kane-a/adaylar/scene_016/aday_2.jpg",
+   "nasa_id": "S91-50687",
+   "title": "Magellan 3D perspective of Venus surface in western Eistla Regio",
+   "center": "JSC",
+   "date": "1991-10-29",
+   "description": "Magellan synthetic aperture radar data was used to create this three- dimensional (3D) perspective view of Venus' western Eistla Regio. This viewpoint is located at 1,310 kilometers (812 miles) southwest of Gula Mons at an elevation of 0.178 kilometers (0.48 miles). The view is of the northeast with",
+   "links": [
+    "https://images-assets.nasa.gov/image/S91-50687/S91-50687~medium.jpg",
+    "https://images-assets.nasa.gov/image/S91-50687/S91-50687~small.jpg",
+    "https://images-assets.nasa.gov/image/S91-50687/S91-50687~thumb.jpg",
+    "https://images-assets.nasa.gov/image/S91-50687/S91-50687~large.jpg",
+    "https://images-assets.nasa.gov/image/S91-50687/S91-50687~orig.jpg"
+   ],
+   "media": "photo",
+   "source": "nasa"
+  },
+  {
+   "index": 3,
+   "file": "bolumler/2026-12-01-did-venus-eat-its-own-moon-two-2026-studies-kane-a/adaylar/scene_016/aday_3.jpg",
+   "nasa_id": "PIA00109",
+   "title": "Venus - 3-D Perspective View of Idem-Kuva",
+   "center": "JPL",
+   "date": "1996-02-02",
+   "description": "A corona is displayed in this computer-simulated view from NASA's Magellan spacecraft of the surface of Venus. http://photojournal.jpl.nasa.gov/catalog/PIA00109",
+   "links": [
+    "https://images-assets.nasa.gov/image/PIA00109/PIA00109~small.jpg",
+    "https://images-assets.nasa.gov/image/PIA00109/PIA00109~thumb.jpg",
+    "https://images-assets.nasa.gov/image/PIA00109/PIA00109~orig.jpg"
+   ],
+   "media": "photo",
+   "source": "nasa"
+  },
+  {
+   "index": 4,
+   "file": "",
+   "nasa_id": "PIA00254",
+   "title": "Venus - 3-D Perspective View of Maat Mons",
+   "center": "JPL",
+   "date": "1996-03-14",
+   "description": "Maat Mons is displayed in this 3-dimensional perspective view of the surface of Venus taken by NASA Magellan. The viewpoint is located north of Maat Mons.  http://photojournal.jpl.nasa.gov/catalog/PIA00254",
+   "links": [
+    "https://images-assets.nasa.gov/image/PIA00254/PIA00254~orig.jpg"
+   ],
+   "media": "photo",
+   "source": "nasa"
+  }
+ ]
 }

@@ -150,7 +150,8 @@
    "motion": "slow push-in on swirling clouds, star dust drift",
    "transition": "crossfade",
    "evidence_update": false,
-   "overlay_hint": "A CAVE ON VENUS? MAYBE."
+   "overlay_hint": "A CAVE ON VENUS? MAYBE.",
+   "schematic_brief": "Diagram: teal hairline planet with an amber question mark; kicker A CAVE ON VENUS? and sub MAYBE."
   },
   {
    "id": 11,
@@ -171,9 +172,18 @@
  "music": {
   "mood": "quiet, curious, slow pads",
   "changes": [
-   {"at_scene": 1, "mood": "mysterious pulse for the hook"},
-   {"at_scene": 6, "mood": "cautious, sparse"},
-   {"at_scene": 10, "mood": "reflective, open"}
+   {
+    "at_scene": 1,
+    "mood": "mysterious pulse for the hook"
+   },
+   {
+    "at_scene": 6,
+    "mood": "cautious, sparse"
+   },
+   {
+    "at_scene": 10,
+    "mood": "reflective, open"
+   }
   ]
  },
  "director_notes": "Kisa dikey video: Magellan radar kuresi ile baslar, 4. saniyede (2-5 sn penceresi) zoom-through ile radar arazisi uzerinde ucus ve 'yaklasik 1 km' ayraci gelir; ikinci kanca yeni bir klip ve yeni bir rakamla verilir. Lanzarote karsilastirmasi (yaklasik 28 m ile yaklasik 1 km) olcekli bir resim degil, kesme isaretli aralik/ayrac olarak cizilir. 'Radar yorumu, fotograf degil' sahnesi ve tup kesiti (yuzey cizgisi, cokmus cukur, bosluk ve tavan) ILLUSTRATION etiketli Diagram sahneleridir; arsivde dürüst karsiligi olmayan sahnelerde yapay zeka goruntusu yok. Dyke, gelecekteki orbiter ve kapanis sahneleri gercek Magellan/Venus goruntuleriyle renkli kalir. Ay goruntusu ve firlatma tarihi yok. Son sahne ilk soruya doner."

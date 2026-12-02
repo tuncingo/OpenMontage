@@ -1,141 +1,155 @@
 {
-  "scene_id": 3,
-  "media": "video",
-  "scene_duration_s": 7.0,
-  "narration": "The Sun rises in the west. And our sister planet has no moon at all.",
-  "visual_brief": "Bright Sun glowing over the curved cloud-top horizon of Venus, then a lone Venus crescent in empty black space with no moon beside it.",
-  "purpose": "hook",
-  "nasa_query": "Venus Express",
-  "candidates": [
-    {
-      "index": 0,
-      "file": "bolumler/2026-12-01-did-venus-eat-its-own-moon-two-2026-studies-kane-a/adaylar/scene_003/aday_0.jpg",
-      "nasa_id": "GSFC_20140911_Venus_m11440_Ionospheric",
-      "title": "Ionospheric Holes on Venus",
-      "center": "GSFC",
-      "date": "2014-09-11",
-      "description": "The European Space Agency's Venus Express mission saw something it could not explain. It appeared that there were holes on the nightside of Venus' ionosphere. Researchers at NASA's Goddard Space Flight Center investigated these mysterious holes, and found evidence that the sun's magnetic field lines",
-      "links": [
-        "https://images-assets.nasa.gov/video/GSFC_20140911_Venus_m11440_Ionospheric/GSFC_20140911_Venus_m11440_Ionospheric~large.jpg",
-        "https://images-assets.nasa.gov/video/GSFC_20140911_Venus_m11440_Ionospheric/GSFC_20140911_Venus_m11440_Ionospheric~medium.jpg",
-        "https://images-assets.nasa.gov/video/GSFC_20140911_Venus_m11440_Ionospheric/GSFC_20140911_Venus_m11440_Ionospheric~small.jpg",
-        "https://images-assets.nasa.gov/video/GSFC_20140911_Venus_m11440_Ionospheric/GSFC_20140911_Venus_m11440_Ionospheric~thumb.jpg"
-      ],
-      "media": "video",
-      "source": "nasa-video",
-      "mp4": [
-        "http://images-assets.nasa.gov/video/GSFC_20140911_Venus_m11440_Ionospheric/GSFC_20140911_Venus_m11440_Ionospheric~large.mp4",
-        "http://images-assets.nasa.gov/video/GSFC_20140911_Venus_m11440_Ionospheric/GSFC_20140911_Venus_m11440_Ionospheric~medium.mp4",
-        "http://images-assets.nasa.gov/video/GSFC_20140911_Venus_m11440_Ionospheric/GSFC_20140911_Venus_m11440_Ionospheric~mobile.mp4",
-        "http://images-assets.nasa.gov/video/GSFC_20140911_Venus_m11440_Ionospheric/GSFC_20140911_Venus_m11440_Ionospheric~small.mp4",
-        "http://images-assets.nasa.gov/video/GSFC_20140911_Venus_m11440_Ionospheric/GSFC_20140911_Venus_m11440_Ionospheric~preview.mp4",
-        "http://images-assets.nasa.gov/video/GSFC_20140911_Venus_m11440_Ionospheric/GSFC_20140911_Venus_m11440_Ionospheric~orig.mp4"
-      ],
-      "duration_s": 200.3,
-      "width": 1280,
-      "height": 720
-    },
-    {
-      "index": 1,
-      "file": "bolumler/2026-12-01-did-venus-eat-its-own-moon-two-2026-studies-kane-a/adaylar/scene_003/aday_1.jpg",
-      "nasa_id": "GSFC_20160620_Venus_m12208_ElectricWind",
-      "title": "The Electric Wind of Venus",
-      "center": "GSFC",
-      "date": "2016-06-20",
-      "description": "Venus has an \"electric wind\" strong enough to remove the components of water from its upper atmosphere. This action may have played a significant role in stripping Earth's twin planet of its oceans, according to new research results from the European Space Agency's Venus Express mission led by NASA-",
-      "links": [
-        "https://images-assets.nasa.gov/video/GSFC_20160620_Venus_m12208_ElectricWind/GSFC_20160620_Venus_m12208_ElectricWind~large.jpg",
-        "https://images-assets.nasa.gov/video/GSFC_20160620_Venus_m12208_ElectricWind/GSFC_20160620_Venus_m12208_ElectricWind~medium.jpg",
-        "https://images-assets.nasa.gov/video/GSFC_20160620_Venus_m12208_ElectricWind/GSFC_20160620_Venus_m12208_ElectricWind~small.jpg",
-        "https://images-assets.nasa.gov/video/GSFC_20160620_Venus_m12208_ElectricWind/GSFC_20160620_Venus_m12208_ElectricWind~thumb.jpg"
-      ],
-      "media": "video",
-      "source": "nasa-video",
-      "mp4": [
-        "http://images-assets.nasa.gov/video/GSFC_20160620_Venus_m12208_ElectricWind/GSFC_20160620_Venus_m12208_ElectricWind~large.mp4",
-        "http://images-assets.nasa.gov/video/GSFC_20160620_Venus_m12208_ElectricWind/GSFC_20160620_Venus_m12208_ElectricWind~medium.mp4",
-        "http://images-assets.nasa.gov/video/GSFC_20160620_Venus_m12208_ElectricWind/GSFC_20160620_Venus_m12208_ElectricWind~mobile.mp4",
-        "http://images-assets.nasa.gov/video/GSFC_20160620_Venus_m12208_ElectricWind/GSFC_20160620_Venus_m12208_ElectricWind~small.mp4",
-        "http://images-assets.nasa.gov/video/GSFC_20160620_Venus_m12208_ElectricWind/GSFC_20160620_Venus_m12208_ElectricWind~preview.mp4",
-        "http://images-assets.nasa.gov/video/GSFC_20160620_Venus_m12208_ElectricWind/GSFC_20160620_Venus_m12208_ElectricWind~orig.mp4"
-      ],
-      "duration_s": 159.4,
-      "width": 1920,
-      "height": 1080
-    },
-    {
-      "index": 2,
-      "file": "bolumler/2026-12-01-did-venus-eat-its-own-moon-two-2026-studies-kane-a/adaylar/scene_003/aday_2.jpg",
-      "nasa_id": "SVS-12687",
-      "title": "NASA and ESA Spacecraft Track a Solar Storm Through Space",
-      "center": "NASA SVS",
-      "date": "2017-08-15",
-      "description": "This animation follows the October 14, 2014 CME as it moves through the solar system and identifies a few of the NASA and ESA missions that observed it.Music: “Comely\" from FelicityWritten and produced by Lars LeonhardWatch this video on the NASA.gov Video YouTube channel.Complete transcript availab",
-      "links": [
-        "https://svs.gsfc.nasa.gov/vis/a010000/a012600/a012687/CME_Solar_System_Still_searchweb.png"
-      ],
-      "media": "video",
-      "source": "svs",
-      "video_url": "https://svs.gsfc.nasa.gov/vis/a010000/a012600/a012687/YOUTUBE_4K_12687_CME_Solar_System_FINAL_youtube_4k.mp4",
-      "duration_s": 81.5,
-      "width": 3840,
-      "height": 2160,
-      "credit_line": "NASA's Scientific Visualization Studio",
-      "page": "https://svs.gsfc.nasa.gov/12687/"
-    },
-    {
-      "index": 3,
-      "file": "bolumler/2026-12-01-did-venus-eat-its-own-moon-two-2026-studies-kane-a/adaylar/scene_003/aday_3.jpg",
-      "nasa_id": "SVS-12208",
-      "title": "The Electric Wind of Venus",
-      "center": "NASA SVS",
-      "date": "2016-06-20",
-      "description": "Venus has an \"electric wind\" strong enough to remove the components of water from its upper atmosphere. This action may have played a significant role in stripping Earth's twin planet of its oceans, according to new research results from the European Space Agency's Venus Express mission led by NASA-",
-      "links": [
-        "https://svs.gsfc.nasa.gov/vis/a010000/a012200/a012208/VenusElectricWinds_FactoidBG1_Final_print.jpg"
-      ],
-      "media": "video",
-      "source": "svs",
-      "video_url": "https://svs.gsfc.nasa.gov/vis/a010000/a012200/a012208/12208_Electric_Wind_of_Venus_1_large.mp4",
-      "duration_s": 159.4,
-      "width": 1920,
-      "height": 1080,
-      "credit_line": "NASA's Scientific Visualization Studio",
-      "page": "https://svs.gsfc.nasa.gov/12208/"
-    },
-    {
-      "index": 4,
-      "file": "bolumler/2026-12-01-did-venus-eat-its-own-moon-two-2026-studies-kane-a/adaylar/scene_003/aday_4.jpg",
-      "nasa_id": "PIA13001",
-      "title": "Surface Warmth on a Venus Volcano",
-      "center": "JPL",
-      "date": "2010-04-08",
-      "description": "This figure shows the volcanic peak Idunn Mons in the Imdr Regio area of Venus. The topographic backbone brown color was derived from data obtained by NASA Magellan spacecraft and the overlay was derived from data from ESA Venus Express Spacecraft.",
-      "links": [
-        "https://images-assets.nasa.gov/image/PIA13001/PIA13001~small.jpg",
-        "https://images-assets.nasa.gov/image/PIA13001/PIA13001~thumb.jpg",
-        "https://images-assets.nasa.gov/image/PIA13001/PIA13001~orig.jpg"
-      ],
-      "media": "photo",
-      "source": "nasa"
-    },
-    {
-      "index": 5,
-      "file": "bolumler/2026-12-01-did-venus-eat-its-own-moon-two-2026-studies-kane-a/adaylar/scene_003/aday_5.jpg",
-      "nasa_id": "ARC-1989-A89-7025",
-      "title": "ARC-1989-A89-7025",
-      "center": "ARC",
-      "date": "1989-08-24",
-      "description": "P-34687 Range : 530,000 km. ( 330,000 miles ) Smallest Resolvable Feature : 10 km or 6 miles This Voyager 2 image of Neptune's satellite Triton shows the first photo of Triton to reveal surface topography. The south pole, continuously illuminated by sunlight at this season, ia at bottom left. the bo",
-      "links": [
-        "https://images-assets.nasa.gov/image/ARC-1989-A89-7025/ARC-1989-A89-7025~medium.jpg",
-        "https://images-assets.nasa.gov/image/ARC-1989-A89-7025/ARC-1989-A89-7025~small.jpg",
-        "https://images-assets.nasa.gov/image/ARC-1989-A89-7025/ARC-1989-A89-7025~thumb.jpg",
-        "https://images-assets.nasa.gov/image/ARC-1989-A89-7025/ARC-1989-A89-7025~large.jpg",
-        "https://images-assets.nasa.gov/image/ARC-1989-A89-7025/ARC-1989-A89-7025~orig.jpg"
-      ],
-      "media": "photo",
-      "source": "nasa"
-    }
-  ]
+ "scene_id": 3,
+ "media": "video",
+ "scene_duration_s": 7.0,
+ "narration": "The Sun rises in the west. And our sister planet has no moon at all.",
+ "visual_brief": "Bright Sun glowing over the curved cloud-top horizon of Venus, then a lone Venus crescent in empty black space with no moon beside it.",
+ "purpose": "hook",
+ "nasa_query": "Venus Express",
+ "candidates": [
+  {
+   "index": 0,
+   "file": "bolumler/2026-12-01-did-venus-eat-its-own-moon-two-2026-studies-kane-a/adaylar/scene_003/aday_0.jpg",
+   "nasa_id": "GSFC_20140911_Venus_m11440_Ionospheric",
+   "title": "Ionospheric Holes on Venus",
+   "center": "GSFC",
+   "date": "2014-09-11",
+   "description": "The European Space Agency's Venus Express mission saw something it could not explain. It appeared that there were holes on the nightside of Venus' ionosphere. Researchers at NASA's Goddard Space Flight Center investigated these mysterious holes, and found evidence that the sun's magnetic field lines",
+   "links": [
+    "https://images-assets.nasa.gov/video/GSFC_20140911_Venus_m11440_Ionospheric/GSFC_20140911_Venus_m11440_Ionospheric~large.jpg",
+    "https://images-assets.nasa.gov/video/GSFC_20140911_Venus_m11440_Ionospheric/GSFC_20140911_Venus_m11440_Ionospheric~medium.jpg",
+    "https://images-assets.nasa.gov/video/GSFC_20140911_Venus_m11440_Ionospheric/GSFC_20140911_Venus_m11440_Ionospheric~small.jpg",
+    "https://images-assets.nasa.gov/video/GSFC_20140911_Venus_m11440_Ionospheric/GSFC_20140911_Venus_m11440_Ionospheric~thumb.jpg"
+   ],
+   "media": "video",
+   "source": "nasa-video",
+   "mp4": [
+    "http://images-assets.nasa.gov/video/GSFC_20140911_Venus_m11440_Ionospheric/GSFC_20140911_Venus_m11440_Ionospheric~large.mp4",
+    "http://images-assets.nasa.gov/video/GSFC_20140911_Venus_m11440_Ionospheric/GSFC_20140911_Venus_m11440_Ionospheric~medium.mp4",
+    "http://images-assets.nasa.gov/video/GSFC_20140911_Venus_m11440_Ionospheric/GSFC_20140911_Venus_m11440_Ionospheric~mobile.mp4",
+    "http://images-assets.nasa.gov/video/GSFC_20140911_Venus_m11440_Ionospheric/GSFC_20140911_Venus_m11440_Ionospheric~small.mp4",
+    "http://images-assets.nasa.gov/video/GSFC_20140911_Venus_m11440_Ionospheric/GSFC_20140911_Venus_m11440_Ionospheric~preview.mp4",
+    "http://images-assets.nasa.gov/video/GSFC_20140911_Venus_m11440_Ionospheric/GSFC_20140911_Venus_m11440_Ionospheric~orig.mp4"
+   ],
+   "duration_s": 200.3,
+   "width": 1280,
+   "height": 720
+  },
+  {
+   "index": 1,
+   "file": "bolumler/2026-12-01-did-venus-eat-its-own-moon-two-2026-studies-kane-a/adaylar/scene_003/aday_1.jpg",
+   "nasa_id": "GSFC_20160620_Venus_m12208_ElectricWind",
+   "title": "The Electric Wind of Venus",
+   "center": "GSFC",
+   "date": "2016-06-20",
+   "description": "Venus has an \"electric wind\" strong enough to remove the components of water from its upper atmosphere. This action may have played a significant role in stripping Earth's twin planet of its oceans, according to new research results from the European Space Agency's Venus Express mission led by NASA-",
+   "links": [
+    "https://images-assets.nasa.gov/video/GSFC_20160620_Venus_m12208_ElectricWind/GSFC_20160620_Venus_m12208_ElectricWind~large.jpg",
+    "https://images-assets.nasa.gov/video/GSFC_20160620_Venus_m12208_ElectricWind/GSFC_20160620_Venus_m12208_ElectricWind~medium.jpg",
+    "https://images-assets.nasa.gov/video/GSFC_20160620_Venus_m12208_ElectricWind/GSFC_20160620_Venus_m12208_ElectricWind~small.jpg",
+    "https://images-assets.nasa.gov/video/GSFC_20160620_Venus_m12208_ElectricWind/GSFC_20160620_Venus_m12208_ElectricWind~thumb.jpg"
+   ],
+   "media": "video",
+   "source": "nasa-video",
+   "mp4": [
+    "http://images-assets.nasa.gov/video/GSFC_20160620_Venus_m12208_ElectricWind/GSFC_20160620_Venus_m12208_ElectricWind~large.mp4",
+    "http://images-assets.nasa.gov/video/GSFC_20160620_Venus_m12208_ElectricWind/GSFC_20160620_Venus_m12208_ElectricWind~medium.mp4",
+    "http://images-assets.nasa.gov/video/GSFC_20160620_Venus_m12208_ElectricWind/GSFC_20160620_Venus_m12208_ElectricWind~mobile.mp4",
+    "http://images-assets.nasa.gov/video/GSFC_20160620_Venus_m12208_ElectricWind/GSFC_20160620_Venus_m12208_ElectricWind~small.mp4",
+    "http://images-assets.nasa.gov/video/GSFC_20160620_Venus_m12208_ElectricWind/GSFC_20160620_Venus_m12208_ElectricWind~preview.mp4",
+    "http://images-assets.nasa.gov/video/GSFC_20160620_Venus_m12208_ElectricWind/GSFC_20160620_Venus_m12208_ElectricWind~orig.mp4"
+   ],
+   "duration_s": 159.4,
+   "width": 1920,
+   "height": 1080
+  },
+  {
+   "index": 2,
+   "file": "bolumler/2026-12-01-did-venus-eat-its-own-moon-two-2026-studies-kane-a/adaylar/scene_003/aday_2.jpg",
+   "nasa_id": "SVS-12687",
+   "title": "NASA and ESA Spacecraft Track a Solar Storm Through Space",
+   "center": "NASA SVS",
+   "date": "2017-08-15",
+   "description": "This animation follows the October 14, 2014 CME as it moves through the solar system and identifies a few of the NASA and ESA missions that observed it.Music: “Comely\" from FelicityWritten and produced by Lars LeonhardWatch this video on the NASA.gov Video YouTube channel.Complete transcript availab",
+   "links": [
+    "https://svs.gsfc.nasa.gov/vis/a010000/a012600/a012687/CME_Solar_System_Still_searchweb.png"
+   ],
+   "media": "video",
+   "source": "svs",
+   "video_url": "https://svs.gsfc.nasa.gov/vis/a010000/a012600/a012687/YOUTUBE_4K_12687_CME_Solar_System_FINAL_youtube_4k.mp4",
+   "duration_s": 81.5,
+   "width": 3840,
+   "height": 2160,
+   "credit_line": "NASA's Scientific Visualization Studio",
+   "page": "https://svs.gsfc.nasa.gov/12687/"
+  },
+  {
+   "index": 3,
+   "file": "bolumler/2026-12-01-did-venus-eat-its-own-moon-two-2026-studies-kane-a/adaylar/scene_003/aday_3.jpg",
+   "nasa_id": "SVS-12208",
+   "title": "The Electric Wind of Venus",
+   "center": "NASA SVS",
+   "date": "2016-06-20",
+   "description": "Venus has an \"electric wind\" strong enough to remove the components of water from its upper atmosphere. This action may have played a significant role in stripping Earth's twin planet of its oceans, according to new research results from the European Space Agency's Venus Express mission led by NASA-",
+   "links": [
+    "https://svs.gsfc.nasa.gov/vis/a010000/a012200/a012208/VenusElectricWinds_FactoidBG1_Final_print.jpg"
+   ],
+   "media": "video",
+   "source": "svs",
+   "video_url": "https://svs.gsfc.nasa.gov/vis/a010000/a012200/a012208/12208_Electric_Wind_of_Venus_1_large.mp4",
+   "duration_s": 159.4,
+   "width": 1920,
+   "height": 1080,
+   "credit_line": "NASA's Scientific Visualization Studio",
+   "page": "https://svs.gsfc.nasa.gov/12208/"
+  },
+  {
+   "index": 4,
+   "file": "bolumler/2026-12-01-did-venus-eat-its-own-moon-two-2026-studies-kane-a/adaylar/scene_003/aday_4.jpg",
+   "nasa_id": "PIA13001",
+   "title": "Surface Warmth on a Venus Volcano",
+   "center": "JPL",
+   "date": "2010-04-08",
+   "description": "This figure shows the volcanic peak Idunn Mons in the Imdr Regio area of Venus. The topographic backbone brown color was derived from data obtained by NASA Magellan spacecraft and the overlay was derived from data from ESA Venus Express Spacecraft.",
+   "links": [
+    "https://images-assets.nasa.gov/image/PIA13001/PIA13001~small.jpg",
+    "https://images-assets.nasa.gov/image/PIA13001/PIA13001~thumb.jpg",
+    "https://images-assets.nasa.gov/image/PIA13001/PIA13001~orig.jpg"
+   ],
+   "media": "photo",
+   "source": "nasa"
+  },
+  {
+   "index": 5,
+   "file": "bolumler/2026-12-01-did-venus-eat-its-own-moon-two-2026-studies-kane-a/adaylar/scene_003/aday_5.jpg",
+   "nasa_id": "ARC-1989-A89-7025",
+   "title": "ARC-1989-A89-7025",
+   "center": "ARC",
+   "date": "1989-08-24",
+   "description": "P-34687 Range : 530,000 km. ( 330,000 miles ) Smallest Resolvable Feature : 10 km or 6 miles This Voyager 2 image of Neptune's satellite Triton shows the first photo of Triton to reveal surface topography. The south pole, continuously illuminated by sunlight at this season, ia at bottom left. the bo",
+   "links": [
+    "https://images-assets.nasa.gov/image/ARC-1989-A89-7025/ARC-1989-A89-7025~medium.jpg",
+    "https://images-assets.nasa.gov/image/ARC-1989-A89-7025/ARC-1989-A89-7025~small.jpg",
+    "https://images-assets.nasa.gov/image/ARC-1989-A89-7025/ARC-1989-A89-7025~thumb.jpg",
+    "https://images-assets.nasa.gov/image/ARC-1989-A89-7025/ARC-1989-A89-7025~large.jpg",
+    "https://images-assets.nasa.gov/image/ARC-1989-A89-7025/ARC-1989-A89-7025~orig.jpg"
+   ],
+   "media": "photo",
+   "source": "nasa"
+  },
+  {
+   "index": 6,
+   "file": "",
+   "nasa_id": "PIA00104",
+   "title": "Venus - Computer Simulated Global View Centered at 180 Degrees East Longitude",
+   "center": "JPL",
+   "date": "1996-11-12",
+   "description": "This global view from NASA's Magellan spacecraft is of the surface of Venus is centered at 180 degrees east longitude.  http://photojournal.jpl.nasa.gov/catalog/PIA00104",
+   "links": [
+    "https://images-assets.nasa.gov/image/PIA00104/PIA00104~orig.jpg"
+   ],
+   "media": "photo",
+   "source": "nasa"
+  }
+ ]
 }

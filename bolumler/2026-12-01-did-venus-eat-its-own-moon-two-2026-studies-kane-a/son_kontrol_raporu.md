@@ -1,0 +1,95 @@
+# Yönetmen Son Kontrol — 2026-12-01-did-venus-eat-its-own-moon-two-2026-studies-kane-a
+
+**Karar:** 🔴 Düzeltme gerekiyor
+**Genel puan:** 5.8/10 · **Sorun:** 41
+**Türlere göre:** ilgisiz 7 · artefakt 8 · okunabilirlik 9 · tekrar 6 · tempo 7 · teknik 4
+
+## Zaman sırasıyla sorunlar
+- **00:05** [ilgisiz] Parker Solar Probe yorungesi goruntusu (NASA SVS) ve gomulu 'Parker Solar Probe' etiketi ile tarih damgasi cok kucuk; konu (Venus) ile baglantisi belirsiz.
+  - Çözüm: Venus'e ozgu bir goruntu kullan veya gomulu yazisiz bir kesit sec; gerekirse kirp.
+- **00:10** [artefakt] Klipte gomulu 'NASA HELIOPHYSICS' baslik karti var; stil rehberine gore logo/yazi iceren klipler reddedilmeli. Ustune 'NO MOON' basligi bindirilmis ve yazilar cakisiyor.
+  - Çözüm: Gomulu baslik karti olmayan bir klip sec veya bu kismi kirp.
+- **00:15** [okunabilirlik] Venus gecisi karesinde alt solda gomulu 'SDO/AIA 193 20120605_212357_UTC' yazisi kesilmis ve okunmuyor.
+  - Çözüm: Kareyi yakinlastirip alt seridi kirp.
+- **00:20** [tekrar] Venus tableti semasi 00:20 ve 00:25 karelerinde neredeyse ayni, hareket yok (statik).
+  - Çözüm: Sahneyi kisalt veya yavas bir push-in/dust drift ve cizgi animasyonu ekle.
+- **00:20** [okunabilirlik] '7TH CENTURY BC COPIES' etiketi ve kaynak satiri birbirine cok yakin, alt kenara yakin (guvenli alan disina yakin).
+  - Çözüm: Etiketi yukari al, kaynak satirindan ayir.
+- **00:30** [tempo] Dresden Codex sahnesi yalnizca ince cizgiler ve bos kutular; duragan ve bos, gorsel ilgi dusuk. Ust uste cok sayida koyu sematik sahne var (00:00, 00:20, 00:30).
+  - Çözüm: Arada gercek gorsel/kozmik ara plan kullan, kutulari doldur veya canlandir.
+- **00:35** [tekrar] Ayni Venus radar haritasi 00:35 ve 00:40'ta tekrar; ikinci karede kaynak etiketi yok.
+  - Çözüm: Sahneyi kisalt veya ikinci kisma farkli Venus gorseli koy.
+- **00:45** [okunabilirlik] 'ABOUT 243 DAYS' sag kenara cok yakin (guvenli %10 marjin disinda); etiketler sol marjina kayiyor.
+  - Çözüm: Cubuk uzunlugunu kisalt veya metni cubugun icine/ustune al.
+- **00:50** [tempo] Yorunge semasi (00:50-00:55) sag tarafa itilmis, sol yarisi bos; ayni gorsel isleme Venus orbit/spin ile 00:00'dakine cok benziyor.
+  - Çözüm: Semayi ortala, farkli bir islem uygula.
+- **01:05** [teknik] Venus bulut karesinde 'ILLUSTRATION' basligi buyuk lower-third olarak bir fotografin uzerine yanlislikla konmus; gercek NASA/JPL gorseli 'Illustration' diye etiketlenmis, baslik anlamsiz.
+  - Çözüm: Basligi duzelt (dogru metin) veya kaldir; fotograf icin kucuk etiket gerekmez.
+- **01:10** [tempo] 'If it existed' ve 'Doomed moons' sahneleri cok sade, ince cizgi ve genis bos alan; yaklasik 15 sn boyunca koyu sematik.
+  - Çözüm: Arka plana yavas hareketli kozmik video koy; cizgilere hareket ekle.
+- **01:20** [tekrar] 'How long it lasts' sahnesi 01:20 ve 01:25'te ayni yerlesim; sag etiket 'NEARLY 2 BILLION' sag guvenli marjina yakin.
+  - Çözüm: Tek sahneye indir, etiketleri iceri al.
+- **01:30** [tempo] 'Tides' sematigi duragan ve kucuk, ekranin cogu bos; 'TIDAL BULGE' alt kenara yakin.
+  - Çözüm: Semayi buyut ve ortala; yukari al.
+- **01:35** [okunabilirlik] 'A CAVEAT' basligi iki Venus fotografinin arasindaki beyaz seritle ortusuyor, yari okunmuyor; gorsel bolunmus (collage) ve ortada kesiliyor.
+  - Çözüm: Basligi tek tarafa tasi veya tek fotograf kullan, koyu scrim ekle.
+- **01:40** [artefakt] Parker WISPR klibinde gomulu buyuk altyazi ('NASA has captured the first visible light images...') var; bizim altyazimizla cakisir, kenarlarda marjin disina yakin ve farkli yazi tipi. 01:45'te devam ediyor.
+  - Çözüm: Yazisiz klip sec veya alt kismi kirp/maskele.
+- **01:50** [ilgisiz] Carina Nebula gorseli genel kozmik ara plan olarak uygun, ancak Venus tartismasiyla bagi yok; 01:55 basligi ('A MODEL DESTROYS A MOON. HOW?') tamamen ayni goruntu uzerinde.
+  - Çözüm: Kabul edilebilir kozmik ara plan; istenirse Venus/ay modeli gorseli kullan.
+- **02:00** [teknik] Dunya gelgit haritasinda gercek bir NASA SVS goruntusu 'ILLUSTRATION' diye etiketlenmis; gomulu '09:34' saat damgasi ve siyah seritler (letterbox) var; 'EVIDENCE 2' izleyicisi harita uzerinde okunakli ama baslik cok yakin.
+  - Çözüm: Harita ustunde baslik/zaman damgasini kirp, tam ekran doldur; etiketi 'Visualisation' yap.
+- **02:05** [artefakt] Harita karesinde gomulu '22:02' zaman damgasi ve siyah serit gorunuyor; ayni harita 02:00'dan tekrar (tekrar goruntu).
+  - Çözüm: Damgayi kirp; sahneyi kisalt veya baska gorsel kullan.
+- **02:10** [artefakt] Siyah zeminde gomulu 'But sometimes it sees other bodies too.' yazisi (NASA/GSFC klibinden), farkli yazi tipi; neredeyse bos kare, 10 sn'ye yakin siyah/bos his.
+  - Çözüm: Gomulu metinli klibi degistir; yildiz alani yerine gercek goruntu kullan.
+- **02:20** [artefakt] Gomulu 'Consider again that dot.' (Helvetica) yazisi siyah zeminde sol ustte; kare neredeyse bos, kanal fontu degil.
+  - Çözüm: Yazisiz klip sec, ya da kirp.
+- **02:25** [okunabilirlik] Neredeyse tamamen siyah kare; ortada telefonda okunmayacak kadar kucuk gomulu 'Flight Through the Orion Nebula' yazisi.
+  - Çözüm: Klibin siyah baslangic kismini kes; gomulu yaziyi kirp.
+- **02:30** [tempo] 02:30-02:45 arası art arda üç düz siyah zeminli şematik çizim aynı yerleşimle (sol kicker + çizim).
+  - Çözüm: Arada kozmik ara plan/video koy, yerleşimi çeşitlendir.
+- **02:45** [teknik] Pioneer Venus çizimi karesinin solunda siyah bant ve ince beyaz çizgi var; kare tam doldurmuyor (pillarbox).
+  - Çözüm: Görseli cover olarak tam kareye ölçekle, kenar şeridini kırp.
+- **02:55** [teknik] SVS videosunun başı neredeyse tamamen siyah, yalnızca iki küçük nesne görünüyor; boş ekran gibi.
+  - Çözüm: Klibin daha aydınlık/hareketli kısmını kes veya sahneyi kısalt.
+- **03:00** [ilgisiz] 'THE ROCHE LIMIT' başlığı altında beyaz konik uzay aracı (başka bir görev/gösterim) var; Roche sınırıyla bağı yok, stand-in izlenimi verebilir. Klipte letterbox siyah bantlar da var.
+  - Çözüm: Roche sınırı için gezegen/ay parçalanma SVS klibi kullan veya Illustration etiketi ekle; letterbox'ı kırp.
+- **03:05** [okunabilirlik] Başlık 'ABOUT 17,000 KM FROM...' sağ kenardan taşıyor, cümle kesiliyor; güvenli kenar boşluğu ihlali.
+  - Çözüm: Başlığı en fazla 6 kelimeye indir, iki satıra böl veya yazı boyutunu küçültüp 10% güvenli alan içinde tut (örn. 'ABOUT 17,000 KM OUT').
+- **03:45** [tekrar] Goldstone anteni fotoğrafı iki sahne arka arkaya aynı (03:45-03:50); ikinci karede sadece başlık ekleniyor.
+  - Çözüm: Tek sahneye birleştir veya ikincisi için farklı görsel/video kullan.
+- **04:00** [tempo] 04:00-04:15 ve 04:10-04:15 arası dört ardışık düz siyah zeminli çizim (dalga, atmosfer, Story One x2); gerçek görüntü yok, durağan hissi.
+  - Çözüm: Arkaya karartılmış Venüs fotoğraf/video katmanı ekle veya birini gerçek görüntüyle değiştir.
+- **04:05** [artefakt] Atmosfer grafiği alt kenardan taşıyor (yay kesiliyor), üst yarı boş; kompozisyon dengesiz.
+  - Çözüm: Çizimi yukarı al ve tüm yayı kare içinde göster.
+- **04:30** [ilgisiz] Dünya benzeri göl kıyısında yanardağ dumanı gösteren oyun motoru/CGI sahnesi; Venüs veya uzayla ilgisiz görünüyor, kredi satırı da yok.
+  - Çözüm: NASA/JPL Magellan veya SVS Venüs volkanizma görselleriyle değiştir; kredi ekle.
+- **05:05** [tempo] 05:05-06:40 arasi neredeyse yalnizca seyrek, kucuk cizgi semalari var (iki daire, izgara, kose parantezler, zaman cizelgesi, halkalar). Gercek goruntu yok, sahneler uzun sure ayni kalip gibi duruyor.
+  - Çözüm: Arada Venus/gezegen videosu veya NASA goruntusu arka plan yap; semalari daha buyut ve sahne suresini kisalt.
+- **05:15** [ilgisiz] Veri/ay anlatimi sirasinda Dunya okyanusu ve bulutlarini gosteren NASA/JSC fotografi (iki kare) kullaniliyor; Venus, ay veya gelgit ile bagi gorunmuyor, karanlik ve dokusuz.
+  - Çözüm: Bu sahneyi Venus, gelgit veya kozmik bir ara plan klibiyle degistir ya da Dunya goruntusunun neden gosterildigini anlatimla bagla.
+- **06:05** [tekrar] Zaman cizelgesi (Preprint / Peer review / Journal) iki ardisik sahnede ayni gorsel islemle tekrarlaniyor; 05:25 ve 05:30 civari kareler de neredeyse ayni.
+  - Çözüm: Tek sahnede birlestir veya ikincisine farkli bir gorsel islem ver.
+- **06:15** [okunabilirlik] Halka semasinda 'HOW THE INTERIOR DISSIPATES TIDES' etiketi 'ILLUSTRATION' etiketiyle ayni satirda neredeyse carpisiyor; semanin altinda kucuk ve sikisik.
+  - Çözüm: Etiketi yukari tasi veya ILLUSTRATION etiketiyle arasina bosluk birak.
+- **06:45** [artefakt] Venus videosunda gomulu yazi var ('Hot, hellish, unforgiving' aralikli harflerle) ve ustune buyuk 'ILLUSTRATION' ve 'DATES NOT CONFIRMED' bindirmeleri biniyor; yazi karmasasi, gomulu baslik kurala aykiri.
+  - Çözüm: Gomulu yazi icermeyen bir Venus klibi sec; tek bir bindirme birak, gercek goruntuye Illustration etiketi koyma.
+- **06:50** [ilgisiz] Pillars of Creation (yildiz fabrikasi) goruntusu Venus/ay konusuyla ilgisiz; ustte stil rehberinde olmayan mavi kutulu 'A NEW LOOK AT A STAR FACTORY' gomulu baslik ve ust-alt siyah bantlar var.
+  - Çözüm: Baslik gomulu olmayan, konuyla ilgili bir klip kullan; siyah bantlari kirp.
+- **06:55** [ilgisiz] Lucy uzay araci animasyonu ve 'AN EARTHLY ASSIST' gomulu mavi baslik; Venus hikayesiyle ilgisiz bir gorev, benzer-gorsel yerine gecme. Ustune bindirilen 'A POSSIBLE STORY, NOT A VERDICT' gomulu yaziyla cakisiyor ve cok kalabalik.
+  - Çözüm: Lucy goruntusunu kaldir, genel kozmik/Venus klibi koy; gomulu basliksiz klip sec.
+- **07:10** [okunabilirlik] Venus radar haritasi uzerinde cizgi semasi ve turuncu etiketler dusuk kontrastli; 'TWO POSSIBLE STORIES' ve 'NEVER A MOON' arka planla karisiyor.
+  - Çözüm: Arka plani %25-30 parlakliga karart veya koyu scrim ekle.
+- **07:20** [artefakt] Gercek NASA/JPL Venus fotografina 'ILLUSTRATION' etiketi konmus ve altta bos bir kutu imleci (yazilmamis metin) duruyor; ayni gorsel 07:15 ile de tekrar ediyor.
+  - Çözüm: Gercek fotograftan Illustration etiketini kaldir; bos kutuyu doldur veya sil; ayni Venus gorselini iki sahnede kullanma.
+- **07:30** [okunabilirlik] Kareде kaynak satırı (sağ altta soluk gri kredi) görünmüyor; ısı haritasının ne gösterdiği etiketlenmemiş, renk ölçeği ve açıklama yok.
+  - Çözüm: Sağ alta 'Video: NASA/GSFC' benzeri kaynak satırı ekle; gerekirse küçük bir renk ölçeği veya 'Venüs, kızılötesi' etiketi koy.
+- **07:35** [tekrar] Aynı Venüs ısı haritası görseli iki kareyi sürdürüyor (07:30 yakın plan, 07:35 yan yana). Sahne uzun sürerse durağan hissedilir; ayrıca bu karedeki gri/siyah Venüs görüntüleri parlak gökkuşağı renk paletiyle kanal görünümünden (sönük, hairline) belirgin biçimde ayrışıyor.
+  - Çözüm: Bu iki planı kısalt veya arada farklı bir kozmik ara plan koy; renkleri hafifçe soldurarak kanal paletine yaklaştır.
+
+## Bölüm bölüm notlar
+- 00:00-02:25 (5/10): Bolumun ilk 2:25'i sematik sahnelerin yogunlugu ile gercek NASA klipleri arasinda gidip geliyor. Ana sorunlar: (1) birden fazla klipte gomulu yazi, logo ve zaman damgasi var (Heliophysics, WISPR altyazisi, SDO, 22:02, 'Consider again that dot'), bu stil rehberine aykiri; (2) sematik sahneler duragan ve bos, iki kare boyunca ayni gorsel (tablet, Venus haritasi, bar grafigi, dunya haritasi); (3) birkac etiket guvenli marjin disina yakin (243 DAYS, 2 BILLION); (4) 'ILLUSTRATION' etiketi gercek fotograf/SVS goruntulerine yanlis konmus ve 01:05'te baslik olarak bozuk. Renk tutarliligi genel olarak iyi, AI artefakti gorulmedi.
+- 02:30-04:55 (6/10): Kareler genel olarak stil rehberine uygun: teal/amber çizgi grafikler, Illustration etiketleri, kaynak satırları ve evidence tracker doğru kullanılmış. Ana sorunlar 03:05'teki taşan başlık, ilgisiz CGI manzara sahnesi (04:30), siyaha yakın klip başlangıcı ve art arda çizgi şematikler. Küçük etiketler (SPIN, MOON MASS) telefonda sınırda ama okunabilir.
+- 05:00-07:25 (5/10): Bolumun bu kismi stil rehberine genelde uygun: karanlik zemin, ince cizgi grafikler, teal ve amber renkler. Ana sorunlar 05:05-06:40 arasi gorsel cesitlilik eksikligi (hep ayni seyrek semalar) ve 06:45-07:00 arasi gomulu yazili, ilgisiz NASA klipleri (Pillars, Lucy). Ayrica Venus sahnelerinde 'Illustration' etiketi tutarsiz kullaniliyor. Metin kenar bosluklari icinde, siyah kare yok.
+- 07:30-07:35 (7/10): İki karede de Venüs verisi görünüyor, konu ile ilgili. Yapay zeka bozulması, filigran, siyah kare yok. 07:35 karesinde sol yarıda geniş siyah alan var, düzen biraz dengesiz. Ekran metni yok, güvenli kenar sorunu yok.

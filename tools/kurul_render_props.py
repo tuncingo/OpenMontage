@@ -108,9 +108,16 @@ def media_size(path: str) -> tuple[int, int] | None:
         return None
 
 
+BACKDROP_MAP: dict = {}  # scene id -> scene id whose picture is used as the darkened backdrop (bolumler/<kod>/backdrops.json)
+
+
 def pick_backdrop(all_scenes: list, sid: int) -> dict | None:
     """For schematic / code-drawn scenes: the nearest cutaway (else any) scene of the episode that has a photo or clip.
     The Short renders it full-screen, darkened and slowly moving behind the graphic, so no frame is flat black."""
+    if sid in BACKDROP_MAP:
+        for s in all_scenes:
+            if int(s["id"]) == BACKDROP_MAP[sid] and (s.get("video") or s.get("image")):
+                return s
     cands = []
     for s in all_scenes:
         if int(s["id"]) == sid or int(s["id"]) in GRAPHICS or int(s["id"]) in PROCEDURAL:
@@ -180,6 +187,9 @@ def main() -> None:
     # per-episode code-drawn diagrams for scenes without an archive visual: {scene_id: {layout, label, ...}}
     dp = os.path.join(ep, "diyagramlar.json")
     diagrams = {int(k): v for k, v in json.load(open(dp, encoding="utf-8")).items()} if os.path.exists(dp) else {}
+    bp = os.path.join(ep, "backdrops.json")
+    if os.path.exists(bp):
+        BACKDROP_MAP.update({int(k): int(v) for k, v in json.load(open(bp, encoding="utf-8")).items()})
 
     # 1) timeline from real narration lengths
     t = 0.0
