@@ -62,14 +62,11 @@
   },
   {
    "scene_id": 44,
-   "chosen": 4,
+   "chosen": -1,
    "focus_x": 0.5,
    "fit_score": 6,
-   "reason": "Yuzune bakan spiral galaksi (LEDA 89996) sakin ve temiz bir kozmik gorsel sunuyor; video adaylarinin hepsi baslik, etiket veya infografik iceriyor.",
-   "issues": [
-    "Sahne video istiyor ancak uygun klip yok; fotograf yedek olarak secildi",
-    "aday_1 (M101 SVS, 1920x1080) konu olarak cok uygun ama 'Hubble Space Telescope' etiketi iceriyor; etiket kabul edilirse yeniden degerlendirilebilir"
-   ]
+   "reason": "Editör (2. son kontrol): şematik Diagram",
+   "issues": []
   },
   {
    "scene_id": 46,

@@ -395,7 +395,8 @@
    "motion": "page outlines draw, arrow slides across",
    "transition": "cut",
    "evidence_update": false,
-   "overlay_hint": "ONE PAPER: PREPRINT then JOURNAL"
+   "overlay_hint": "ONE PAPER: PREPRINT then JOURNAL",
+   "schematic_brief": "Diagram: a paper outline; kicker ONE PAPER; caption PREPRINT, THEN JOURNAL."
   },
   {
    "id": 27,
@@ -661,14 +662,15 @@
    "duration_s": 6,
    "purpose": "transition",
    "visual_brief": "Spiral galaxy rotating slowly, a quiet beat.",
-   "media": "video",
+   "media": "photo",
    "nasa_query": "Hubble spiral galaxy",
    "svs_query": "galaxy flythrough",
    "ai_prompt": null,
    "motion": "slow rotation and push-in",
    "transition": "crossfade",
    "evidence_update": false,
-   "overlay_hint": ""
+   "overlay_hint": "",
+   "schematic_brief": "Diagram: planet with an amber question mark; kicker NO CONSENSUS."
   },
   {
    "id": 45,

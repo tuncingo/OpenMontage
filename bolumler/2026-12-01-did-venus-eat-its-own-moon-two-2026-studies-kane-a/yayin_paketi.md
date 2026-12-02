@@ -19,16 +19,16 @@ Here is what the study shows, what it cannot show, and why Venus spins backwards
 Chapters
 00:00 A day longer than a year
 00:15 People have watched Venus for millennia
-00:45 Did Venus once have a moon?
-01:35 Tides, not a collision
-02:10 The big caveat
-02:35 How tides can destroy a moon
-03:35 The Roche limit
-04:25 Why does Venus spin backwards?
-05:50 No second hit needed?
-06:50 How far to trust it
-07:55 What could test it
-08:25 A planet that lost something, or never had it
+01:02 Did Venus once have a moon?
+01:15 Tides, not a collision
+01:35 The big caveat
+01:51 How tides can destroy a moon
+03:01 The Roche limit
+03:34 Why does Venus spin backwards?
+05:29 No second hit needed?
+05:48 How far to trust it
+06:40 What could test it
+07:08 A planet that lost something, or never had it
 
 Sources
 S1. Tidal demise of a hypothetical Venusian moon (arXiv): https://arxiv.org/abs/2608.25036

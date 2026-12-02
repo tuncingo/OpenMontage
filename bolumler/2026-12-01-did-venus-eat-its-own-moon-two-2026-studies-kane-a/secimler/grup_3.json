@@ -11,15 +11,12 @@
   },
   {
    "scene_id": 26,
-   "chosen": 0,
+   "chosen": -1,
    "focus_x": 0.45,
    "start_s": 0,
    "fit_score": 6,
-   "reason": "Pioneer Venus yörünge aracının sarı Venus arka planı önünde çizilmiş NASA sanat eseri, sahnenin koyu Venus arka planı ve bilimsel tonuna uyuyor.",
-   "issues": [
-    "Sahne tek bir makale/önbaskı-dergi şeması istiyor; fotoğraf sadece arka plan olarak kullanılabilir, şema üst katman olarak eklenmeli.",
-    "Fotoğraf sanat eseri (illüstrasyon), gerçek fotoğraf değil."
-   ]
+   "reason": "Editör (2. son kontrol): şematik Diagram",
+   "issues": []
   },
   {
    "scene_id": 27,

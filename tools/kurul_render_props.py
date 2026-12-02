@@ -187,6 +187,9 @@ def main() -> None:
     # per-episode code-drawn diagrams for scenes without an archive visual: {scene_id: {layout, label, ...}}
     dp = os.path.join(ep, "diyagramlar.json")
     diagrams = {int(k): v for k, v in json.load(open(dp, encoding="utf-8")).items()} if os.path.exists(dp) else {}
+    dmp = os.path.join(ep, "dim.json")
+    if os.path.exists(dmp):
+        DIM.update({int(k): float(v) for k, v in json.load(open(dmp, encoding="utf-8")).items()})
     bp = os.path.join(ep, "backdrops.json")
     if os.path.exists(bp):
         BACKDROP_MAP.update({int(k): int(v) for k, v in json.load(open(bp, encoding="utf-8")).items()})

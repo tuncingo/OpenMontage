@@ -288,5 +288,16 @@
   "ringonly": true,
   "label": "THE ROCHE LIMIT",
   "illustration": true
+ },
+ "26": {
+  "layout": "v_paper",
+  "kicker": "ONE PAPER",
+  "caption": "PREPRINT, THEN JOURNAL",
+  "label": "A SINGLE STUDY"
+ },
+ "44": {
+  "layout": "planet_question",
+  "mark": "?",
+  "label": "NO CONSENSUS"
  }
 }

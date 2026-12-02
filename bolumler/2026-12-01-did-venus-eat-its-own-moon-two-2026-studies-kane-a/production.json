@@ -615,18 +615,9 @@
       "motion": "page outlines draw, arrow slides across",
       "transition": "cut",
       "media": "photo",
-      "image": {
-        "file": "assets/scene_026.jpg",
-        "source": "nasa",
-        "nasa_id": "ARC-1977-AC77-0475-11",
-        "title": "ARC-1977-AC77-0475-11",
-        "credit": "NASA/ARC — ARC-1977-AC77-0475-11",
-        "fit_score": 6,
-        "reason": "Pioneer Venus yörünge aracının sarı Venus arka planı önünde çizilmiş NASA sanat eseri, sahnenin koyu Venus arka planı ve bilimsel tonuna uyuyor.",
-        "focus_x": 0.45
-      },
+      "image": null,
       "video": null,
-      "schematic": null,
+      "schematic": "Diagram: a paper outline; kicker ONE PAPER; caption PREPRINT, THEN JOURNAL.",
       "ai_prompt": null,
       "overlays": [],
       "evidence_tracker": null
@@ -1051,18 +1042,9 @@
       "motion": "slow rotation and push-in",
       "transition": "crossfade",
       "media": "photo",
-      "image": {
-        "file": "assets/scene_044.jpg",
-        "source": "nasa",
-        "nasa_id": "GSFC_20171208_Archive_e000687",
-        "title": "Hubble peeks at a spiral galaxy",
-        "credit": "NASA/GSFC — GSFC_20171208_Archive_e000687",
-        "fit_score": 6,
-        "reason": "Yuzune bakan spiral galaksi (LEDA 89996) sakin ve temiz bir kozmik gorsel sunuyor; video adaylarinin hepsi baslik, etiket veya infografik iceriyor.",
-        "focus_x": 0.5
-      },
+      "image": null,
       "video": null,
-      "schematic": null,
+      "schematic": "Diagram: planet with an amber question mark; kicker NO CONSENSUS.",
       "ai_prompt": null,
       "overlays": [],
       "evidence_tracker": null

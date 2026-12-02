@@ -1,7 +1,7 @@
 # Görsel Kurulu Raporu — 2026-12-01-did-venus-eat-its-own-moon-two-2026-studies-kane-a
 
 **Sahne:** 65 · **Tahmini süre:** 7 dk 29 sn
-**Görsel kaynağı:** 28 NASA/SVS arşivi (5 video klibi, 23 fotoğraf) · 37 sahne şematik grafikle çizilecek · 0 sahne AI promptlu (eski) · 0 sahne BOŞ
+**Görsel kaynağı:** 26 NASA/SVS arşivi (5 video klibi, 21 fotoğraf) · 39 sahne şematik grafikle çizilecek · 0 sahne AI promptlu (eski) · 0 sahne BOŞ
 **Müzik:** kanal/muzik/long_voyage_to_outer_space.mp3
 
 ## Yönetmen notu
@@ -31,6 +31,7 @@ Arka plan promptu: Compositing brief, no AI-generated planet: real NASA/ESA imag
 - Sahne 23: Diagram: a grid of small dots (rows = starting spins, columns = moon masses) lighting up one by one; caption MANY SPINS, MANY MOON MASSES. No numbers.
 - Sahne 24: Two-panel schematic on near-black ground #05070C with drifting star dust. Left panel: teal #62C2CF planet with a long fast-spin arrow and a muted amber #D9A25B arrow pointing the moon outward. Right panel: planet with a short slow-spin arrow and an amber arrow pointing the moon inward. Panels build one after another. Labels in letter-spaced capitals, at least 36 px: FAST = PUSHED AWAY, SLOW = PULLED IN. Drawn moons labelled ILLUSTRATION. No numbers.
 - Sahne 25: Diagram: a dashed amber moon on a teal hairline orbit that slowly spirals inward toward a Venus disc, drawing itself in. Label ILLUSTRATION. Kicker IT SPIRALS IN. No numbers.
+- Sahne 26: Diagram: a paper outline; kicker ONE PAPER; caption PREPRINT, THEN JOURNAL.
 - Sahne 27: Diagram: planet with a dashed ring (the Roche limit), label THE LINE; no distances yet.
 - Sahne 29: Diagram: Venus as a teal disc with a thin cloud-top ring; a dashed amber ring (the Roche limit) outside it; a bracket between the cloud tops and the ring labelled ABOUT 11,000 KM and the ring labelled ROCHE LIMIT ABOUT 17,000 KM. Label ILLUSTRATION. Source: Kane et al. 2026.
 - Sahne 30: Schematic on near-black ground #05070C with drifting star dust. A grey #8A93A6 hairline moon circle stretching into an egg shape as it nears a teal #62C2CF planet edge; two muted amber #D9A25B arrows on the moon, the near-side arrow clearly longer than the far-side arrow. Label ILLUSTRATION in letter-spaced capitals, at least 36 px. No numbers.
@@ -40,6 +41,7 @@ Arka plan promptu: Compositing brief, no AI-generated planet: real NASA/ESA imag
 - Sahne 37: Schematic over a darkened (about 25 % brightness) moving cloud backdrop. A teal #62C2CF hairline planet arc with a thick atmosphere layer drawn as a band above it; muted amber #D9A25B arrows in the layer brushing across the surface line and a short grey #8A93A6 arrow pushing back. Label ILLUSTRATION and caption MOMENTUM SWAPPED, letter-spaced capitals, at least 36 px. No numbers.
 - Sahne 38: Schematic over a darkened (about 25 % brightness) moving backdrop. A small grey #8A93A6 hairline circle striking a larger teal #62C2CF circle, with a muted amber #D9A25B tilt arrow curving round the larger one as it turns over. Kicker STORY ONE and label ILLUSTRATION, letter-spaced capitals, at least 36 px. No numbers.
 - Sahne 42: Cutaway schematic on near-black ground #05070C with drifting star dust. A teal #62C2CF circle with layered grey #8A93A6 hairline rings (interior), three small labelled arrows pressing on it: ATMOSPHERE TIDES, INTERIOR FRICTION, THE SUN (letter-spaced capitals, at least 36 px). A muted amber #D9A25B spin arrow that shrinks, then flips direction while concentric rings pulse. Label ILLUSTRATION. No numbers.
+- Sahne 44: Diagram: planet with an amber question mark; kicker NO CONSENSUS.
 - Sahne 45: Two-step schematic on near-black ground #05070C with drifting star dust. Left step: a teal #62C2CF hairline Venus circle with a dashed muted amber #D9A25B moon circle beside it that drifts away along a grey #8A93A6 arrow path; caption LOSE THE MOON. Right step: the same teal circle with a long amber spin arrow that shrinks to a short one; caption SLOW THE SPIN. Kicker TWO JOBS above both, a thin grey hairline between the steps. The steps build one after the other. All labels in Inter Medium, letter-spaced capitals, at least 36 px; the drawn moon labelled ILLUSTRATION. No numbers.
 - Sahne 46: Parameter-map schematic on near-black ground #05070C with drifting star dust. A large grey #8A93A6 hairline rectangle with a narrow muted amber #D9A25B band lighting up inside it; axes labelled SPIN and MOON MASS (letter-spaced capitals, at least 36 px) and a caption A NARROW REGION. Source line bottom right, pale grey: arXiv 2608.25036. No numbers.
 - Sahne 48: Schematic on near-black ground #05070C with drifting star dust. A faded grey #8A93A6 impact star struck through by a thin line, and one calm teal #62C2CF curved arrow (the patient tide) drawing across beneath it, with a single muted amber #D9A25B accent on the arrow tip. Headline NO SECOND HIT NEEDED (at least 60 px, thin teal bar at left, max 6 words). Label ILLUSTRATION at least 36 px. No numbers.

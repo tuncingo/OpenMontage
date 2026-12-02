@@ -2,8 +2,6 @@ Image & video credits:
 NASA's Scientific Visualization Studio — SVS-31348
 NASA's Scientific Visualization Studio — SVS-3728
 NASA's Scientific Visualization Studio — SVS-4317
-NASA/ARC — ARC-1977-AC77-0475-11
-NASA/GSFC — GSFC_20171208_Archive_e000687
 NASA/GSFC — GSFC_20181217_Saturn_m12672_Rings
 NASA/GSFC — GSFC_20190207_LRO_m13144_Impacts
 NASA/JPL — PIA00008

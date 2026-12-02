@@ -1,6 +1,6 @@
-{"batch_score": 7, "range": "07:30-07:35",
+{"batch_score": 8, "range": "07:30-07:35",
  "problems": [
-  {"time": "07:30", "type": "okunabilirlik", "detail": "Kareде kaynak satırı (sağ altta soluk gri kredi) görünmüyor; ısı haritasının ne gösterdiği etiketlenmemiş, renk ölçeği ve açıklama yok.", "fix": "Sağ alta 'Video: NASA/GSFC' benzeri kaynak satırı ekle; gerekirse küçük bir renk ölçeği veya 'Venüs, kızılötesi' etiketi koy."},
-  {"time": "07:35", "type": "tekrar", "detail": "Aynı Venüs ısı haritası görseli iki kareyi sürdürüyor (07:30 yakın plan, 07:35 yan yana). Sahne uzun sürerse durağan hissedilir; ayrıca bu karedeki gri/siyah Venüs görüntüleri parlak gökkuşağı renk paletiyle kanal görünümünden (sönük, hairline) belirgin biçimde ayrışıyor.", "fix": "Bu iki planı kısalt veya arada farklı bir kozmik ara plan koy; renkleri hafifçe soldurarak kanal paletine yaklaştır."}
+  {"time": "07:35", "type": "okunabilirlik", "detail": "Kadinda ekranin yarisi siyah alan ve iki gri Venus goruntusu ile sol/sag bolunmus; sol ust ve sol alt goruntu kesik duruyor, renk skalasi icin etiket ya da kaynak satiri gorunmuyor. Veri gorseli aciklamasiz kaliyor.", "fix": "Kaynak satirini (Image: NASA/ESA vb.) sag altta goster veya renk haritasina kisa bir etiket ekle; siyah alani yildiz/toz katmani ile doldur ya da yakin plana al."},
+  {"time": "07:30", "type": "tekrar", "detail": "Iki kare ayni termal/radar haritasi gorselinin iki farkli kirpimi; ayni kaynak imge ardisik gosteriliyor, ancak hareket ve kadraj farkli oldugu icin kritik degil.", "fix": "Gerekirse ikinci kareyi farkli bir Venus gorseli ile degistir; yoksa oldugu gibi birak."}
  ],
- "notes": "İki karede de Venüs verisi görünüyor, konu ile ilgili. Yapay zeka bozulması, filigran, siyah kare yok. 07:35 karesinde sol yarıda geniş siyah alan var, düzen biraz dengesiz. Ekran metni yok, güvenli kenar sorunu yok."}
+ "notes": "Yalnizca iki kare incelendi. Gorseller Venus ile ilgili, artefakt veya filigran yok, ekranda kucuk yazi yok. 07:35 karesindeki buyuk siyah bosluk ve kaynak satirinin gorunmemesi tek gercek eksik; ikinci kontrol turunda genel olarak temiz."}

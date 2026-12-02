@@ -144,7 +144,7 @@ const SceneVisual: React.FC<{ scene: EpisodeScene; durationInFrames: number }> =
       {scene.graphic && scene.graphic.kind === "diagram" ? (
         <>
           {scene.backdrop ? (
-            <AbsoluteFill style={{ filter: "brightness(0.34) saturate(1.1)", transform: `scale(${1.04 + 0.06 * t}) translateX(${(t - 0.5) * -50}px)` }}>
+            <AbsoluteFill style={{ filter: "brightness(0.27) saturate(1.1)", transform: `scale(${1.04 + 0.06 * t}) translateX(${(t - 0.5) * -50}px)` }}>
               {scene.backdrop.video ? (
                 <Loop durationInFrames={Math.max(1, Math.floor(scene.backdrop.video.clip_s * vfps) - 1)}>
                   <OffthreadVideo src={staticFile(scene.backdrop.video.src)} muted style={{ width: "100%", height: "100%", objectFit: "cover" }} />

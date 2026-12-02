@@ -266,7 +266,7 @@ const Moon: React.FC<{ spec: VSpec }> = ({ spec }) => {
             <line x1={cx + R + 18} y1={cy} x2={cx + 330} y2={cy} stroke={WHITE} strokeWidth={3} opacity={prog(f, 50, 14)} />
             <Txt x={cx + 360} y={cy - 6} fill={WHITE} weight={400} size={38} tracking={2} opacity={prog(f, 54, 14)}>ABOUT 11,000 KM</Txt>
             <Txt x={cx + 360} y={cy + 40} fill={WHITE} weight={400} size={38} tracking={2} opacity={prog(f, 58, 14)}>ABOVE THE CLOUD TOPS</Txt>
-            <Txt x={192} y={1010} fill={GREY} weight={400} size={30} tracking={3} opacity={prog(f, 60, 14)}>NOT TO SCALE</Txt>
+            <Txt x={192} y={1010} fill={WHITE} weight={400} size={36} tracking={3} opacity={prog(f, 60, 14)}>NOT TO SCALE</Txt>
           </>
         )}
       </>
