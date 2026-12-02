@@ -1,89 +1,206 @@
 {
-"overlays": [
-{"scene_id": 1, "text": "VENUS SPINS BACKWARDS", "position": "center", "style": "headline", "in_s": 0.2, "out_s": 2.0},
-{"scene_id": 3, "text": "NO MOON", "position": "lower-third", "style": "headline", "in_s": 3.8, "out_s": 6.5},
-{"scene_id": 5, "text": "7TH CENTURY BC COPIES", "position": "lower-third", "style": "label", "in_s": 3.0, "out_s": 9.0},
-{"scene_id": 5, "text": "ILLUSTRATION", "position": "top", "style": "label", "in_s": 0.5, "out_s": 9.5},
-{"scene_id": 6, "text": "ILLUSTRATION", "position": "top", "style": "label", "in_s": 0.5, "out_s": 5.5},
-{"scene_id": 8, "text": "243 DAYS", "position": "center", "style": "number", "in_s": 3.0, "out_s": 5.5},
-{"scene_id": 8, "text": "224.7 DAYS", "position": "center", "style": "number", "in_s": 5.8, "out_s": 8.8},
-{"scene_id": 9, "text": "117 DAYS", "position": "center", "style": "number", "in_s": 4.5, "out_s": 8.5},
-{"scene_id": 10, "text": "ASTROPHYSICAL JOURNAL, 2026", "position": "lower-third", "style": "label", "in_s": 0.8, "out_s": 4.5},
-{"scene_id": 10, "text": "ILLUSTRATION", "position": "top", "style": "label", "in_s": 4.5, "out_s": 7.8},
-{"scene_id": 11, "text": "ILLUSTRATION", "position": "top", "style": "label", "in_s": 0.4, "out_s": 4.6},
-{"scene_id": 12, "text": "ILLUSTRATION", "position": "top", "style": "label", "in_s": 0.4, "out_s": 5.6},
-{"scene_id": 13, "text": "30 MILLION TO NEARLY 2 BILLION", "position": "center", "style": "number", "in_s": 2.0, "out_s": 8.5},
-{"scene_id": 14, "text": "TIDES, NOT A CRASH", "position": "lower-third", "style": "headline", "in_s": 1.5, "out_s": 4.6},
-{"scene_id": 15, "text": "A CAVEAT", "position": "lower-third", "style": "headline", "in_s": 0.4, "out_s": 3.0},
-{"scene_id": 17, "text": "A MODEL DESTROYS A MOON. HOW?", "position": "center", "style": "headline", "in_s": 3.5, "out_s": 7.6},
-{"scene_id": 18, "text": "ILLUSTRATION", "position": "bottom", "style": "label", "in_s": 0.5, "out_s": 8.5},
-{"scene_id": 24, "text": "FAST: PUSHED AWAY", "position": "center", "style": "headline", "in_s": 3.8, "out_s": 6.2},
-{"scene_id": 24, "text": "SLOW: PULLED IN", "position": "center", "style": "headline", "in_s": 6.4, "out_s": 8.8},
-{"scene_id": 24, "text": "ILLUSTRATION", "position": "bottom", "style": "label", "in_s": 0.5, "out_s": 8.8},
-{"scene_id": 25, "text": "ILLUSTRATION", "position": "top", "style": "label", "in_s": 0.4, "out_s": 6.6},
-{"scene_id": 27, "text": "THE ROCHE LIMIT", "position": "lower-third", "style": "headline", "in_s": 3.0, "out_s": 6.8},
-{"scene_id": 28, "text": "ABOUT 17,000 KM FROM CENTRE", "position": "center", "style": "number", "in_s": 1.5, "out_s": 5.6},
-{"scene_id": 29, "text": "ROUGHLY 11,000 KM ABOVE CLOUDS", "position": "lower-third", "style": "label", "in_s": 1.0, "out_s": 4.7},
-{"scene_id": 30, "text": "ILLUSTRATION", "position": "top", "style": "label", "in_s": 0.4, "out_s": 6.6},
-{"scene_id": 31, "text": "ILLUSTRATION", "position": "top", "style": "label", "in_s": 0.4, "out_s": 7.6},
-{"scene_id": 32, "text": "WHY SLOW DOWN?", "position": "lower-third", "style": "headline", "in_s": 2.0, "out_s": 4.8},
-{"scene_id": 34, "text": "GOLDSTONE, 2006 TO 2020", "position": "lower-third", "style": "label", "in_s": 3.0, "out_s": 6.8},
-{"scene_id": 35, "text": "ABOUT 243 DAYS", "position": "center", "style": "number", "in_s": 0.5, "out_s": 3.6},
-{"scene_id": 36, "text": "UP TO ABOUT 21 MINUTES", "position": "center", "style": "number", "in_s": 2.0, "out_s": 5.6},
-{"scene_id": 38, "text": "STORY ONE", "position": "lower-third", "style": "headline", "in_s": 3.0, "out_s": 6.0},
-{"scene_id": 38, "text": "ILLUSTRATION", "position": "top", "style": "label", "in_s": 0.4, "out_s": 7.6},
-{"scene_id": 40, "text": "MAGELLAN 1990 TO 1992", "position": "lower-third", "style": "label", "in_s": 1.0, "out_s": 5.5},
-{"scene_id": 41, "text": "STORY TWO", "position": "lower-third", "style": "headline", "in_s": 0.4, "out_s": 3.0},
-{"scene_id": 45, "text": "LOSE THE MOON, SLOW THE SPIN", "position": "center", "style": "headline", "in_s": 3.5, "out_s": 9.2},
-{"scene_id": 45, "text": "ILLUSTRATION", "position": "top", "style": "label", "in_s": 0.4, "out_s": 9.4},
-{"scene_id": 46, "text": "A NARROW REGION", "position": "lower-third", "style": "headline", "in_s": 2.0, "out_s": 5.5},
-{"scene_id": 48, "text": "NO SECOND HIT NEEDED", "position": "center", "style": "headline", "in_s": 4.5, "out_s": 9.4},
-{"scene_id": 49, "text": "STILL OPEN: ORIGIN, FLIP", "position": "lower-third", "style": "label", "in_s": 4.0, "out_s": 8.5},
-{"scene_id": 51, "text": "ONE STUDY, ONE TEAM", "position": "lower-third", "style": "headline", "in_s": 1.0, "out_s": 5.0},
-{"scene_id": 54, "text": "ILLUSTRATION", "position": "top", "style": "label", "in_s": 0.4, "out_s": 8.5},
-{"scene_id": 56, "text": "AT THE EDGE OF SURVIVAL", "position": "center", "style": "headline", "in_s": 6.0, "out_s": 9.6},
-{"scene_id": 56, "text": "ILLUSTRATION", "position": "top", "style": "label", "in_s": 0.4, "out_s": 9.6},
-{"scene_id": 58, "text": "NARROWER RANGE", "position": "lower-third", "style": "headline", "in_s": 3.5, "out_s": 7.5},
-{"scene_id": 59, "text": "DATES NOT CONFIRMED", "position": "lower-third", "style": "label", "in_s": 3.5, "out_s": 6.8},
-{"scene_id": 59, "text": "ILLUSTRATION", "position": "top", "style": "label", "in_s": 0.4, "out_s": 6.8},
-{"scene_id": 60, "text": "A POSSIBLE STORY, NOT A VERDICT", "position": "center", "style": "headline", "in_s": 3.0, "out_s": 7.6},
-{"scene_id": 62, "text": "ILLUSTRATION", "position": "top", "style": "label", "in_s": 0.4, "out_s": 6.6},
-{"scene_id": 63, "text": "THREE POSSIBLE ROUTES", "position": "lower-third", "style": "headline", "in_s": 5.0, "out_s": 9.5},
-{"scene_id": 63, "text": "ILLUSTRATION", "position": "top", "style": "label", "in_s": 0.4, "out_s": 9.5},
-{"scene_id": 65, "text": "LOST MOON OR NEVER A MOON?", "position": "center", "style": "headline", "in_s": 0.8, "out_s": 4.6}
-],
-"evidence_tracker": [
-{"scene_id": 8, "count": 1, "label": "DAY LONGER THAN YEAR"},
-{"scene_id": 18, "count": 2, "label": "TIDES LINK SPIN, ORBIT"},
-{"scene_id": 24, "count": 3, "label": "THE ONE RULE"},
-{"scene_id": 33, "count": 4, "label": "SPINS BACKWARDS, WHY UNKNOWN"}
-],
-"thumbnail": {
-"headline": "IT ATE ITS MOON?",
-"layout": "16:9. Sagda bulutlu Venus yakin plan (gercek NASA/ESA Venus goruntusu, Magellan veya Akatsuki/Galileo tabanli; Dunya kuresi ve Dunya'nin Ay'i YOK). Solda kucuk, acikca cizim oldugu belli gri bir ay Roche sinirini gecip ince turuncu bir enkaz yayina donusur ve Venus'a akar; ince teal ok yonu gosterir. Metin sol ustte, 3 satir veya 2 satir, buyuk harf: 'IT ATE ITS' beyaz, 'MOON?' turuncu vurgulu. Sol alt kosede kucuk 'ILLUSTRATION' etiketi. Cok bos koyu alan, telefonda okunur.",
-"image_prompt": "Compositing brief, no AI-generated planet: real NASA/ESA image of cloud-wrapped Venus filling the right half on near-black #05070C ground with drifting star dust; on the left a simple flat vector drawing of a small grey rocky moon being drawn out into a thin glowing orange arc of debris flowing toward the planet, a hairline teal arrow showing the direction; lots of dark negative space top left; no text, no logos, no faces.",
-"text_color": "#F2F5FF",
-"accent_color": "#FF6A00"
-},
-"cover_concepts": [
-{
-"type": "number",
-"headline": "IT CROSSED 17,000 KM?",
-"canva_brief": "Canvas 1280x720 landscape, ground near-black #05070C. The one figure is 17,000 km: the Roche limit for Venus, measured from the planet's centre, as stated in the script. Place a real NASA Magellan radar globe of Venus (upload the official image from NASA's image library; do not generate a look-alike) in the lower right at about 40 percent of the frame height, with a thin dashed muted-amber #D9A25B ring drawn around it and a hairline teal #62C2CF line from the centre to the ring. Put the headline IT CROSSED 17,000 KM? top left in Inter Medium, ice-white #F2F5FF, with 17,000 KM in amber, large enough to read at phone size. Add a tiny grey moon dot on the ring, clearly drawn, with a small label ILLUSTRATION. Mood: quiet, precise, scientific figure rather than poster. No extra text, no logos, no faces.",
-"accuracy_note": "17.000 km: Venus icin Roche siniri, gezegenin merkezinden (senaryo sahne 28, kaynak S4); ay hipotetik, soru isareti ve ILLUSTRATION etiketi bu yuzden var."
-},
-{
-"type": "mystery",
-"headline": "IT ATE ITS MOON?",
-"canva_brief": "Canvas 1280x720 landscape, ground near-black #05070C with a faint drifting star layer. Focal subject is a real NASA/ESA image of Venus (Akatsuki ultraviolet or Magellan globe, uploaded from the official archive; never a look-alike), cropped so only about half of the disc enters from the right edge. To its left draw an empty dashed teal #62C2CF orbit line with nothing on it, and a few tiny muted-amber #D9A25B debris specks drifting toward the planet. The unresolved gap is the missing moon, so leave the orbit visibly empty. Headline IT ATE ITS MOON? in Inter Medium, ice-white #F2F5FF with MOON? in amber, upper left, big enough for a phone screen. Small ILLUSTRATION label in a lower corner. Mood: curious and calm, no fake threat. No extra text, no logos, no faces.",
-"accuracy_note": "Makale Venus'un ayi oldugunu gostermiyor; yalnizca ay yoklugunun ayin hic olmadigi anlamina gelmedigini modelliyor (sahne 15-16). Soru isareti ve ILLUSTRATION bu belirsizligi korur."
-},
-{
-"type": "clean",
-"headline": "TIDES ATE ITS MOON?",
-"canva_brief": "Canvas 1280x720 landscape, ground near-black #05070C with lots of empty dark space. One subject only: a real NASA Venus image (upload the official Magellan or Akatsuki image; do not generate a look-alike) emerging from the darkness as a partial crescent on the left third of the frame, dimmed to about 70 percent brightness. Draw one hairline teal #62C2CF orbit as a thin spiral curving inward toward the planet, with a single very small muted-amber #D9A25B dot on it, the hypothetical moon, plus a tiny ILLUSTRATION label. Place the headline TIDES ATE ITS MOON? in Inter Medium, ice-white #F2F5FF, in the right half, vertically centred, large enough to read at phone size. Mood: restrained, like a scientific figure. No extra text, no logos, no faces.",
-"accuracy_note": "Gelgit (carpisma degil) ayi parcalayabilir: tek makale, hipotetik ay modeli (sahne 13-14, kaynak S1); soru isareti temkin icin."
-}
-],
-"design_notes": "Yapay zeka gorseli yok. Secici -1 verdigi sahneler (1, 5, 6, 8, 9, 11, 12, 24, 30, 35, 36, 37, 38, 42, 46, 48, 49, 51, 52, 53, 54, 55, 56, 58, 62) kanalin sessiz cizgi semalariyla yapilir: #05070C zemin, hairline cizgiler (teal = konu, amber = vurgu/degisim, gri = eksen), suzulen yildiz tozu, kaynak satiri sag altta. Cizilen her ay ve yerine gecen her cizim sol ustte veya altta 'ILLUSTRATION' etiketi tasir. Sahne ozellikleri: S1 teal Venus dairesi, tek amber tik yavasca doner; S5 tablet taslagi, satir satir amber kama izleri (fotograf iddiasi yok, kaynak Wikipedia); S6 kutu izgarasi ve yukselen teal nokta; S8 iki yatay cubuk, 243 gun amber, 224.7 gun teal, sayac artar, kaynak NASA Venus fact sheet; S9 ustten gorunum, ters donus oku, 117 gun; S11 kesikli amber hipotetik ay; S12 ve S25 icine sarmal yorunge (S25 klibi gercek bir notron yildizi birlesmesi animasyonu, uzerine cizim bindirilir, bu yuzden Illustration etiketi sart); S24 iki panel, hizli donus disa ok, yavas donus ice ok; S30 ay yumurta seklinde uzar, yakin taraf oku daha uzun; S35 buyuk 243 rakami ve donen tik; S36 dalgali teal cizgi, 15 yil ekseni, amber bant yaklasik 21 dakika (aralik, nokta degil; kaynak UCLA); S37 atmosfer oklari yuzeye surtunur; S38 kucuk daire buyuge carpar, egim oku; S42 uc fren oku ve cevrilen donus oku; S46 gri alanda dar amber bant (arXiv 2608.25036); S48 ikinci carpisma cizili, tek teal gelgit oku; S49 iki acik soru parantezi; S51 bir dolu teal nokta (ONE TEAM) ve bir bos kesikli nokta (NOT YET TESTED); S52 on baski, hakem kapisi, dergi zaman cizelgesi; S53 isaretci amber kapidan gecer; S54 katmanli daire ve dagilan isi dalgalari; S55 kesikli parantez ve gerilen cizgi; S56 donus hizi ekseni, guvenli aralik teal, amber kume yavas uca; S58 genis braket daralir (kaynak SpaceDaily); S62 iki dalli yol, biri kesikli ay, biri bos yorunge. Sayilar yalniz senaryodan: 243, 224.7, 117, 17,000 km, 11,000 km, 30 milyon ile 'nearly 2 billion' (aralik olarak, yuvarlanmadi), 21 dakika, 2006-2020, 1990-1992. S14 klibi Dunya okyanus gelgiti degil, kara delik tarafindan parcalanan yildiz animasyonu: kaynak satirinda belirtilmeli, dis ses 'tides' dedigi icin etiketle yaniltici olmayacak. S31 klibi Saturn halkasi: kaynak satirina 'Saturn' yazilmali. S29, S57, S65 kucuk onizlemeli fotograflar, render oncesi tam cozunurluk kontrol edilmeli. Yer paylasimi: Illustration etiketi top/bottom, tracker sol ust, kaynak sag alt; hepsi %10 guvenli kenar icinde, en az 64 px, gerekirse yumusak koyu scrim. Kapak: ogrenilenler.md'ye gore 2-4 kelimelik eylem fiilli ifade, Dunya kuresi ve Dunya'nin Ay'i yok; ana gorsel Venus; turuncu #FF6A00 olay, teal yon."
+ "overlays": [
+  {
+   "scene_id": 1,
+   "text": "VENUS SPINS BACKWARDS",
+   "position": "center",
+   "style": "headline",
+   "in_s": 0.2,
+   "out_s": 2.0
+  },
+  {
+   "scene_id": 3,
+   "text": "NO MOON",
+   "position": "lower-third",
+   "style": "headline",
+   "in_s": 3.8,
+   "out_s": 6.5
+  },
+  {
+   "scene_id": 10,
+   "text": "ASTROPHYSICAL JOURNAL, 2026",
+   "position": "lower-third",
+   "style": "label",
+   "in_s": 0.8,
+   "out_s": 4.5
+  },
+  {
+   "scene_id": 10,
+   "text": "ILLUSTRATION",
+   "position": "top",
+   "style": "label",
+   "in_s": 4.5,
+   "out_s": 7.8
+  },
+  {
+   "scene_id": 15,
+   "text": "A CAVEAT",
+   "position": "lower-third",
+   "style": "headline",
+   "in_s": 0.4,
+   "out_s": 3.0
+  },
+  {
+   "scene_id": 17,
+   "text": "A MODEL DESTROYS A MOON. HOW?",
+   "position": "center",
+   "style": "headline",
+   "in_s": 3.5,
+   "out_s": 7.6
+  },
+  {
+   "scene_id": 18,
+   "text": "ILLUSTRATION",
+   "position": "bottom",
+   "style": "label",
+   "in_s": 0.5,
+   "out_s": 8.5
+  },
+  {
+   "scene_id": 27,
+   "text": "THE ROCHE LIMIT",
+   "position": "lower-third",
+   "style": "headline",
+   "in_s": 3.0,
+   "out_s": 6.8
+  },
+  {
+   "scene_id": 28,
+   "text": "ABOUT 17,000 KM FROM CENTRE",
+   "position": "center",
+   "style": "number",
+   "in_s": 1.5,
+   "out_s": 5.6
+  },
+  {
+   "scene_id": 31,
+   "text": "SATURN'S RINGS — FOR COMPARISON",
+   "position": "lower-third",
+   "style": "label",
+   "in_s": 0.6,
+   "out_s": 7.6
+  },
+  {
+   "scene_id": 34,
+   "text": "GOLDSTONE, 2006 TO 2020",
+   "position": "lower-third",
+   "style": "label",
+   "in_s": 3.0,
+   "out_s": 6.8
+  },
+  {
+   "scene_id": 40,
+   "text": "MAGELLAN 1990 TO 1992",
+   "position": "lower-third",
+   "style": "label",
+   "in_s": 1.0,
+   "out_s": 5.5
+  },
+  {
+   "scene_id": 41,
+   "text": "STORY TWO",
+   "position": "lower-third",
+   "style": "headline",
+   "in_s": 0.4,
+   "out_s": 3.0
+  },
+  {
+   "scene_id": 59,
+   "text": "DATES NOT CONFIRMED",
+   "position": "lower-third",
+   "style": "label",
+   "in_s": 3.5,
+   "out_s": 6.8
+  },
+  {
+   "scene_id": 59,
+   "text": "ILLUSTRATION",
+   "position": "top",
+   "style": "label",
+   "in_s": 0.4,
+   "out_s": 6.8
+  },
+  {
+   "scene_id": 60,
+   "text": "A POSSIBLE STORY, NOT A VERDICT",
+   "position": "center",
+   "style": "headline",
+   "in_s": 3.0,
+   "out_s": 7.6
+  },
+  {
+   "scene_id": 63,
+   "text": "THREE POSSIBLE ROUTES",
+   "position": "lower-third",
+   "style": "headline",
+   "in_s": 5.0,
+   "out_s": 9.5
+  },
+  {
+   "scene_id": 63,
+   "text": "ILLUSTRATION",
+   "position": "top",
+   "style": "label",
+   "in_s": 0.4,
+   "out_s": 9.5
+  },
+  {
+   "scene_id": 65,
+   "text": "LOST MOON OR NEVER A MOON?",
+   "position": "center",
+   "style": "headline",
+   "in_s": 0.8,
+   "out_s": 4.6
+  }
+ ],
+ "evidence_tracker": [
+  {
+   "scene_id": 8,
+   "count": 1,
+   "label": "DAY LONGER THAN YEAR"
+  },
+  {
+   "scene_id": 18,
+   "count": 2,
+   "label": "TIDES LINK SPIN, ORBIT"
+  },
+  {
+   "scene_id": 24,
+   "count": 3,
+   "label": "THE ONE RULE"
+  },
+  {
+   "scene_id": 33,
+   "count": 4,
+   "label": "SPINS BACKWARDS, WHY UNKNOWN"
+  }
+ ],
+ "thumbnail": {
+  "headline": "IT ATE ITS MOON?",
+  "layout": "16:9. Sagda bulutlu Venus yakin plan (gercek NASA/ESA Venus goruntusu, Magellan veya Akatsuki/Galileo tabanli; Dunya kuresi ve Dunya'nin Ay'i YOK). Solda kucuk, acikca cizim oldugu belli gri bir ay Roche sinirini gecip ince turuncu bir enkaz yayina donusur ve Venus'a akar; ince teal ok yonu gosterir. Metin sol ustte, 3 satir veya 2 satir, buyuk harf: 'IT ATE ITS' beyaz, 'MOON?' turuncu vurgulu. Sol alt kosede kucuk 'ILLUSTRATION' etiketi. Cok bos koyu alan, telefonda okunur.",
+  "image_prompt": "Compositing brief, no AI-generated planet: real NASA/ESA image of cloud-wrapped Venus filling the right half on near-black #05070C ground with drifting star dust; on the left a simple flat vector drawing of a small grey rocky moon being drawn out into a thin glowing orange arc of debris flowing toward the planet, a hairline teal arrow showing the direction; lots of dark negative space top left; no text, no logos, no faces.",
+  "text_color": "#F2F5FF",
+  "accent_color": "#FF6A00"
+ },
+ "cover_concepts": [
+  {
+   "type": "number",
+   "headline": "IT CROSSED 17,000 KM?",
+   "canva_brief": "Canvas 1280x720 landscape, ground near-black #05070C. The one figure is 17,000 km: the Roche limit for Venus, measured from the planet's centre, as stated in the script. Place a real NASA Magellan radar globe of Venus (upload the official image from NASA's image library; do not generate a look-alike) in the lower right at about 40 percent of the frame height, with a thin dashed muted-amber #D9A25B ring drawn around it and a hairline teal #62C2CF line from the centre to the ring. Put the headline IT CROSSED 17,000 KM? top left in Inter Medium, ice-white #F2F5FF, with 17,000 KM in amber, large enough to read at phone size. Add a tiny grey moon dot on the ring, clearly drawn, with a small label ILLUSTRATION. Mood: quiet, precise, scientific figure rather than poster. No extra text, no logos, no faces.",
+   "accuracy_note": "17.000 km: Venus icin Roche siniri, gezegenin merkezinden (senaryo sahne 28, kaynak S4); ay hipotetik, soru isareti ve ILLUSTRATION etiketi bu yuzden var."
+  },
+  {
+   "type": "mystery",
+   "headline": "IT ATE ITS MOON?",
+   "canva_brief": "Canvas 1280x720 landscape, ground near-black #05070C with a faint drifting star layer. Focal subject is a real NASA/ESA image of Venus (Akatsuki ultraviolet or Magellan globe, uploaded from the official archive; never a look-alike), cropped so only about half of the disc enters from the right edge. To its left draw an empty dashed teal #62C2CF orbit line with nothing on it, and a few tiny muted-amber #D9A25B debris specks drifting toward the planet. The unresolved gap is the missing moon, so leave the orbit visibly empty. Headline IT ATE ITS MOON? in Inter Medium, ice-white #F2F5FF with MOON? in amber, upper left, big enough for a phone screen. Small ILLUSTRATION label in a lower corner. Mood: curious and calm, no fake threat. No extra text, no logos, no faces.",
+   "accuracy_note": "Makale Venus'un ayi oldugunu gostermiyor; yalnizca ay yoklugunun ayin hic olmadigi anlamina gelmedigini modelliyor (sahne 15-16). Soru isareti ve ILLUSTRATION bu belirsizligi korur."
+  },
+  {
+   "type": "clean",
+   "headline": "TIDES ATE ITS MOON?",
+   "canva_brief": "Canvas 1280x720 landscape, ground near-black #05070C with lots of empty dark space. One subject only: a real NASA Venus image (upload the official Magellan or Akatsuki image; do not generate a look-alike) emerging from the darkness as a partial crescent on the left third of the frame, dimmed to about 70 percent brightness. Draw one hairline teal #62C2CF orbit as a thin spiral curving inward toward the planet, with a single very small muted-amber #D9A25B dot on it, the hypothetical moon, plus a tiny ILLUSTRATION label. Place the headline TIDES ATE ITS MOON? in Inter Medium, ice-white #F2F5FF, in the right half, vertically centred, large enough to read at phone size. Mood: restrained, like a scientific figure. No extra text, no logos, no faces.",
+   "accuracy_note": "Gelgit (carpisma degil) ayi parcalayabilir: tek makale, hipotetik ay modeli (sahne 13-14, kaynak S1); soru isareti temkin icin."
+  }
+ ],
+ "design_notes": "Yapay zeka gorseli yok. Secici -1 verdigi sahneler (1, 5, 6, 8, 9, 11, 12, 24, 30, 35, 36, 37, 38, 42, 46, 48, 49, 51, 52, 53, 54, 55, 56, 58, 62) kanalin sessiz cizgi semalariyla yapilir: #05070C zemin, hairline cizgiler (teal = konu, amber = vurgu/degisim, gri = eksen), suzulen yildiz tozu, kaynak satiri sag altta. Cizilen her ay ve yerine gecen her cizim sol ustte veya altta 'ILLUSTRATION' etiketi tasir. Sahne ozellikleri: S1 teal Venus dairesi, tek amber tik yavasca doner; S5 tablet taslagi, satir satir amber kama izleri (fotograf iddiasi yok, kaynak Wikipedia); S6 kutu izgarasi ve yukselen teal nokta; S8 iki yatay cubuk, 243 gun amber, 224.7 gun teal, sayac artar, kaynak NASA Venus fact sheet; S9 ustten gorunum, ters donus oku, 117 gun; S11 kesikli amber hipotetik ay; S12 ve S25 icine sarmal yorunge (S25 klibi gercek bir notron yildizi birlesmesi animasyonu, uzerine cizim bindirilir, bu yuzden Illustration etiketi sart); S24 iki panel, hizli donus disa ok, yavas donus ice ok; S30 ay yumurta seklinde uzar, yakin taraf oku daha uzun; S35 buyuk 243 rakami ve donen tik; S36 dalgali teal cizgi, 15 yil ekseni, amber bant yaklasik 21 dakika (aralik, nokta degil; kaynak UCLA); S37 atmosfer oklari yuzeye surtunur; S38 kucuk daire buyuge carpar, egim oku; S42 uc fren oku ve cevrilen donus oku; S46 gri alanda dar amber bant (arXiv 2608.25036); S48 ikinci carpisma cizili, tek teal gelgit oku; S49 iki acik soru parantezi; S51 bir dolu teal nokta (ONE TEAM) ve bir bos kesikli nokta (NOT YET TESTED); S52 on baski, hakem kapisi, dergi zaman cizelgesi; S53 isaretci amber kapidan gecer; S54 katmanli daire ve dagilan isi dalgalari; S55 kesikli parantez ve gerilen cizgi; S56 donus hizi ekseni, guvenli aralik teal, amber kume yavas uca; S58 genis braket daralir (kaynak SpaceDaily); S62 iki dalli yol, biri kesikli ay, biri bos yorunge. Sayilar yalniz senaryodan: 243, 224.7, 117, 17,000 km, 11,000 km, 30 milyon ile 'nearly 2 billion' (aralik olarak, yuvarlanmadi), 21 dakika, 2006-2020, 1990-1992. S14 klibi Dunya okyanus gelgiti degil, kara delik tarafindan parcalanan yildiz animasyonu: kaynak satirinda belirtilmeli, dis ses 'tides' dedigi icin etiketle yaniltici olmayacak. S31 klibi Saturn halkasi: kaynak satirina 'Saturn' yazilmali. S29, S57, S65 kucuk onizlemeli fotograflar, render oncesi tam cozunurluk kontrol edilmeli. Yer paylasimi: Illustration etiketi top/bottom, tracker sol ust, kaynak sag alt; hepsi %10 guvenli kenar icinde, en az 64 px, gerekirse yumusak koyu scrim. Kapak: ogrenilenler.md'ye gore 2-4 kelimelik eylem fiilli ifade, Dunya kuresi ve Dunya'nin Ay'i yok; ana gorsel Venus; turuncu #FF6A00 olay, teal yon.\n[Editör, render öncesi] Diyagram sahnelerindeki yinelenen ekran yazıları kaldırıldı (şema kendi etiketlerini çizer). Sahne 31: 'SATURN'S RINGS — FOR COMPARISON'."
 }

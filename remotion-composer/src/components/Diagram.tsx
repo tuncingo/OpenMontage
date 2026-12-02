@@ -1,6 +1,7 @@
 import React from "react";
 import { AbsoluteFill, useCurrentFrame, useVideoConfig } from "remotion";
 import { AMBER, GREY, INK, TEAL, WHITE, Txt as BaseTxt, prog } from "./Schematic";
+import { DiagramVenus } from "./DiagramVenus";
 
 /** When true (vertical Shorts) the small in-diagram labels are not drawn: the headline is set big by DiagramVertical. */
 const QuietCtx = React.createContext(false);
@@ -18,7 +19,8 @@ export type DiagramLayout =
   | "arrival" | "sphere" | "crater_streaks" | "crater_section" | "panels" | "orbits_pair" | "fault_rubble"
   | "table" | "orbiter_camera" | "layers" | "orbiters_beside" | "laser" | "outline_compare" | "tick"
   | "hollow_shift" | "orbiters_apart" | "labels3"
-  | "pie" | "growth3" | "timeline" | "trenches" | "contract" | "two_frames" | "planet_question" | "cone";
+  | "pie" | "growth3" | "timeline" | "trenches" | "contract" | "two_frames" | "planet_question" | "cone"
+  | "v_spin" | "v_bars" | "v_tablet" | "v_moon" | "v_wiggle" | "v_atmos" | "v_forces" | "v_grid" | "v_dots" | "v_steps" | "v_bracket" | "v_range";
 
 export interface DiagramSpec {
   kind: "diagram";
@@ -570,6 +572,7 @@ export const Diagram: React.FC<{ spec: DiagramSpec; transparent?: boolean }> = (
       {L === "two_frames" ? <TwoFrames spec={spec} /> : null}
       {L === "planet_question" ? <PlanetQuestion spec={spec} /> : null}
       {L === "cone" ? <Cone spec={spec} /> : null}
+      {typeof L === "string" && L.startsWith("v_") ? <DiagramVenus spec={spec as { layout: string }} /> : null}
     </Frame>
   );
 };

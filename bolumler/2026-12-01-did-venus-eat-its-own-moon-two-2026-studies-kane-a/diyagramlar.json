@@ -1,0 +1,274 @@
+{
+ "1": {
+  "layout": "v_spin",
+  "dir": "retro",
+  "label": "VENUS",
+  "illustration": true
+ },
+ "5": {
+  "layout": "v_tablet",
+  "variant": "tablet",
+  "label": "THE VENUS TABLET",
+  "caption": "7TH CENTURY BC COPIES",
+  "illustration": true,
+  "credit": "Source: Wikipedia (Venus tablet of Ammisaduqa)"
+ },
+ "6": {
+  "layout": "v_tablet",
+  "variant": "codex",
+  "label": "THE DRESDEN CODEX",
+  "illustration": true,
+  "credit": "Source: Wikipedia (Dresden Codex)"
+ },
+ "8": {
+  "layout": "v_bars",
+  "label": "SPIN VS ORBIT",
+  "bars": [
+   {
+    "label": "SPIN",
+    "text": "ABOUT 243 DAYS",
+    "len": 1.0,
+    "color": "amber"
+   },
+   {
+    "label": "ORBIT",
+    "text": "ABOUT 225 DAYS",
+    "len": 0.926,
+    "color": "teal"
+   }
+  ],
+  "credit": "Source: NASA Venus fact sheet"
+ },
+ "9": {
+  "layout": "v_spin",
+  "dir": "retro",
+  "sunrise": true,
+  "numeral": "117",
+  "caption": "DAYS BETWEEN SUNRISES",
+  "illustration": true,
+  "credit": "Source: NASA Venus fact sheet"
+ },
+ "11": {
+  "layout": "v_moon",
+  "mode": "hypo",
+  "label": "IF IT EXISTED",
+  "illustration": true
+ },
+ "12": {
+  "layout": "v_moon",
+  "mode": "spiral",
+  "turns": 1.5,
+  "label": "DOOMED MOONS",
+  "illustration": true
+ },
+ "13": {
+  "layout": "timeline",
+  "label": "HOW LONG IT LASTS",
+  "ticks": [
+   {
+    "label": "ABOUT 30 MILLION",
+    "at": 0.12
+   },
+   {
+    "label": "NEARLY 2 BILLION",
+    "at": 0.88
+   }
+  ],
+  "span": {
+   "from": 0.12,
+   "to": 0.88,
+   "label": "YEARS",
+   "color": "amber"
+  },
+  "credit": "Source: Kane et al. 2026"
+ },
+ "14": {
+  "layout": "v_moon",
+  "mode": "tides",
+  "label": "TIDES",
+  "illustration": true
+ },
+ "23": {
+  "layout": "v_grid",
+  "caption": "MANY SPINS · MANY MOON MASSES",
+  "label": "THE MODEL RUNS"
+ },
+ "24": {
+  "layout": "v_moon",
+  "mode": "pushpull",
+  "label": "ONE RULE",
+  "illustration": true
+ },
+ "25": {
+  "layout": "v_moon",
+  "mode": "spiral",
+  "turns": 3,
+  "label": "IT SPIRALS DOWN",
+  "illustration": true
+ },
+ "29": {
+  "layout": "v_moon",
+  "mode": "roche",
+  "label": "THE ROCHE LIMIT",
+  "credit": "Source: arXiv 2608.25036"
+ },
+ "30": {
+  "layout": "v_moon",
+  "mode": "stretch",
+  "label": "TORN APART",
+  "illustration": true
+ },
+ "32": {
+  "layout": "v_spin",
+  "dir": "retro",
+  "slow": true,
+  "ask": "?",
+  "label": "WHY SLOW DOWN?",
+  "illustration": true
+ },
+ "35": {
+  "layout": "v_spin",
+  "dir": "retro",
+  "numeral": "243",
+  "caption": "DAYS PER TURN",
+  "label": "TODAY",
+  "credit": "Source: NASA Venus fact sheet"
+ },
+ "36": {
+  "layout": "v_wiggle",
+  "label": "IT IS NOT STEADY",
+  "credit": "Source: UCLA / Goldstone radar"
+ },
+ "37": {
+  "layout": "v_atmos",
+  "label": "THE ATMOSPHERE",
+  "illustration": true
+ },
+ "38": {
+  "layout": "v_moon",
+  "mode": "impact",
+  "label": "STORY ONE",
+  "illustration": true
+ },
+ "42": {
+  "layout": "v_forces",
+  "label": "STORY TWO",
+  "illustration": true
+ },
+ "45": {
+  "layout": "v_moon",
+  "mode": "twojobs",
+  "label": "TWO JOBS",
+  "illustration": true
+ },
+ "46": {
+  "layout": "v_grid",
+  "band": true,
+  "caption": "A NARROW REGION",
+  "label": "WHERE IT WORKS",
+  "credit": "Source: arXiv 2608.25036"
+ },
+ "48": {
+  "layout": "v_moon",
+  "mode": "noimpact",
+  "label": "NO SECOND HIT NEEDED",
+  "illustration": true
+ },
+ "49": {
+  "layout": "v_bracket",
+  "mode": "open2",
+  "left": "ORIGIN",
+  "right": "FLIP",
+  "label": "STILL OPEN",
+  "illustration": true
+ },
+ "51": {
+  "layout": "v_dots",
+  "label": "ONE STUDY, ONE TEAM"
+ },
+ "52": {
+  "layout": "v_steps",
+  "reach": 0,
+  "label": "PREPRINT FIRST",
+  "nodes": [
+   {
+    "label": "PREPRINT",
+    "color": "amber"
+   },
+   {
+    "label": "PEER REVIEW",
+    "color": "grey"
+   },
+   {
+    "label": "JOURNAL",
+    "color": "grey"
+   }
+  ]
+ },
+ "53": {
+  "layout": "v_steps",
+  "reach": 2,
+  "label": "THEN REVIEW",
+  "nodes": [
+   {
+    "label": "PREPRINT",
+    "color": "grey"
+   },
+   {
+    "label": "PEER REVIEW",
+    "color": "amber"
+   },
+   {
+    "label": "JOURNAL",
+    "color": "teal"
+   },
+   {
+    "label": "REPEATED?",
+    "dashed": true,
+    "color": "grey"
+   }
+  ]
+ },
+ "54": {
+  "layout": "v_forces",
+  "mode": "heat",
+  "label": "A KEY UNKNOWN",
+  "illustration": true
+ },
+ "55": {
+  "layout": "v_bracket",
+  "mode": "tension",
+  "label": "THE PAPER'S OWN CAVEAT"
+ },
+ "56": {
+  "layout": "v_range",
+  "label": "AT THE EDGE",
+  "credit": "Source: arXiv 2608.25036"
+ },
+ "57": {
+  "layout": "planet_question",
+  "mark": "?",
+  "label": "WHAT COULD TEST IT?",
+  "sub": "NOT A MOON. THERE IS NONE TO FIND."
+ },
+ "58": {
+  "layout": "v_bracket",
+  "mode": "narrow",
+  "label": "NARROWING THE STORIES",
+  "illustration": true
+ },
+ "61": {
+  "layout": "labels3",
+  "items": [
+   "NO MOON",
+   "A LONG DAY",
+   "SPINS BACKWARDS"
+  ]
+ },
+ "62": {
+  "layout": "v_moon",
+  "mode": "fork",
+  "label": "TWO POSSIBLE STORIES",
+  "illustration": true
+ }
+}

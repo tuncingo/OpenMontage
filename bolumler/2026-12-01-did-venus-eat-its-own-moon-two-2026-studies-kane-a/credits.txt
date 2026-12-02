@@ -1,7 +1,5 @@
 Image & video credits:
 NASA's Scientific Visualization Studio — SVS-12735
-NASA's Scientific Visualization Studio — SVS-12740
-NASA's Scientific Visualization Studio — SVS-13805
 NASA's Scientific Visualization Studio — SVS-14095
 NASA's Scientific Visualization Studio — SVS-14658
 NASA's Scientific Visualization Studio — SVS-20308
@@ -21,10 +19,11 @@ NASA/HQ — Earth Views from the International Space Station
 NASA/HQ — NASA's Return to Venus
 NASA/HQ — The Webb Space Telescope’s New Look at a “Star Factory” on This Week @NASA – October 21, 2022
 NASA/JPL — PIA00008
+NASA/JPL — PIA00071
+NASA/JPL — PIA00112
 NASA/JPL — PIA00124
 NASA/JPL — PIA00252
 NASA/JPL — PIA00481
-NASA/JPL — PIA01544
 NASA/JPL — PIA19645
 NASA/JPL — PIA23214
 NASA/JPL — PIA23791

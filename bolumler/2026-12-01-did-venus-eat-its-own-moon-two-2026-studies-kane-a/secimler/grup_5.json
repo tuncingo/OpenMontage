@@ -1,93 +1,119 @@
 {
-  "selections": [
-    {
-      "scene_id": 51,
-      "chosen": -1,
-      "fit_score": 2,
-      "reason": "Sahne iki noktalı bir diyagram istiyor; adaylardaki Venüs fotoğrafları (Idunn Mons, Magellan küresi, Triton) bu fikri karşılamıyor.",
-      "issues": ["Nokta diyagramı için uygun arşiv görseli yok; diagram fallback kullanılmalı."]
-    },
-    {
-      "scene_id": 52,
-      "chosen": -1,
-      "fit_score": 1,
-      "reason": "Ön baskı, hakem kapısı ve dergi sürecini gösteren zaman çizelgesi için adaylar yalnızca Magellan küresel görünümleri.",
-      "issues": ["Zaman çizelgesi için arşiv görseli yok; diagram fallback kullanılmalı."]
-    },
-    {
-      "scene_id": 53,
-      "chosen": -1,
-      "fit_score": 2,
-      "reason": "Video adayları Hubble'ın uzay mekiğiyle yakalanması ve SVS başlık kartlarıdır; hakem sürecini anlatan uzman ikonuyla ilgisizdir.",
-      "issues": ["HST yakalama klipleri konuyla ilgisiz.", "SVS 'Hubble and Roman' ve 'Giant Cosmic Cat' önizlemelerinde büyük metin var, kullanılamaz.", "Diagram/ikon yedeği kullanılmalı."]
-    },
-    {
-      "scene_id": 54,
-      "chosen": -1,
-      "fit_score": 3,
-      "reason": "Venüs iç yapısının ısı dağılımını gösteren kesit yok; en yakın aday Callisto kesiti ama farklı bir cisim olduğu için yanıltıcı olur.",
-      "issues": ["Venüs iç kesiti için uygun görsel yok; Callisto kesiti (PIA01478) farklı cisim olduğu için seçilmedi.", "Diagram fallback kullanılmalı."]
-    },
-    {
-      "scene_id": 55,
-      "chosen": -1,
-      "fit_score": 2,
-      "reason": "Video adaylarının ikisi de büyük başlık metni taşıyor ya da Jüpiter gösteriyor; fotoğraflar soru parantezi ve gerilim çizgisi fikrine uymuyor.",
-      "issues": ["Video adaylarında baskın metin (SVS live shots) veya yanlış gezegen (Planetary Fantasia) var.", "Ushas Mons (PIA00272) ve Lada radar fotoğrafı soyut sahneye uymuyor.", "Diagram fallback kullanılmalı."]
-    },
-    {
-      "scene_id": 56,
-      "chosen": -1,
-      "fit_score": 3,
-      "reason": "Adaylar Magellan 3B perspektif görünümleri; dönme hızı ve güvenli aralık eksenli grafiğin yerine geçmiyor.",
-      "issues": ["Dönme hızı grafiği için arşiv görseli yok; diagram fallback kullanılmalı."]
-    },
-    {
-      "scene_id": 57,
-      "chosen": 3,
-      "focus_x": 0.4,
-      "fit_score": 6,
-      "reason": "Venüs'ün karanlık uzaydaki ince hilali (Hubble UV, PIA01544) sahnenin yalnız gezegen ve boş uzay fikrine uyuyor; uygun klip olmadığı için fotoğraf yedeği seçildi.",
-      "issues": ["Uygun video adayı yok; fotoğraf kullanıldı.", "Önizleme küçük (yaklaşık 170x250 piksel); orijinal çözünürlük render öncesi kontrol edilmeli.", "Yavaş geri çekilme için Ken Burns uygulanmalı."]
-    },
-    {
-      "scene_id": 58,
-      "chosen": -1,
-      "fit_score": 2,
-      "reason": "Adaylar uydu paneli fotoğrafları, Izlanda saha görüntüleri ve bir Magellan sanat konsepti; parametre braketinin daralmasını gösteren diagrama uymuyor.",
-      "issues": ["Parametre braketi diagramı için uygun görsel yok; diagram fallback kullanılmalı."]
-    },
-    {
-      "scene_id": 59,
-      "chosen": 0,
-      "focus_x": 0.5,
-      "start_s": 6.0,
-      "fit_score": 6,
-      "reason": "NASA'nın Venüs görevleri animasyonu (DAVINCI ve VERITAS) uzay aracının Venüs'e gidişini anlatıyor; 1920x1080, 91.8 sn.",
-      "issues": ["Klibin başında 'VENUS' başlık kartı var; start_s 6 sn ile geçildi, render öncesi başlık süresi doğrulanmalı.", "Videoda ilerleyen bölümde uzay aracı animasyonu olup olmadığı kontrol edilmeli."]
-    },
-    {
-      "scene_id": 60,
-      "chosen": 0,
-      "focus_x": 0.55,
-      "fit_score": 7,
-      "reason": "Webb 'Star Factory' klibi parlak ve renkli bir kozmik bulutsu gösteriyor; sakin tonuyla sahnenin kapanışa hazırlığına uyuyor (1920x1080, 100.9 sn).",
-      "issues": ["Klip bir NASA haber programının parçası; render öncesi alt yazı veya logo olup olmadığı kontrol edilmeli."]
-    },
-    {
-      "scene_id": 61,
-      "chosen": 2,
-      "focus_x": 0.55,
-      "fit_score": 6,
-      "reason": "Venüs'ün iyonosfer akışlarıyla parlayan kuyruklu görüntüsü kapanış için yalnız gezegen hissi veriyor (1280x720, 200.3 sn).",
-      "issues": ["Klip 1280x720 eşiğinde; 1920x1080 değil.", "Venüs diski kadrajın ortasında; focus 0.55 ile ortalandı."]
-    },
-    {
-      "scene_id": 62,
-      "chosen": -1,
-      "fit_score": 3,
-      "reason": "Adaylar Mariner 10 Venüs görüntüsü ve Merkür fotoğrafları; iki dallı yol (Ay ile gelgit ve Ay yok) diyagramını karşılamıyor.",
-      "issues": ["İki dallı yol diyagramı için uygun arşiv görseli yok; diagram fallback kullanılmalı."]
-    }
-  ]
+ "selections": [
+  {
+   "scene_id": 51,
+   "chosen": -1,
+   "fit_score": 2,
+   "reason": "Sahne iki noktalı bir diyagram istiyor; adaylardaki Venüs fotoğrafları (Idunn Mons, Magellan küresi, Triton) bu fikri karşılamıyor.",
+   "issues": [
+    "Nokta diyagramı için uygun arşiv görseli yok; diagram fallback kullanılmalı."
+   ]
+  },
+  {
+   "scene_id": 52,
+   "chosen": -1,
+   "fit_score": 1,
+   "reason": "Ön baskı, hakem kapısı ve dergi sürecini gösteren zaman çizelgesi için adaylar yalnızca Magellan küresel görünümleri.",
+   "issues": [
+    "Zaman çizelgesi için arşiv görseli yok; diagram fallback kullanılmalı."
+   ]
+  },
+  {
+   "scene_id": 53,
+   "chosen": -1,
+   "fit_score": 2,
+   "reason": "Video adayları Hubble'ın uzay mekiğiyle yakalanması ve SVS başlık kartlarıdır; hakem sürecini anlatan uzman ikonuyla ilgisizdir.",
+   "issues": [
+    "HST yakalama klipleri konuyla ilgisiz.",
+    "SVS 'Hubble and Roman' ve 'Giant Cosmic Cat' önizlemelerinde büyük metin var, kullanılamaz.",
+    "Diagram/ikon yedeği kullanılmalı."
+   ]
+  },
+  {
+   "scene_id": 54,
+   "chosen": -1,
+   "fit_score": 3,
+   "reason": "Venüs iç yapısının ısı dağılımını gösteren kesit yok; en yakın aday Callisto kesiti ama farklı bir cisim olduğu için yanıltıcı olur.",
+   "issues": [
+    "Venüs iç kesiti için uygun görsel yok; Callisto kesiti (PIA01478) farklı cisim olduğu için seçilmedi.",
+    "Diagram fallback kullanılmalı."
+   ]
+  },
+  {
+   "scene_id": 55,
+   "chosen": -1,
+   "fit_score": 2,
+   "reason": "Video adaylarının ikisi de büyük başlık metni taşıyor ya da Jüpiter gösteriyor; fotoğraflar soru parantezi ve gerilim çizgisi fikrine uymuyor.",
+   "issues": [
+    "Video adaylarında baskın metin (SVS live shots) veya yanlış gezegen (Planetary Fantasia) var.",
+    "Ushas Mons (PIA00272) ve Lada radar fotoğrafı soyut sahneye uymuyor.",
+    "Diagram fallback kullanılmalı."
+   ]
+  },
+  {
+   "scene_id": 56,
+   "chosen": -1,
+   "fit_score": 3,
+   "reason": "Adaylar Magellan 3B perspektif görünümleri; dönme hızı ve güvenli aralık eksenli grafiğin yerine geçmiyor.",
+   "issues": [
+    "Dönme hızı grafiği için arşiv görseli yok; diagram fallback kullanılmalı."
+   ]
+  },
+  {
+   "scene_id": 57,
+   "chosen": -1,
+   "focus_x": 0.4,
+   "fit_score": 6,
+   "reason": "Editör kararı (render öncesi düzeltme): şematik Diagram",
+   "issues": []
+  },
+  {
+   "scene_id": 58,
+   "chosen": -1,
+   "fit_score": 2,
+   "reason": "Adaylar uydu paneli fotoğrafları, Izlanda saha görüntüleri ve bir Magellan sanat konsepti; parametre braketinin daralmasını gösteren diagrama uymuyor.",
+   "issues": [
+    "Parametre braketi diagramı için uygun görsel yok; diagram fallback kullanılmalı."
+   ]
+  },
+  {
+   "scene_id": 59,
+   "chosen": 0,
+   "focus_x": 0.5,
+   "start_s": 6.0,
+   "fit_score": 6,
+   "reason": "NASA'nın Venüs görevleri animasyonu (DAVINCI ve VERITAS) uzay aracının Venüs'e gidişini anlatıyor; 1920x1080, 91.8 sn.",
+   "issues": [
+    "Klibin başında 'VENUS' başlık kartı var; start_s 6 sn ile geçildi, render öncesi başlık süresi doğrulanmalı.",
+    "Videoda ilerleyen bölümde uzay aracı animasyonu olup olmadığı kontrol edilmeli."
+   ]
+  },
+  {
+   "scene_id": 60,
+   "chosen": 0,
+   "focus_x": 0.55,
+   "fit_score": 7,
+   "reason": "Webb 'Star Factory' klibi parlak ve renkli bir kozmik bulutsu gösteriyor; sakin tonuyla sahnenin kapanışa hazırlığına uyuyor (1920x1080, 100.9 sn).",
+   "issues": [
+    "Klip bir NASA haber programının parçası; render öncesi alt yazı veya logo olup olmadığı kontrol edilmeli."
+   ]
+  },
+  {
+   "scene_id": 61,
+   "chosen": -1,
+   "focus_x": 0.55,
+   "fit_score": 6,
+   "reason": "Editör kararı (yinelenen görsel / zayıf eşleşme düzeltmesi)",
+   "issues": []
+  },
+  {
+   "scene_id": 62,
+   "chosen": -1,
+   "fit_score": 3,
+   "reason": "Adaylar Mariner 10 Venüs görüntüsü ve Merkür fotoğrafları; iki dallı yol (Ay ile gelgit ve Ay yok) diyagramını karşılamıyor.",
+   "issues": [
+    "İki dallı yol diyagramı için uygun arşiv görseli yok; diagram fallback kullanılmalı."
+   ]
+  }
+ ]
 }
