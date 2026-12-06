@@ -863,6 +863,32 @@ def short_araligi(sh):
     return None
 
 
+def ilk_sahne_parlakligi(d, sh, ilk):
+    """Short'un ilk sahnesinin görselinin ortalama parlaklığı (luma 0-255): sahnenin kendi fotoğrafı/klibi; şematik sahnede arkasına
+    konan görsel (shorts_plani `first_backdrop_scene`, yoksa backdrops.json). (luma, kaynak adı) ya da (None, None)."""
+    sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
+    import kurul_luma
+
+    def asset(sid):
+        bul = sorted(glob.glob(os.path.join(d, "assets", f"scene_{int(sid):03d}.*")))
+        return bul[0] if bul else None
+
+    kaynak, carpan = asset(ilk), 1.0
+    if not kaynak:
+        bid = sh.get("first_backdrop_scene")
+        if not bid:
+            bp = os.path.join(d, "backdrops.json")
+            bid = oku_json(bp).get(str(ilk)) if os.path.exists(bp) else None
+        kaynak = asset(bid) if bid else None
+        carpan = 0.95  # şablonda ilk sahnenin arka plan görseli yalnızca hafif karartılır (RebelShort BACKDROP_DIM_FIRST)
+    if not kaynak:
+        return None, None
+    try:
+        return kurul_luma.gorsel_luma(kaynak) * carpan, os.path.basename(kaynak)
+    except (RuntimeError, ValueError):
+        return None, None
+
+
 def cmd_shorts_kontrol(kod):
     """Her Short: ardışık sahne aralığı, cümle başında başlayıp cümle sonunda bitmeli; süre sınırları; kanca metni."""
     d = bolum(kod)
@@ -892,9 +918,18 @@ def cmd_shorts_kontrol(kod):
         if sure < a["short_min_s"]:
             hatalar.append(f"Short {n}: ~{sure:.0f} sn — en az {a['short_min_s']} sn olmalı")
         elif sure > a["short_max_s"]:
-            hatalar.append(f"Short {n}: ~{sure:.0f} sn — en çok {a['short_max_s']} sn olmalı (render anlatıya göre biraz uzatabilir)")
-        elif sure > a["short_max_s"] - 4:
-            uyarilar.append(f"Short {n}: ~{sure:.0f} sn — sınıra yakın, render uzatırsa 60 sn'yi aşabilir")
+            hatalar.append(f"Short {n}: ~{sure:.0f} sn — 55 sn üstü kabul edilmez (en çok {a['short_max_s']} sn; render anlatıya göre biraz uzatabilir). Kesimi kısalt")
+        elif sure > a["short_major_s"]:
+            uyarilar.append(f"Short {n}: ~{sure:.0f} sn — 50 sn üstü MAJOR sayılır; hedef {a['short_target_min_s']}-{a['short_target_max_s']} sn (kanal/ogrenilenler.md C-c)")
+        elif sure > a["short_target_max_s"]:
+            uyarilar.append(f"Short {n}: ~{sure:.0f} sn — hedef {a['short_target_min_s']}-{a['short_target_max_s']} sn'nin üstünde")
+        elif sure < a["short_target_min_s"]:
+            uyarilar.append(f"Short {n}: ~{sure:.0f} sn — hedef {a['short_target_min_s']}-{a['short_target_max_s']} sn'nin altında")
+        ilk_luma, ilk_kaynak = ilk_sahne_parlakligi(d, sh, ilk)
+        if ilk_luma is not None and ilk_luma < a["short_first_frame_min_luma"]:
+            hatalar.append(f"Short {n}: ilk sahne ({ilk}) koyu — {ilk_kaynak} luma {ilk_luma:.0f} < {a['short_first_frame_min_luma']:g}. "
+                           f"Parlak bir görselle başlayan başka bir başlangıç sahnesi seç ya da shorts_plani.json'da bu Short'a "
+                           f"\"first_backdrop_scene\": <parlak sahne no> ver (kanal/ogrenilenler.md C-a)")
         hook = (sh.get("hook") or {}).get("text", "")
         if not hook.strip():
             hatalar.append(f"Short {n}: hook.text yok (ilk 2 sn için rakam ya da kısa iddia)")

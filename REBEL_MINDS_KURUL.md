@@ -47,7 +47,7 @@ son_kontrol_raporu.md  final check report (generated)
 
 ## Render tools
 Narrator voice: Kokoro `bm_lewis`, speed 0.9, en-gb (sentence gap ~0.35 s, paragraph gap ~0.7 s, -14 LUFS); settings in `kanal/ayarlar.json`, details in `kanal/stil_rehberi.md`. Shorts reuse the episode's narration, so they carry the same voice.
-`tools/kurul_render_props.py <kod>` builds the Remotion props for the episode (video clips, narration at -14 LUFS, music ~20 dB under it); `tools/kurul_shorts.py <kod>` renders the Shorts with the `RebelShort` composition. Rendered `*.mp4`, `shorts/` and `renders/` are git-ignored.
+`tools/kurul_luma.py <short.mp4>` measures the mean luma of a Short's first frame (threshold `short_first_frame_min_luma` in `kanal/ayarlar.json`; lessons in `kanal/ogrenilenler.md` section C); `/shorts` runs it after rendering. `tools/kurul_render_props.py <kod>` builds the Remotion props for the episode (video clips, narration at -14 LUFS, music ~20 dB under it); `tools/kurul_shorts.py <kod>` renders the Shorts with the `RebelShort` composition. Rendered `*.mp4`, `shorts/` and `renders/` are git-ignored.
 
 ## Helper tool
 `python3 tools/kurul.py <subcommand>` (on Windows, if `python3` is not found, use `py -3` or `python` instead — same arguments) — deterministic glue (scoring, NASA search/download, packaging, frame extraction). Run `python3 tools/kurul.py -h` for help. Board thresholds live in `kanal/ayarlar.json`.

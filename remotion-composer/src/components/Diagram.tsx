@@ -587,8 +587,10 @@ const BIG = 64;
  * Headline at 64 px, the line drawing scaled into the safe zone without its tiny labels; the text-only layouts
  * (table, three labels) are set directly in large type.
  */
-export const DiagramVertical: React.FC<{ spec: DiagramSpec }> = ({ spec }) => {
-  const f = useCurrentFrame();
+export const DiagramVertical: React.FC<{ spec: DiagramSpec; delayFrames?: number }> = ({ spec, delayFrames = 0 }) => {
+  const f0 = useCurrentFrame();
+  // the first scene of a Short keeps its headline back until the hook (first 2 s) has left the top of the picture
+  const f = f0 - delayFrames;
   const L = spec.layout;
   const head = ((spec.short_label as string | undefined) ?? (spec.label as string | undefined)) ?? "";
   const o = prog(f, 4, 18);
@@ -631,8 +633,10 @@ export const DiagramVertical: React.FC<{ spec: DiagramSpec }> = ({ spec }) => {
   return (
     <AbsoluteFill style={shadow}>
       <svg width={1080} height={1920} viewBox="0 0 1080 1920">
+        {head ? <rect x={LEFT - 18} y={300 - 66} width={Math.min(900 - LEFT + 18, head.length * 40 + 46)} height={96} rx={12} fill="rgba(5,7,12,0.6)" opacity={o} /> : null}
         <BaseTxt x={LEFT} y={300} size={BIG} fill={AMBER} tracking={5} opacity={o}>{head}</BaseTxt>
-        {spec.illustration ? <BaseTxt x={LEFT} y={1130} size={48} fill={GREY} tracking={5} opacity={prog(f, 30, 20)}>ILLUSTRATION</BaseTxt> : null}
+        {spec.illustration ? <rect x={LEFT - 14} y={1130 - 50} width={430} height={68} rx={10} fill="rgba(5,7,12,0.6)" opacity={prog(f, 30, 20)} /> : null}
+        {spec.illustration ? <BaseTxt x={LEFT} y={1130} size={48} fill="#C3CADB" tracking={5} opacity={prog(f, 30, 20)}>ILLUSTRATION</BaseTxt> : null}
       </svg>
       <div style={{ position: "absolute", left: LEFT, top: 460, width: 1920, height: 1080, transformOrigin: "0 0", transform: `scale(${S})` }}>
         <QuietCtx.Provider value={true}>

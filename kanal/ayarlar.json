@@ -18,7 +18,7 @@
   "shorts_min": 3,
   "shorts_max": 5,
   "short_min_s": 20,
-  "short_max_s": 59,
+  "short_max_s": 55,
   "default_music_credit": "Music: Sir Cubworth - The Long Voyage to Outer Space (YouTube Audio Library)",
   "narration_voice": "bm_lewis",
   "narration_speed": 0.9,
@@ -26,5 +26,9 @@
   "narration_sentence_gap_s": 0.35,
   "narration_paragraph_gap_s": 0.7,
   "narration_lufs": -14,
-  "narration_true_peak_db": -1.0
+  "narration_true_peak_db": -1.0,
+  "short_major_s": 50,
+  "short_target_min_s": 40,
+  "short_target_max_s": 45,
+  "short_first_frame_min_luma": 52
 }

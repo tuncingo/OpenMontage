@@ -168,6 +168,8 @@ def main() -> None:
                          "the cut is taken from --narration-from (default: where the cut starts in the episode timeline)")
     ap.add_argument("--narration-from", type=float, default=None, help="seconds into --narration-file where the cut starts")
     ap.add_argument("--no-backdrop", action="store_true", help="no darkened photo/clip behind schematic scenes")
+    ap.add_argument("--first-backdrop", type=int, default=None,
+                    help="scene id whose picture is the backdrop of the FIRST scene of this cut (a bright opening frame for Shorts)")
     ap.add_argument("--no-music", action="store_true", help="narration only")
     ap.add_argument("--music-fade-in", type=float, default=None, help="seconds (default: kanal/ayarlar.json)")
     ap.add_argument("--music-fade-out", type=float, default=None, help="seconds (default: kanal/ayarlar.json)")
@@ -314,6 +316,9 @@ def main() -> None:
               f"(anlatının {music_info['db_below_narration']:.0f} dB altı) · {music_info['copies']} kopya · karışım {mi:.1f} LUFS, {mtp:.1f} dBTP")
     elif not a.no_music:
         print("UYARI: müzik bulunamadı (kanal/muzik/ boş) — yalnızca anlatı")
+
+    if a.first_backdrop and timeline:
+        BACKDROP_MAP[int(timeline[0]["scene"]["id"])] = int(a.first_backdrop)
 
     # 3) scenes + images
     scenes_out = []

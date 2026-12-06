@@ -1,35 +1,67 @@
 {
- "shorts": [
-  {
-   "n": 1,
-   "scenes": "1-7",
-   "hook": {"text": "VENUS SPINS BACKWARDS", "sub": "NO MOON EITHER"},
-   "title": "Venus spins backwards and has no moon at all",
-   "description": "On Venus, one turn on its axis takes about 243 Earth days, longer than its 225-day trip around the Sun. The Sun rises in the west, and our sister planet has no moon. Ancient skywatchers tracked Venus closely; its spin and its missing moon are a modern puzzle.\nFull episode on the channel.\n#Shorts",
-   "pinned_comment": "Venus turns once in about 243 Earth days but circles the Sun in about 225. Which part of this strikes you as stranger: the backwards spin, or the missing moon?",
-   "tags": ["Venus", "Venus rotation", "retrograde rotation", "solar system", "astronomy facts", "space"],
-   "why": "Sahne 1-7 (~42 sn): kanalin kanıtlanmış 'ifade + eylem fiili' kancası; 4. saniyede sahne 2'de görüntü değişir (yörünge animasyonu, yeni karşıtlık: dönüş > yörünge). Cevap sonda ('modern bir bilmece'), son cümle başa döner."
-  },
-  {
-   "n": 2,
-   "scenes": "27-31",
-   "hook": {"text": "A MOON, TORN INTO A RING?", "sub": "A 2026 MODEL"},
-   "title": "How a hypothetical Venus moon may have been torn into a ring",
-   "description": "A 2026 modelling paper (first a preprint, later published in The Astrophysical Journal) asks whether Venus once had a moon. In that hypothetical case, a moon spiralling inward would cross the Roche limit, about 17,000 km from the planet's centre, and could be torn into a temporary ring. No such moon has been found; this is a model, not a discovery.\nFull episode on the channel.\n#Shorts",
-   "pinned_comment": "The Roche limit for Venus lies about 17,000 km from its centre, roughly 11,000 km above the cloud tops. Do you think a moon that crossed it could really leave no trace, or would we expect to see something?",
-   "tags": ["Venus", "Roche limit", "planetary rings", "hypothetical moon", "astrophysics", "space"],
-   "why": "Sahne 27-33 sn: 'halka' görseli en güçlü görsel an; soru işareti ve 'a 2026 model' ay varsayımsal olduğu için korunuyor. Önceki sahne (26) 'Astrophysical Journal.' ile bitiyor. Yönetmen notu: 2-5 sn arasında sahne 27'nin Satürn halkasından sahne 28'in Roche-sınırı çizimine kesilmeli (yeni somut ayrıntı: 17 bin km)."
-  },
-  {
-   "n": 3,
-   "scenes": "8-10",
-   "hook": {"text": "SUNRISE EVERY 117 DAYS", "sub": "ON VENUS"},
-   "title": "On Venus, the Sun rises only every 117 Earth days",
-   "description": "Venus turns once in about 243 Earth days and circles the Sun in about 225. Because it spins backwards while orbiting, the Sun rises and rises again only about every 117 Earth days. A 2026 paper in The Astrophysical Journal asks whether Venus may once have had a moon, a hypothetical one, that it later lost.\nFull episode on the channel.\n#Shorts",
-   "pinned_comment": "A sunrise every 117 Earth days, and the Sun comes up in the west. If you could stand on Venus's cloud tops, what would you want to see first?",
-   "tags": ["Venus", "Venus day", "sunrise", "retrograde rotation", "astronomy facts", "space"],
-   "why": "Sahne 8-10 (~26 sn): somut sayı kancası (117). 2-5 sn arasında çubuklar çizilir ve 243 / 225 rakamları gelir (yeni ayrıntı), sahne 9'da 117 gün çıkar; cevap sonda ve 'ay kaybetti mi?' sorusu açık döngü olarak bölüme çağırır. Sahne 7 'puzzle.' ile bitiyor."
-  }
- ],
- "notes": "Sıra: 1) 'Venus spins backwards' (en güçlü, genel kanca), 2) 'Sunrise every 117 days', 3) 'A moon, torn into a ring?'. Aralık: Short'lar arasında en az 24 saat (hafta içi, Ay temalı Short'ların zayıf performansı nedeniyle ring Short'u sona). Öneri: 1. Short bölüm yayınından ~1 saat sonra veya aynı gün; öneri saat 16:00 TR = 08:00 ET / 05:00 PT / 13:00 UK (Aralık: ET = UTC-5, PT = UTC-8, UK = UTC+0, TR = UTC+3); 2. Short ertesi gün 16:00 TR (08:00 ET / 05:00 PT / 13:00 UK); 3. Short sonraki gün aynı saatte. Not: bu saatler genel en iyi uygulama varsayımıdır, kanalın kendi ölçümü değildir; Studio Analytics verisi gelince güncelle. ABD için 20:00-22:00 TR (12:00-14:00 ET, 09:00-11:00 PT) alternatifi de denenebilir. Uyarı: kanal öğrenimleri Ay konusunun yorgun olduğunu söylüyor; 2. Short 'Venüs'ün hipotetik ayı' olarak çerçevelendi, ay vurgusu hook'ta soru işaretiyle ve '2026 model' alt satırıyla tutuldu. İddialar senaryodaki gibi çekingen: 'may', 'hypothetical', 'one paper (preprint, later journal)'; 'two studies' ifadesi hiçbir yerde yok."
+  "shorts": [
+    {
+      "n": 1,
+      "scenes": "1-7",
+      "hook": {
+        "text": "VENUS SPINS BACKWARDS",
+        "sub": "NO MOON EITHER"
+      },
+      "title": "Venus spins backwards and has no moon at all",
+      "description": "On Venus, one turn on its axis takes about 243 Earth days, longer than its 225-day trip around the Sun. The Sun rises in the west, and our sister planet has no moon. Ancient skywatchers tracked Venus closely; its spin and its missing moon are a modern puzzle.\nFull episode on the channel.\n#Shorts",
+      "pinned_comment": "Venus turns once in about 243 Earth days but circles the Sun in about 225. Which part of this strikes you as stranger: the backwards spin, or the missing moon?",
+      "tags": [
+        "Venus",
+        "Venus rotation",
+        "retrograde rotation",
+        "solar system",
+        "astronomy facts",
+        "space"
+      ],
+      "why": "Sahne 1-7 (~42 sn): kanalin kanıtlanmış 'ifade + eylem fiili' kancası; 4. saniyede sahne 2'de görüntü değişir (yörünge animasyonu, yeni karşıtlık: dönüş > yörünge). Cevap sonda ('modern bir bilmece'), son cümle başa döner."
+    },
+    {
+      "n": 2,
+      "scenes": "27-31",
+      "hook": {
+        "text": "A MOON, TORN INTO A RING?",
+        "sub": "A 2026 MODEL"
+      },
+      "title": "How a hypothetical Venus moon may have been torn into a ring",
+      "description": "A 2026 modelling paper (first a preprint, later published in The Astrophysical Journal) asks whether Venus once had a moon. In that hypothetical case, a moon spiralling inward would cross the Roche limit, about 17,000 km from the planet's centre, and could be torn into a temporary ring. No such moon has been found; this is a model, not a discovery.\nFull episode on the channel.\n#Shorts",
+      "pinned_comment": "The Roche limit for Venus lies about 17,000 km from its centre, roughly 11,000 km above the cloud tops. Do you think a moon that crossed it could really leave no trace, or would we expect to see something?",
+      "tags": [
+        "Venus",
+        "Roche limit",
+        "planetary rings",
+        "hypothetical moon",
+        "astrophysics",
+        "space"
+      ],
+      "why": "Sahne 27-33 sn: 'halka' görseli en güçlü görsel an; soru işareti ve 'a 2026 model' ay varsayımsal olduğu için korunuyor. Önceki sahne (26) 'Astrophysical Journal.' ile bitiyor. Yönetmen notu: 2-5 sn arasında sahne 27'nin Satürn halkasından sahne 28'in Roche-sınırı çizimine kesilmeli (yeni somut ayrıntı: 17 bin km).",
+      "first_backdrop_scene": 16
+    },
+    {
+      "n": 3,
+      "scenes": "8-10",
+      "hook": {
+        "text": "SUNRISE EVERY 117 DAYS",
+        "sub": "ON VENUS"
+      },
+      "title": "On Venus, the Sun rises only every 117 Earth days",
+      "description": "Venus turns once in about 243 Earth days and circles the Sun in about 225. Because it spins backwards while orbiting, the Sun rises and rises again only about every 117 Earth days. A 2026 paper in The Astrophysical Journal asks whether Venus may once have had a moon, a hypothetical one, that it later lost.\nFull episode on the channel.\n#Shorts",
+      "pinned_comment": "A sunrise every 117 Earth days, and the Sun comes up in the west. If you could stand on Venus's cloud tops, what would you want to see first?",
+      "tags": [
+        "Venus",
+        "Venus day",
+        "sunrise",
+        "retrograde rotation",
+        "astronomy facts",
+        "space"
+      ],
+      "why": "Sahne 8-10 (~26 sn): somut sayı kancası (117). 2-5 sn arasında çubuklar çizilir ve 243 / 225 rakamları gelir (yeni ayrıntı), sahne 9'da 117 gün çıkar; cevap sonda ve 'ay kaybetti mi?' sorusu açık döngü olarak bölüme çağırır. Sahne 7 'puzzle.' ile bitiyor.",
+      "first_backdrop_scene": 63
+    }
+  ],
+  "notes": "Sıra: 1) 'Venus spins backwards' (en güçlü, genel kanca), 2) 'Sunrise every 117 days', 3) 'A moon, torn into a ring?'. Aralık: Short'lar arasında en az 24 saat (hafta içi, Ay temalı Short'ların zayıf performansı nedeniyle ring Short'u sona). Öneri: 1. Short bölüm yayınından ~1 saat sonra veya aynı gün; öneri saat 16:00 TR = 08:00 ET / 05:00 PT / 13:00 UK (Aralık: ET = UTC-5, PT = UTC-8, UK = UTC+0, TR = UTC+3); 2. Short ertesi gün 16:00 TR (08:00 ET / 05:00 PT / 13:00 UK); 3. Short sonraki gün aynı saatte. Not: bu saatler genel en iyi uygulama varsayımıdır, kanalın kendi ölçümü değildir; Studio Analytics verisi gelince güncelle. ABD için 20:00-22:00 TR (12:00-14:00 ET, 09:00-11:00 PT) alternatifi de denenebilir. Uyarı: kanal öğrenimleri Ay konusunun yorgun olduğunu söylüyor; 2. Short 'Venüs'ün hipotetik ayı' olarak çerçevelendi, ay vurgusu hook'ta soru işaretiyle ve '2026 model' alt satırıyla tutuldu. İddialar senaryodaki gibi çekingen: 'may', 'hypothetical', 'one paper (preprint, later journal)'; 'two studies' ifadesi hiçbir yerde yok."
 }

@@ -50,6 +50,8 @@ You then get the approved script, `sahne_plani.json` (scene ids, narration, plan
 {"shorts": [{"n": 1, "scenes": "5-9", "hook": {"text": "...", "sub": "..."}, "title": "...", "description": "...", "pinned_comment": "...", "tags": ["..."], "why": "<Turkish>"}],
  "notes": "<Turkish: posting order and spacing, with times in TR + ET/PT/UK as in the target-audience rules>"}
 ```
+Section C of `kanal/ogrenilenler.md` (Venus Shorts data) also applies to every cut: aim for **40-45 s** (over 50 s is `major`, over 55 s is rejected); the first scene must be a bright, high-contrast picture (you cannot measure it: `shorts-kontrol` measures the first scene's picture and rejects a dark one — then choose another start or add `"first_backdrop_scene": <scene id of a bright picture in the episode>` to that Short); keep credentials (university, journal, data year) to ONE short sentence and out of the first 15 seconds and the 14-20 s window; look for a cut that contains a concrete size/number comparison at about 10 s.
+Optional field per Short: `"first_backdrop_scene": <scene id>` (the picture behind a schematic opening scene).
 Reply with one line: how many Shorts and their scene ranges.
 
 ## Topic-repeat check (permanent rule)

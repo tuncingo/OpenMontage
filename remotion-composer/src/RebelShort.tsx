@@ -111,11 +111,15 @@ const VStarDust: React.FC<{ seed: number; count: number; opacity: number }> = ({
 };
 
 /** Darkened (~25 % brightness), slowly moving photo or clip filling the frame behind schematic / code-drawn scenes. */
-const Backdrop: React.FC<{ b: NonNullable<EpisodeScene["backdrop"]>; t: number; id: number }> = ({ b, t, id }) => {
+// Channel data (kanal/ogrenilenler.md, section C): the FIRST scene of a Short must not start dark, so its backdrop is only lightly darkened.
+const BACKDROP_DIM = 0.25;
+const BACKDROP_DIM_FIRST = 0.95;
+
+const Backdrop: React.FC<{ b: NonNullable<EpisodeScene["backdrop"]>; t: number; id: number; brightness?: number }> = ({ b, t, id, brightness = BACKDROP_DIM }) => {
   const { fps } = useVideoConfig();
   const box = coverBox(b.w ?? 1920, b.h ?? 1080, b.focus_x ?? 0.5, t, id + 7);
   return (
-    <AbsoluteFill style={{ filter: "brightness(0.25)" }}>
+    <AbsoluteFill style={{ filter: `brightness(${brightness})` }}>
       <div style={{ position: "absolute", ...box }}>
         {b.video ? (
           <Loop durationInFrames={Math.max(1, Math.floor(b.video.clip_s * fps) - 1)}>
@@ -129,7 +133,7 @@ const Backdrop: React.FC<{ b: NonNullable<EpisodeScene["backdrop"]>; t: number; 
   );
 };
 
-const ShortVisual: React.FC<{ scene: EpisodeScene; durationInFrames: number }> = ({ scene, durationInFrames }) => {
+const ShortVisual: React.FC<{ scene: EpisodeScene; durationInFrames: number; first?: boolean }> = ({ scene, durationInFrames, first }) => {
   const frame = useCurrentFrame();
   const { fps } = useVideoConfig();
   const t = interpolate(frame, [0, Math.max(1, durationInFrames - 1)], [0, 1], CL);
@@ -139,7 +143,7 @@ const ShortVisual: React.FC<{ scene: EpisodeScene; durationInFrames: number }> =
   const h = scene.h ?? 1080;
   const full = scene.graphic && scene.graphic.kind !== "thermal_inset" && scene.graphic.kind !== "diagram";
   const inset = scene.graphic?.kind === "thermal_inset";
-  const backdrop = scene.backdrop ? <Backdrop b={scene.backdrop} t={t} id={scene.id} /> : null;
+  const backdrop = scene.backdrop ? <Backdrop b={scene.backdrop} t={t} id={scene.id} brightness={first ? BACKDROP_DIM_FIRST : BACKDROP_DIM} /> : null;
   let body: React.ReactNode = null;
   if (full) {
     body = (
@@ -152,7 +156,7 @@ const ShortVisual: React.FC<{ scene: EpisodeScene; durationInFrames: number }> =
     body = (
       <>
         {backdrop}
-        <DiagramVertical spec={scene.graphic as DiagramSpec} />
+        <DiagramVertical spec={scene.graphic as DiagramSpec} delayFrames={first ? 62 : 0} />
       </>
     );
   } else if (scene.procedural) {
@@ -217,7 +221,7 @@ const ShortVisuals: React.FC<{ fps: number; scenes: EpisodeScene[] }> = ({ fps, 
     const len = own + (pres ? tf : 0);
     items.push(
       <TransitionSeries.Sequence key={`s${s.id}`} durationInFrames={len}>
-        <ShortVisual scene={s} durationInFrames={len} />
+        <ShortVisual scene={s} durationInFrames={len} first={i === 0} />
       </TransitionSeries.Sequence>
     );
     if (pres && next) {
@@ -305,14 +309,16 @@ const VTracker: React.FC<{ count: number; label: string; dur: number }> = ({ cou
 // ------------------------------------------------------------------ hook, captions, end card, credit
 const Hook: React.FC<{ text: string; sub?: string; durationInFrames: number }> = ({ text, sub, durationInFrames }) => {
   const frame = useCurrentFrame();
-  const inP = interpolate(frame, [0, 9], [0, 1], CL);
+  // Frame 0 shows the hook fully opaque and sharp (no fade-in, blur or slide): viewers decide on the first frame
+  // (kanal/ogrenilenler.md, section C-a). Only the exit fades.
   const outP = interpolate(frame, [durationInFrames - 8, durationInFrames], [1, 0], CL);
   const compact = text.length <= 8; // a number or one very short word
   const size = text.length <= 5 ? 300 : text.length <= 8 ? 190 : text.length <= 16 ? 120 : 96;
+  const glow = "0 3px 26px rgba(5,7,12,0.95), 0 0 6px rgba(5,7,12,0.9)";
   return (
     <AbsoluteFill style={{ opacity: outP }}>
-      {/* readable dark ground over the top of the picture */}
-      <div style={{ position: "absolute", left: 0, top: 0, width: W, height: 780, opacity: inP, background: "linear-gradient(180deg, rgba(5,7,12,0.96) 0%, rgba(5,7,12,0.93) 70%, rgba(5,7,12,0) 100%)" }} />
+      {/* light scrim behind the hook so a bright picture stays bright (was a near-opaque dark panel) */}
+      <div style={{ position: "absolute", left: 0, top: 0, width: W, height: 760, background: "linear-gradient(180deg, rgba(5,7,12,0.55) 0%, rgba(5,7,12,0.45) 65%, rgba(5,7,12,0) 100%)" }} />
       <div
         style={{
           position: "absolute",
@@ -320,15 +326,12 @@ const Hook: React.FC<{ text: string; sub?: string; durationInFrames: number }> =
           left: SAFE_L,
           width: SAFE_W,
           textAlign: "center",
-          opacity: inP,
-          transform: `translateY(${(1 - inP) * 40}px)`,
-          filter: `blur(${(1 - inP) * 10}px)`,
         }}
       >
-        <div style={{ fontFamily: "Inter, sans-serif", fontWeight: compact ? 300 : 500, fontSize: size, lineHeight: 1.05, color: ICE, letterSpacing: compact ? -4 : 0, whiteSpace: compact ? "nowrap" : "pre-line" }}>{text}</div>
+        <div style={{ fontFamily: "Inter, sans-serif", fontWeight: compact ? 300 : 600, fontSize: size, lineHeight: 1.05, color: ICE, letterSpacing: compact ? -4 : 0, whiteSpace: compact ? "nowrap" : "pre-line", textShadow: glow }}>{text}</div>
         <div style={{ height: 3, width: 220, background: AMBER, margin: "28px auto 0" }} />
         {sub ? (
-          <div style={{ marginTop: 24, fontFamily: "Inter, sans-serif", fontWeight: 500, fontSize: 44, letterSpacing: 4, textTransform: "uppercase", color: TEAL }}>{sub}</div>
+          <div style={{ marginTop: 24, fontFamily: "Inter, sans-serif", fontWeight: 600, fontSize: 44, letterSpacing: 4, textTransform: "uppercase", color: TEAL, textShadow: glow }}>{sub}</div>
         ) : null}
       </div>
     </AbsoluteFill>

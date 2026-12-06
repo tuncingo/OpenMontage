@@ -10,6 +10,8 @@ You are the director of "Rebel Minds: Cosmos". Read `kanal/stil_rehberi.md` and 
 
 At the second-hook points (Shorts 2-5 s, long video 30-60 s) plan a cut, zoom or new clip — the same shot must not continue through them.
 
+Shorts (section C of `kanal/ogrenilenler.md`): for a Short plan, open with the brightest, highest-contrast picture available as the FIRST scene (a dark or brown low-brightness image is never the opener; for a schematic opening scene name a bright real NASA picture of the episode as `first_backdrop_scene`); the first frame has no fade-in; plan a comparison scene (a concrete size/number set against something familiar) at about 10 s; keep 14-20 s free of credential/date scenes. Aim for 40-45 s.
+
 
 Turn the narration into a scene-by-scene shot plan:
 - One scene per roughly 5-9 seconds of narration. Cover the WHOLE `## Script` section in order, no gaps, no overlaps. Ignore `## Sources` and `## Revision notes`.

@@ -113,6 +113,19 @@ def altyazilar(cues, toplam):
     return out
 
 
+def srt_yaz(captions, path):
+    """Short'un altyazılarını (Short zaman çizelgesine göre, yalnızca İngilizce) SRT olarak yazar."""
+    def tc(t):
+        ms = int(round(t * 1000))
+        return f"{ms // 3600000:02d}:{ms // 60000 % 60:02d}:{ms // 1000 % 60:02d},{ms % 1000:03d}"
+    blok = []
+    for i, c in enumerate(captions, 1):
+        blok.append(f"{i}\n{tc(c['from_s'])} --> {tc(c['to_s'])}\n{c['text']}\n")
+    os.makedirs(os.path.dirname(path), exist_ok=True)
+    with open(path, "w", encoding="utf-8") as f:
+        f.write("\n".join(blok))
+
+
 def sahne_metninden(props, prod):
     metin = {int(s["id"]): s.get("narration", "") for s in prod["scenes"]}
     cues = []
@@ -131,14 +144,18 @@ def cmd(kod, n, sh, prod, ar, props_only, concurrency, narration_file=None):
                "--suffix", suffix, "--music-fade-in", str(SHORT_FADE_IN), "--music-fade-out", str(SHORT_FADE_OUT)]
     if narration_file:
         komut_p += ["--narration-file", narration_file]
+    if sh.get("first_backdrop_scene"):  # bright opening frame: this scene's picture sits behind the first scene (kanal/ogrenilenler.md C-a)
+        komut_p += ["--first-backdrop", str(int(sh["first_backdrop_scene"]))]
     r = subprocess.run(komut_p, capture_output=True, text=True)
     if r.returncode != 0:
         sys.exit(f"HATA: Short {n} props üretilemedi:\n{r.stdout}\n{r.stderr}")
     props_path = os.path.join(ek, f"render_props{suffix}.json")
     props = oku(props_path)
     toplam = props["totalSeconds"]
-    if toplam > 59.5:
-        print(f"UYARI: Short {n} {toplam:.1f} sn — 60 sn sınırına çok yakın/aşıyor; kesimi kısalt")
+    if toplam > 55:
+        print(f"UYARI: Short {n} {toplam:.1f} sn — 55 sn üstü kabul edilmez (kanal/ogrenilenler.md C-c); kesimi kısalt")
+    elif toplam > 50:
+        print(f"UYARI: Short {n} {toplam:.1f} sn — 50 sn üstü 'major'; hedef 40-45 sn")
 
     srt = srt_oku(os.path.join(ROOT, "bolumler", kod, "subtitles_en.srt"))
     kaynak = props.get("sourceStartS", 0.0)
@@ -164,6 +181,7 @@ def cmd(kod, n, sh, prod, ar, props_only, concurrency, narration_file=None):
     if props_only:
         return
     cikti = os.path.join(ROOT, "bolumler", kod, "shorts", f"short_{n}.mp4")
+    srt_yaz(props["captions"], os.path.join(ROOT, "bolumler", kod, "shorts", f"short_{n}.srt"))
     os.makedirs(os.path.dirname(cikti), exist_ok=True)
     komut = ["npx", "remotion", "render", "src/index.tsx", "RebelShort", cikti, f"--props={props_path}",
              f"--public-dir={os.path.join(ek, 'assets', 'public')}", f"--concurrency={concurrency}", "--codec=h264",

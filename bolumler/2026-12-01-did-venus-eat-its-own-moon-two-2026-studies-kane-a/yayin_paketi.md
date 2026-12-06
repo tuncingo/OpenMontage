@@ -130,14 +130,14 @@ _Bilimsel doğruluk notu:_ Gelgit (carpisma degil) ayi parcalayabilir: tek makal
 
 ## 2. Shorts
 
-**Yayın takvimi** (hepsi 20:00 TR · 12:00 ET · 09:00 PT · 17:00 UK):
+**Yayın takvimi** (yeni yayınlar 20:00 TR · 12:00 ET · 09:00 PT · 17:00 UK):
 
-| Gün | Short | İlk kare |
-|---|---|---|
-| Pzt 6 Aralık 2026 | Short 1 | VENUS SPINS BACKWARDS |
-| Sal 7 Aralık 2026 | Short 3 | SUNRISE EVERY 117 DAYS |
-| Çar 8 Aralık 2026 | Short 2 | A MOON, TORN INTO A RING? |
-| Per 9 Aralık 2026 | Short 4 (lav tüneli, bağımsız) | A CAVE ON VENUS? |
+| Gün | Short | İlk kare | Durum |
+|---|---|---|---|
+| Cum 4 Aralık 2026 | Short 1 | VENUS SPINS BACKWARDS | yayınlandı |
+| Cmt 5 Aralık 2026 | Short 4 (lav tüneli, bağımsız) | A CAVE ON VENUS? | yayınlandı |
+| Pzt 7 Aralık 2026, 20:00 TR (12:00 ET) | Short 2 (halka) | A MOON, TORN INTO A RING? | yeniden render, yayın bekliyor |
+| Sal 8 Aralık 2026, 20:00 TR (12:00 ET) | Short 3 (117 gün) | SUNRISE EVERY 117 DAYS | yeniden render, yayın bekliyor |
 
 Dosyalar `bolumler/2026-12-01-did-venus-eat-its-own-moon-two-2026-studies-kane-a/yayin/` altında (95 MB altı): `venus_short1_backwards.mp4`, `venus_short3_117days.mp4`, `venus_short2_ring.mp4`, `venus_short4_lava_tube.mp4`.
 
