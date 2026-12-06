@@ -873,14 +873,21 @@ def ilk_sahne_parlakligi(d, sh, ilk):
         bul = sorted(glob.glob(os.path.join(d, "assets", f"scene_{int(sid):03d}.*")))
         return bul[0] if bul else None
 
-    kaynak, carpan = asset(ilk), 1.0
+    kaynak, carpan = None, 1.0
+    for spec in sh.get("visual_beats") or []:  # sahnenin ilk görsel adımı (shorts_plani `visual_beats`) açılış karesinin görselidir
+        if int(spec.get("scene", -1)) == int(ilk) and spec.get("beats") and spec["beats"][0].get("asset"):
+            yol = os.path.join(d, "assets", spec["beats"][0]["asset"])
+            kaynak = yol if os.path.exists(yol) else None
+            break
+    if not kaynak:
+        kaynak = asset(ilk)
     if not kaynak:
         bid = sh.get("first_backdrop_scene")
         if not bid:
             bp = os.path.join(d, "backdrops.json")
             bid = oku_json(bp).get(str(ilk)) if os.path.exists(bp) else None
         kaynak = asset(bid) if bid else None
-        carpan = 0.95  # şablonda ilk sahnenin arka plan görseli yalnızca hafif karartılır (RebelShort BACKDROP_DIM_FIRST)
+        carpan = 1.0  # şablonda arka plan görselleri artık karartılmaz (RebelShort BACKDROP_DIM = 1; bölüm C-g)
     if not kaynak:
         return None, None
     try:

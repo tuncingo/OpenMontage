@@ -30,5 +30,7 @@
   "short_major_s": 50,
   "short_target_min_s": 40,
   "short_target_max_s": 45,
-  "short_first_frame_min_luma": 52
+  "short_first_frame_min_luma": 52,
+  "short_mean_luma_min": 60,
+  "short_p10_luma_min": 25
 }

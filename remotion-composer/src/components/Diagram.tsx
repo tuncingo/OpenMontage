@@ -594,7 +594,8 @@ export const DiagramVertical: React.FC<{ spec: DiagramSpec; delayFrames?: number
   const L = spec.layout;
   const head = ((spec.short_label as string | undefined) ?? (spec.label as string | undefined)) ?? "";
   const o = prog(f, 4, 18);
-  const shadow: React.CSSProperties = { filter: "drop-shadow(0 0 14px rgba(5,7,12,0.85))" };
+  // Shorts: lines are thicker (6 px) and brighter, with a dark halo, because the backdrop behind them is no longer darkened.
+  const shadow: React.CSSProperties = { filter: "brightness(1.2) saturate(1.15) drop-shadow(0 0 3px rgba(5,7,12,0.95)) drop-shadow(0 0 9px rgba(5,7,12,0.75))" };
   if (L === "table") {
     const cols = (spec.columns as { head: string; lines: string[]; color?: string }[]) ?? [];
     return (
@@ -638,7 +639,8 @@ export const DiagramVertical: React.FC<{ spec: DiagramSpec; delayFrames?: number
         {spec.illustration ? <rect x={LEFT - 14} y={1130 - 50} width={430} height={68} rx={10} fill="rgba(5,7,12,0.6)" opacity={prog(f, 30, 20)} /> : null}
         {spec.illustration ? <BaseTxt x={LEFT} y={1130} size={48} fill="#C3CADB" tracking={5} opacity={prog(f, 30, 20)}>ILLUSTRATION</BaseTxt> : null}
       </svg>
-      <div style={{ position: "absolute", left: LEFT, top: 460, width: 1920, height: 1080, transformOrigin: "0 0", transform: `scale(${S})` }}>
+      <div className="vthick" style={{ position: "absolute", left: LEFT, top: 460, width: 1920, height: 1080, transformOrigin: "0 0", transform: `scale(${S})` }}>
+        <style>{".vthick path,.vthick line,.vthick circle,.vthick ellipse,.vthick rect,.vthick polyline{stroke-width:6px !important}"}</style>
         <QuietCtx.Provider value={true}>
           <Diagram spec={{ ...spec, label: undefined, sub: undefined, illustration: false }} transparent />
         </QuietCtx.Provider>

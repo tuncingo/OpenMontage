@@ -113,6 +113,55 @@ def altyazilar(cues, toplam):
     return out
 
 
+def gorsel_adimlari_uygula(props, sh, kod, ek):
+    """shorts_plani.json -> `visual_beats`: bir sahnenin görseli anlatı sürerken her ~3-4.5 sn'de değişir (Ken Burns + çapraz geçiş).
+    Biçim: [{"scene": 27, "beats": [{"asset": "ek/ek_x.jpg", "t0": 0, "t1": 3.5, "focus_x": 0.5, "credit": "NASA/JPL"}]}]
+    `asset`, bolumler/<kod>/assets/ altında bir NASA fotoğrafı ya da (kırpılmış, sessiz) klip. Anlatıya dokunulmaz."""
+    import shutil
+    sys.path.insert(0, TOOLS)
+    import kurul_render_props as krp
+    import kurul_audio
+    pub = os.path.join(ek, "assets", "public")
+    n = 0
+    for spec in sh.get("visual_beats") or []:
+        sc = next((x for x in props["scenes"] if int(x["id"]) == int(spec["scene"])), None)
+        if not sc:
+            continue
+        beats, kredi = [], []
+        for i, b in enumerate(spec["beats"]):
+            if not b.get("asset"):  # no picture: the schematic sits on the black space ground for this beat
+                beats.append({"t0": float(b["t0"]), "t1": float(b["t1"]), "w": None, "h": None, "focus_x": 0.5, "src": None, "video": None})
+                continue
+            src = os.path.join(ROOT, "bolumler", kod, "assets", b["asset"])
+            if not os.path.exists(src):
+                sys.exit(f"HATA: görsel adımı dosyası yok: {src}")
+            ext = os.path.splitext(src)[1].lower()
+            n += 1
+            sz = krp.media_size(src)
+            item = {"t0": float(b["t0"]), "t1": float(b["t1"]), "w": sz[0] if sz else None, "h": sz[1] if sz else None,
+                    "focus_x": float(b.get("focus_x", 0.5)), "src": None, "video": None}
+            if ext == ".mp4":
+                dst = os.path.join(pub, "video", f"beat_{kod[-6:]}_{sc['id']}_{i}.mp4")
+                os.makedirs(os.path.dirname(dst), exist_ok=True)
+                shutil.copy(src, dst)
+                item["video"] = {"src": f"video/{os.path.basename(dst)}", "clip_s": round(kurul_audio.sure_olc(src), 3)}
+            else:
+                dst = os.path.join(pub, "images", f"beat_{kod[-6:]}_{sc['id']}_{i}{ext}")
+                os.makedirs(os.path.dirname(dst), exist_ok=True)
+                shutil.copy(src, dst)
+                item["src"] = f"images/{os.path.basename(dst)}"
+            beats.append(item)
+            if b.get("credit") and b["credit"] not in kredi:
+                kredi.append(b["credit"])
+        sc["beats"] = beats
+        if spec.get("overlay_out_s") is not None:  # an overlay that belongs to the first picture must not stay on the next ones
+            for ov in sc.get("overlays", []):
+                ov["out_s"] = min(float(ov["out_s"]), float(spec["overlay_out_s"]))
+        if kredi:
+            sc["credit"] = " · ".join(kredi)
+    return n
+
+
 def srt_yaz(captions, path):
     """Short'un altyazılarını (Short zaman çizelgesine göre, yalnızca İngilizce) SRT olarak yazar."""
     def tc(t):
@@ -167,6 +216,7 @@ def cmd(kod, n, sh, prod, ar, props_only, concurrency, narration_file=None):
     props.update({"hook": {"text": hook.get("text", ""), **({"sub": hook["sub"]} if hook.get("sub") else {})},
                   "captions": altyazilar(cues, toplam), "endCard": sh.get("end_card") or "Full episode on the channel",
                   "hookSeconds": 2, "endSeconds": 2})
+    gorsel_adimlari_uygula(props, sh, kod, ek)
     # overlays (lower thirds etc.) must not run into the end card
     son_s = toplam - 2.1
     for sc_ in props["scenes"]:

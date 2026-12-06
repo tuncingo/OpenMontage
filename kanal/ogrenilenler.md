@@ -81,3 +81,25 @@ Who checks what (in addition to section B):
 - grafiker applies rules (e) and (f) to Short on-screen text and covers.
 - `/shorts` runs `shorts-kontrol` (length, brightness of the first scene) and, after rendering, `tools/kurul_luma.py` on every Short.
 
+Second lesson from the Venus Shorts (Dec 2026): the re-render with a bright FIRST frame still looked muddy in the middle — "TORN APART", the "17,000 KM OUT" height map, "117 DAYS APART" and "ABOUT 17,000 KM" were brown-yellow and one-toned. Two causes: (1) every scene's backdrop was darkened to 25 %; (2) the pictures were all Magellan radar maps / 3D renders (sepia). Only the closing Maat Mons landscape and the Saturn ring frame looked good.
+
+g) **Brightness is measured over the whole Short, not just frame 0.** No scene is darkened: backdrops and photos run at full brightness (real NASA pictures may only get a brightness/contrast/saturation grade of at most +15 %). The only darkening allowed is a local, soft scrim behind the text boxes (hook, headline, captions) — never over the whole frame. Schematic lines in Shorts are thick (6 px) and bright with a dark halo. `tools/kurul_luma.py` takes one frame per second and reports mean, minimum and p10 luma; a Short needs a mean luma of at least **60** (`short_mean_luma_min`) and a p10 of at least **25** (`short_p10_luma_min`), on top of the frame-0 threshold of 52.
+h) **No more than two one-toned (orange/brown) pictures in a row, and something moves in every 5-second window.** Scenes may keep running narration but the PICTURE changes at least every 3-5 s (`visual_beats` in `shorts_plani.json`: several pictures per scene, each with its own slow zoom/pan and a cross-fade); a NASA clip, an animated schematic or a zoom is always on screen. Break up sepia runs with differently looking material: white-blue UV clouds, WISPR night side, Saturn's rings or another comparison, a schematic on a black space ground (short, because it is dark).
+i) **For a one-toned target like Venus, combine NASA's different imaging types:** ultraviolet clouds (Mariner 10, Pioneer Venus, Hubble), Parker WISPR night-side views and the clean SVS 14095 animations (`NoText_NoMusic` versions), colour-coded Magellan radar data, MESSENGER's flyby, 3D renders of different regions — and Venera surface photographs ONLY when the narration is about the surface (never show a UV cloud picture as "the surface"). Real NASA material only; mission artwork is labelled "Illustration".
+
+Calibration of the whole-video thresholds (one frame per second; measured 2026-12-06 with `python3 tools/kurul_luma.py --tablo <videos>`):
+
+| Video | Role | frame 0 | mean | min | p10 | one-tone share (info) |
+|---|---|---|---|---|---|---|
+| merkur_short1_23km ("SHRINKING", ~560-629 views) | good | 114.6 | 89.0 | 27.2 | 43.4 | 0.08 |
+| merkur_short3_glitch ("GLITCH", 221-231 views) | good | 102.7 | 73.6 | 22.6 | 28.5 | 0.22 |
+| venus_short4_lava_tube (66.95 % avg viewed) | good | 80.6 | 63.5 | 24.1 | 28.0 | 0.56 |
+| venus_short1_backwards (41.67 % stayed) | bad | 23.4 | 43.2 | 21.1 | 22.3 | 0.80 |
+| venus_short2_ring, first render | bad | 21.9 | 33.3 | 2.2 | 15.5 | 0.78 |
+| venus_short3_117days, first render | bad | 9.9 | 22.5 | 10.8 | 11.8 | 0.91 |
+| venus_short2_ring, second render (bright frame 0 only) | bad | 95.2 | 48.9 | 2.2 | 15.5 | 0.78 |
+| venus_short3_117days, second render (bright frame 0 only) | bad | 107.2 | 56.6 | 21.8 | 22.2 | 0.96 |
+| (info) merkur_short2_400streaks | — | 30.3 | 66.0 | 8.3 | 11.2 | 0.21 |
+
+Thresholds: mean >= 60 (midpoint between the brightest bad mean, 56.6, and the darkest good mean, 63.5) and p10 >= 25 (midpoint between 22.3 and 28.0). The one-tone share is NOT a pass/fail threshold: the lava tube Short is one-toned (33 of 59 seconds) and still performed well, so it only reports variety (a second counts as one-toned from a share of 0.6; the longest run is reported). Third render of the ring and 117-day Shorts (varied, undarkened): ring first frame 77.8, mean 107.5, p10 43.8, one-tone share 0.29; 117 days first frame 102.9, mean 124.6, p10 64.4, share 0.14.
+

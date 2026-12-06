@@ -91,7 +91,7 @@ def test_ilk_sahne_parlakligi_kendi_gorseli_ve_arka_plan(tmp_path):
     # şematik (görselsiz) ilk sahne: arka plan olarak first_backdrop_scene kullanılır, yoksa değer yok
     assert kurul.ilk_sahne_parlakligi(d, {}, 5) == (None, None)
     arka, ad = kurul.ilk_sahne_parlakligi(d, {"first_backdrop_scene": 9}, 5)
-    assert ad == "scene_009.png" and arka == pytest.approx(luma.gorsel_luma(str(tmp_path / "assets" / "scene_009.png")) * 0.95, abs=0.5)
+    assert ad == "scene_009.png" and arka == pytest.approx(luma.gorsel_luma(str(tmp_path / "assets" / "scene_009.png")) * 1.0, abs=0.5)
     # backdrops.json eşlemesi
     (tmp_path / "backdrops.json").write_text(json.dumps({"5": 2}), encoding="utf-8")
     koyu, ad = kurul.ilk_sahne_parlakligi(d, {}, 5)
@@ -102,3 +102,85 @@ def test_sure_esikleri_ayarlarda():
     a = json.loads((ROOT / "kanal" / "ayarlar.json").read_text(encoding="utf-8"))
     assert (a["short_target_min_s"], a["short_target_max_s"]) == (40, 45)
     assert a["short_major_s"] == 50 and a["short_max_s"] == 55
+
+
+# ---------------------------------------------------------------- tüm video istatistiği (kanal/ogrenilenler.md, bölüm C-g)
+# Calibration set measured on 2026-12-06 (python3 tools/kurul_luma.py --tablo ...): (mean luma, p10 luma) per second of video.
+IYI = {  # strong channel Shorts: Mercury "SHRINKING" (560-629 views), Mercury "GLITCH" (221-231), Venus lava tube (66.95 % avg viewed)
+    "merkur_short1_23km": (89.0, 43.4),
+    "merkur_short3_glitch": (73.6, 28.5),
+    "venus_short4_lava_tube": (63.5, 28.0),
+}
+KOTU = {  # Venus Shorts with dark middle scenes / dark opening (41.67 % stayed for Short 1)
+    "venus_short1_backwards": (43.2, 22.3),
+    "venus_short2_ring_ilk_surum": (33.3, 15.5),
+    "venus_short3_117days_ilk_surum": (22.5, 11.8),
+    "venus_short2_ring_ikinci_surum": (48.9, 15.5),
+    "venus_short3_117days_ikinci_surum": (56.6, 22.2),
+}
+
+
+def _iki_parcali_video(tmp_path, ad, renk1, s1, renk2, s2):
+    p = tmp_path / ad
+    subprocess.run(["ffmpeg", "-v", "error", "-y", "-f", "lavfi", "-i", f"color=c={renk1}:s=108x192:d={s1}:r=10",
+                    "-f", "lavfi", "-i", f"color=c={renk2}:s=108x192:d={s2}:r=10",
+                    "-filter_complex", "[0:v][1:v]concat=n=2:v=1:a=0", "-pix_fmt", "yuv420p", str(p)], check=True)
+    return str(p)
+
+
+def test_esikler_iyi_ve_kotu_videolari_ayirir_ve_ortada():
+    ort, p10 = luma.ayar("short_mean_luma_min", 0), luma.ayar("short_p10_luma_min", 0)
+    for ad, (o, q) in IYI.items():
+        assert o >= ort and q >= p10, ad
+    for ad, (o, q) in KOTU.items():
+        assert o < ort or q < p10, ad
+    # eşik rastgele değil: kötülerin en yükseği ile iyilerin en düşüğünün ortası (±1)
+    assert abs(ort - (max(v[0] for v in KOTU.values()) + min(v[0] for v in IYI.values())) / 2) <= 1.0
+    assert abs(p10 - (max(v[1] for v in KOTU.values()) + min(v[1] for v in IYI.values())) / 2) <= 1.0
+
+
+def test_yuzdelik():
+    assert luma.yuzdelik([5], 10) == 5
+    assert luma.yuzdelik([0, 10, 20, 30, 40, 50, 60, 70, 80, 90, 100], 10) == pytest.approx(10)
+    assert luma.yuzdelik([10, 20], 50) == pytest.approx(15)
+
+
+def test_tek_ton_orani_turuncu_ve_mavi():
+    turuncu = bytes([200, 110, 40] * 400)  # hue ~ 26 derece, doygun
+    mavi = bytes([40, 90, 200] * 400)
+    gri = bytes([120, 120, 120] * 400)
+    siyah = bytes([0, 0, 0] * 400)
+    assert luma.tek_ton_orani(turuncu) > 0.95
+    assert luma.tek_ton_orani(mavi) < 0.05
+    assert luma.tek_ton_orani(gri) < 0.05
+    assert luma.tek_ton_orani(siyah) == 0.0
+
+
+def test_video_istatistik_saniye_basina(tmp_path):
+    v = _iki_parcali_video(tmp_path, "iki.mp4", "0x000000", 1, "0xE0A040", 3)  # 1 sn siyah + 3 sn parlak turuncu
+    st = luma.video_istatistik(v)
+    assert st["kare_sayisi"] == 4
+    assert st["luma_min"] < 5 and st["luma"][-1] > 100
+    assert st["luma_ort"] == pytest.approx(sum(st["luma"]) / 4)
+    assert st["luma_p10"] < st["luma_ort"]
+    assert st["tek_ton_sn"] == 3 and st["tek_ton_en_uzun"] == 3  # turuncu saniyeler tek tonlu sayılır, siyah sayılmaz
+
+
+def test_main_tum_video_kontrolu(tmp_path):
+    iyi = _iki_parcali_video(tmp_path, "iyi.mp4", "0x4A90D0", 2, "0xE0A040", 2)  # her saniye parlak
+    kotu_ort = _iki_parcali_video(tmp_path, "kotu.mp4", "0xE0A040", 1, "0x14100C", 5)  # ilk kare parlak, sonrası koyu
+    assert luma.main([iyi]) == 0
+    assert luma.main([kotu_ort]) == 1  # ilk kare geçse de ortalama / p10 kalır
+    assert luma.main([kotu_ort, "--ilk-kare-only"]) == 0
+    assert luma.main(["--tablo", iyi]) == 0
+
+
+def test_ilk_sahne_gorsel_adimi_oncelikli(tmp_path):
+    (tmp_path / "assets" / "ek").mkdir(parents=True)
+    _renk_png(tmp_path / "assets" / "ek", "parlak.png", "0xE0A040")
+    _renk_png(tmp_path / "assets", "scene_007.png", "0x12100C")  # sahnenin kendi görseli koyu
+    sh = {"visual_beats": [{"scene": 7, "beats": [{"asset": "ek/parlak.png", "t0": 0, "t1": 3}]}]}
+    deger, ad = kurul.ilk_sahne_parlakligi(str(tmp_path), sh, 7)
+    assert ad == "parlak.png" and deger >= luma.varsayilan_esik()
+    deger, ad = kurul.ilk_sahne_parlakligi(str(tmp_path), {}, 7)  # adım yoksa sahnenin kendi görseli
+    assert ad == "scene_007.png" and deger < luma.varsayilan_esik()

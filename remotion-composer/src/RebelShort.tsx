@@ -111,15 +111,18 @@ const VStarDust: React.FC<{ seed: number; count: number; opacity: number }> = ({
 };
 
 /** Darkened (~25 % brightness), slowly moving photo or clip filling the frame behind schematic / code-drawn scenes. */
-// Channel data (kanal/ogrenilenler.md, section C): the FIRST scene of a Short must not start dark, so its backdrop is only lightly darkened.
-const BACKDROP_DIM = 0.25;
-const BACKDROP_DIM_FIRST = 0.95;
+// Channel data (kanal/ogrenilenler.md, section C): no scene of a Short is darkened. Backdrops and photos show at full brightness;
+// only the text boxes (hook, headline, captions) carry a local soft scrim. Real NASA pictures get at most a +15 % grade.
+const BACKDROP_DIM = 1;
+const BACKDROP_DIM_FIRST = 1;
+const PHOTO_GRADE = "brightness(1.05) contrast(1.08) saturate(1.1)";
+const BEAT_XFADE = 8; // frames of cross-fade between two pictures of one scene
 
 const Backdrop: React.FC<{ b: NonNullable<EpisodeScene["backdrop"]>; t: number; id: number; brightness?: number }> = ({ b, t, id, brightness = BACKDROP_DIM }) => {
   const { fps } = useVideoConfig();
   const box = coverBox(b.w ?? 1920, b.h ?? 1080, b.focus_x ?? 0.5, t, id + 7);
   return (
-    <AbsoluteFill style={{ filter: `brightness(${brightness})` }}>
+    <AbsoluteFill style={{ filter: brightness === 1 ? PHOTO_GRADE : `brightness(${brightness})` }}>
       <div style={{ position: "absolute", ...box }}>
         {b.video ? (
           <Loop durationInFrames={Math.max(1, Math.floor(b.video.clip_s * fps) - 1)}>
@@ -129,6 +132,38 @@ const Backdrop: React.FC<{ b: NonNullable<EpisodeScene["backdrop"]>; t: number; 
           <Img src={staticFile(b.src)} style={{ width: "100%", height: "100%" }} />
         ) : null}
       </div>
+    </AbsoluteFill>
+  );
+};
+
+/** One scene, several pictures: each beat (<= ~4.5 s) is a photo or clip with its own slow zoom/pan, cross-faded; the narration runs on. */
+const BeatStack: React.FC<{ beats: NonNullable<EpisodeScene["beats"]>; durationInFrames: number; id: number }> = ({ beats, durationInFrames, id }) => {
+  const frame = useCurrentFrame();
+  const { fps } = useVideoConfig();
+  return (
+    <AbsoluteFill style={{ filter: PHOTO_GRADE }}>
+      {beats.map((b, i) => {
+        const from = Math.round(b.t0 * fps);
+        const last = i === beats.length - 1;
+        const to = last ? durationInFrames : Math.round(b.t1 * fps) + BEAT_XFADE;
+        if (frame < from || frame >= to) return null;
+        const op = i === 0 ? 1 : interpolate(frame, [from, from + BEAT_XFADE], [0, 1], CL);
+        const tb = interpolate(frame, [from, Math.max(from + 1, to - 1)], [0, 1], CL);
+        const box = coverBox(b.w ?? 1920, b.h ?? 1080, b.focus_x ?? 0.5, tb, id + i * 3);
+        return (
+          <AbsoluteFill key={i} style={{ opacity: op }}>
+            <div style={{ position: "absolute", ...box }}>
+              {b.video ? (
+                <Loop durationInFrames={Math.max(1, Math.floor(b.video.clip_s * fps) - 1)}>
+                  <OffthreadVideo src={staticFile(b.video.src)} muted style={{ width: "100%", height: "100%", objectFit: "fill" }} />
+                </Loop>
+              ) : b.src ? (
+                <Img src={staticFile(b.src)} style={{ width: "100%", height: "100%" }} />
+              ) : null}
+            </div>
+          </AbsoluteFill>
+        );
+      })}
     </AbsoluteFill>
   );
 };
@@ -143,7 +178,9 @@ const ShortVisual: React.FC<{ scene: EpisodeScene; durationInFrames: number; fir
   const h = scene.h ?? 1080;
   const full = scene.graphic && scene.graphic.kind !== "thermal_inset" && scene.graphic.kind !== "diagram";
   const inset = scene.graphic?.kind === "thermal_inset";
-  const backdrop = scene.backdrop ? <Backdrop b={scene.backdrop} t={t} id={scene.id} brightness={first ? BACKDROP_DIM_FIRST : BACKDROP_DIM} /> : null;
+  const hasBeats = !!scene.beats && scene.beats.length > 0;
+  const beatStack = hasBeats ? <BeatStack beats={scene.beats!} durationInFrames={durationInFrames} id={scene.id} /> : null;
+  const backdrop = hasBeats ? beatStack : scene.backdrop ? <Backdrop b={scene.backdrop} t={t} id={scene.id} brightness={first ? BACKDROP_DIM_FIRST : BACKDROP_DIM} /> : null;
   let body: React.ReactNode = null;
   if (full) {
     body = (
@@ -170,10 +207,12 @@ const ShortVisual: React.FC<{ scene: EpisodeScene; durationInFrames: number; fir
         </div>
       </>
     );
+  } else if (hasBeats) {
+    body = beatStack;
   } else if (scene.video) {
     const b = coverBox(w, h, focus, t, scene.id);
     body = (
-      <div style={{ position: "absolute", ...b }}>
+      <div style={{ position: "absolute", ...b, filter: PHOTO_GRADE }}>
         <Loop durationInFrames={Math.max(1, Math.floor(scene.video.clip_s * fps) - 1)}>
           <OffthreadVideo src={staticFile(scene.video.src)} muted style={{ width: "100%", height: "100%", objectFit: "fill" }} />
         </Loop>
@@ -199,7 +238,7 @@ const ShortVisual: React.FC<{ scene: EpisodeScene; durationInFrames: number; fir
   } else if (scene.src) {
     const b = coverBox(w, h, focus, t, scene.id);
     // under the temperature scale the photo fills the screen, darkened, with no mask
-    body = <Img src={staticFile(scene.src)} style={{ position: "absolute", ...b, ...(inset ? { filter: "brightness(0.3)" } : {}) }} />;
+    body = <Img src={staticFile(scene.src)} style={{ position: "absolute", ...b, filter: inset ? "brightness(0.3)" : PHOTO_GRADE }} />;
   }
   return (
     <AbsoluteFill style={{ backgroundColor: NAVY, overflow: "hidden" }}>
@@ -317,8 +356,8 @@ const Hook: React.FC<{ text: string; sub?: string; durationInFrames: number }> =
   const glow = "0 3px 26px rgba(5,7,12,0.95), 0 0 6px rgba(5,7,12,0.9)";
   return (
     <AbsoluteFill style={{ opacity: outP }}>
-      {/* light scrim behind the hook so a bright picture stays bright (was a near-opaque dark panel) */}
-      <div style={{ position: "absolute", left: 0, top: 0, width: W, height: 760, background: "linear-gradient(180deg, rgba(5,7,12,0.55) 0%, rgba(5,7,12,0.45) 65%, rgba(5,7,12,0) 100%)" }} />
+      {/* soft LOCAL scrim behind the hook text only (the rest of the picture is never darkened) */}
+      <div style={{ position: "absolute", left: 20, top: compact ? 170 : 150, width: W - 40, height: 520, background: "radial-gradient(ellipse 50% 50% at 50% 50%, rgba(5,7,12,0.5) 0%, rgba(5,7,12,0.32) 55%, rgba(5,7,12,0) 100%)" }} />
       <div
         style={{
           position: "absolute",

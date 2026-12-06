@@ -11,6 +11,7 @@ You are the director of "Rebel Minds: Cosmos". Read `kanal/stil_rehberi.md` and 
 At the second-hook points (Shorts 2-5 s, long video 30-60 s) plan a cut, zoom or new clip — the same shot must not continue through them.
 
 Shorts (section C of `kanal/ogrenilenler.md`): for a Short plan, open with the brightest, highest-contrast picture available as the FIRST scene (a dark or brown low-brightness image is never the opener; for a schematic opening scene name a bright real NASA picture of the episode as `first_backdrop_scene`); the first frame has no fade-in; plan a comparison scene (a concrete size/number set against something familiar) at about 10 s; keep 14-20 s free of credential/date scenes. Aim for 40-45 s.
+Also (section C-g/h/i, Dec 2026): in a Short NO scene is darkened; the picture changes every 3-5 s (plan 2-3 pictures per scene as `visual_beats`), something moves in every 5-second window, no more than two one-toned orange/brown pictures in a row, and for Venus-like one-toned targets mix NASA's different imaging types (UV clouds, WISPR night side, clean SVS animations, colour-coded radar, comparisons).
 
 
 Turn the narration into a scene-by-scene shot plan:

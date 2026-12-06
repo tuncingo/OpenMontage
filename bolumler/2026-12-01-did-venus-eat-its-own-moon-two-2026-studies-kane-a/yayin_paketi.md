@@ -4,7 +4,7 @@ Bölüm kodu: `2026-12-01-did-venus-eat-its-own-moon-two-2026-studies-kane-a`. K
 
 ## 1. Ana video
 
-**Yayın zamanı:** Cumartesi 5 Aralık 2026, 21:00 TR · 13:00 ET · 10:00 PT · 18:00 UK (kanalın kendi verisi olmadığı için varsayım; Studio verisi gelince güncelle).
+**Yayın zamanı:** Perşembe 3 Aralık 2026, 21:00 TR / 13:00 ET (yayınlandı).
 **Dosya:** `bolumler/2026-12-01-did-venus-eat-its-own-moon-two-2026-studies-kane-a/yayin/venus_final.mp4` (1080p, iki geçişli sıkıştırma, 95 MB altı).
 
 ### Başlık
@@ -136,8 +136,8 @@ _Bilimsel doğruluk notu:_ Gelgit (carpisma degil) ayi parcalayabilir: tek makal
 |---|---|---|---|
 | Cum 4 Aralık 2026 | Short 1 | VENUS SPINS BACKWARDS | yayınlandı |
 | Cmt 5 Aralık 2026 | Short 4 (lav tüneli, bağımsız) | A CAVE ON VENUS? | yayınlandı |
-| Pzt 7 Aralık 2026, 20:00 TR (12:00 ET) | Short 2 (halka) | A MOON, TORN INTO A RING? | yeniden render, yayın bekliyor |
-| Sal 8 Aralık 2026, 20:00 TR (12:00 ET) | Short 3 (117 gün) | SUNRISE EVERY 117 DAYS | yeniden render, yayın bekliyor |
+| Sal 8 Aralık 2026, 20:00 TR (12:00 ET) | Short 2 (halka) | A MOON, TORN INTO A RING? | yeniden render, yayın bekliyor |
+| Çar 9 Aralık 2026, 20:00 TR (12:00 ET) | Short 3 (117 gün) | SUNRISE EVERY 117 DAYS | yeniden render, yayın bekliyor |
 
 Dosyalar `bolumler/2026-12-01-did-venus-eat-its-own-moon-two-2026-studies-kane-a/yayin/` altında (95 MB altı): `venus_short1_backwards.mp4`, `venus_short3_117days.mp4`, `venus_short2_ring.mp4`, `venus_short4_lava_tube.mp4`.
 

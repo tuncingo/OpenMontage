@@ -77,6 +77,8 @@ export interface EpisodeScene {
   h?: number;
   focus_x?: number;
   /** Vertical Shorts: darkened full-screen photo/clip behind schematic and code-drawn scenes. */
+  /** Shorts only: the scene's picture changes every few seconds (t0/t1 in seconds from the scene start) while the narration runs on. */
+  beats?: { t0: number; t1: number; src?: string | null; video?: { src: string; clip_s: number } | null; w?: number | null; h?: number | null; focus_x?: number }[] | null;
   backdrop?: { src: string | null; video?: { src: string; clip_s: number } | null; w?: number | null; h?: number | null; focus_x?: number } | null;
   /** "contain": show the photo whole, centred on the dark ground (e.g. a planet disc). Default "cover". */
   fit?: "cover" | "contain";
