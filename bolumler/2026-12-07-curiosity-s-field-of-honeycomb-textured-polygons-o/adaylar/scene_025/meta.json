@@ -1,77 +1,49 @@
 {
   "scene_id": 25,
   "media": "photo",
-  "scene_duration_s": 6.0,
-  "narration": "Sediment under thick layers is squeezed, loses water, and can crack.",
-  "visual_brief": "Bright, colourful four-panel cracking-mechanism diagram (drying, temperature cycling, burial squeeze, shrinkage), burial panel highlighted, labelled Illustration, on a bright ground. Graphics scene, not a photo",
+  "scene_duration_s": 6.4,
+  "narration": "A study in Nature described hexagon-shaped ones at a place called Pontours,",
+  "visual_brief": "Pontours hexagonal cracks, close view from the 2023 release, labelled Gale",
   "purpose": "explain",
-  "nasa_query": "Mount Sharp Curiosity layered",
+  "nasa_query": "Pontours hexagon cracks",
   "candidates": [
     {
       "index": 0,
       "file": "bolumler/2026-12-07-curiosity-s-field-of-honeycomb-textured-polygons-o/adaylar/scene_025/aday_0.jpg",
-      "nasa_id": "PIA18781",
-      "title": "Map of Lower Mount Sharp",
-      "center": "JPL",
-      "date": "2014-09-11",
-      "description": "This is a map of lower Mount Sharp on Mars, showing the major geologic units identified from orbit. The rocks of the Murray Formation, mapped in green, likely represent the oldest layers of Mount Sharp that NASA Curiosity rover will explore.",
+      "nasa_id": "PIA25915",
+      "title": "PIA25915 Curiosity Mastcam: mud cracks at Pontours (Mars)",
+      "center": "NASA",
+      "date": "",
+      "description": "Hexagonal cracks, clay-sulfate transition",
       "links": [
-        "https://images-assets.nasa.gov/image/PIA18781/PIA18781~medium.jpg",
-        "https://images-assets.nasa.gov/image/PIA18781/PIA18781~small.jpg",
-        "https://images-assets.nasa.gov/image/PIA18781/PIA18781~thumb.jpg",
-        "https://images-assets.nasa.gov/image/PIA18781/PIA18781~large.jpg",
-        "https://images-assets.nasa.gov/image/PIA18781/PIA18781~orig.jpg"
+        "https://assets.science.nasa.gov/content/dam/science/psd/photojournal/pia/pia25/pia25915/PIA25915.jpg"
       ],
+      "full_url": "https://assets.science.nasa.gov/content/dam/science/psd/photojournal/pia/pia25/pia25915/PIA25915.jpg",
       "media": "photo",
-      "source": "nasa"
+      "source": "science.nasa.gov (hand-added)",
+      "credit_line": "NASA/JPL-Caltech/MSSS",
+      "page": "https://science.nasa.gov/photojournal/curiosity-views-mud-cracks-in-the-clay-sulfate-transition-region/",
+      "label": "",
+      "license": "public domain (NASA)"
     },
     {
       "index": 1,
       "file": "bolumler/2026-12-07-curiosity-s-field-of-honeycomb-textured-polygons-o/adaylar/scene_025/aday_1.jpg",
-      "nasa_id": "PIA21043",
-      "title": "Farewell to Murray Buttes Image 3",
-      "center": "JPL",
-      "date": "2016-09-09",
-      "description": "This view from the Mast Camera (Mastcam) in NASA's Curiosity Mars rover shows finely layered rocks within the \"Murray Buttes\" region on lower Mount Sharp. The buttes and mesas rising above the surface in this area are eroded remnants of ancient sandstone that originated when winds deposited sand aft",
+      "nasa_id": "PIA25915_figA",
+      "title": "PIA25915 fig A: Pontours mud-crack close view (Mars)",
+      "center": "NASA",
+      "date": "",
+      "description": "",
       "links": [
-        "https://images-assets.nasa.gov/image/PIA21043/PIA21043~small.jpg",
-        "https://images-assets.nasa.gov/image/PIA21043/PIA21043~thumb.jpg",
-        "https://images-assets.nasa.gov/image/PIA21043/PIA21043~orig.jpg"
+        "https://assets.science.nasa.gov/content/dam/science/psd/photojournal/pia/pia25/pia25915/figures/PIA25915_figA.jpg"
       ],
+      "full_url": "https://assets.science.nasa.gov/content/dam/science/psd/photojournal/pia/pia25/pia25915/figures/PIA25915_figA.jpg",
       "media": "photo",
-      "source": "nasa"
-    },
-    {
-      "index": 2,
-      "file": "bolumler/2026-12-07-curiosity-s-field-of-honeycomb-textured-polygons-o/adaylar/scene_025/aday_2.jpg",
-      "nasa_id": "PIA16105",
-      "title": "Layers at the Base of Mount Sharp",
-      "center": "JPL",
-      "date": "2012-08-27",
-      "description": "A chapter of the layered geological history of Mars is laid bare in this postcard from NASA Curiosity rover. The image shows the base of Mount Sharp, the rover eventual science destination.",
-      "links": [
-        "https://images-assets.nasa.gov/image/PIA16105/PIA16105~small.jpg",
-        "https://images-assets.nasa.gov/image/PIA16105/PIA16105~thumb.jpg",
-        "https://images-assets.nasa.gov/image/PIA16105/PIA16105~orig.jpg"
-      ],
-      "media": "photo",
-      "source": "nasa"
-    },
-    {
-      "index": 3,
-      "file": "bolumler/2026-12-07-curiosity-s-field-of-honeycomb-textured-polygons-o/adaylar/scene_025/aday_3.jpg",
-      "nasa_id": "PIA18609",
-      "title": "First Sampling Hole in Mount Sharp",
-      "center": "JPL",
-      "date": "2014-09-25",
-      "description": "This image from the Mars Hand Lens Imager MAHLI camera on NASA Curiosity Mars rover shows the first sample-collection hole drilled in Mount Sharp, the layered mountain that is the science destination of the rover extended mission.",
-      "links": [
-        "https://images-assets.nasa.gov/image/PIA18609/PIA18609~small.jpg",
-        "https://images-assets.nasa.gov/image/PIA18609/PIA18609~thumb.jpg",
-        "https://images-assets.nasa.gov/image/PIA18609/PIA18609~orig.jpg"
-      ],
-      "media": "photo",
-      "source": "nasa"
+      "source": "science.nasa.gov (hand-added)",
+      "credit_line": "NASA/JPL-Caltech/MSSS",
+      "page": "https://science.nasa.gov/photojournal/curiosity-views-mud-cracks-in-the-clay-sulfate-transition-region/",
+      "label": null,
+      "license": "public domain (NASA)"
     }
   ]
 }

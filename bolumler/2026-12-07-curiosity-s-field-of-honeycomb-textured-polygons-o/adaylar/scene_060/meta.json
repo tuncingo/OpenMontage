@@ -1,0 +1,134 @@
+{
+  "scene_id": 60,
+  "media": "photo",
+  "scene_duration_s": 6,
+  "narration": "And there is a list of explanations, a plan to test them, and no verdict yet.",
+  "visual_brief": "Curiosity Mastcam wide Gale landscape, bright",
+  "purpose": "outro",
+  "nasa_query": "Curiosity Mastcam Gale landscape",
+  "candidates": [
+    {
+      "index": 0,
+      "file": "bolumler/2026-12-07-curiosity-s-field-of-honeycomb-textured-polygons-o/adaylar/scene_060/aday_0.jpg",
+      "nasa_id": "PIA16702",
+      "title": "Neighborhood for Curiosity First Drilling Campaign",
+      "center": "JPL",
+      "date": "2013-01-15",
+      "description": "This wide view of the John Klein location selected for the first rock drilling by NASA Mars rover Curiosity is a mosaic taken by Curiosity right Mast Camera Mastcam.",
+      "links": [
+        "https://images-assets.nasa.gov/image/PIA16702/PIA16702~medium.jpg",
+        "https://images-assets.nasa.gov/image/PIA16702/PIA16702~small.jpg",
+        "https://images-assets.nasa.gov/image/PIA16702/PIA16702~thumb.jpg",
+        "https://images-assets.nasa.gov/image/PIA16702/PIA16702~large.jpg",
+        "https://images-assets.nasa.gov/image/PIA16702/PIA16702~orig.jpg"
+      ],
+      "media": "photo",
+      "source": "nasa"
+    },
+    {
+      "index": 1,
+      "file": "bolumler/2026-12-07-curiosity-s-field-of-honeycomb-textured-polygons-o/adaylar/scene_060/aday_1.jpg",
+      "nasa_id": "PIA25288",
+      "title": "Door-Shaped Fracture Spotted by Curiosity at East Cliffs",
+      "center": "JPL",
+      "date": "2022-05-18",
+      "description": "NASA's Curiosity Mars rover used its Mast Camera, or Mastcam, to capture this mound of rock nicknamed \"East Cliffs\" on May 7, 2022, the 3,466th Martian day, or sol, of the mission. The mound, on Mount Sharp, has a number of naturally occurring open fractures – including one roughly 12 inches (30 cen",
+      "links": [
+        "https://images-assets.nasa.gov/image/PIA25288/PIA25288~medium.jpg",
+        "https://images-assets.nasa.gov/image/PIA25288/PIA25288~small.jpg",
+        "https://images-assets.nasa.gov/image/PIA25288/PIA25288~thumb.jpg",
+        "https://images-assets.nasa.gov/image/PIA25288/PIA25288~large.jpg",
+        "https://images-assets.nasa.gov/image/PIA25288/PIA25288~orig.jpg"
+      ],
+      "media": "photo",
+      "source": "nasa"
+    },
+    {
+      "index": 2,
+      "file": "bolumler/2026-12-07-curiosity-s-field-of-honeycomb-textured-polygons-o/adaylar/scene_060/aday_2.jpg",
+      "nasa_id": "PIA19676",
+      "title": "Geological Contact Zone Near Marias Pass on Mars",
+      "center": "JPL",
+      "date": "2015-07-01",
+      "description": "This view from the Mast Camera (Mastcam) on NASA's Curiosity Mars rover shows a site where two different types of bedrock meet on lower Mount Sharp. The scene combines multiple images taken by the left-eye camera of Mastcam on May 25, 2015, during the 995th Martian day, or sol, of Curiosity's work o",
+      "links": [
+        "https://images-assets.nasa.gov/image/PIA19676/PIA19676~medium.jpg",
+        "https://images-assets.nasa.gov/image/PIA19676/PIA19676~small.jpg",
+        "https://images-assets.nasa.gov/image/PIA19676/PIA19676~thumb.jpg",
+        "https://images-assets.nasa.gov/image/PIA19676/PIA19676~large.jpg",
+        "https://images-assets.nasa.gov/image/PIA19676/PIA19676~orig.jpg"
+      ],
+      "media": "photo",
+      "source": "nasa"
+    },
+    {
+      "index": 3,
+      "file": "bolumler/2026-12-07-curiosity-s-field-of-honeycomb-textured-polygons-o/adaylar/scene_060/aday_3.jpg",
+      "nasa_id": "PIA23971",
+      "title": "Curiosity Captures a Spaghetti Western Landscape on Mars",
+      "center": "JPL",
+      "date": "2020-08-03",
+      "description": "This wide panorama was taken by NASA's Curiosity Mars rover on Dec. 19, 2019, the 2,620th Martian day, or sol, of the mission. On the righthand foreground is Western Butte; the ridge with a crusty cap in the background is the Greenheugh pediment, which Curiosity ascended in March of 2020. The rover'",
+      "links": [
+        "https://images-assets.nasa.gov/image/PIA23971/PIA23971~thumb.jpg",
+        "https://images-assets.nasa.gov/image/PIA23971/PIA23971~orig.jpg"
+      ],
+      "media": "photo",
+      "source": "nasa"
+    },
+    {
+      "index": 4,
+      "file": "bolumler/2026-12-07-curiosity-s-field-of-honeycomb-textured-polygons-o/adaylar/scene_060/aday_4.jpg",
+      "nasa_id": "msl_4932_mcam",
+      "title": "Mastcam sol 4932: polygon ridges (team blog lead image)",
+      "center": "NASA",
+      "date": "",
+      "description": "Raw Mastcam frame used on the team blog",
+      "links": [
+        "https://assets.science.nasa.gov/dynamicimage/assets/science/missions/msl/2026/curiosity-rover-updates/june/https___mars.nasa.gov_msl-raw-images_msss_04932_mcam_4932MR1095440052503252C00_DXXX.jpg"
+      ],
+      "full_url": "https://assets.science.nasa.gov/dynamicimage/assets/science/missions/msl/2026/curiosity-rover-updates/june/https___mars.nasa.gov_msl-raw-images_msss_04932_mcam_4932MR1095440052503252C00_DXXX.jpg",
+      "media": "photo",
+      "source": "science.nasa.gov (hand-added)",
+      "credit_line": "NASA/JPL-Caltech/MSSS",
+      "page": "https://science.nasa.gov/blog/curiosity-blog-sols-4934-4940-in-the-land-of-the-polygons/",
+      "label": "",
+      "license": "public domain (NASA)"
+    },
+    {
+      "index": 5,
+      "file": "bolumler/2026-12-07-curiosity-s-field-of-honeycomb-textured-polygons-o/adaylar/scene_060/aday_5.jpg",
+      "nasa_id": "msl_4861_ncam",
+      "title": "Navcam sol 4861: thousands of polygons",
+      "center": "NASA",
+      "date": "",
+      "description": "",
+      "links": [
+        "https://assets.science.nasa.gov/dynamicimage/assets/science/missions/msl/2026/curiosity-rover-updates/april/https___mars.nasa.gov_msl-raw-images_proj_msl_redops_ods_surface_sol_04861_opgs_edr_ncam_NLB_829029179EDR_F1212490NCAM00291M_.jpg"
+      ],
+      "full_url": "https://assets.science.nasa.gov/dynamicimage/assets/science/missions/msl/2026/curiosity-rover-updates/april/https___mars.nasa.gov_msl-raw-images_proj_msl_redops_ods_surface_sol_04861_opgs_edr_ncam_NLB_829029179EDR_F1212490NCAM00291M_.jpg",
+      "media": "photo",
+      "source": "science.nasa.gov (hand-added)",
+      "credit_line": "NASA/JPL-Caltech",
+      "page": "https://science.nasa.gov/blog/curiosity-blog-sols-4859-4866-one-small-crater-and-thousands-of-polygons/",
+      "label": "",
+      "license": "public domain (NASA)"
+    },
+    {
+      "index": 6,
+      "file": "bolumler/2026-12-07-curiosity-s-field-of-honeycomb-textured-polygons-o/adaylar/scene_060/aday_6.jpg",
+      "nasa_id": "PIA20175",
+      "title": "Area with Silica-Rich Target Near Marias Pass on Mars",
+      "center": "JPL",
+      "date": "2015-12-17",
+      "description": "NASA Curiosity Mars rover used its Navigation Camera Navcam to capture this view partway back down a slope it climbed toward Marias Pass on lower Mount Sharp. The image was taken May 22, 2015.",
+      "links": [
+        "https://images-assets.nasa.gov/image/PIA20175/PIA20175~small.jpg",
+        "https://images-assets.nasa.gov/image/PIA20175/PIA20175~thumb.jpg",
+        "https://images-assets.nasa.gov/image/PIA20175/PIA20175~orig.jpg"
+      ],
+      "media": "photo",
+      "source": "nasa"
+    }
+  ]
+}

@@ -1,66 +1,165 @@
 {
   "scene_id": 7,
   "media": "video",
-  "scene_duration_s": 6.0,
-  "narration": "The tiles wrap around its base. But here is what makes it stranger.",
-  "visual_brief": "Colourful Mars Express style fly-over of Mars terrain, a new moving clip at the second hook",
+  "scene_duration_s": 4.3,
+  "narration": "Curiosity has seen small clusters like this before.",
+  "visual_brief": "Curiosity rover driving across Gale crater, NASA animation or real rover footage, colourful",
   "purpose": "transition",
-  "nasa_query": "Mars Express flyover Mars",
+  "nasa_query": "Curiosity rover Gale crater",
   "candidates": [
     {
       "index": 0,
       "file": "bolumler/2026-12-07-curiosity-s-field-of-honeycomb-textured-polygons-o/adaylar/scene_007/aday_0.jpg",
-      "nasa_id": "SVS-11875",
-      "title": "NASA On Air: NASA’s Curiosity Sees Blue Sunset On Mars (5/21/2015)",
-      "center": "NASA SVS",
-      "date": "2015-05-21",
-      "description": "LEAD: NASA’s Curiosity rover captured its first Mars sunset in color and indicates the sky is blue.1. This Martian sunset sequence was captured over seven minutes on April 15, 2015.2. Why is it blue?3. On Earth our sunsets are red because the molecules in the atmosphere scatter or filter out the blu",
+      "nasa_id": "JPL-20210816-MSLf-0001-2160",
+      "title": "NASA’s Curiosity Mars Rover Finds A Changing Landscape",
+      "center": "JPL",
+      "date": "2021-08-16",
+      "description": "NASA’s Curiosity rover explores Mount Sharp, a 5-mile-tall (8-kilometer-tall) mountain within the basin of Gale Crater on Mars. Curiosity’s Deputy Project Scientist, Abigail Fraeman of NASA’s Jet Propulsion Laboratory in Southern California, gives viewers a descriptive tour of Curiosity's location. ",
       "links": [
-        "https://svs.gsfc.nasa.gov/vis/a010000/a011800/a011875/WC_MarsSunset-1920-MASTER_iPad_1920x0180_print.jpg"
+        "https://images-assets.nasa.gov/video/JPL-20210816-MSLf-0001-2160/JPL-20210816-MSLf-0001-2160~large.jpg",
+        "https://images-assets.nasa.gov/video/JPL-20210816-MSLf-0001-2160/JPL-20210816-MSLf-0001-2160~medium.jpg",
+        "https://images-assets.nasa.gov/video/JPL-20210816-MSLf-0001-2160/JPL-20210816-MSLf-0001-2160~small.jpg",
+        "https://images-assets.nasa.gov/video/JPL-20210816-MSLf-0001-2160/JPL-20210816-MSLf-0001-2160~thumb.jpg"
       ],
       "media": "video",
-      "source": "svs",
-      "video_url": "https://svs.gsfc.nasa.gov/vis/a010000/a011800/a011875/WC_MarsSunset-1920-MASTER_baron.mp4",
-      "duration_s": 16.0,
-      "width": 1920,
-      "height": 1080,
-      "credit_line": "NASA's Scientific Visualization Studio",
-      "page": "https://svs.gsfc.nasa.gov/11875/"
+      "source": "nasa-video",
+      "mp4": [
+        "http://images-assets.nasa.gov/video/JPL-20210816-MSLf-0001-2160/JPL-20210816-MSLf-0001-2160~large.mp4",
+        "http://images-assets.nasa.gov/video/JPL-20210816-MSLf-0001-2160/JPL-20210816-MSLf-0001-2160~medium.mp4",
+        "http://images-assets.nasa.gov/video/JPL-20210816-MSLf-0001-2160/JPL-20210816-MSLf-0001-2160~mobile.mp4",
+        "http://images-assets.nasa.gov/video/JPL-20210816-MSLf-0001-2160/JPL-20210816-MSLf-0001-2160~small.mp4",
+        "http://images-assets.nasa.gov/video/JPL-20210816-MSLf-0001-2160/JPL-20210816-MSLf-0001-2160~preview.mp4",
+        "http://images-assets.nasa.gov/video/JPL-20210816-MSLf-0001-2160/JPL-20210816-MSLf-0001-2160~orig.mp4"
+      ],
+      "duration_s": 172.5,
+      "width": 3840,
+      "height": 2160
     },
     {
       "index": 1,
       "file": "bolumler/2026-12-07-curiosity-s-field-of-honeycomb-textured-polygons-o/adaylar/scene_007/aday_1.jpg",
-      "nasa_id": "SVS-11859",
-      "title": "NASA On Air: NASA Mars Rover Weather Data Bolsters Case For Salty Water (4/17/2015)",
-      "center": "NASA SVS",
-      "date": "2015-04-17",
-      "description": "LEAD: A year’s worth of weather data from Mars indicates conditions are favorable for small quantities of salty water (brine) to form at night at Gale crater.1. Mars’ soil contains perchlorate salts that can pull water vapor out of the air. On cold nights when the relative humidity is high, they pul",
+      "nasa_id": "JPL-20240912_MSLf-0001-Mars Report Communicating with Curiosity",
+      "title": "Earth to Mars: How NASA Keeps Curiosity Connected (Mars Report) ",
+      "center": "JPL",
+      "date": "2024-09-12",
+      "description": "NASA’s Curiosity rover is exploring a scientifically exciting area on Mars, but communicating with the mission team on Earth has recently been a challenge due to both the current season and the surrounding terrain. In this Mars Report, Curiosity engineer Reidar Larsen takes you inside the uplink roo",
       "links": [
-        "https://svs.gsfc.nasa.gov/vis/a010000/a011800/a011859/WC-Mars-1920-MASTER_iPad_1920x0180_print.jpg"
+        "https://images-assets.nasa.gov/video/JPL-20240912_MSLf-0001-Mars Report Communicating with Curiosity/JPL-20240912_MSLf-0001-Mars Report Communicating with Curiosity~large.jpg",
+        "https://images-assets.nasa.gov/video/JPL-20240912_MSLf-0001-Mars Report Communicating with Curiosity/JPL-20240912_MSLf-0001-Mars Report Communicating with Curiosity~medium.jpg",
+        "https://images-assets.nasa.gov/video/JPL-20240912_MSLf-0001-Mars Report Communicating with Curiosity/JPL-20240912_MSLf-0001-Mars Report Communicating with Curiosity~small.jpg",
+        "https://images-assets.nasa.gov/video/JPL-20240912_MSLf-0001-Mars Report Communicating with Curiosity/JPL-20240912_MSLf-0001-Mars Report Communicating with Curiosity~thumb.jpg"
       ],
       "media": "video",
-      "source": "svs",
-      "video_url": "https://svs.gsfc.nasa.gov/vis/a010000/a011800/a011859/WC-Mars-1920-MASTER_baron.mp4",
-      "duration_s": 25.0,
-      "width": 1920,
-      "height": 1080,
-      "credit_line": "NASA's Scientific Visualization Studio",
-      "page": "https://svs.gsfc.nasa.gov/11859/"
+      "source": "nasa-video",
+      "mp4": [
+        "http://images-assets.nasa.gov/video/JPL-20240912_MSLf-0001-Mars Report Communicating with Curiosity/JPL-20240912_MSLf-0001-Mars Report Communicating with Curiosity~large.mp4",
+        "http://images-assets.nasa.gov/video/JPL-20240912_MSLf-0001-Mars Report Communicating with Curiosity/JPL-20240912_MSLf-0001-Mars Report Communicating with Curiosity~medium.mp4",
+        "http://images-assets.nasa.gov/video/JPL-20240912_MSLf-0001-Mars Report Communicating with Curiosity/JPL-20240912_MSLf-0001-Mars Report Communicating with Curiosity~mobile.mp4",
+        "http://images-assets.nasa.gov/video/JPL-20240912_MSLf-0001-Mars Report Communicating with Curiosity/JPL-20240912_MSLf-0001-Mars Report Communicating with Curiosity~small.mp4",
+        "http://images-assets.nasa.gov/video/JPL-20240912_MSLf-0001-Mars Report Communicating with Curiosity/JPL-20240912_MSLf-0001-Mars Report Communicating with Curiosity~preview.mp4",
+        "http://images-assets.nasa.gov/video/JPL-20240912_MSLf-0001-Mars Report Communicating with Curiosity/JPL-20240912_MSLf-0001-Mars Report Communicating with Curiosity~orig.mp4",
+        "http://images-assets.nasa.gov/video/JPL-20240912_MSLf-0001-Mars Report Communicating with Curiosity/JPL-20240912_MSLf-0001-Mars Report Communicating with Curiosity~orig.mp4"
+      ],
+      "duration_s": 119.8,
+      "width": 3840,
+      "height": 2160
     },
     {
       "index": 2,
       "file": "bolumler/2026-12-07-curiosity-s-field-of-honeycomb-textured-polygons-o/adaylar/scene_007/aday_2.jpg",
-      "nasa_id": "PIA23179",
-      "title": "Curiosity's Proposed Path up Mount Sharp",
+      "nasa_id": "JPL-20211115-MARSf-0001-Hows the Weather on Mars",
+      "title": "How’s the Weather on Mars? (NASA Mars Report) (November 15, 2021)",
       "center": "JPL",
-      "date": "2019-05-15",
-      "description": "This animation shows a proposed route for NASA's Curiosity rover, which is climbing lower Mount Sharp on Mars. The annotated version of the map labels different regions that scientists working with the rover would like to explore in coming years. A flyover video explains them in more detail. Data us",
+      "date": "2021-11-15",
+      "description": "Seasons change even on Mars and NASA's fleet of explorers are helping scientists learn more about the effects on the Red Planet. NASA's Perseverance and Curiosity rovers provide daily weather reports by measuring conditions such as humidity, temperature, and wind speed on the surface. Orbiters inclu",
       "links": [
-        "https://images-assets.nasa.gov/image/PIA23179/PIA23179~medium.jpg",
-        "https://images-assets.nasa.gov/image/PIA23179/PIA23179~small.jpg",
-        "https://images-assets.nasa.gov/image/PIA23179/PIA23179~thumb.jpg",
-        "https://images-assets.nasa.gov/image/PIA23179/PIA23179~large.jpg",
-        "https://images-assets.nasa.gov/image/PIA23179/PIA23179~orig.jpg"
+        "https://images-assets.nasa.gov/video/JPL-20211115-MARSf-0001-Hows the Weather on Mars/JPL-20211115-MARSf-0001-Hows the Weather on Mars~large.jpg",
+        "https://images-assets.nasa.gov/video/JPL-20211115-MARSf-0001-Hows the Weather on Mars/JPL-20211115-MARSf-0001-Hows the Weather on Mars~medium.jpg",
+        "https://images-assets.nasa.gov/video/JPL-20211115-MARSf-0001-Hows the Weather on Mars/JPL-20211115-MARSf-0001-Hows the Weather on Mars~small.jpg",
+        "https://images-assets.nasa.gov/video/JPL-20211115-MARSf-0001-Hows the Weather on Mars/JPL-20211115-MARSf-0001-Hows the Weather on Mars~thumb.jpg"
+      ],
+      "media": "video",
+      "source": "nasa-video",
+      "mp4": [
+        "http://images-assets.nasa.gov/video/JPL-20211115-MARSf-0001-Hows the Weather on Mars/JPL-20211115-MARSf-0001-Hows the Weather on Mars~large.mp4",
+        "http://images-assets.nasa.gov/video/JPL-20211115-MARSf-0001-Hows the Weather on Mars/JPL-20211115-MARSf-0001-Hows the Weather on Mars~medium.mp4",
+        "http://images-assets.nasa.gov/video/JPL-20211115-MARSf-0001-Hows the Weather on Mars/JPL-20211115-MARSf-0001-Hows the Weather on Mars~mobile.mp4",
+        "http://images-assets.nasa.gov/video/JPL-20211115-MARSf-0001-Hows the Weather on Mars/JPL-20211115-MARSf-0001-Hows the Weather on Mars~small.mp4",
+        "http://images-assets.nasa.gov/video/JPL-20211115-MARSf-0001-Hows the Weather on Mars/JPL-20211115-MARSf-0001-Hows the Weather on Mars~preview.mp4",
+        "http://images-assets.nasa.gov/video/JPL-20211115-MARSf-0001-Hows the Weather on Mars/JPL-20211115-MARSf-0001-Hows the Weather on Mars~orig.mp4"
+      ],
+      "duration_s": 155.4,
+      "width": 3840,
+      "height": 2160
+    },
+    {
+      "index": 3,
+      "file": "bolumler/2026-12-07-curiosity-s-field-of-honeycomb-textured-polygons-o/adaylar/scene_007/aday_3.jpg",
+      "nasa_id": "SVS-31343",
+      "title": "Curiosity Mars rover panoramas",
+      "center": "NASA SVS",
+      "date": "2025-05-01",
+      "description": "Animated zoom and pans of two Curiosity Mars rover panoramas from February 7, 2025 and March 9, 2025.",
+      "links": [
+        "https://svs.gsfc.nasa.gov/vis/a030000/a031300/a031343/mars_PIA26551_zoom_and_pan_1920x1080.jpg"
+      ],
+      "media": "video",
+      "source": "svs",
+      "video_url": "https://svs.gsfc.nasa.gov/vis/a030000/a031300/a031343/mars_PIA26551_zoom_and_pan_1080p30.mp4",
+      "duration_s": 60.0,
+      "width": 1920,
+      "height": 1080,
+      "credit_line": "NASA's Scientific Visualization Studio",
+      "page": "https://svs.gsfc.nasa.gov/31343/"
+    },
+    {
+      "index": 4,
+      "file": "bolumler/2026-12-07-curiosity-s-field-of-honeycomb-textured-polygons-o/adaylar/scene_007/aday_4.jpg",
+      "nasa_id": "SVS-31276",
+      "title": "Curiosity's Hazcams Capture a Day on Mars",
+      "center": "NASA SVS",
+      "date": "2024-02-08",
+      "description": "A hyperwall ready version of animation publised at https://photojournal.jpl.nasa.gov/catalog/PIA26209NASA's Curiosity Mars rover recorded two 25-frame videos showing the passage of 12 hours on Nov. 8, 2023, the 4,002nd Martian day, or sol, of the mission. The images were captured with Curiosity's fr",
+      "links": [
+        "https://svs.gsfc.nasa.gov/vis/a030000/a031200/a031276/MSL_hazcam_timelapse_sol_4002_PIA26209_1350.00001_print.jpg"
+      ],
+      "media": "video",
+      "source": "svs",
+      "video_url": "https://svs.gsfc.nasa.gov/vis/a030000/a031200/a031276/MSL_hazcam_timelapse_sol_4002_PIA26209_1350.mp4",
+      "duration_s": 12.5,
+      "width": 2400,
+      "height": 1350,
+      "credit_line": "NASA's Scientific Visualization Studio",
+      "page": "https://svs.gsfc.nasa.gov/31276/"
+    },
+    {
+      "index": 5,
+      "file": "bolumler/2026-12-07-curiosity-s-field-of-honeycomb-textured-polygons-o/adaylar/scene_007/aday_5.jpg",
+      "nasa_id": "PIA17705",
+      "title": "Gale Crater",
+      "center": "JPL",
+      "date": "2013-11-21",
+      "description": "This image captured by NASA 2001 Mars Odyssey spacecraft of Gale Crater shows the region of the crater that is home to the Curiosity Rover.",
+      "links": [
+        "https://images-assets.nasa.gov/image/PIA17705/PIA17705~small.jpg",
+        "https://images-assets.nasa.gov/image/PIA17705/PIA17705~thumb.jpg",
+        "https://images-assets.nasa.gov/image/PIA17705/PIA17705~orig.jpg"
+      ],
+      "media": "photo",
+      "source": "nasa"
+    },
+    {
+      "index": 6,
+      "file": "bolumler/2026-12-07-curiosity-s-field-of-honeycomb-textured-polygons-o/adaylar/scene_007/aday_6.jpg",
+      "nasa_id": "PIA22392",
+      "title": "Gale Crater",
+      "center": "JPL",
+      "date": "2018-05-15",
+      "description": "This VIS image shows part of Gale Crater. Gale Crater is the home of the Curiosity Rover. Orbit Number: 71399 Latitude: -4.54006 Longitude: 137.334 Instrument: VIS Captured: 2018-01-18 03:26 https://photojournal.jpl.nasa.gov/catalog/PIA22392",
+      "links": [
+        "https://images-assets.nasa.gov/image/PIA22392/PIA22392~small.jpg",
+        "https://images-assets.nasa.gov/image/PIA22392/PIA22392~thumb.jpg",
+        "https://images-assets.nasa.gov/image/PIA22392/PIA22392~orig.jpg"
       ],
       "media": "photo",
       "source": "nasa"

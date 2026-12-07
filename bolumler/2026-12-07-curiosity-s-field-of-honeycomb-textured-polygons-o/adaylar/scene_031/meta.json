@@ -2,25 +2,25 @@
   "scene_id": 31,
   "media": "photo",
   "scene_duration_s": 4.0,
-  "narration": "Close-up camera images were taken of both.",
-  "visual_brief": "MAHLI colour close-up of a Gale rock surface, sharp",
+  "narration": "On Mars, orbital images show polygons metres across,",
+  "visual_brief": "MRO HiRISE view of ice-related polygon terrain, Deuteronilus Mensae PSP_007492_2265",
   "purpose": "explain",
-  "nasa_query": "Curiosity MAHLI close-up",
+  "nasa_query": "HiRISE Deuteronilus Mensae polygons",
   "candidates": [
     {
       "index": 0,
       "file": "bolumler/2026-12-07-curiosity-s-field-of-honeycomb-textured-polygons-o/adaylar/scene_031/aday_0.jpg",
-      "nasa_id": "201408050016HQ",
-      "title": "Mars Up Close",
-      "center": "HQ",
-      "date": "2014-08-05",
-      "description": "Ken Edgett, principal investigator, MAHLI Camera, Mars Exploration Program, discusses what we’ve learned from Curiosity and the other Mars rovers during a “Mars Up Close” panel discussion, Tuesday, August 5, 2014, at the National Geographic Society headquarters in Washington. Photo Credit: (NASA/Bil",
+      "nasa_id": "PIA26517",
+      "title": "MRO's HiRISE Views Frosty Martian Dunes",
+      "center": "JPL",
+      "date": "2024-12-20",
+      "description": "These Martian dunes in Mars' northern hemisphere were captured from above by NASA's Mars Reconnaissance Orbiter using its High-Resolution Imaging Science Experiment (HiRISE) camera on Sept. 8, 2022. Scientists use such images to track the amount of frost that settles on the landforms and then disapp",
       "links": [
-        "https://images-assets.nasa.gov/image/201408050016HQ/201408050016HQ~medium.jpg",
-        "https://images-assets.nasa.gov/image/201408050016HQ/201408050016HQ~small.jpg",
-        "https://images-assets.nasa.gov/image/201408050016HQ/201408050016HQ~thumb.jpg",
-        "https://images-assets.nasa.gov/image/201408050016HQ/201408050016HQ~large.jpg",
-        "https://images-assets.nasa.gov/image/201408050016HQ/201408050016HQ~orig.tif"
+        "https://images-assets.nasa.gov/image/PIA26517/PIA26517~medium.jpg",
+        "https://images-assets.nasa.gov/image/PIA26517/PIA26517~small.jpg",
+        "https://images-assets.nasa.gov/image/PIA26517/PIA26517~thumb.jpg",
+        "https://images-assets.nasa.gov/image/PIA26517/PIA26517~large.jpg",
+        "https://images-assets.nasa.gov/image/PIA26517/PIA26517~orig.jpg"
       ],
       "media": "photo",
       "source": "nasa"
@@ -28,17 +28,15 @@
     {
       "index": 1,
       "file": "bolumler/2026-12-07-curiosity-s-field-of-honeycomb-textured-polygons-o/adaylar/scene_031/aday_1.jpg",
-      "nasa_id": "201408050015HQ",
-      "title": "Mars Up Close",
-      "center": "HQ",
-      "date": "2014-08-05",
-      "description": "Ken Edgett, principal investigator, MAHLI Camera, Mars Exploration Program, discusses what we’ve learned from Curiosity and the other Mars rovers during a “Mars Up Close” panel discussion, Tuesday, August 5, 2014, at the National Geographic Society headquarters in Washington. Photo Credit: (NASA/Bil",
+      "nasa_id": "PIA24091",
+      "title": "Machine Learning Spots a Cluster of Mars Craters: Context Camera's view",
+      "center": "JPL",
+      "date": "2020-10-01",
+      "description": "The tiny black speck in the lower left corner of this image within the red circle is a cluster of recently formed craters spotted on Mars using a new machine-learning algorithm. This image was taken by the Context Camera aboard NASA's Mars Reconnaissance Orbiter in a region called Noctis Fossae, loc",
       "links": [
-        "https://images-assets.nasa.gov/image/201408050015HQ/201408050015HQ~medium.jpg",
-        "https://images-assets.nasa.gov/image/201408050015HQ/201408050015HQ~small.jpg",
-        "https://images-assets.nasa.gov/image/201408050015HQ/201408050015HQ~thumb.jpg",
-        "https://images-assets.nasa.gov/image/201408050015HQ/201408050015HQ~large.jpg",
-        "https://images-assets.nasa.gov/image/201408050015HQ/201408050015HQ~orig.tif"
+        "https://images-assets.nasa.gov/image/PIA24091/PIA24091~small.jpg",
+        "https://images-assets.nasa.gov/image/PIA24091/PIA24091~thumb.jpg",
+        "https://images-assets.nasa.gov/image/PIA24091/PIA24091~orig.jpg"
       ],
       "media": "photo",
       "source": "nasa"
@@ -46,16 +44,16 @@
     {
       "index": 2,
       "file": "bolumler/2026-12-07-curiosity-s-field-of-honeycomb-textured-polygons-o/adaylar/scene_031/aday_2.jpg",
-      "nasa_id": "PIA25828",
-      "title": "Curiosity Finds a Book-Like Rock",
+      "nasa_id": "PIA22867",
+      "title": "Looking at Martian Salts and Clays",
       "center": "JPL",
-      "date": "2023-05-08",
-      "description": "NASA's Curiosity Mars rover took this close-up view of a rock nicknamed \"Terra Firme\" that looks like the open pages of a book, on April 15, 2023, the 3,800th Martian day, or sol, of the mission, using the Mars Hand Lens Imager (MAHLI) on the end of its robotic arm. The rock is about an inch across ",
+      "date": "2018-11-27",
+      "description": "This 3D perspective view is a composite of both HiRISE and data from CRISM, another instrument onboard MRO. This view covers a small patch of ancient Martian real estate in Terra Sirenum. CRISM collects spectral data that can be used as a chemical fingerprint for the upper most surface. This informa",
       "links": [
-        "https://images-assets.nasa.gov/image/PIA25828/PIA25828~medium.jpg",
-        "https://images-assets.nasa.gov/image/PIA25828/PIA25828~small.jpg",
-        "https://images-assets.nasa.gov/image/PIA25828/PIA25828~thumb.jpg",
-        "https://images-assets.nasa.gov/image/PIA25828/PIA25828~orig.jpg"
+        "https://images-assets.nasa.gov/image/PIA22867/PIA22867~medium.jpg",
+        "https://images-assets.nasa.gov/image/PIA22867/PIA22867~small.jpg",
+        "https://images-assets.nasa.gov/image/PIA22867/PIA22867~thumb.jpg",
+        "https://images-assets.nasa.gov/image/PIA22867/PIA22867~orig.jpg"
       ],
       "media": "photo",
       "source": "nasa"
@@ -63,16 +61,15 @@
     {
       "index": 3,
       "file": "bolumler/2026-12-07-curiosity-s-field-of-honeycomb-textured-polygons-o/adaylar/scene_031/aday_3.jpg",
-      "nasa_id": "PIA26308",
-      "title": "Curiosity Views Rock Made of Sulfur at 'Snow Lake'",
+      "nasa_id": "PIA26245",
+      "title": "HiRISE Spots Curiosity Driving Toward Upper Gediz Vallis",
       "center": "JPL",
-      "date": "2024-07-18",
-      "description": "NASA's Curiosity Mars rover captured this close-up image of a rock nicknamed \"Snow Lake\" on June 8, 2024, the 4,209th Martian day, or sol, of the mission. The image was captured by Curiosity's Mars Hand Lens Imager (MAHLI), a camera on the end of the rover's robotic arm. Nine days before this image ",
+      "date": "2024-02-29",
+      "description": "NASA's Curiosity Mars rover appears as a dark speck in this image captured from directly overhead by the agency's Mars Reconnaissance Orbiter, or MRO. The orbiter is equipped with a camera capable of viewing objects the size of a dinner table on the Red Planet's surface. The camera, called the High-",
       "links": [
-        "https://images-assets.nasa.gov/image/PIA26308/PIA26308~medium.jpg",
-        "https://images-assets.nasa.gov/image/PIA26308/PIA26308~small.jpg",
-        "https://images-assets.nasa.gov/image/PIA26308/PIA26308~thumb.jpg",
-        "https://images-assets.nasa.gov/image/PIA26308/PIA26308~orig.jpg"
+        "https://images-assets.nasa.gov/image/PIA26245/PIA26245~small.jpg",
+        "https://images-assets.nasa.gov/image/PIA26245/PIA26245~thumb.jpg",
+        "https://images-assets.nasa.gov/image/PIA26245/PIA26245~orig.jpg"
       ],
       "media": "photo",
       "source": "nasa"
@@ -80,19 +77,57 @@
     {
       "index": 4,
       "file": "bolumler/2026-12-07-curiosity-s-field-of-honeycomb-textured-polygons-o/adaylar/scene_031/aday_4.jpg",
-      "nasa_id": "msl_4745_mahli",
-      "title": "MAHLI close-up sol 4745: polygons in the hollow",
+      "nasa_id": "PIA26044",
+      "title": "PIA26044 HiRISE: ice-exposing crater surrounded by polygon terrain (metre-scale)",
       "center": "NASA",
       "date": "",
-      "description": "MAHLI colour close-up of polygonal rock",
+      "description": "",
       "links": [
-        "https://assets.science.nasa.gov/dynamicimage/assets/science/missions/msl/2025/curiosity-rover-updates/december/https___mars.nasa.gov_msl-raw-images_msss_04745_mhli_4745MH0001900011703035C00_DXXX.jpg"
+        "https://assets.science.nasa.gov/dynamicimage/assets/science/psd/photojournal/pia/pia26/pia26044/PIA26044.jpg"
       ],
-      "full_url": "https://assets.science.nasa.gov/dynamicimage/assets/science/missions/msl/2025/curiosity-rover-updates/december/https___mars.nasa.gov_msl-raw-images_msss_04745_mhli_4745MH0001900011703035C00_DXXX.jpg",
+      "full_url": "https://assets.science.nasa.gov/dynamicimage/assets/science/psd/photojournal/pia/pia26/pia26044/PIA26044.jpg",
       "media": "photo",
       "source": "science.nasa.gov (hand-added)",
-      "credit_line": "NASA/JPL-Caltech/MSSS",
-      "page": "https://science.nasa.gov/blog/curiosity-blog-sols-4743-4749-polygons-in-the-hollow/",
+      "credit_line": "NASA/JPL-Caltech/University of Arizona",
+      "page": "https://science.nasa.gov/photojournal/ice-exposing-impact-crater-surrounded-by-polygon-terrain/",
+      "label": "",
+      "license": "public domain (NASA)"
+    },
+    {
+      "index": 5,
+      "file": "bolumler/2026-12-07-curiosity-s-field-of-honeycomb-textured-polygons-o/adaylar/scene_031/aday_5.jpg",
+      "nasa_id": "PIA25357",
+      "title": "PIA25357 HiRISE: spring fans and polygons",
+      "center": "NASA",
+      "date": "",
+      "description": "",
+      "links": [
+        "https://assets.science.nasa.gov/content/dam/science/psd/photojournal/pia/pia25/pia25357/PIA25357.jpg"
+      ],
+      "full_url": "https://assets.science.nasa.gov/content/dam/science/psd/photojournal/pia/pia25/pia25357/PIA25357.jpg",
+      "media": "photo",
+      "source": "science.nasa.gov (hand-added)",
+      "credit_line": "NASA/JPL-Caltech/University of Arizona",
+      "page": "https://science.nasa.gov/photojournal/spring-fans-and-polygons/",
+      "label": "",
+      "license": "public domain (NASA)"
+    },
+    {
+      "index": 6,
+      "file": "bolumler/2026-12-07-curiosity-s-field-of-honeycomb-textured-polygons-o/adaylar/scene_031/aday_6.jpg",
+      "nasa_id": "PIA23581",
+      "title": "PIA23581 HiRISE: polygonal patterns highlighted by frost",
+      "center": "NASA",
+      "date": "",
+      "description": "",
+      "links": [
+        "https://assets.science.nasa.gov/content/dam/science/psd/photojournal/pia/pia23/pia23581/PIA23581.jpg"
+      ],
+      "full_url": "https://assets.science.nasa.gov/content/dam/science/psd/photojournal/pia/pia23/pia23581/PIA23581.jpg",
+      "media": "photo",
+      "source": "science.nasa.gov (hand-added)",
+      "credit_line": "NASA/JPL-Caltech/University of Arizona",
+      "page": "https://science.nasa.gov/photojournal/polygonal-patterns-highlighted-by-frost/",
       "label": "",
       "license": "public domain (NASA)"
     }

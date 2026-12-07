@@ -1,0 +1,130 @@
+{
+  "scene_id": 58,
+  "media": "photo",
+  "scene_duration_s": 7,
+  "narration": "So here is what we do know. A field of tiles, each the size of a ball you could hold,",
+  "visual_brief": "Sweep across the PIA26729 panorama, bright",
+  "purpose": "outro",
+  "nasa_query": "PIA26729 Curiosity panorama",
+  "candidates": [
+    {
+      "index": 0,
+      "file": "bolumler/2026-12-07-curiosity-s-field-of-honeycomb-textured-polygons-o/adaylar/scene_058/aday_0.jpg",
+      "nasa_id": "PIA01540",
+      "title": "Hubble Clicks Images of Io Sweeping Across Jupiter",
+      "center": "JPL",
+      "date": "1999-05-21",
+      "description": "Hubble Clicks Images of Io Sweeping Across Jupiter",
+      "links": [
+        "https://images-assets.nasa.gov/image/PIA01540/PIA01540~medium.jpg",
+        "https://images-assets.nasa.gov/image/PIA01540/PIA01540~small.jpg",
+        "https://images-assets.nasa.gov/image/PIA01540/PIA01540~thumb.jpg",
+        "https://images-assets.nasa.gov/image/PIA01540/PIA01540~large.jpg",
+        "https://images-assets.nasa.gov/image/PIA01540/PIA01540~orig.jpg"
+      ],
+      "media": "photo",
+      "source": "nasa"
+    },
+    {
+      "index": 1,
+      "file": "bolumler/2026-12-07-curiosity-s-field-of-honeycomb-textured-polygons-o/adaylar/scene_058/aday_1.jpg",
+      "nasa_id": "PIA08191",
+      "title": "Shadow Strands",
+      "center": "JPL",
+      "date": "2006-06-02",
+      "description": "The soft, sweeping shadows of Saturn C ring cover bright patches of clouds in the planet atmosphere. The shadow-throwing rings stretch across the view at bottom. The dark inner edge of the B ring is visible at top",
+      "links": [
+        "https://images-assets.nasa.gov/image/PIA08191/PIA08191~small.jpg",
+        "https://images-assets.nasa.gov/image/PIA08191/PIA08191~thumb.jpg",
+        "https://images-assets.nasa.gov/image/PIA08191/PIA08191~orig.jpg"
+      ],
+      "media": "photo",
+      "source": "nasa"
+    },
+    {
+      "index": 2,
+      "file": "bolumler/2026-12-07-curiosity-s-field-of-honeycomb-textured-polygons-o/adaylar/scene_058/aday_2.jpg",
+      "nasa_id": "PIA11694",
+      "title": "Ring Shadows on Janus",
+      "center": "JPL",
+      "date": "2009-12-23",
+      "description": "Sunlight passing through the Cassini Division between Saturn A and B rings sweeps across and illuminates the surface of the moon Janus in this image captured by NASA Cassini spacecraft. Go to the Photojournal to view the animation.",
+      "links": [
+        "https://images-assets.nasa.gov/image/PIA11694/PIA11694~thumb.jpg",
+        "https://images-assets.nasa.gov/image/PIA11694/PIA11694~orig.jpg"
+      ],
+      "media": "photo",
+      "source": "nasa"
+    },
+    {
+      "index": 3,
+      "file": "bolumler/2026-12-07-curiosity-s-field-of-honeycomb-textured-polygons-o/adaylar/scene_058/aday_3.jpg",
+      "nasa_id": "PIA08245",
+      "title": "Inner C Ring",
+      "center": "JPL",
+      "date": "2006-08-17",
+      "description": "Bright ringlets and dark gaps at the inner edge of the C ring sweep across this scene. The C ring contains numerous plateaus -- broad ring regions that are bright and surrounded by fainter material",
+      "links": [
+        "https://images-assets.nasa.gov/image/PIA08245/PIA08245~small.jpg",
+        "https://images-assets.nasa.gov/image/PIA08245/PIA08245~thumb.jpg",
+        "https://images-assets.nasa.gov/image/PIA08245/PIA08245~orig.jpg"
+      ],
+      "media": "photo",
+      "source": "nasa"
+    },
+    {
+      "index": 4,
+      "file": "bolumler/2026-12-07-curiosity-s-field-of-honeycomb-textured-polygons-o/adaylar/scene_058/aday_4.jpg",
+      "nasa_id": "PIA26729",
+      "title": "PIA26729 Curiosity Mastcam panorama of the polygon field (sols 4930-4931)",
+      "center": "NASA",
+      "date": "",
+      "description": "340 Mastcam frames, polygon field, Valle Grande area",
+      "links": [
+        "https://assets.science.nasa.gov/content/dam/science/psd/photojournal/pia/pia26/pia26729/PIA26729.png"
+      ],
+      "full_url": "https://assets.science.nasa.gov/content/dam/science/psd/photojournal/pia/pia26/pia26729/PIA26729.png",
+      "media": "photo",
+      "source": "science.nasa.gov (hand-added)",
+      "credit_line": "NASA/JPL-Caltech/MSSS",
+      "page": "https://science.nasa.gov/photojournal/nasas-curiosity-discovers-a-field-of-martian-polygons/",
+      "label": "",
+      "license": "public domain (NASA)"
+    },
+    {
+      "index": 5,
+      "file": "bolumler/2026-12-07-curiosity-s-field-of-honeycomb-textured-polygons-o/adaylar/scene_058/aday_5.jpg",
+      "nasa_id": "PIA17068",
+      "title": "Curiosity Mars Rover Drilling Into Its Second Rock",
+      "center": "JPL",
+      "date": "2013-06-05",
+      "description": "This frame from an animation from NASA Mars rover Curiosity shows the rover drilling into rock target Cumberland. The drilling was performed during the 279th Martian day, or sol, of the Curiosity work on Mars May 19, 2013.",
+      "links": [
+        "https://images-assets.nasa.gov/image/PIA17068/PIA17068~small.jpg",
+        "https://images-assets.nasa.gov/image/PIA17068/PIA17068~thumb.jpg",
+        "https://images-assets.nasa.gov/image/PIA17068/PIA17068~orig.jpg"
+      ],
+      "media": "photo",
+      "source": "nasa"
+    },
+    {
+      "index": 6,
+      "file": "bolumler/2026-12-07-curiosity-s-field-of-honeycomb-textured-polygons-o/adaylar/scene_058/aday_6.jpg",
+      "nasa_id": "msl_4745_mahli",
+      "title": "MAHLI close-up sol 4745: polygons in the hollow",
+      "center": "NASA",
+      "date": "",
+      "description": "MAHLI colour close-up of polygonal rock",
+      "links": [
+        "https://assets.science.nasa.gov/dynamicimage/assets/science/missions/msl/2025/curiosity-rover-updates/december/https___mars.nasa.gov_msl-raw-images_msss_04745_mhli_4745MH0001900011703035C00_DXXX.jpg"
+      ],
+      "full_url": "https://assets.science.nasa.gov/dynamicimage/assets/science/missions/msl/2025/curiosity-rover-updates/december/https___mars.nasa.gov_msl-raw-images_msss_04745_mhli_4745MH0001900011703035C00_DXXX.jpg",
+      "media": "photo",
+      "source": "science.nasa.gov (hand-added)",
+      "credit_line": "NASA/JPL-Caltech/MSSS",
+      "page": "https://science.nasa.gov/blog/curiosity-blog-sols-4743-4749-polygons-in-the-hollow/",
+      "label": "",
+      "license": "public domain (NASA)"
+    }
+  ]
+}

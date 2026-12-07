@@ -2,10 +2,12 @@
  {
   "scenes": [
    1,
-   3,
-   19,
-   42,
-   44
+   2,
+   4,
+   5,
+   28,
+   56,
+   58
   ],
   "url": "https://assets.science.nasa.gov/content/dam/science/psd/photojournal/pia/pia26/pia26729/PIA26729.png",
   "title": "PIA26729 Curiosity Mastcam panorama of the polygon field (sols 4930-4931)",
@@ -19,9 +21,10 @@
  {
   "scenes": [
    1,
-   19,
-   42,
-   49
+   2,
+   28,
+   56,
+   63
   ],
   "url": "https://assets.science.nasa.gov/content/dam/science/psd/photojournal/pia/pia26/pia26729/figures/PIA26729_figA.png",
   "title": "PIA26729 figure A: close crop of polygons",
@@ -34,7 +37,8 @@
  },
  {
   "scenes": [
-   6
+   9,
+   10
   ],
   "url": "https://assets.science.nasa.gov/content/dam/science/psd/photojournal/pia/pia26/pia26730/PIA26730.png",
   "title": "PIA26730 Miraflores sand-capped butte (Mastcam, 11 June 2026)",
@@ -47,11 +51,12 @@
  },
  {
   "scenes": [
-   11,
-   34,
-   38,
-   40,
-   46
+   16,
+   17,
+   47,
+   52,
+   54,
+   60
   ],
   "url": "https://assets.science.nasa.gov/dynamicimage/assets/science/missions/msl/2026/curiosity-rover-updates/june/https___mars.nasa.gov_msl-raw-images_msss_04932_mcam_4932MR1095440052503252C00_DXXX.jpg",
   "title": "Mastcam sol 4932: polygon ridges (team blog lead image)",
@@ -64,10 +69,11 @@
  },
  {
   "scenes": [
-   9,
-   31,
-   32,
-   38
+   14,
+   43,
+   44,
+   45,
+   52
   ],
   "url": "https://assets.science.nasa.gov/dynamicimage/assets/science/missions/msl/2025/curiosity-rover-updates/december/https___mars.nasa.gov_msl-raw-images_msss_04745_mhli_4745MH0001900011703035C00_DXXX.jpg",
   "title": "MAHLI close-up sol 4745: polygons in the hollow",
@@ -80,9 +86,10 @@
  },
  {
   "scenes": [
-   35,
-   40,
-   46
+   48,
+   49,
+   54,
+   60
   ],
   "url": "https://assets.science.nasa.gov/dynamicimage/assets/science/missions/msl/2026/curiosity-rover-updates/april/https___mars.nasa.gov_msl-raw-images_proj_msl_redops_ods_surface_sol_04861_opgs_edr_ncam_NLB_829029179EDR_F1212490NCAM00291M_.jpg",
   "title": "Navcam sol 4861: thousands of polygons",
@@ -95,9 +102,11 @@
  },
  {
   "scenes": [
-   16,
-   17,
-   15
+   24,
+   25,
+   26,
+   22,
+   23
   ],
   "url": "https://assets.science.nasa.gov/content/dam/science/psd/photojournal/pia/pia25/pia25915/PIA25915.jpg",
   "title": "PIA25915 Curiosity Mastcam: mud cracks at Pontours (Mars)",
@@ -110,8 +119,9 @@
  },
  {
   "scenes": [
-   16,
-   15
+   24,
+   22,
+   23
   ],
   "url": "https://assets.science.nasa.gov/dynamicimage/assets/science/psd/mars/resources/detail_files/2/6/26037_E3-pia21261-web.jpg",
   "title": "PIA21261 Old Soaker: possible mud cracks (Mars)",
@@ -124,7 +134,7 @@
  },
  {
   "scenes": [
-   21
+   30
   ],
   "url": "https://assets.science.nasa.gov/content/dam/science/esd/eo/images/imagerecords/8000/8786/permafrost_earth_mars.jpg",
   "title": "Permafrost polygons: Earth (Earth Observatory) beside Mars",
@@ -137,8 +147,9 @@
  },
  {
   "scenes": [
-   22,
-   23
+   31,
+   32,
+   33
   ],
   "url": "https://assets.science.nasa.gov/dynamicimage/assets/science/psd/photojournal/pia/pia26/pia26044/PIA26044.jpg",
   "title": "PIA26044 HiRISE: ice-exposing crater surrounded by polygon terrain (metre-scale)",
@@ -151,8 +162,9 @@
  },
  {
   "scenes": [
-   22,
-   23
+   31,
+   32,
+   33
   ],
   "url": "https://assets.science.nasa.gov/content/dam/science/psd/photojournal/pia/pia25/pia25357/PIA25357.jpg",
   "title": "PIA25357 HiRISE: spring fans and polygons",
@@ -165,8 +177,9 @@
  },
  {
   "scenes": [
-   22,
-   23
+   31,
+   32,
+   33
   ],
   "url": "https://assets.science.nasa.gov/content/dam/science/psd/photojournal/pia/pia23/pia23581/PIA23581.jpg",
   "title": "PIA23581 HiRISE: polygonal patterns highlighted by frost",
@@ -179,8 +192,8 @@
  },
  {
   "scenes": [
-   21,
-   23
+   30,
+   33
   ],
   "url": "https://assets.science.nasa.gov/content/dam/science/psd/photojournal/pia/pia24/pia24385/PIA24385.jpg",
   "title": "PIA24385 On Frozen Ground (Mars)",
@@ -193,7 +206,8 @@
  },
  {
   "scenes": [
-   15
+   22,
+   23
   ],
   "url": "https://assets.science.nasa.gov/dynamicimage/assets/science/psd/photojournal/pia/pia07/pia07119/PIA07119.jpg",
   "title": "PIA07119 Polygon/cracked sedimentary rock (Mars orbiter view)",
@@ -206,8 +220,9 @@
  },
  {
   "scenes": [
-   4,
-   32
+   6,
+   44,
+   45
   ],
   "url": "https://assets.science.nasa.gov/dynamicimage/assets/science/missions/msl/2026/curiosity-rover-updates/march/https___mars.nasa.gov_msl-raw-images_msss_04827_mhli_4827MH0001710001704368R00_DXXX.jpg",
   "title": "MAHLI colour close-up, sol 4827",
@@ -220,7 +235,8 @@
  },
  {
   "scenes": [
-   8
+   12,
+   13
   ],
   "url": "https://assets.science.nasa.gov/dynamicimage/assets/science/missions/msl/2026/curiosity-rover-updates/june/https___mars.nasa.gov_msl-raw-images_proj_msl_redops_ods_surface_sol_04928_opgs_edr_ncam_NLB_834986212EDR_F1222232NCAM00278M_.jpg",
   "title": "Navcam sol 4928: the smooth-looking area ahead",
@@ -233,8 +249,8 @@
  },
  {
   "scenes": [
-   19,
-   34
+   28,
+   47
   ],
   "url": "https://assets.science.nasa.gov/dynamicimage/assets/science/missions/msl/2026/curiosity-rover-updates/november/msl-raw-images_msss_05073_mcam_5073ML1102670061307127E01_DXXX.jpg",
   "title": "Mastcam sol 5073: the return of the polygons",
@@ -247,7 +263,7 @@
  },
  {
   "scenes": [
-   40
+   54
   ],
   "url": "https://assets.science.nasa.gov/dynamicimage/assets/science/missions/msl/2026/curiosity-rover-updates/november/https___mars.nasa.gov_msl-raw-images_msss_05077_mcam_5077ML1102810451307258C00_DXXX.jpg",
   "title": "Mastcam sol 5077: investigating the layers",
@@ -260,7 +276,7 @@
  },
  {
   "scenes": [
-   2
+   3
   ],
   "url": "https://assets.science.nasa.gov/dynamicimage/assets/science/psd/photojournal/pia/pia26/pia26305/PIA26305.jpg",
   "title": "PIA26305 Odyssey THEMIS colour view of Olympus Mons",
@@ -273,7 +289,7 @@
  },
  {
   "scenes": [
-   12
+   18
   ],
   "url": "https://assets.science.nasa.gov/dynamicimage/assets/science/psd/photojournal/pia/pia26/pia26754/PIA26754.png",
   "title": "PIA26754 Perseverance trip to Broom Point",
@@ -286,7 +302,8 @@
  },
  {
   "scenes": [
-   17
+   25,
+   26
   ],
   "url": "https://assets.science.nasa.gov/content/dam/science/psd/photojournal/pia/pia25/pia25915/figures/PIA25915_figA.jpg",
   "title": "PIA25915 fig A: Pontours mud-crack close view (Mars)",
@@ -299,7 +316,7 @@
  },
  {
   "scenes": [
-   27
+   38
   ],
   "url": "https://assets.science.nasa.gov/dynamicimage/assets/science/cds/apod/apod/2026/june/PIA26726.jpg",
   "title": "PIA26726 Perseverance panorama (APOD 27 June 2026)",
@@ -312,7 +329,7 @@
  },
  {
   "scenes": [
-   43
+   57
   ],
   "url": "https://assets.science.nasa.gov/dynamicimage/assets/science/psd/photojournal/pia/pia25/pia25988/PIA25988.jpg",
   "title": "PIA25988 HiRISE: sedimentary fan in southeast Gale crater (orbit)",
@@ -325,7 +342,7 @@
  },
  {
   "scenes": [
-   47
+   61
   ],
   "url": "https://assets.science.nasa.gov/dynamicimage/assets/science/missions/mars2020/2025/perseverance-rover-updates/october-2025/Mars_Perseverance_ZL0_1629_0811552971_831EBY_N0790488ZCAM09712_1100LMJ.jpg",
   "title": "Perseverance Mastcam-Z view, Oct 2025",
@@ -338,8 +355,8 @@
  },
  {
   "scenes": [
-   2,
-   36
+   3,
+   50
   ],
   "url": "https://assets.science.nasa.gov/dynamicimage/assets/science/psd/photojournal/pia/pia22/pia22210/PIA22210.jpg",
   "title": "PIA22210 Wide-angle Mastcam panorama from ridge, Gale crater",
@@ -352,7 +369,7 @@
  },
  {
   "scenes": [
-   33
+   46
   ],
   "url": "https://assets.science.nasa.gov/dynamicimage/assets/science/psd/photojournal/pia/pia25/pia25451/PIA25451.jpg",
   "title": "PIA25451 Candor Chasma, Valles Marineris (orbiter)",
@@ -365,7 +382,7 @@
  },
  {
   "scenes": [
-   45
+   59
   ],
   "url": "https://assets.science.nasa.gov/dynamicimage/assets/science/psd/photojournal/pia/pia26/pia26263/figures/PIA26263_fig1.png",
   "title": "PIA26263 Eastern Candor Chasma (HiRISE colour)",
@@ -378,7 +395,7 @@
  },
  {
   "scenes": [
-   20
+   29
   ],
   "url": "https://assets.science.nasa.gov/dynamicimage/assets/science/psd/photojournal/pia/pia23/pia23581/PIA23581.jpg",
   "title": "PIA23581 HiRISE: polygonal patterns highlighted by frost",
@@ -391,7 +408,7 @@
  },
  {
   "scenes": [
-   36
+   50
   ],
   "url": "https://images-assets.nasa.gov/image/PIA21256/PIA21256~orig.jpg",
   "title": "PIA21256 Color variations on Mount Sharp (white balanced)",
@@ -404,7 +421,7 @@
  },
  {
   "scenes": [
-   2
+   3
   ],
   "url": "https://assets.science.nasa.gov/dynamicimage/assets/science/cds/apod/apod/2026/june/PIA26726.jpg",
   "title": "PIA26726 Perseverance panorama (APOD 27 June 2026)",
@@ -417,8 +434,8 @@
  },
  {
   "scenes": [
-   34,
-   40
+   47,
+   54
   ],
   "url": "https://assets.science.nasa.gov/content/dam/science/psd/photojournal/pia/pia26/pia26729/PIA26729.png",
   "title": "PIA26729 Curiosity Mastcam panorama of the polygon field (sols 4930-4931)",
@@ -427,6 +444,196 @@
   "description": "",
   "label": null,
   "nasa_id": "PIA26729_c",
+  "license": "public domain (NASA)"
+ },
+ {
+  "scenes": [
+   28,
+   46
+  ],
+  "url": "https://assets.science.nasa.gov/content/dam/science/psd/photojournal/pia/pia26/pia26696/PIA26696.jpg",
+  "title": "PIA26696 Curiosity 360-degree view at 'Nevado Sajama' (boxwork region)",
+  "credit_line": "NASA/JPL-Caltech/MSSS",
+  "page": "https://science.nasa.gov/photojournal/curiosity-captures-a-360-degree-view-at-nevado-sajama/",
+  "description": "",
+  "label": null,
+  "nasa_id": "PIA26696",
+  "license": "public domain (NASA)"
+ },
+ {
+  "scenes": [
+   50
+  ],
+  "url": "https://assets.science.nasa.gov/content/dam/science/psd/photojournal/pia/pia26/pia26693/PIA26693.png",
+  "title": "PIA26693 Curiosity surveys the boxwork region",
+  "credit_line": "NASA/JPL-Caltech/MSSS",
+  "page": "https://science.nasa.gov/photojournal/curiosity-surveys-the-boxwork-region/",
+  "description": "",
+  "label": null,
+  "nasa_id": "PIA26693",
+  "license": "public domain (NASA)"
+ },
+ {
+  "scenes": [
+   48,
+   49
+  ],
+  "url": "https://assets.science.nasa.gov/content/dam/science/psd/photojournal/pia/pia26/pia26697/PIA26697.jpg",
+  "title": "PIA26697 Curiosity studies nodules on boxwork formations",
+  "credit_line": "NASA/JPL-Caltech/MSSS",
+  "page": "https://science.nasa.gov/photojournal/curiosity-studies-nodules-on-boxwork-formations/",
+  "description": "",
+  "label": null,
+  "nasa_id": "PIA26697",
+  "license": "public domain (NASA)"
+ },
+ {
+  "scenes": [
+   44,
+   45
+  ],
+  "url": "https://assets.science.nasa.gov/content/dam/science/psd/photojournal/pia/pia26/pia26210/PIA26210.jpg",
+  "title": "PIA26210 Curiosity takes a last look at sulfur stones",
+  "credit_line": "NASA/JPL-Caltech/MSSS",
+  "page": "https://science.nasa.gov/photojournal/curiosity-takes-a-last-look-at-sulfur-stones/",
+  "description": "",
+  "label": null,
+  "nasa_id": "PIA26210",
+  "license": "public domain (NASA)"
+ },
+ {
+  "scenes": [
+   41,
+   42
+  ],
+  "url": "https://assets.science.nasa.gov/content/dam/science/psd/photojournal/pia/pia26/pia26638/PIA26638.jpg",
+  "title": "PIA26638 ChemCam RMI view of the summit and cliffs beyond Gale crater",
+  "credit_line": "NASA/JPL-Caltech/LANL",
+  "page": "https://science.nasa.gov/photojournal/curiositys-chemcam-views-summit-and-cliffs-beyond-gale-crater/",
+  "description": "ChemCam Remote Micro-Imager mosaic (real instrument image, not the ridges)",
+  "label": null,
+  "nasa_id": "PIA26638",
+  "license": "public domain (NASA)"
+ },
+ {
+  "scenes": [
+   41,
+   42
+  ],
+  "url": "https://assets.science.nasa.gov/content/dam/science/psd/photojournal/pia/pia26/pia26637/PIA26637.jpg",
+  "title": "PIA26637 ChemCam RMI view of ancient river channel Peace Vallis",
+  "credit_line": "NASA/JPL-Caltech/LANL",
+  "page": "https://science.nasa.gov/photojournal/curiositys-chemcam-views-ancient-river-channel-peace-vallis/",
+  "description": "ChemCam Remote Micro-Imager mosaic",
+  "label": null,
+  "nasa_id": "PIA26637",
+  "license": "public domain (NASA)"
+ },
+ {
+  "scenes": [
+   38
+  ],
+  "url": "https://assets.science.nasa.gov/content/dam/science/psd/photojournal/pia/pia23/pia23139/PIA23139.jpg",
+  "title": "PIA23139 Curiosity surveys the clay-bearing unit",
+  "credit_line": "NASA/JPL-Caltech/MSSS",
+  "page": "https://science.nasa.gov/photojournal/curiosity-surveys-the-clay-bearing-unit/",
+  "description": "",
+  "label": null,
+  "nasa_id": "PIA23139",
+  "license": "public domain (NASA)"
+ },
+ {
+  "scenes": [
+   53,
+   20,
+   21
+  ],
+  "url": "https://assets.science.nasa.gov/content/dam/science/psd/photojournal/pia/pia26/pia26781/PIA26781.png",
+  "title": "PIA26781 Curiosity looks back after reaching an elevation milestone",
+  "credit_line": "NASA/JPL-Caltech/MSSS",
+  "page": "https://science.nasa.gov/photojournal/nasas-curiosity-looks-back-after-reaching-elevation-milestone/",
+  "description": "",
+  "label": null,
+  "nasa_id": "PIA26781",
+  "license": "public domain (NASA)"
+ },
+ {
+  "scenes": [
+   63
+  ],
+  "url": "https://assets.science.nasa.gov/content/dam/science/psd/photojournal/pia/pia26/pia26378/PIA26378.jpg",
+  "title": "PIA26378 Perseverance mid-climb view of Jezero crater",
+  "credit_line": "NASA/JPL-Caltech/ASU/MSSS",
+  "page": "https://science.nasa.gov/photojournal/perseverances-mid-climb-view-of-jezero-crater/",
+  "description": "",
+  "label": null,
+  "nasa_id": "PIA26378",
+  "license": "public domain (NASA)"
+ },
+ {
+  "scenes": [
+   47
+  ],
+  "url": "https://assets.science.nasa.gov/content/dam/science/psd/photojournal/pia/pia25/pia25915/PIA25915.jpg",
+  "title": "PIA25915 Pontours mud cracks (Mars, Gale crater)",
+  "credit_line": "NASA/JPL-Caltech/MSSS",
+  "page": "https://science.nasa.gov/photojournal/curiosity-views-mud-cracks-in-the-clay-sulfate-transition-region/",
+  "description": "",
+  "label": null,
+  "nasa_id": "PIA25915_c",
+  "license": "public domain (NASA)"
+ },
+ {
+  "scenes": [
+   54
+  ],
+  "url": "https://assets.science.nasa.gov/content/dam/science/psd/photojournal/pia/pia26/pia26477/PIA26477.jpg",
+  "title": "PIA26477 Curiosity surveys 'Texoli'",
+  "credit_line": "NASA/JPL-Caltech/MSSS",
+  "page": "https://science.nasa.gov/photojournal/curiosity-surveys-texoli/",
+  "description": "",
+  "label": null,
+  "nasa_id": "PIA26477",
+  "license": "public domain (NASA)"
+ },
+ {
+  "scenes": [
+   56
+  ],
+  "url": "https://assets.science.nasa.gov/content/dam/science/psd/photojournal/pia/pia26/pia26410/PIA26410.jpg",
+  "title": "PIA26410 Curiosity's view within Gediz Vallis channel",
+  "credit_line": "NASA/JPL-Caltech/MSSS",
+  "page": "https://science.nasa.gov/photojournal/curiositys-view-within-gediz-vallis-channel/",
+  "description": "",
+  "label": null,
+  "nasa_id": "PIA26410",
+  "license": "public domain (NASA)"
+ },
+ {
+  "scenes": [
+   1,
+   2
+  ],
+  "url": "https://assets.science.nasa.gov/dynamicimage/assets/science/missions/msl/2026/curiosity-rover-updates/june/https___mars.nasa.gov_msl-raw-images_msss_04932_mcam_4932MR1095440052503252C00_DXXX.jpg",
+  "title": "Mastcam sol 4932: honeycomb polygon ridges (team blog lead image)",
+  "credit_line": "NASA/JPL-Caltech/MSSS",
+  "page": "https://science.nasa.gov/blog/curiosity-blog-sols-4934-4940-in-the-land-of-the-polygons/",
+  "description": "",
+  "label": null,
+  "nasa_id": "msl_4932_mcam_b",
+  "license": "public domain (NASA)"
+ },
+ {
+  "scenes": [
+   30
+  ],
+  "url": "https://assets.science.nasa.gov/content/dam/science/esd/eo/images/imagerecords/147000/147960/russia_oli_2016259_lrg.jpg",
+  "title": "Landsat 8 OLI patterned ground, Russia (Earth Observatory)",
+  "credit_line": "NASA Earth Observatory / USGS Landsat",
+  "page": "https://science.nasa.gov/earth/earth-observatory/from-russia-with-questions-147960/",
+  "description": "",
+  "label": "Earth",
+  "nasa_id": "eo_147960",
   "license": "public domain (NASA)"
  }
 ]

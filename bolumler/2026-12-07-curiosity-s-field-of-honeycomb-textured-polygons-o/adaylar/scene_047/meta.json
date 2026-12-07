@@ -1,84 +1,177 @@
 {
   "scene_id": 47,
-  "media": "video",
-  "scene_duration_s": 6.0,
-  "narration": "Maybe wet mud dried out. Maybe the ground cooled and warmed, again and again.",
-  "visual_brief": "Moving clip: Mars seasons, ice caps or sun cycle, colourful",
-  "purpose": "cutaway",
-  "nasa_query": "Mars polar ice cap",
+  "media": "photo",
+  "scene_duration_s": 6,
+  "narration": "Here is one possibility, and it is our own inference, not a finding.",
+  "visual_brief": "Mastcam close view of raised ridges between tiles, bright",
+  "purpose": "explain",
+  "nasa_query": "Curiosity ridges Mastcam polygons",
   "candidates": [
     {
       "index": 0,
       "file": "bolumler/2026-12-07-curiosity-s-field-of-honeycomb-textured-polygons-o/adaylar/scene_047/aday_0.jpg",
-      "nasa_id": "SVS-31044",
-      "title": "Hubble Observations of the Red Planet",
-      "center": "NASA SVS",
-      "date": "2019-06-17",
-      "description": "Over the decades of its mission, the Hubble Space Telescope has observed our closest planetary neighbor, Mars, documenting its seasons, terrain, and storms. Hubble’s work complements that of spacecraft and lander missions to the Red Planet, making Mars the most observed world other than Earth. || ST",
+      "nasa_id": "PIA21263",
+      "title": "Possible Signs of Ancient Drying in Martian Rock",
+      "center": "JPL",
+      "date": "2017-01-17",
+      "description": "A grid of small polygons on the Martian rock surface near the right edge of this view may have originated as cracks in drying mud more than 3 billion years ago. Multiple images from the Mast Camera (Mastcam) on NASA's Curiosity Mars rover were combined for this mosaic of a block called \"Squid Cove\" ",
       "links": [
-        "https://svs.gsfc.nasa.gov/vis/a030000/a031000/a031044/STScI-H-MARS_hyperwall_print.jpg"
+        "https://images-assets.nasa.gov/image/PIA21263/PIA21263~medium.jpg",
+        "https://images-assets.nasa.gov/image/PIA21263/PIA21263~small.jpg",
+        "https://images-assets.nasa.gov/image/PIA21263/PIA21263~thumb.jpg",
+        "https://images-assets.nasa.gov/image/PIA21263/PIA21263~large.jpg",
+        "https://images-assets.nasa.gov/image/PIA21263/PIA21263~orig.jpg"
       ],
-      "media": "video",
-      "source": "svs",
-      "video_url": "https://svs.gsfc.nasa.gov/vis/a030000/a031000/a031044/STScI-H-MARS_hyperwall-3840x2160.mp4",
-      "duration_s": 106.7,
-      "width": 3840,
-      "height": 2160,
-      "credit_line": "NASA's Scientific Visualization Studio",
-      "page": "https://svs.gsfc.nasa.gov/31044/"
+      "media": "photo",
+      "source": "nasa"
     },
     {
       "index": 1,
       "file": "bolumler/2026-12-07-curiosity-s-field-of-honeycomb-textured-polygons-o/adaylar/scene_047/aday_1.jpg",
-      "nasa_id": "PIA01247",
-      "title": "Seasonal Changes in Mars North Polar Ice Cap",
-      "center": "JPL",
-      "date": "1998-05-02",
-      "description": "Seasonal Changes in Mars North Polar Ice Cap",
+      "nasa_id": "msl_4932_mcam",
+      "title": "Mastcam sol 4932: polygon ridges (team blog lead image)",
+      "center": "NASA",
+      "date": "",
+      "description": "Raw Mastcam frame used on the team blog",
       "links": [
-        "https://images-assets.nasa.gov/image/PIA01247/PIA01247~medium.jpg",
-        "https://images-assets.nasa.gov/image/PIA01247/PIA01247~small.jpg",
-        "https://images-assets.nasa.gov/image/PIA01247/PIA01247~thumb.jpg",
-        "https://images-assets.nasa.gov/image/PIA01247/PIA01247~large.jpg",
-        "https://images-assets.nasa.gov/image/PIA01247/PIA01247~orig.jpg"
+        "https://assets.science.nasa.gov/dynamicimage/assets/science/missions/msl/2026/curiosity-rover-updates/june/https___mars.nasa.gov_msl-raw-images_msss_04932_mcam_4932MR1095440052503252C00_DXXX.jpg"
       ],
+      "full_url": "https://assets.science.nasa.gov/dynamicimage/assets/science/missions/msl/2026/curiosity-rover-updates/june/https___mars.nasa.gov_msl-raw-images_msss_04932_mcam_4932MR1095440052503252C00_DXXX.jpg",
       "media": "photo",
-      "source": "nasa"
+      "source": "science.nasa.gov (hand-added)",
+      "credit_line": "NASA/JPL-Caltech/MSSS",
+      "page": "https://science.nasa.gov/blog/curiosity-blog-sols-4934-4940-in-the-land-of-the-polygons/",
+      "label": "",
+      "license": "public domain (NASA)"
     },
     {
       "index": 2,
       "file": "bolumler/2026-12-07-curiosity-s-field-of-honeycomb-textured-polygons-o/adaylar/scene_047/aday_2.jpg",
-      "nasa_id": "PIA10651",
-      "title": "How Thick is the North Polar Ice Cap on Mars?",
-      "center": "JPL",
-      "date": "2008-05-15",
-      "description": "How Thick is the North Polar Ice Cap on Mars?",
+      "nasa_id": "msl_5073_mcam",
+      "title": "Mastcam sol 5073: the return of the polygons",
+      "center": "NASA",
+      "date": "",
+      "description": "",
       "links": [
-        "https://images-assets.nasa.gov/image/PIA10651/PIA10651~small.jpg",
-        "https://images-assets.nasa.gov/image/PIA10651/PIA10651~thumb.jpg",
-        "https://images-assets.nasa.gov/image/PIA10651/PIA10651~orig.jpg"
+        "https://assets.science.nasa.gov/dynamicimage/assets/science/missions/msl/2026/curiosity-rover-updates/november/msl-raw-images_msss_05073_mcam_5073ML1102670061307127E01_DXXX.jpg"
+      ],
+      "full_url": "https://assets.science.nasa.gov/dynamicimage/assets/science/missions/msl/2026/curiosity-rover-updates/november/msl-raw-images_msss_05073_mcam_5073ML1102670061307127E01_DXXX.jpg",
+      "media": "photo",
+      "source": "science.nasa.gov (hand-added)",
+      "credit_line": "NASA/JPL-Caltech/MSSS",
+      "page": "https://science.nasa.gov/blog/curiosity-blog-sols-5072-5076-the-return-of-the-polygons/",
+      "label": null,
+      "license": "public domain (NASA)"
+    },
+    {
+      "index": 3,
+      "file": "bolumler/2026-12-07-curiosity-s-field-of-honeycomb-textured-polygons-o/adaylar/scene_047/aday_3.jpg",
+      "nasa_id": "PIA26729_c",
+      "title": "PIA26729 Curiosity Mastcam panorama of the polygon field (sols 4930-4931)",
+      "center": "NASA",
+      "date": "",
+      "description": "",
+      "links": [
+        "https://assets.science.nasa.gov/content/dam/science/psd/photojournal/pia/pia26/pia26729/PIA26729.png"
+      ],
+      "full_url": "https://assets.science.nasa.gov/content/dam/science/psd/photojournal/pia/pia26/pia26729/PIA26729.png",
+      "media": "photo",
+      "source": "science.nasa.gov (hand-added)",
+      "credit_line": "NASA/JPL-Caltech/MSSS",
+      "page": "https://science.nasa.gov/photojournal/nasas-curiosity-discovers-a-field-of-martian-polygons/",
+      "label": null,
+      "license": "public domain (NASA)"
+    },
+    {
+      "index": 4,
+      "file": "bolumler/2026-12-07-curiosity-s-field-of-honeycomb-textured-polygons-o/adaylar/scene_047/aday_4.jpg",
+      "nasa_id": "PIA25915_c",
+      "title": "PIA25915 Pontours mud cracks (Mars, Gale crater)",
+      "center": "NASA",
+      "date": "",
+      "description": "",
+      "links": [
+        "https://assets.science.nasa.gov/content/dam/science/psd/photojournal/pia/pia25/pia25915/PIA25915.jpg"
+      ],
+      "full_url": "https://assets.science.nasa.gov/content/dam/science/psd/photojournal/pia/pia25/pia25915/PIA25915.jpg",
+      "media": "photo",
+      "source": "science.nasa.gov (hand-added)",
+      "credit_line": "NASA/JPL-Caltech/MSSS",
+      "page": "https://science.nasa.gov/photojournal/curiosity-views-mud-cracks-in-the-clay-sulfate-transition-region/",
+      "label": null,
+      "license": "public domain (NASA)"
+    },
+    {
+      "index": 5,
+      "file": "bolumler/2026-12-07-curiosity-s-field-of-honeycomb-textured-polygons-o/adaylar/scene_047/aday_5.jpg",
+      "nasa_id": "PIA21256_b",
+      "title": "PIA21256 Color variations on Mount Sharp (white balanced)",
+      "center": "NASA",
+      "date": "",
+      "description": "",
+      "links": [
+        "https://images-assets.nasa.gov/image/PIA21256/PIA21256~orig.jpg"
+      ],
+      "full_url": "https://images-assets.nasa.gov/image/PIA21256/PIA21256~orig.jpg",
+      "media": "photo",
+      "source": "science.nasa.gov (hand-added)",
+      "credit_line": "NASA/JPL-Caltech/MSSS",
+      "page": "https://photojournal.jpl.nasa.gov/catalog/PIA21256",
+      "label": null,
+      "license": "public domain (NASA)"
+    },
+    {
+      "index": 6,
+      "file": "bolumler/2026-12-07-curiosity-s-field-of-honeycomb-textured-polygons-o/adaylar/scene_047/aday_6.jpg",
+      "nasa_id": "PIA24921",
+      "title": "Detailed Panorama of Mars' Jezero Crater Delta",
+      "center": "JPL",
+      "date": "2022-09-14",
+      "description": "Intriguing Martian rocks surround NASA's Perseverance rover in this panorama showing an ancient river delta, made from images captured by the Mastcam-Z camera system. This 2.5-billion-pixel mosaic, which combines 1,118 individual frames, is the most detailed landscape panorama ever returned from Mar",
+      "links": [
+        "https://images-assets.nasa.gov/image/PIA24921/PIA24921~medium.jpg",
+        "https://images-assets.nasa.gov/image/PIA24921/PIA24921~small.jpg",
+        "https://images-assets.nasa.gov/image/PIA24921/PIA24921~thumb.jpg",
+        "https://images-assets.nasa.gov/image/PIA24921/PIA24921~large.jpg",
+        "https://images-assets.nasa.gov/image/PIA24921/PIA24921~orig.jpg"
       ],
       "media": "photo",
       "source": "nasa"
     },
     {
-      "index": 3,
-      "file": "bolumler/2026-12-07-curiosity-s-field-of-honeycomb-textured-polygons-o/adaylar/scene_047/aday_3.jpg",
-      "nasa_id": "mars2020_zl0_1629",
-      "title": "Perseverance Mastcam-Z view, Oct 2025",
-      "center": "NASA",
-      "date": "",
-      "description": "",
+      "index": 7,
+      "file": "bolumler/2026-12-07-curiosity-s-field-of-honeycomb-textured-polygons-o/adaylar/scene_047/aday_7.jpg",
+      "nasa_id": "PIA25917",
+      "title": "Perseverance Finds a Hollowed-Out Rock",
+      "center": "JPL",
+      "date": "2023-06-29",
+      "description": "NASA's Perseverance Mars rover spotted this hollowed-out rock in Jezero Crater using its Mastcam-Z instrument on June 26, 2023, the 836th Martian day, or sol, of the mission. Wind can erode all sorts of strange shapes by sandblasting rock surfaces over the course of eons. Arizona State University le",
       "links": [
-        "https://assets.science.nasa.gov/dynamicimage/assets/science/missions/mars2020/2025/perseverance-rover-updates/october-2025/Mars_Perseverance_ZL0_1629_0811552971_831EBY_N0790488ZCAM09712_1100LMJ.jpg"
+        "https://images-assets.nasa.gov/image/PIA25917/PIA25917~medium.jpg",
+        "https://images-assets.nasa.gov/image/PIA25917/PIA25917~small.jpg",
+        "https://images-assets.nasa.gov/image/PIA25917/PIA25917~thumb.jpg",
+        "https://images-assets.nasa.gov/image/PIA25917/PIA25917~orig.jpg"
       ],
-      "full_url": "https://assets.science.nasa.gov/dynamicimage/assets/science/missions/mars2020/2025/perseverance-rover-updates/october-2025/Mars_Perseverance_ZL0_1629_0811552971_831EBY_N0790488ZCAM09712_1100LMJ.jpg",
       "media": "photo",
-      "source": "science.nasa.gov (hand-added)",
-      "credit_line": "NASA/JPL-Caltech/ASU",
-      "page": "https://science.nasa.gov/blog/a-stranger-in-our-midst/",
-      "label": null,
-      "license": "public domain (NASA)"
+      "source": "nasa"
+    },
+    {
+      "index": 8,
+      "file": "bolumler/2026-12-07-curiosity-s-field-of-honeycomb-textured-polygons-o/adaylar/scene_047/aday_8.jpg",
+      "nasa_id": "PIA26403",
+      "title": "Curiosity's 42 Drill Holes",
+      "center": "JPL",
+      "date": "2024-08-27",
+      "description": "NASA's Curiosity Mars rover has collected 42 powderized rock samples with the drill on the end of its robotic arm. This grid shows all 42 holes made by the drill when collecting the samples, from \"John Klein\" (drilled on Feb. 9, 2013, the 182nd Martian day, or sol, of the mission) in the upper left,",
+      "links": [
+        "https://images-assets.nasa.gov/image/PIA26403/PIA26403~medium.jpg",
+        "https://images-assets.nasa.gov/image/PIA26403/PIA26403~small.jpg",
+        "https://images-assets.nasa.gov/image/PIA26403/PIA26403~thumb.jpg",
+        "https://images-assets.nasa.gov/image/PIA26403/PIA26403~large.jpg",
+        "https://images-assets.nasa.gov/image/PIA26403/PIA26403~orig.jpg"
+      ],
+      "media": "photo",
+      "source": "nasa"
     }
   ]
 }

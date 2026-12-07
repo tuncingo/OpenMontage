@@ -1,25 +1,26 @@
 {
   "scene_id": 35,
   "media": "photo",
-  "scene_duration_s": 10.0,
-  "narration": "The team's blog calls these ridges cements. So they could be mineral that filled old cracks, and then outlasted the softer rock around them.",
-  "visual_brief": "Curiosity wind-eroded or ridged rock formations in Gale, e.g. Mastcam eroded ridges, sharp and colourful",
+  "scene_duration_s": 6,
+  "narration": "Sediment under thick layers is squeezed, loses water, and can crack.",
+  "visual_brief": "Bright, colourful four-panel cracking-mechanism diagram (drying, temperature cycling, burial squeeze, shrinkage), burial panel highlighted, labelled Illustration, on a bright ground. Graphics scene, not a photo",
   "purpose": "explain",
-  "nasa_query": "Curiosity eroded ridges Gale",
+  "nasa_query": "Mount Sharp Curiosity layered",
   "candidates": [
     {
       "index": 0,
       "file": "bolumler/2026-12-07-curiosity-s-field-of-honeycomb-textured-polygons-o/adaylar/scene_035/aday_0.jpg",
-      "nasa_id": "PIA22505",
-      "title": "Gale Crater",
+      "nasa_id": "PIA18781",
+      "title": "Map of Lower Mount Sharp",
       "center": "JPL",
-      "date": "2018-06-25",
-      "description": "While far from the rover, this VIS image of Gale Crater covers the same central layered deposit that Curiosity is studying. The linear ridges are the result of wind action eroding the material. Orbit Number: 72297 Latitude: -5.20235 Longitude: 138.126 Instrument: VIS Captured: 2018-04-02 02:54 https",
+      "date": "2014-09-11",
+      "description": "This is a map of lower Mount Sharp on Mars, showing the major geologic units identified from orbit. The rocks of the Murray Formation, mapped in green, likely represent the oldest layers of Mount Sharp that NASA Curiosity rover will explore.",
       "links": [
-        "https://images-assets.nasa.gov/image/PIA22505/PIA22505~medium.jpg",
-        "https://images-assets.nasa.gov/image/PIA22505/PIA22505~small.jpg",
-        "https://images-assets.nasa.gov/image/PIA22505/PIA22505~thumb.jpg",
-        "https://images-assets.nasa.gov/image/PIA22505/PIA22505~orig.jpg"
+        "https://images-assets.nasa.gov/image/PIA18781/PIA18781~medium.jpg",
+        "https://images-assets.nasa.gov/image/PIA18781/PIA18781~small.jpg",
+        "https://images-assets.nasa.gov/image/PIA18781/PIA18781~thumb.jpg",
+        "https://images-assets.nasa.gov/image/PIA18781/PIA18781~large.jpg",
+        "https://images-assets.nasa.gov/image/PIA18781/PIA18781~orig.jpg"
       ],
       "media": "photo",
       "source": "nasa"
@@ -27,17 +28,15 @@
     {
       "index": 1,
       "file": "bolumler/2026-12-07-curiosity-s-field-of-honeycomb-textured-polygons-o/adaylar/scene_035/aday_1.jpg",
-      "nasa_id": "PIA21263",
-      "title": "Possible Signs of Ancient Drying in Martian Rock",
+      "nasa_id": "PIA21043",
+      "title": "Farewell to Murray Buttes Image 3",
       "center": "JPL",
-      "date": "2017-01-17",
-      "description": "A grid of small polygons on the Martian rock surface near the right edge of this view may have originated as cracks in drying mud more than 3 billion years ago. Multiple images from the Mast Camera (Mastcam) on NASA's Curiosity Mars rover were combined for this mosaic of a block called \"Squid Cove\" ",
+      "date": "2016-09-09",
+      "description": "This view from the Mast Camera (Mastcam) in NASA's Curiosity Mars rover shows finely layered rocks within the \"Murray Buttes\" region on lower Mount Sharp. The buttes and mesas rising above the surface in this area are eroded remnants of ancient sandstone that originated when winds deposited sand aft",
       "links": [
-        "https://images-assets.nasa.gov/image/PIA21263/PIA21263~medium.jpg",
-        "https://images-assets.nasa.gov/image/PIA21263/PIA21263~small.jpg",
-        "https://images-assets.nasa.gov/image/PIA21263/PIA21263~thumb.jpg",
-        "https://images-assets.nasa.gov/image/PIA21263/PIA21263~large.jpg",
-        "https://images-assets.nasa.gov/image/PIA21263/PIA21263~orig.jpg"
+        "https://images-assets.nasa.gov/image/PIA21043/PIA21043~small.jpg",
+        "https://images-assets.nasa.gov/image/PIA21043/PIA21043~thumb.jpg",
+        "https://images-assets.nasa.gov/image/PIA21043/PIA21043~orig.jpg"
       ],
       "media": "photo",
       "source": "nasa"
@@ -45,17 +44,15 @@
     {
       "index": 2,
       "file": "bolumler/2026-12-07-curiosity-s-field-of-honeycomb-textured-polygons-o/adaylar/scene_035/aday_2.jpg",
-      "nasa_id": "PIA21261",
-      "title": "Possible Mud Cracks Preserved in Martian Rock",
+      "nasa_id": "PIA16105",
+      "title": "Layers at the Base of Mount Sharp",
       "center": "JPL",
-      "date": "2017-01-17",
-      "description": "The network of cracks in this Martian rock slab called \"Old Soaker\" may have formed from the drying of a mud layer more than 3 billion years ago. The view spans about 4 feet (1.2 meters) left-to-right and combines three images taken by the Mars Hand Lens Imager (MAHLI) camera on the arm of NASA's Cu",
+      "date": "2012-08-27",
+      "description": "A chapter of the layered geological history of Mars is laid bare in this postcard from NASA Curiosity rover. The image shows the base of Mount Sharp, the rover eventual science destination.",
       "links": [
-        "https://images-assets.nasa.gov/image/PIA21261/PIA21261~medium.jpg",
-        "https://images-assets.nasa.gov/image/PIA21261/PIA21261~small.jpg",
-        "https://images-assets.nasa.gov/image/PIA21261/PIA21261~thumb.jpg",
-        "https://images-assets.nasa.gov/image/PIA21261/PIA21261~large.jpg",
-        "https://images-assets.nasa.gov/image/PIA21261/PIA21261~orig.jpg"
+        "https://images-assets.nasa.gov/image/PIA16105/PIA16105~small.jpg",
+        "https://images-assets.nasa.gov/image/PIA16105/PIA16105~thumb.jpg",
+        "https://images-assets.nasa.gov/image/PIA16105/PIA16105~orig.jpg"
       ],
       "media": "photo",
       "source": "nasa"
@@ -63,21 +60,18 @@
     {
       "index": 3,
       "file": "bolumler/2026-12-07-curiosity-s-field-of-honeycomb-textured-polygons-o/adaylar/scene_035/aday_3.jpg",
-      "nasa_id": "msl_4861_ncam",
-      "title": "Navcam sol 4861: thousands of polygons",
-      "center": "NASA",
-      "date": "",
-      "description": "",
+      "nasa_id": "PIA18609",
+      "title": "First Sampling Hole in Mount Sharp",
+      "center": "JPL",
+      "date": "2014-09-25",
+      "description": "This image from the Mars Hand Lens Imager MAHLI camera on NASA Curiosity Mars rover shows the first sample-collection hole drilled in Mount Sharp, the layered mountain that is the science destination of the rover extended mission.",
       "links": [
-        "https://assets.science.nasa.gov/dynamicimage/assets/science/missions/msl/2026/curiosity-rover-updates/april/https___mars.nasa.gov_msl-raw-images_proj_msl_redops_ods_surface_sol_04861_opgs_edr_ncam_NLB_829029179EDR_F1212490NCAM00291M_.jpg"
+        "https://images-assets.nasa.gov/image/PIA18609/PIA18609~small.jpg",
+        "https://images-assets.nasa.gov/image/PIA18609/PIA18609~thumb.jpg",
+        "https://images-assets.nasa.gov/image/PIA18609/PIA18609~orig.jpg"
       ],
-      "full_url": "https://assets.science.nasa.gov/dynamicimage/assets/science/missions/msl/2026/curiosity-rover-updates/april/https___mars.nasa.gov_msl-raw-images_proj_msl_redops_ods_surface_sol_04861_opgs_edr_ncam_NLB_829029179EDR_F1212490NCAM00291M_.jpg",
       "media": "photo",
-      "source": "science.nasa.gov (hand-added)",
-      "credit_line": "NASA/JPL-Caltech",
-      "page": "https://science.nasa.gov/blog/curiosity-blog-sols-4859-4866-one-small-crater-and-thousands-of-polygons/",
-      "label": "",
-      "license": "public domain (NASA)"
+      "source": "nasa"
     }
   ]
 }

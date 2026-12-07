@@ -1,44 +1,44 @@
 {
   "scene_id": 45,
-  "media": "video",
-  "scene_duration_s": 4.0,
-  "narration": "spreads across the slope of Mount Sharp.",
-  "visual_brief": "Mount Sharp from orbit or animation, colourful",
-  "purpose": "outro",
-  "nasa_query": "Mount Sharp Gale animation",
+  "media": "photo",
+  "scene_duration_s": 3.9,
+  "narration": "which pointed to cracks filled by mineral-rich water.",
+  "visual_brief": "Curiosity drill or sample site with white mineral veins in Gale rock, bright and sharp",
+  "purpose": "explain",
+  "nasa_query": "Curiosity mineral veins Gale",
   "candidates": [
     {
       "index": 0,
       "file": "bolumler/2026-12-07-curiosity-s-field-of-honeycomb-textured-polygons-o/adaylar/scene_045/aday_0.jpg",
-      "nasa_id": "SVS-31343",
-      "title": "Curiosity Mars rover panoramas",
-      "center": "NASA SVS",
-      "date": "2025-05-01",
-      "description": "Animated zoom and pans of two Curiosity Mars rover panoramas from February 7, 2025 and March 9, 2025.",
+      "nasa_id": "PIA21261",
+      "title": "Possible Mud Cracks Preserved in Martian Rock",
+      "center": "JPL",
+      "date": "2017-01-17",
+      "description": "The network of cracks in this Martian rock slab called \"Old Soaker\" may have formed from the drying of a mud layer more than 3 billion years ago. The view spans about 4 feet (1.2 meters) left-to-right and combines three images taken by the Mars Hand Lens Imager (MAHLI) camera on the arm of NASA's Cu",
       "links": [
-        "https://svs.gsfc.nasa.gov/vis/a030000/a031300/a031343/mars_PIA26551_zoom_and_pan_1920x1080.jpg"
+        "https://images-assets.nasa.gov/image/PIA21261/PIA21261~medium.jpg",
+        "https://images-assets.nasa.gov/image/PIA21261/PIA21261~small.jpg",
+        "https://images-assets.nasa.gov/image/PIA21261/PIA21261~thumb.jpg",
+        "https://images-assets.nasa.gov/image/PIA21261/PIA21261~large.jpg",
+        "https://images-assets.nasa.gov/image/PIA21261/PIA21261~orig.jpg"
       ],
-      "media": "video",
-      "source": "svs",
-      "video_url": "https://svs.gsfc.nasa.gov/vis/a030000/a031300/a031343/mars_PIA26551_zoom_and_pan_1080p30.mp4",
-      "duration_s": 60.0,
-      "width": 1920,
-      "height": 1080,
-      "credit_line": "NASA's Scientific Visualization Studio",
-      "page": "https://svs.gsfc.nasa.gov/31343/"
+      "media": "photo",
+      "source": "nasa"
     },
     {
       "index": 1,
       "file": "bolumler/2026-12-07-curiosity-s-field-of-honeycomb-textured-polygons-o/adaylar/scene_045/aday_1.jpg",
-      "nasa_id": "PIA23375",
-      "title": "Sutton Island Model of Drying Lakes (Animation)",
+      "nasa_id": "PIA26516",
+      "title": "MARDI Peeks Under Curiosity",
       "center": "JPL",
-      "date": "2019-10-07",
-      "description": "This animation demonstrates how streams may have flowed from Mount Sharp to the floor of Gale Crater, where salty ponds may have been left behind as the region dried out over time. Rocks enriched with mineral salts discovered by NASA's Curiosity at a location on Mount Sharp called \"Sutton Island\" su",
+      "date": "2024-12-19",
+      "description": "This pair of images shows the Martian surface captured by NASA's Curiosity rover using its Mars Descent Imager (MARDI) camera on Nov. 7, 2024, the 4,357th Martian day, or sol, of the mission. The raw image on the left has not been processed; on the right is the same image after being processed on Ea",
       "links": [
-        "https://images-assets.nasa.gov/image/PIA23375/PIA23375~small.jpg",
-        "https://images-assets.nasa.gov/image/PIA23375/PIA23375~thumb.jpg",
-        "https://images-assets.nasa.gov/image/PIA23375/PIA23375~orig.jpg"
+        "https://images-assets.nasa.gov/image/PIA26516/PIA26516~medium.jpg",
+        "https://images-assets.nasa.gov/image/PIA26516/PIA26516~small.jpg",
+        "https://images-assets.nasa.gov/image/PIA26516/PIA26516~thumb.jpg",
+        "https://images-assets.nasa.gov/image/PIA26516/PIA26516~large.jpg",
+        "https://images-assets.nasa.gov/image/PIA26516/PIA26516~orig.jpg"
       ],
       "media": "photo",
       "source": "nasa"
@@ -46,36 +46,75 @@
     {
       "index": 2,
       "file": "bolumler/2026-12-07-curiosity-s-field-of-honeycomb-textured-polygons-o/adaylar/scene_045/aday_2.jpg",
-      "nasa_id": "PIA21483",
-      "title": "Swirling Dust in Gale Crater, Mars, Sol 1613",
-      "center": "JPL",
-      "date": "2017-02-27",
-      "description": "This frame from a sequence of images shows a dust-carrying whirlwind, called a dust devil, on lower Mount Sharp inside Gale Crater, as viewed by NASA's Curiosity Mars Rover during the summer afternoon of the rover's 1,613rd Martian day, or sol (Feb. 18, 2017). Set within a broader southward view fro",
+      "nasa_id": "msl_4745_mahli",
+      "title": "MAHLI close-up sol 4745: polygons in the hollow",
+      "center": "NASA",
+      "date": "",
+      "description": "MAHLI colour close-up of polygonal rock",
       "links": [
-        "https://images-assets.nasa.gov/image/PIA21483/PIA21483~thumb.jpg",
-        "https://images-assets.nasa.gov/image/PIA21483/PIA21483~orig.jpg"
+        "https://assets.science.nasa.gov/dynamicimage/assets/science/missions/msl/2025/curiosity-rover-updates/december/https___mars.nasa.gov_msl-raw-images_msss_04745_mhli_4745MH0001900011703035C00_DXXX.jpg"
       ],
+      "full_url": "https://assets.science.nasa.gov/dynamicimage/assets/science/missions/msl/2025/curiosity-rover-updates/december/https___mars.nasa.gov_msl-raw-images_msss_04745_mhli_4745MH0001900011703035C00_DXXX.jpg",
       "media": "photo",
-      "source": "nasa"
+      "source": "science.nasa.gov (hand-added)",
+      "credit_line": "NASA/JPL-Caltech/MSSS",
+      "page": "https://science.nasa.gov/blog/curiosity-blog-sols-4743-4749-polygons-in-the-hollow/",
+      "label": "",
+      "license": "public domain (NASA)"
     },
     {
       "index": 3,
       "file": "bolumler/2026-12-07-curiosity-s-field-of-honeycomb-textured-polygons-o/adaylar/scene_045/aday_3.jpg",
-      "nasa_id": "PIA26263",
-      "title": "PIA26263 Eastern Candor Chasma (HiRISE colour)",
+      "nasa_id": "msl_4827_mahli",
+      "title": "MAHLI colour close-up, sol 4827",
       "center": "NASA",
       "date": "",
       "description": "",
       "links": [
-        "https://assets.science.nasa.gov/dynamicimage/assets/science/psd/photojournal/pia/pia26/pia26263/figures/PIA26263_fig1.png"
+        "https://assets.science.nasa.gov/dynamicimage/assets/science/missions/msl/2026/curiosity-rover-updates/march/https___mars.nasa.gov_msl-raw-images_msss_04827_mhli_4827MH0001710001704368R00_DXXX.jpg"
       ],
-      "full_url": "https://assets.science.nasa.gov/dynamicimage/assets/science/psd/photojournal/pia/pia26/pia26263/figures/PIA26263_fig1.png",
+      "full_url": "https://assets.science.nasa.gov/dynamicimage/assets/science/missions/msl/2026/curiosity-rover-updates/march/https___mars.nasa.gov_msl-raw-images_msss_04827_mhli_4827MH0001710001704368R00_DXXX.jpg",
       "media": "photo",
       "source": "science.nasa.gov (hand-added)",
-      "credit_line": "NASA/JPL-Caltech/University of Arizona",
-      "page": "https://science.nasa.gov/photojournal/eastern-candor-chasma-5/",
+      "credit_line": "NASA/JPL-Caltech/MSSS",
+      "page": "https://science.nasa.gov/blog/curiosity-blog-sols-4825-4831-exploring-the-borderlands/",
       "label": null,
       "license": "public domain (NASA)"
+    },
+    {
+      "index": 4,
+      "file": "bolumler/2026-12-07-curiosity-s-field-of-honeycomb-textured-polygons-o/adaylar/scene_045/aday_4.jpg",
+      "nasa_id": "PIA26210",
+      "title": "PIA26210 Curiosity takes a last look at sulfur stones",
+      "center": "NASA",
+      "date": "",
+      "description": "",
+      "links": [
+        "https://assets.science.nasa.gov/content/dam/science/psd/photojournal/pia/pia26/pia26210/PIA26210.jpg"
+      ],
+      "full_url": "https://assets.science.nasa.gov/content/dam/science/psd/photojournal/pia/pia26/pia26210/PIA26210.jpg",
+      "media": "photo",
+      "source": "science.nasa.gov (hand-added)",
+      "credit_line": "NASA/JPL-Caltech/MSSS",
+      "page": "https://science.nasa.gov/photojournal/curiosity-takes-a-last-look-at-sulfur-stones/",
+      "label": null,
+      "license": "public domain (NASA)"
+    },
+    {
+      "index": 5,
+      "file": "bolumler/2026-12-07-curiosity-s-field-of-honeycomb-textured-polygons-o/adaylar/scene_045/aday_5.jpg",
+      "nasa_id": "PIA20267",
+      "title": "Details on Silica-Rich Elk Target near Marias Pass",
+      "center": "JPL",
+      "date": "2015-12-17",
+      "description": "This image from the Chemistry and Camera (ChemCam) instrument on NASA's Curiosity Mars rover shows detailed texture of a rock target called \"Elk\" on Mars' Mount Sharp, revealing laminations that are present in much of the Murray Formation geological unit of lower Mount Sharp. Researchers also used C",
+      "links": [
+        "https://images-assets.nasa.gov/image/PIA20267/PIA20267~small.jpg",
+        "https://images-assets.nasa.gov/image/PIA20267/PIA20267~thumb.jpg",
+        "https://images-assets.nasa.gov/image/PIA20267/PIA20267~orig.jpg"
+      ],
+      "media": "photo",
+      "source": "nasa"
     }
   ]
 }

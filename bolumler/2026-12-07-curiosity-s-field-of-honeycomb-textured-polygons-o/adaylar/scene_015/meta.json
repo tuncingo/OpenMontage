@@ -1,121 +1,166 @@
 {
   "scene_id": 15,
-  "media": "photo",
-  "scene_duration_s": 10.0,
-  "narration": "The first suspect is drying. This is the wet and dry kind. Mud shrinks as it dries, and it splits into polygons.",
-  "visual_brief": "Real photo of dried lakebed mud cracks on Earth (NASA Earth Observatory or USGS public-domain), bright, sharp",
-  "purpose": "evidence",
-  "nasa_query": "dried mud cracks",
+  "media": "video",
+  "scene_duration_s": 7,
+  "narration": "all too small to see in orbital or mast camera images, as one team member wrote.",
+  "visual_brief": "Mars Reconnaissance Orbiter in orbit above Mars, NASA animation, different look from the brown Gale stills",
+  "purpose": "cutaway",
+  "nasa_query": "Mars Reconnaissance Orbiter",
   "candidates": [
     {
       "index": 0,
       "file": "bolumler/2026-12-07-curiosity-s-field-of-honeycomb-textured-polygons-o/adaylar/scene_015/aday_0.jpg",
-      "nasa_id": "PIA21261",
-      "title": "Possible Mud Cracks Preserved in Martian Rock",
+      "nasa_id": "JPL-20211115-MARSf-0001-Hows the Weather on Mars",
+      "title": "How’s the Weather on Mars? (NASA Mars Report) (November 15, 2021)",
       "center": "JPL",
-      "date": "2017-01-17",
-      "description": "The network of cracks in this Martian rock slab called \"Old Soaker\" may have formed from the drying of a mud layer more than 3 billion years ago. The view spans about 4 feet (1.2 meters) left-to-right and combines three images taken by the Mars Hand Lens Imager (MAHLI) camera on the arm of NASA's Cu",
+      "date": "2021-11-15",
+      "description": "Seasons change even on Mars and NASA's fleet of explorers are helping scientists learn more about the effects on the Red Planet. NASA's Perseverance and Curiosity rovers provide daily weather reports by measuring conditions such as humidity, temperature, and wind speed on the surface. Orbiters inclu",
       "links": [
-        "https://images-assets.nasa.gov/image/PIA21261/PIA21261~medium.jpg",
-        "https://images-assets.nasa.gov/image/PIA21261/PIA21261~small.jpg",
-        "https://images-assets.nasa.gov/image/PIA21261/PIA21261~thumb.jpg",
-        "https://images-assets.nasa.gov/image/PIA21261/PIA21261~large.jpg",
-        "https://images-assets.nasa.gov/image/PIA21261/PIA21261~orig.jpg"
+        "https://images-assets.nasa.gov/video/JPL-20211115-MARSf-0001-Hows the Weather on Mars/JPL-20211115-MARSf-0001-Hows the Weather on Mars~large.jpg",
+        "https://images-assets.nasa.gov/video/JPL-20211115-MARSf-0001-Hows the Weather on Mars/JPL-20211115-MARSf-0001-Hows the Weather on Mars~medium.jpg",
+        "https://images-assets.nasa.gov/video/JPL-20211115-MARSf-0001-Hows the Weather on Mars/JPL-20211115-MARSf-0001-Hows the Weather on Mars~small.jpg",
+        "https://images-assets.nasa.gov/video/JPL-20211115-MARSf-0001-Hows the Weather on Mars/JPL-20211115-MARSf-0001-Hows the Weather on Mars~thumb.jpg"
       ],
-      "media": "photo",
-      "source": "nasa"
+      "media": "video",
+      "source": "nasa-video",
+      "mp4": [
+        "http://images-assets.nasa.gov/video/JPL-20211115-MARSf-0001-Hows the Weather on Mars/JPL-20211115-MARSf-0001-Hows the Weather on Mars~large.mp4",
+        "http://images-assets.nasa.gov/video/JPL-20211115-MARSf-0001-Hows the Weather on Mars/JPL-20211115-MARSf-0001-Hows the Weather on Mars~medium.mp4",
+        "http://images-assets.nasa.gov/video/JPL-20211115-MARSf-0001-Hows the Weather on Mars/JPL-20211115-MARSf-0001-Hows the Weather on Mars~mobile.mp4",
+        "http://images-assets.nasa.gov/video/JPL-20211115-MARSf-0001-Hows the Weather on Mars/JPL-20211115-MARSf-0001-Hows the Weather on Mars~small.mp4",
+        "http://images-assets.nasa.gov/video/JPL-20211115-MARSf-0001-Hows the Weather on Mars/JPL-20211115-MARSf-0001-Hows the Weather on Mars~preview.mp4",
+        "http://images-assets.nasa.gov/video/JPL-20211115-MARSf-0001-Hows the Weather on Mars/JPL-20211115-MARSf-0001-Hows the Weather on Mars~orig.mp4"
+      ],
+      "duration_s": 155.4,
+      "width": 3840,
+      "height": 2160
     },
     {
       "index": 1,
       "file": "bolumler/2026-12-07-curiosity-s-field-of-honeycomb-textured-polygons-o/adaylar/scene_015/aday_1.jpg",
-      "nasa_id": "PIA21263",
-      "title": "Possible Signs of Ancient Drying in Martian Rock",
+      "nasa_id": "JPL-20220622-MARSRf-0001-Mars_Report",
+      "title": "How Scientists Study Wind on Mars (NASA Mars News Report June 22, 2022) ",
       "center": "JPL",
-      "date": "2017-01-17",
-      "description": "A grid of small polygons on the Martian rock surface near the right edge of this view may have originated as cracks in drying mud more than 3 billion years ago. Multiple images from the Mast Camera (Mastcam) on NASA's Curiosity Mars rover were combined for this mosaic of a block called \"Squid Cove\" ",
+      "date": "2022-06-22",
+      "description": "NASA's spacecraft on Mars are all affected by the winds of the Red Planet, which can produce a tiny dust devil or a global dust storm. NASA's Mars Reconnaissance Orbiter Deputy Project Scientist Leslie Tamppari explains how images from the orbiter's HiRISE camera help scientists better understand Ma",
       "links": [
-        "https://images-assets.nasa.gov/image/PIA21263/PIA21263~medium.jpg",
-        "https://images-assets.nasa.gov/image/PIA21263/PIA21263~small.jpg",
-        "https://images-assets.nasa.gov/image/PIA21263/PIA21263~thumb.jpg",
-        "https://images-assets.nasa.gov/image/PIA21263/PIA21263~large.jpg",
-        "https://images-assets.nasa.gov/image/PIA21263/PIA21263~orig.jpg"
+        "https://images-assets.nasa.gov/video/JPL-20220622-MARSRf-0001-Mars_Report/JPL-20220622-MARSRf-0001-Mars_Report~large.jpg",
+        "https://images-assets.nasa.gov/video/JPL-20220622-MARSRf-0001-Mars_Report/JPL-20220622-MARSRf-0001-Mars_Report~medium.jpg",
+        "https://images-assets.nasa.gov/video/JPL-20220622-MARSRf-0001-Mars_Report/JPL-20220622-MARSRf-0001-Mars_Report~small.jpg",
+        "https://images-assets.nasa.gov/video/JPL-20220622-MARSRf-0001-Mars_Report/JPL-20220622-MARSRf-0001-Mars_Report~thumb.jpg"
       ],
-      "media": "photo",
-      "source": "nasa"
+      "media": "video",
+      "source": "nasa-video",
+      "mp4": [
+        "http://images-assets.nasa.gov/video/JPL-20220622-MARSRf-0001-Mars_Report/JPL-20220622-MARSRf-0001-Mars_Report~large.mp4",
+        "http://images-assets.nasa.gov/video/JPL-20220622-MARSRf-0001-Mars_Report/JPL-20220622-MARSRf-0001-Mars_Report~medium.mp4",
+        "http://images-assets.nasa.gov/video/JPL-20220622-MARSRf-0001-Mars_Report/JPL-20220622-MARSRf-0001-Mars_Report~mobile.mp4",
+        "http://images-assets.nasa.gov/video/JPL-20220622-MARSRf-0001-Mars_Report/JPL-20220622-MARSRf-0001-Mars_Report~small.mp4",
+        "http://images-assets.nasa.gov/video/JPL-20220622-MARSRf-0001-Mars_Report/JPL-20220622-MARSRf-0001-Mars_Report~preview.mp4",
+        "http://images-assets.nasa.gov/video/JPL-20220622-MARSRf-0001-Mars_Report/JPL-20220622-MARSRf-0001-Mars_Report~orig.mp4"
+      ],
+      "duration_s": 187.4,
+      "width": 1920,
+      "height": 1080
     },
     {
       "index": 2,
       "file": "bolumler/2026-12-07-curiosity-s-field-of-honeycomb-textured-polygons-o/adaylar/scene_015/aday_2.jpg",
-      "nasa_id": "PIA19958",
-      "title": "All Along the Fractures",
-      "center": "JPL",
-      "date": "2015-09-30",
-      "description": "This image from NASA Mars Reconnaissance Orbiter spacecraft provides information about erosion and movement of surface material, about wind and weather patterns, even about the soil grains and grain sizes. However, looking past the dunes, these images also reveal the nature of the substrate beneath.",
+      "nasa_id": "ksc_012805_mars_recon",
+      "title": "KSC-05-S-00033",
+      "center": "KSC",
+      "date": "2005-01-31",
+      "description": "This July will mark the two-year anniversary of the launch of the twin Mars Exploration Rovers, Spirit and Opportunity. Since Mars passes close to Earth every 26 months, that means it's almost time for NASA to launch a new mission to the Red Planet -- the Mars Reconnaissance Orbiter. Set to launch i",
       "links": [
-        "https://images-assets.nasa.gov/image/PIA19958/PIA19958~medium.jpg",
-        "https://images-assets.nasa.gov/image/PIA19958/PIA19958~small.jpg",
-        "https://images-assets.nasa.gov/image/PIA19958/PIA19958~thumb.jpg",
-        "https://images-assets.nasa.gov/image/PIA19958/PIA19958~orig.jpg"
+        "https://images-assets.nasa.gov/video/ksc_012805_mars_recon/ksc_012805_mars_recon~small.jpg",
+        "https://images-assets.nasa.gov/video/ksc_012805_mars_recon/ksc_012805_mars_recon~thumb.jpg"
+      ],
+      "media": "video",
+      "source": "nasa-video",
+      "mp4": [
+        "http://images-assets.nasa.gov/video/ksc_012805_mars_recon/ksc_012805_mars_recon~mobile.mp4",
+        "http://images-assets.nasa.gov/video/ksc_012805_mars_recon/ksc_012805_mars_recon~preview.mp4",
+        "http://images-assets.nasa.gov/video/ksc_012805_mars_recon/ksc_012805_mars_recon~orig.mp4"
+      ],
+      "duration_s": 70.9,
+      "width": 320,
+      "height": 212
+    },
+    {
+      "index": 3,
+      "file": "bolumler/2026-12-07-curiosity-s-field-of-honeycomb-textured-polygons-o/adaylar/scene_015/aday_3.jpg",
+      "nasa_id": "SVS-20412",
+      "title": "Artemis II Flight Path Animations",
+      "center": "NASA SVS",
+      "date": "2026-01-21",
+      "description": "Animated Flight Path of Artemis II and comparison with NASA's Lunar Reconnaissance Orbiter and the Apollo mission orbits.",
+      "links": [
+        "https://svs.gsfc.nasa.gov/vis/a020000/a020400/a020412/Artemis-II-Trajectory-Thumbnail_Small.jpg"
+      ],
+      "media": "video",
+      "source": "svs",
+      "video_url": "https://svs.gsfc.nasa.gov/vis/a020000/a020400/a020412/jsc2025m000169_Artemis_II_Mission_Map_720.mp4",
+      "duration_s": 30.1,
+      "width": 1280,
+      "height": 720,
+      "credit_line": "NASA's Scientific Visualization Studio",
+      "page": "https://svs.gsfc.nasa.gov/20412/"
+    },
+    {
+      "index": 4,
+      "file": "bolumler/2026-12-07-curiosity-s-field-of-honeycomb-textured-polygons-o/adaylar/scene_015/aday_4.jpg",
+      "nasa_id": "SVS-5319",
+      "title": "Moon Essentials: Turntable",
+      "center": "NASA SVS",
+      "date": "2024-06-24",
+      "description": "A model of the Moon displayed as a looping 360-degree turntable animation. || moon.0001_print.jpg (1024x576) [71.5 KB] || moon.0001_searchweb.png (320x180) [36.0 KB] || moon.0001_thm.png (80x40) [3.4 KB] || moon_turntable_1080p30.mp4 (1920x1080) [39.9 MB] || moon_turntable_720p30.mp4 (1280x720) [19.",
+      "links": [
+        "https://svs.gsfc.nasa.gov/vis/a000000/a005300/a005319/moon.0001_print.jpg"
+      ],
+      "media": "video",
+      "source": "svs",
+      "video_url": "https://svs.gsfc.nasa.gov/vis/a000000/a005300/a005319/moon_turntable_2160p30.mp4",
+      "duration_s": 120.0,
+      "width": 3840,
+      "height": 2160,
+      "credit_line": "NASA's Scientific Visualization Studio",
+      "page": "https://svs.gsfc.nasa.gov/5319/"
+    },
+    {
+      "index": 5,
+      "file": "bolumler/2026-12-07-curiosity-s-field-of-honeycomb-textured-polygons-o/adaylar/scene_015/aday_5.jpg",
+      "nasa_id": "PIA04758",
+      "title": "Artist Concept of Mars Reconnaissance Orbiter",
+      "center": "JPL",
+      "date": "2003-09-25",
+      "description": "Artist Concept of Mars Reconnaissance Orbiter",
+      "links": [
+        "https://images-assets.nasa.gov/image/PIA04758/PIA04758~medium.jpg",
+        "https://images-assets.nasa.gov/image/PIA04758/PIA04758~small.jpg",
+        "https://images-assets.nasa.gov/image/PIA04758/PIA04758~thumb.jpg",
+        "https://images-assets.nasa.gov/image/PIA04758/PIA04758~large.jpg",
+        "https://images-assets.nasa.gov/image/PIA04758/PIA04758~orig.jpg"
       ],
       "media": "photo",
       "source": "nasa"
     },
     {
-      "index": 3,
-      "file": "bolumler/2026-12-07-curiosity-s-field-of-honeycomb-textured-polygons-o/adaylar/scene_015/aday_3.jpg",
-      "nasa_id": "PIA25915",
-      "title": "PIA25915 Curiosity Mastcam: mud cracks at Pontours (Mars)",
-      "center": "NASA",
-      "date": "",
-      "description": "Hexagonal cracks, clay-sulfate transition",
+      "index": 6,
+      "file": "bolumler/2026-12-07-curiosity-s-field-of-honeycomb-textured-polygons-o/adaylar/scene_015/aday_6.jpg",
+      "nasa_id": "PIA07242",
+      "title": "Orbit Insertion by Mars Reconnaissance Orbiter Artist Concept",
+      "center": "JPL",
+      "date": "2005-06-03",
+      "description": "This is an artist concept of NASA Mars Reconnaissance Orbiter during the critical process of Mars orbit insertion.",
       "links": [
-        "https://assets.science.nasa.gov/content/dam/science/psd/photojournal/pia/pia25/pia25915/PIA25915.jpg"
+        "https://images-assets.nasa.gov/image/PIA07242/PIA07242~medium.jpg",
+        "https://images-assets.nasa.gov/image/PIA07242/PIA07242~small.jpg",
+        "https://images-assets.nasa.gov/image/PIA07242/PIA07242~thumb.jpg",
+        "https://images-assets.nasa.gov/image/PIA07242/PIA07242~large.jpg",
+        "https://images-assets.nasa.gov/image/PIA07242/PIA07242~orig.jpg"
       ],
-      "full_url": "https://assets.science.nasa.gov/content/dam/science/psd/photojournal/pia/pia25/pia25915/PIA25915.jpg",
       "media": "photo",
-      "source": "science.nasa.gov (hand-added)",
-      "credit_line": "NASA/JPL-Caltech/MSSS",
-      "page": "https://science.nasa.gov/photojournal/curiosity-views-mud-cracks-in-the-clay-sulfate-transition-region/",
-      "label": "",
-      "license": "public domain (NASA)"
-    },
-    {
-      "index": 4,
-      "file": "bolumler/2026-12-07-curiosity-s-field-of-honeycomb-textured-polygons-o/adaylar/scene_015/aday_4.jpg",
-      "nasa_id": "PIA21261",
-      "title": "PIA21261 Old Soaker: possible mud cracks (Mars)",
-      "center": "NASA",
-      "date": "",
-      "description": "Possible mud cracks in Gale mudstone (2017)",
-      "links": [
-        "https://assets.science.nasa.gov/dynamicimage/assets/science/psd/mars/resources/detail_files/2/6/26037_E3-pia21261-web.jpg"
-      ],
-      "full_url": "https://assets.science.nasa.gov/dynamicimage/assets/science/psd/mars/resources/detail_files/2/6/26037_E3-pia21261-web.jpg",
-      "media": "photo",
-      "source": "science.nasa.gov (hand-added)",
-      "credit_line": "NASA/JPL-Caltech/MSSS",
-      "page": "https://science.nasa.gov/resource/old-soaker/",
-      "label": "",
-      "license": "public domain (NASA)"
-    },
-    {
-      "index": 5,
-      "file": "bolumler/2026-12-07-curiosity-s-field-of-honeycomb-textured-polygons-o/adaylar/scene_015/aday_5.jpg",
-      "nasa_id": "PIA07119",
-      "title": "PIA07119 Polygon/cracked sedimentary rock (Mars orbiter view)",
-      "center": "NASA",
-      "date": "",
-      "description": "Polygonal cracked layered rock on Mars, orbital view",
-      "links": [
-        "https://assets.science.nasa.gov/dynamicimage/assets/science/psd/photojournal/pia/pia07/pia07119/PIA07119.jpg"
-      ],
-      "full_url": "https://assets.science.nasa.gov/dynamicimage/assets/science/psd/photojournal/pia/pia07/pia07119/PIA07119.jpg",
-      "media": "photo",
-      "source": "science.nasa.gov (hand-added)",
-      "credit_line": "NASA/JPL/Malin Space Science Systems",
-      "page": "https://science.nasa.gov/photojournal/polygoncracked-sedimentary-rock/",
-      "label": null,
-      "license": "public domain (NASA)"
+      "source": "nasa"
     }
   ]
 }

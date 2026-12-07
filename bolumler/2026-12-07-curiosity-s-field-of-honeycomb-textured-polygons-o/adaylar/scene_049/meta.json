@@ -1,15 +1,32 @@
 {
   "scene_id": 49,
   "media": "photo",
-  "scene_duration_s": 4.0,
-  "narration": "Subscribe if you want to follow this one.",
-  "visual_brief": "Bright Mastcam crop of the polygon field",
-  "purpose": "outro",
-  "nasa_query": "Curiosity polygons Mastcam",
+  "scene_duration_s": 6.9,
+  "narration": "So they could be mineral that filled old cracks, and then outlasted the softer rock around them.",
+  "visual_brief": "Curiosity wind-eroded or ridged rock formations in Gale, e.g. Mastcam eroded ridges, sharp and colourful",
+  "purpose": "explain",
+  "nasa_query": "Curiosity eroded ridges Gale",
   "candidates": [
     {
       "index": 0,
       "file": "bolumler/2026-12-07-curiosity-s-field-of-honeycomb-textured-polygons-o/adaylar/scene_049/aday_0.jpg",
+      "nasa_id": "PIA22505",
+      "title": "Gale Crater",
+      "center": "JPL",
+      "date": "2018-06-25",
+      "description": "While far from the rover, this VIS image of Gale Crater covers the same central layered deposit that Curiosity is studying. The linear ridges are the result of wind action eroding the material. Orbit Number: 72297 Latitude: -5.20235 Longitude: 138.126 Instrument: VIS Captured: 2018-04-02 02:54 https",
+      "links": [
+        "https://images-assets.nasa.gov/image/PIA22505/PIA22505~medium.jpg",
+        "https://images-assets.nasa.gov/image/PIA22505/PIA22505~small.jpg",
+        "https://images-assets.nasa.gov/image/PIA22505/PIA22505~thumb.jpg",
+        "https://images-assets.nasa.gov/image/PIA22505/PIA22505~orig.jpg"
+      ],
+      "media": "photo",
+      "source": "nasa"
+    },
+    {
+      "index": 1,
+      "file": "bolumler/2026-12-07-curiosity-s-field-of-honeycomb-textured-polygons-o/adaylar/scene_049/aday_1.jpg",
       "nasa_id": "PIA21263",
       "title": "Possible Signs of Ancient Drying in Martian Rock",
       "center": "JPL",
@@ -26,22 +43,78 @@
       "source": "nasa"
     },
     {
-      "index": 1,
-      "file": "bolumler/2026-12-07-curiosity-s-field-of-honeycomb-textured-polygons-o/adaylar/scene_049/aday_1.jpg",
-      "nasa_id": "PIA26729_figA",
-      "title": "PIA26729 figure A: close crop of polygons",
+      "index": 2,
+      "file": "bolumler/2026-12-07-curiosity-s-field-of-honeycomb-textured-polygons-o/adaylar/scene_049/aday_2.jpg",
+      "nasa_id": "PIA21261",
+      "title": "Possible Mud Cracks Preserved in Martian Rock",
+      "center": "JPL",
+      "date": "2017-01-17",
+      "description": "The network of cracks in this Martian rock slab called \"Old Soaker\" may have formed from the drying of a mud layer more than 3 billion years ago. The view spans about 4 feet (1.2 meters) left-to-right and combines three images taken by the Mars Hand Lens Imager (MAHLI) camera on the arm of NASA's Cu",
+      "links": [
+        "https://images-assets.nasa.gov/image/PIA21261/PIA21261~medium.jpg",
+        "https://images-assets.nasa.gov/image/PIA21261/PIA21261~small.jpg",
+        "https://images-assets.nasa.gov/image/PIA21261/PIA21261~thumb.jpg",
+        "https://images-assets.nasa.gov/image/PIA21261/PIA21261~large.jpg",
+        "https://images-assets.nasa.gov/image/PIA21261/PIA21261~orig.jpg"
+      ],
+      "media": "photo",
+      "source": "nasa"
+    },
+    {
+      "index": 3,
+      "file": "bolumler/2026-12-07-curiosity-s-field-of-honeycomb-textured-polygons-o/adaylar/scene_049/aday_3.jpg",
+      "nasa_id": "msl_4861_ncam",
+      "title": "Navcam sol 4861: thousands of polygons",
       "center": "NASA",
       "date": "",
-      "description": "Crop of the polygon panorama",
+      "description": "",
       "links": [
-        "https://assets.science.nasa.gov/content/dam/science/psd/photojournal/pia/pia26/pia26729/figures/PIA26729_figA.png"
+        "https://assets.science.nasa.gov/dynamicimage/assets/science/missions/msl/2026/curiosity-rover-updates/april/https___mars.nasa.gov_msl-raw-images_proj_msl_redops_ods_surface_sol_04861_opgs_edr_ncam_NLB_829029179EDR_F1212490NCAM00291M_.jpg"
       ],
-      "full_url": "https://assets.science.nasa.gov/content/dam/science/psd/photojournal/pia/pia26/pia26729/figures/PIA26729_figA.png",
+      "full_url": "https://assets.science.nasa.gov/dynamicimage/assets/science/missions/msl/2026/curiosity-rover-updates/april/https___mars.nasa.gov_msl-raw-images_proj_msl_redops_ods_surface_sol_04861_opgs_edr_ncam_NLB_829029179EDR_F1212490NCAM00291M_.jpg",
+      "media": "photo",
+      "source": "science.nasa.gov (hand-added)",
+      "credit_line": "NASA/JPL-Caltech",
+      "page": "https://science.nasa.gov/blog/curiosity-blog-sols-4859-4866-one-small-crater-and-thousands-of-polygons/",
+      "label": "",
+      "license": "public domain (NASA)"
+    },
+    {
+      "index": 4,
+      "file": "bolumler/2026-12-07-curiosity-s-field-of-honeycomb-textured-polygons-o/adaylar/scene_049/aday_4.jpg",
+      "nasa_id": "PIA26697",
+      "title": "PIA26697 Curiosity studies nodules on boxwork formations",
+      "center": "NASA",
+      "date": "",
+      "description": "",
+      "links": [
+        "https://assets.science.nasa.gov/content/dam/science/psd/photojournal/pia/pia26/pia26697/PIA26697.jpg"
+      ],
+      "full_url": "https://assets.science.nasa.gov/content/dam/science/psd/photojournal/pia/pia26/pia26697/PIA26697.jpg",
       "media": "photo",
       "source": "science.nasa.gov (hand-added)",
       "credit_line": "NASA/JPL-Caltech/MSSS",
-      "page": "https://science.nasa.gov/photojournal/nasas-curiosity-discovers-a-field-of-martian-polygons/",
-      "label": "",
+      "page": "https://science.nasa.gov/photojournal/curiosity-studies-nodules-on-boxwork-formations/",
+      "label": null,
+      "license": "public domain (NASA)"
+    },
+    {
+      "index": 5,
+      "file": "bolumler/2026-12-07-curiosity-s-field-of-honeycomb-textured-polygons-o/adaylar/scene_049/aday_5.jpg",
+      "nasa_id": "mars2020_zl0_1629",
+      "title": "Perseverance Mastcam-Z view, Oct 2025",
+      "center": "NASA",
+      "date": "",
+      "description": "",
+      "links": [
+        "https://assets.science.nasa.gov/dynamicimage/assets/science/missions/mars2020/2025/perseverance-rover-updates/october-2025/Mars_Perseverance_ZL0_1629_0811552971_831EBY_N0790488ZCAM09712_1100LMJ.jpg"
+      ],
+      "full_url": "https://assets.science.nasa.gov/dynamicimage/assets/science/missions/mars2020/2025/perseverance-rover-updates/october-2025/Mars_Perseverance_ZL0_1629_0811552971_831EBY_N0790488ZCAM09712_1100LMJ.jpg",
+      "media": "photo",
+      "source": "science.nasa.gov (hand-added)",
+      "credit_line": "NASA/JPL-Caltech/ASU",
+      "page": "https://science.nasa.gov/blog/a-stranger-in-our-midst/",
+      "label": null,
       "license": "public domain (NASA)"
     }
   ]

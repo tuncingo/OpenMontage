@@ -1,80 +1,49 @@
 {
   "scene_id": 26,
   "media": "photo",
-  "scene_duration_s": 9.0,
-  "narration": "The fourth is shrinkage of sediment or minerals as they lose water. And it could be some mix of them.",
-  "visual_brief": "Perseverance Mastcam-Z view of Jezero crater delta or rocks, bright and sharp, general Mars context",
-  "purpose": "cutaway",
-  "nasa_query": "Perseverance Mastcam-Z Jezero",
+  "scene_duration_s": 2.6,
+  "narration": "in rock billions of years old.",
+  "visual_brief": "Pontours hexagonal cracks, close view from the 2023 release, labelled Gale",
+  "purpose": "explain",
+  "nasa_query": "Pontours hexagon cracks",
   "candidates": [
     {
       "index": 0,
       "file": "bolumler/2026-12-07-curiosity-s-field-of-honeycomb-textured-polygons-o/adaylar/scene_026/aday_0.jpg",
-      "nasa_id": "PIA25917",
-      "title": "Perseverance Finds a Hollowed-Out Rock",
-      "center": "JPL",
-      "date": "2023-06-29",
-      "description": "NASA's Perseverance Mars rover spotted this hollowed-out rock in Jezero Crater using its Mastcam-Z instrument on June 26, 2023, the 836th Martian day, or sol, of the mission. Wind can erode all sorts of strange shapes by sandblasting rock surfaces over the course of eons. Arizona State University le",
+      "nasa_id": "PIA25915",
+      "title": "PIA25915 Curiosity Mastcam: mud cracks at Pontours (Mars)",
+      "center": "NASA",
+      "date": "",
+      "description": "Hexagonal cracks, clay-sulfate transition",
       "links": [
-        "https://images-assets.nasa.gov/image/PIA25917/PIA25917~medium.jpg",
-        "https://images-assets.nasa.gov/image/PIA25917/PIA25917~small.jpg",
-        "https://images-assets.nasa.gov/image/PIA25917/PIA25917~thumb.jpg",
-        "https://images-assets.nasa.gov/image/PIA25917/PIA25917~orig.jpg"
+        "https://assets.science.nasa.gov/content/dam/science/psd/photojournal/pia/pia25/pia25915/PIA25915.jpg"
       ],
+      "full_url": "https://assets.science.nasa.gov/content/dam/science/psd/photojournal/pia/pia25/pia25915/PIA25915.jpg",
       "media": "photo",
-      "source": "nasa"
+      "source": "science.nasa.gov (hand-added)",
+      "credit_line": "NASA/JPL-Caltech/MSSS",
+      "page": "https://science.nasa.gov/photojournal/curiosity-views-mud-cracks-in-the-clay-sulfate-transition-region/",
+      "label": "",
+      "license": "public domain (NASA)"
     },
     {
       "index": 1,
       "file": "bolumler/2026-12-07-curiosity-s-field-of-honeycomb-textured-polygons-o/adaylar/scene_026/aday_1.jpg",
-      "nasa_id": "PIA26475",
-      "title": "Proposed Route of Perseverance's Northern Rim Science Campaign",
-      "center": "JPL",
-      "date": "2024-12-12",
-      "description": "NASA's Perseverance Mars rover used its Mastcam-Z camera system to capture this view as it was ascending to the rim of Jezero Crater on Dec. 5, 2024, the 1,349th Martian day, or sol, of the mission. The scene shows just how steep some of the slopes leading to the crater rim can be. Arizona State Uni",
+      "nasa_id": "PIA25915_figA",
+      "title": "PIA25915 fig A: Pontours mud-crack close view (Mars)",
+      "center": "NASA",
+      "date": "",
+      "description": "",
       "links": [
-        "https://images-assets.nasa.gov/image/PIA26475/PIA26475~medium.jpg",
-        "https://images-assets.nasa.gov/image/PIA26475/PIA26475~small.jpg",
-        "https://images-assets.nasa.gov/image/PIA26475/PIA26475~thumb.jpg",
-        "https://images-assets.nasa.gov/image/PIA26475/PIA26475~large.jpg",
-        "https://images-assets.nasa.gov/image/PIA26475/PIA26475~orig.jpg"
+        "https://assets.science.nasa.gov/content/dam/science/psd/photojournal/pia/pia25/pia25915/figures/PIA25915_figA.jpg"
       ],
+      "full_url": "https://assets.science.nasa.gov/content/dam/science/psd/photojournal/pia/pia25/pia25915/figures/PIA25915_figA.jpg",
       "media": "photo",
-      "source": "nasa"
-    },
-    {
-      "index": 2,
-      "file": "bolumler/2026-12-07-curiosity-s-field-of-honeycomb-textured-polygons-o/adaylar/scene_026/aday_2.jpg",
-      "nasa_id": "PIA24546",
-      "title": "Mastcam-Z Views Santa Cruz on Mars",
-      "center": "JPL",
-      "date": "2021-05-11",
-      "description": "NASA's Perseverance Mars rover used its dual-camera Mastcam-Z imager to capture this image of \"Santa Cruz,\" a hill about 1.5 miles (2.5 kilometers) away from the rover, on April 29, 2021, the 68th Martian day, or sol, of the mission. The entire scene is inside of Mars' Jezero Crater; the crater's ri",
-      "links": [
-        "https://images-assets.nasa.gov/image/PIA24546/PIA24546~small.jpg",
-        "https://images-assets.nasa.gov/image/PIA24546/PIA24546~thumb.jpg",
-        "https://images-assets.nasa.gov/image/PIA24546/PIA24546~orig.jpg"
-      ],
-      "media": "photo",
-      "source": "nasa"
-    },
-    {
-      "index": 3,
-      "file": "bolumler/2026-12-07-curiosity-s-field-of-honeycomb-textured-polygons-o/adaylar/scene_026/aday_3.jpg",
-      "nasa_id": "PIA24802",
-      "title": "Perseverance Captures Image of Kodiak",
-      "center": "JPL",
-      "date": "2021-12-13",
-      "description": "This enhanced-color image of Mars' Jezero Crater was taken by the Mastcam-Z instrument aboard NASA's Perseverance rover on April 18, 2021. The foreground flat-topped hill, informally named \"Kodiak,\" is 1.4 miles (2.2 kilometers) from the rover and 820 feet (250 meters) wide. It exposes ancient layer",
-      "links": [
-        "https://images-assets.nasa.gov/image/PIA24802/PIA24802~medium.jpg",
-        "https://images-assets.nasa.gov/image/PIA24802/PIA24802~small.jpg",
-        "https://images-assets.nasa.gov/image/PIA24802/PIA24802~thumb.jpg",
-        "https://images-assets.nasa.gov/image/PIA24802/PIA24802~large.jpg",
-        "https://images-assets.nasa.gov/image/PIA24802/PIA24802~orig.jpg"
-      ],
-      "media": "photo",
-      "source": "nasa"
+      "source": "science.nasa.gov (hand-added)",
+      "credit_line": "NASA/JPL-Caltech/MSSS",
+      "page": "https://science.nasa.gov/photojournal/curiosity-views-mud-cracks-in-the-clay-sulfate-transition-region/",
+      "label": null,
+      "license": "public domain (NASA)"
     }
   ]
 }

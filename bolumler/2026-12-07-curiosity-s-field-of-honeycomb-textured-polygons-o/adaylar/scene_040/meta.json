@@ -1,26 +1,25 @@
 {
   "scene_id": 40,
   "media": "photo",
-  "scene_duration_s": 8.0,
-  "narration": "crisscrossed with small, evenly sized polygons, just like those found a few months earlier lower on the mountain.",
-  "visual_brief": "Curiosity image of small evenly sized polygons on new rocks, bright",
-  "purpose": "explain",
-  "nasa_query": "Curiosity small polygons rocks",
+  "scene_duration_s": 4,
+  "narration": "The team has said what it is measuring.",
+  "visual_brief": "Curiosity ChemCam instrument on the mast, real hardware photo or animation",
+  "purpose": "evidence",
+  "nasa_query": "ChemCam Curiosity mast",
   "candidates": [
     {
       "index": 0,
       "file": "bolumler/2026-12-07-curiosity-s-field-of-honeycomb-textured-polygons-o/adaylar/scene_040/aday_0.jpg",
-      "nasa_id": "PIA21263",
-      "title": "Possible Signs of Ancient Drying in Martian Rock",
+      "nasa_id": "PIA21251",
+      "title": "Boron in Calcium Sulfate Vein at Catabola, Mars",
       "center": "JPL",
-      "date": "2017-01-17",
-      "description": "A grid of small polygons on the Martian rock surface near the right edge of this view may have originated as cracks in drying mud more than 3 billion years ago. Multiple images from the Mast Camera (Mastcam) on NASA's Curiosity Mars rover were combined for this mosaic of a block called \"Squid Cove\" ",
+      "date": "2016-12-13",
+      "description": "The highest concentration of boron measured on Mars, as of late 2016, is in this mineral vein, called \"Catabola,\" examined with the Chemistry and Camera (ChemCam) instrument on NASA's Curiosity rover on Aug, 25, 2016, during Sol 1441 of the mission. This two-part illustration shows the context of th",
       "links": [
-        "https://images-assets.nasa.gov/image/PIA21263/PIA21263~medium.jpg",
-        "https://images-assets.nasa.gov/image/PIA21263/PIA21263~small.jpg",
-        "https://images-assets.nasa.gov/image/PIA21263/PIA21263~thumb.jpg",
-        "https://images-assets.nasa.gov/image/PIA21263/PIA21263~large.jpg",
-        "https://images-assets.nasa.gov/image/PIA21263/PIA21263~orig.jpg"
+        "https://images-assets.nasa.gov/image/PIA21251/PIA21251~medium.jpg",
+        "https://images-assets.nasa.gov/image/PIA21251/PIA21251~small.jpg",
+        "https://images-assets.nasa.gov/image/PIA21251/PIA21251~thumb.jpg",
+        "https://images-assets.nasa.gov/image/PIA21251/PIA21251~orig.jpg"
       ],
       "media": "photo",
       "source": "nasa"
@@ -28,78 +27,50 @@
     {
       "index": 1,
       "file": "bolumler/2026-12-07-curiosity-s-field-of-honeycomb-textured-polygons-o/adaylar/scene_040/aday_1.jpg",
-      "nasa_id": "msl_4932_mcam",
-      "title": "Mastcam sol 4932: polygon ridges (team blog lead image)",
-      "center": "NASA",
-      "date": "",
-      "description": "Raw Mastcam frame used on the team blog",
+      "nasa_id": "PIA21252",
+      "title": "Boron, Sodium and Chlorine in Mineral Vein Diyogha, Mars",
+      "center": "JPL",
+      "date": "2016-12-13",
+      "description": "Examination of a calcium sulfate vein called \"Diyogha\" by the Chemical and Camera (ChemCam) instrument on NASA's Curiosity Mars rover found boron, sodium and chlorine. At left, an image from Curiosity's Mast Camera (Mastcam) shows the context of the pale vein in mudstone of the Murray formation on l",
       "links": [
-        "https://assets.science.nasa.gov/dynamicimage/assets/science/missions/msl/2026/curiosity-rover-updates/june/https___mars.nasa.gov_msl-raw-images_msss_04932_mcam_4932MR1095440052503252C00_DXXX.jpg"
+        "https://images-assets.nasa.gov/image/PIA21252/PIA21252~small.jpg",
+        "https://images-assets.nasa.gov/image/PIA21252/PIA21252~thumb.jpg",
+        "https://images-assets.nasa.gov/image/PIA21252/PIA21252~orig.jpg"
       ],
-      "full_url": "https://assets.science.nasa.gov/dynamicimage/assets/science/missions/msl/2026/curiosity-rover-updates/june/https___mars.nasa.gov_msl-raw-images_msss_04932_mcam_4932MR1095440052503252C00_DXXX.jpg",
       "media": "photo",
-      "source": "science.nasa.gov (hand-added)",
-      "credit_line": "NASA/JPL-Caltech/MSSS",
-      "page": "https://science.nasa.gov/blog/curiosity-blog-sols-4934-4940-in-the-land-of-the-polygons/",
-      "label": "",
-      "license": "public domain (NASA)"
+      "source": "nasa"
     },
     {
       "index": 2,
       "file": "bolumler/2026-12-07-curiosity-s-field-of-honeycomb-textured-polygons-o/adaylar/scene_040/aday_2.jpg",
-      "nasa_id": "msl_4861_ncam",
-      "title": "Navcam sol 4861: thousands of polygons",
-      "center": "NASA",
-      "date": "",
-      "description": "",
+      "nasa_id": "PIA20267",
+      "title": "Details on Silica-Rich Elk Target near Marias Pass",
+      "center": "JPL",
+      "date": "2015-12-17",
+      "description": "This image from the Chemistry and Camera (ChemCam) instrument on NASA's Curiosity Mars rover shows detailed texture of a rock target called \"Elk\" on Mars' Mount Sharp, revealing laminations that are present in much of the Murray Formation geological unit of lower Mount Sharp. Researchers also used C",
       "links": [
-        "https://assets.science.nasa.gov/dynamicimage/assets/science/missions/msl/2026/curiosity-rover-updates/april/https___mars.nasa.gov_msl-raw-images_proj_msl_redops_ods_surface_sol_04861_opgs_edr_ncam_NLB_829029179EDR_F1212490NCAM00291M_.jpg"
+        "https://images-assets.nasa.gov/image/PIA20267/PIA20267~small.jpg",
+        "https://images-assets.nasa.gov/image/PIA20267/PIA20267~thumb.jpg",
+        "https://images-assets.nasa.gov/image/PIA20267/PIA20267~orig.jpg"
       ],
-      "full_url": "https://assets.science.nasa.gov/dynamicimage/assets/science/missions/msl/2026/curiosity-rover-updates/april/https___mars.nasa.gov_msl-raw-images_proj_msl_redops_ods_surface_sol_04861_opgs_edr_ncam_NLB_829029179EDR_F1212490NCAM00291M_.jpg",
       "media": "photo",
-      "source": "science.nasa.gov (hand-added)",
-      "credit_line": "NASA/JPL-Caltech",
-      "page": "https://science.nasa.gov/blog/curiosity-blog-sols-4859-4866-one-small-crater-and-thousands-of-polygons/",
-      "label": "",
-      "license": "public domain (NASA)"
+      "source": "nasa"
     },
     {
       "index": 3,
       "file": "bolumler/2026-12-07-curiosity-s-field-of-honeycomb-textured-polygons-o/adaylar/scene_040/aday_3.jpg",
-      "nasa_id": "msl_5077_mcam",
-      "title": "Mastcam sol 5077: investigating the layers",
-      "center": "NASA",
-      "date": "",
-      "description": "",
+      "nasa_id": "PIA21133",
+      "title": "Iron-Nickel Meteorite Zapped by Mars Rover Laser",
+      "center": "JPL",
+      "date": "2016-11-02",
+      "description": "The dark, golf-ball-size object in this composite, colorized view from the Chemistry and Camera (ChemCam) instrument on NASA's Curiosity Mars rover shows a grid of shiny dots where ChemCam had fired laser pulses used for determining the chemical elements in the target's composition. The analysis con",
       "links": [
-        "https://assets.science.nasa.gov/dynamicimage/assets/science/missions/msl/2026/curiosity-rover-updates/november/https___mars.nasa.gov_msl-raw-images_msss_05077_mcam_5077ML1102810451307258C00_DXXX.jpg"
+        "https://images-assets.nasa.gov/image/PIA21133/PIA21133~small.jpg",
+        "https://images-assets.nasa.gov/image/PIA21133/PIA21133~thumb.jpg",
+        "https://images-assets.nasa.gov/image/PIA21133/PIA21133~orig.jpg"
       ],
-      "full_url": "https://assets.science.nasa.gov/dynamicimage/assets/science/missions/msl/2026/curiosity-rover-updates/november/https___mars.nasa.gov_msl-raw-images_msss_05077_mcam_5077ML1102810451307258C00_DXXX.jpg",
       "media": "photo",
-      "source": "science.nasa.gov (hand-added)",
-      "credit_line": "NASA/JPL-Caltech/MSSS",
-      "page": "https://science.nasa.gov/blog/curiosity-blog-sols-5077-5083-investigating-the-layers/",
-      "label": null,
-      "license": "public domain (NASA)"
-    },
-    {
-      "index": 4,
-      "file": "bolumler/2026-12-07-curiosity-s-field-of-honeycomb-textured-polygons-o/adaylar/scene_040/aday_4.jpg",
-      "nasa_id": "PIA26729_c",
-      "title": "PIA26729 Curiosity Mastcam panorama of the polygon field (sols 4930-4931)",
-      "center": "NASA",
-      "date": "",
-      "description": "",
-      "links": [
-        "https://assets.science.nasa.gov/content/dam/science/psd/photojournal/pia/pia26/pia26729/PIA26729.png"
-      ],
-      "full_url": "https://assets.science.nasa.gov/content/dam/science/psd/photojournal/pia/pia26/pia26729/PIA26729.png",
-      "media": "photo",
-      "source": "science.nasa.gov (hand-added)",
-      "credit_line": "NASA/JPL-Caltech/MSSS",
-      "page": "https://science.nasa.gov/photojournal/nasas-curiosity-discovers-a-field-of-martian-polygons/",
-      "label": null,
-      "license": "public domain (NASA)"
+      "source": "nasa"
     }
   ]
 }

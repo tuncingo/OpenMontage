@@ -1,26 +1,25 @@
 {
   "scene_id": 48,
   "media": "photo",
-  "scene_duration_s": 5.0,
-  "narration": "Maybe it was pressure, or chemistry. Maybe it was several at once.",
-  "visual_brief": "Perseverance Mastcam-Z Jezero panorama, bright, colourful",
-  "purpose": "cutaway",
-  "nasa_query": "Perseverance Jezero panorama",
+  "scene_duration_s": 3.1,
+  "narration": "The team's blog calls these ridges cements.",
+  "visual_brief": "Curiosity wind-eroded or ridged rock formations in Gale, e.g. Mastcam eroded ridges, sharp and colourful",
+  "purpose": "explain",
+  "nasa_query": "Curiosity eroded ridges Gale",
   "candidates": [
     {
       "index": 0,
       "file": "bolumler/2026-12-07-curiosity-s-field-of-honeycomb-textured-polygons-o/adaylar/scene_048/aday_0.jpg",
-      "nasa_id": "PIA24264",
-      "title": "Mastcam-Z's First 360-Degree Panorama",
+      "nasa_id": "PIA22505",
+      "title": "Gale Crater",
       "center": "JPL",
-      "date": "2021-02-24",
-      "description": "This is the first 360-degree panorama taken by Mastcam-Z, a zoomable pair of cameras aboard NASA's Perseverance Mars rover. The panorama was stitched together on Earth from 142 individual images taken on Sol 3, the third Martian day of the mission (Feb. 21, 2021). Annotated versions of this panorama",
+      "date": "2018-06-25",
+      "description": "While far from the rover, this VIS image of Gale Crater covers the same central layered deposit that Curiosity is studying. The linear ridges are the result of wind action eroding the material. Orbit Number: 72297 Latitude: -5.20235 Longitude: 138.126 Instrument: VIS Captured: 2018-04-02 02:54 https",
       "links": [
-        "https://images-assets.nasa.gov/image/PIA24264/PIA24264~medium.jpg",
-        "https://images-assets.nasa.gov/image/PIA24264/PIA24264~small.jpg",
-        "https://images-assets.nasa.gov/image/PIA24264/PIA24264~thumb.jpg",
-        "https://images-assets.nasa.gov/image/PIA24264/PIA24264~large.jpg",
-        "https://images-assets.nasa.gov/image/PIA24264/PIA24264~orig.jpg"
+        "https://images-assets.nasa.gov/image/PIA22505/PIA22505~medium.jpg",
+        "https://images-assets.nasa.gov/image/PIA22505/PIA22505~small.jpg",
+        "https://images-assets.nasa.gov/image/PIA22505/PIA22505~thumb.jpg",
+        "https://images-assets.nasa.gov/image/PIA22505/PIA22505~orig.jpg"
       ],
       "media": "photo",
       "source": "nasa"
@@ -28,17 +27,17 @@
     {
       "index": 1,
       "file": "bolumler/2026-12-07-curiosity-s-field-of-honeycomb-textured-polygons-o/adaylar/scene_048/aday_1.jpg",
-      "nasa_id": "PIA25212",
-      "title": "Jezero Crater's Delta Is Getting Closer",
+      "nasa_id": "PIA21263",
+      "title": "Possible Signs of Ancient Drying in Martian Rock",
       "center": "JPL",
-      "date": "2022-04-19",
-      "description": "NASA's Perseverance Mars rover looks out at the expanse of Jezero Crater's river delta on April 11, 2022, the 406th Martian day, or sol, of the mission. This panorama is made up of 64 individual images from the rover's Mastcam-Z camera system and stitched together after the files were sent back from",
+      "date": "2017-01-17",
+      "description": "A grid of small polygons on the Martian rock surface near the right edge of this view may have originated as cracks in drying mud more than 3 billion years ago. Multiple images from the Mast Camera (Mastcam) on NASA's Curiosity Mars rover were combined for this mosaic of a block called \"Squid Cove\" ",
       "links": [
-        "https://images-assets.nasa.gov/image/PIA25212/PIA25212~medium.jpg",
-        "https://images-assets.nasa.gov/image/PIA25212/PIA25212~small.jpg",
-        "https://images-assets.nasa.gov/image/PIA25212/PIA25212~thumb.jpg",
-        "https://images-assets.nasa.gov/image/PIA25212/PIA25212~large.jpg",
-        "https://images-assets.nasa.gov/image/PIA25212/PIA25212~orig.jpg"
+        "https://images-assets.nasa.gov/image/PIA21263/PIA21263~medium.jpg",
+        "https://images-assets.nasa.gov/image/PIA21263/PIA21263~small.jpg",
+        "https://images-assets.nasa.gov/image/PIA21263/PIA21263~thumb.jpg",
+        "https://images-assets.nasa.gov/image/PIA21263/PIA21263~large.jpg",
+        "https://images-assets.nasa.gov/image/PIA21263/PIA21263~orig.jpg"
       ],
       "media": "photo",
       "source": "nasa"
@@ -46,17 +45,17 @@
     {
       "index": 2,
       "file": "bolumler/2026-12-07-curiosity-s-field-of-honeycomb-textured-polygons-o/adaylar/scene_048/aday_2.jpg",
-      "nasa_id": "PIA24921",
-      "title": "Detailed Panorama of Mars' Jezero Crater Delta",
+      "nasa_id": "PIA21261",
+      "title": "Possible Mud Cracks Preserved in Martian Rock",
       "center": "JPL",
-      "date": "2022-09-14",
-      "description": "Intriguing Martian rocks surround NASA's Perseverance rover in this panorama showing an ancient river delta, made from images captured by the Mastcam-Z camera system. This 2.5-billion-pixel mosaic, which combines 1,118 individual frames, is the most detailed landscape panorama ever returned from Mar",
+      "date": "2017-01-17",
+      "description": "The network of cracks in this Martian rock slab called \"Old Soaker\" may have formed from the drying of a mud layer more than 3 billion years ago. The view spans about 4 feet (1.2 meters) left-to-right and combines three images taken by the Mars Hand Lens Imager (MAHLI) camera on the arm of NASA's Cu",
       "links": [
-        "https://images-assets.nasa.gov/image/PIA24921/PIA24921~medium.jpg",
-        "https://images-assets.nasa.gov/image/PIA24921/PIA24921~small.jpg",
-        "https://images-assets.nasa.gov/image/PIA24921/PIA24921~thumb.jpg",
-        "https://images-assets.nasa.gov/image/PIA24921/PIA24921~large.jpg",
-        "https://images-assets.nasa.gov/image/PIA24921/PIA24921~orig.jpg"
+        "https://images-assets.nasa.gov/image/PIA21261/PIA21261~medium.jpg",
+        "https://images-assets.nasa.gov/image/PIA21261/PIA21261~small.jpg",
+        "https://images-assets.nasa.gov/image/PIA21261/PIA21261~thumb.jpg",
+        "https://images-assets.nasa.gov/image/PIA21261/PIA21261~large.jpg",
+        "https://images-assets.nasa.gov/image/PIA21261/PIA21261~orig.jpg"
       ],
       "media": "photo",
       "source": "nasa"
@@ -64,16 +63,90 @@
     {
       "index": 3,
       "file": "bolumler/2026-12-07-curiosity-s-field-of-honeycomb-textured-polygons-o/adaylar/scene_048/aday_3.jpg",
-      "nasa_id": "PIA26473",
-      "title": "Perseverance Views 'Pico Turquino Hills'",
-      "center": "JPL",
-      "date": "2024-12-12",
-      "description": "NASA's Perseverance Mars Rover used its Mastcam-Z camera system to capture this panorama of a location nicknamed \"Pico Turquino Hills\" on Oct. 22, 2024, the 1,306th Martian day, or sol, of the mission. This area is located on the rim of Jezero Crater. Perseverance landed on the crater's floor on Feb",
+      "nasa_id": "msl_4861_ncam",
+      "title": "Navcam sol 4861: thousands of polygons",
+      "center": "NASA",
+      "date": "",
+      "description": "",
       "links": [
-        "https://images-assets.nasa.gov/image/PIA26473/PIA26473~medium.jpg",
-        "https://images-assets.nasa.gov/image/PIA26473/PIA26473~small.jpg",
-        "https://images-assets.nasa.gov/image/PIA26473/PIA26473~thumb.jpg",
-        "https://images-assets.nasa.gov/image/PIA26473/PIA26473~orig.jpg"
+        "https://assets.science.nasa.gov/dynamicimage/assets/science/missions/msl/2026/curiosity-rover-updates/april/https___mars.nasa.gov_msl-raw-images_proj_msl_redops_ods_surface_sol_04861_opgs_edr_ncam_NLB_829029179EDR_F1212490NCAM00291M_.jpg"
+      ],
+      "full_url": "https://assets.science.nasa.gov/dynamicimage/assets/science/missions/msl/2026/curiosity-rover-updates/april/https___mars.nasa.gov_msl-raw-images_proj_msl_redops_ods_surface_sol_04861_opgs_edr_ncam_NLB_829029179EDR_F1212490NCAM00291M_.jpg",
+      "media": "photo",
+      "source": "science.nasa.gov (hand-added)",
+      "credit_line": "NASA/JPL-Caltech",
+      "page": "https://science.nasa.gov/blog/curiosity-blog-sols-4859-4866-one-small-crater-and-thousands-of-polygons/",
+      "label": "",
+      "license": "public domain (NASA)"
+    },
+    {
+      "index": 4,
+      "file": "bolumler/2026-12-07-curiosity-s-field-of-honeycomb-textured-polygons-o/adaylar/scene_048/aday_4.jpg",
+      "nasa_id": "PIA26697",
+      "title": "PIA26697 Curiosity studies nodules on boxwork formations",
+      "center": "NASA",
+      "date": "",
+      "description": "",
+      "links": [
+        "https://assets.science.nasa.gov/content/dam/science/psd/photojournal/pia/pia26/pia26697/PIA26697.jpg"
+      ],
+      "full_url": "https://assets.science.nasa.gov/content/dam/science/psd/photojournal/pia/pia26/pia26697/PIA26697.jpg",
+      "media": "photo",
+      "source": "science.nasa.gov (hand-added)",
+      "credit_line": "NASA/JPL-Caltech/MSSS",
+      "page": "https://science.nasa.gov/photojournal/curiosity-studies-nodules-on-boxwork-formations/",
+      "label": null,
+      "license": "public domain (NASA)"
+    },
+    {
+      "index": 5,
+      "file": "bolumler/2026-12-07-curiosity-s-field-of-honeycomb-textured-polygons-o/adaylar/scene_048/aday_5.jpg",
+      "nasa_id": "msl_5077_mcam",
+      "title": "Mastcam sol 5077: investigating the layers",
+      "center": "NASA",
+      "date": "",
+      "description": "",
+      "links": [
+        "https://assets.science.nasa.gov/dynamicimage/assets/science/missions/msl/2026/curiosity-rover-updates/november/https___mars.nasa.gov_msl-raw-images_msss_05077_mcam_5077ML1102810451307258C00_DXXX.jpg"
+      ],
+      "full_url": "https://assets.science.nasa.gov/dynamicimage/assets/science/missions/msl/2026/curiosity-rover-updates/november/https___mars.nasa.gov_msl-raw-images_msss_05077_mcam_5077ML1102810451307258C00_DXXX.jpg",
+      "media": "photo",
+      "source": "science.nasa.gov (hand-added)",
+      "credit_line": "NASA/JPL-Caltech/MSSS",
+      "page": "https://science.nasa.gov/blog/curiosity-blog-sols-5077-5083-investigating-the-layers/",
+      "label": null,
+      "license": "public domain (NASA)"
+    },
+    {
+      "index": 6,
+      "file": "bolumler/2026-12-07-curiosity-s-field-of-honeycomb-textured-polygons-o/adaylar/scene_048/aday_6.jpg",
+      "nasa_id": "PIA26403",
+      "title": "Curiosity's 42 Drill Holes",
+      "center": "JPL",
+      "date": "2024-08-27",
+      "description": "NASA's Curiosity Mars rover has collected 42 powderized rock samples with the drill on the end of its robotic arm. This grid shows all 42 holes made by the drill when collecting the samples, from \"John Klein\" (drilled on Feb. 9, 2013, the 182nd Martian day, or sol, of the mission) in the upper left,",
+      "links": [
+        "https://images-assets.nasa.gov/image/PIA26403/PIA26403~medium.jpg",
+        "https://images-assets.nasa.gov/image/PIA26403/PIA26403~small.jpg",
+        "https://images-assets.nasa.gov/image/PIA26403/PIA26403~thumb.jpg",
+        "https://images-assets.nasa.gov/image/PIA26403/PIA26403~large.jpg",
+        "https://images-assets.nasa.gov/image/PIA26403/PIA26403~orig.jpg"
+      ],
+      "media": "photo",
+      "source": "nasa"
+    },
+    {
+      "index": 7,
+      "file": "bolumler/2026-12-07-curiosity-s-field-of-honeycomb-textured-polygons-o/adaylar/scene_048/aday_7.jpg",
+      "nasa_id": "PIA15106",
+      "title": "Head of Mast on Mars Rover Curiosity",
+      "center": "JPL",
+      "date": "2011-11-28",
+      "description": "This view of the head of the remote sensing mast on the Mars Science Laboratory mission rover, Curiosity, shows seven of the 17 cameras on the rover.",
+      "links": [
+        "https://images-assets.nasa.gov/image/PIA15106/PIA15106~small.jpg",
+        "https://images-assets.nasa.gov/image/PIA15106/PIA15106~thumb.jpg",
+        "https://images-assets.nasa.gov/image/PIA15106/PIA15106~orig.jpg"
       ],
       "media": "photo",
       "source": "nasa"

@@ -1,0 +1,77 @@
+{
+  "scene_id": 51,
+  "media": "photo",
+  "scene_duration_s": 7,
+  "narration": "In November, the team said it expects to learn the composition of those cements.",
+  "visual_brief": "Curiosity SAM or CheMin instrument or drill hole photo, bright",
+  "purpose": "explain",
+  "nasa_query": "Curiosity CheMin SAM instrument",
+  "candidates": [
+    {
+      "index": 0,
+      "file": "bolumler/2026-12-07-curiosity-s-field-of-honeycomb-textured-polygons-o/adaylar/scene_051/aday_0.jpg",
+      "nasa_id": "PIA16570",
+      "title": "Windblown Sand from the Rocknest Drift",
+      "center": "JPL",
+      "date": "2012-12-03",
+      "description": "NASA Mars rover Curiosity acquired close-up views of sands in the Rocknest wind drift to document the nature of the material that the rover scooped, sieved and delivered to the CheMin and SAM instruments in October and November 2012.",
+      "links": [
+        "https://images-assets.nasa.gov/image/PIA16570/PIA16570~small.jpg",
+        "https://images-assets.nasa.gov/image/PIA16570/PIA16570~thumb.jpg",
+        "https://images-assets.nasa.gov/image/PIA16570/PIA16570~orig.jpg"
+      ],
+      "media": "photo",
+      "source": "nasa"
+    },
+    {
+      "index": 1,
+      "file": "bolumler/2026-12-07-curiosity-s-field-of-honeycomb-textured-polygons-o/adaylar/scene_051/aday_1.jpg",
+      "nasa_id": "PIA26403",
+      "title": "Curiosity's 42 Drill Holes",
+      "center": "JPL",
+      "date": "2024-08-27",
+      "description": "NASA's Curiosity Mars rover has collected 42 powderized rock samples with the drill on the end of its robotic arm. This grid shows all 42 holes made by the drill when collecting the samples, from \"John Klein\" (drilled on Feb. 9, 2013, the 182nd Martian day, or sol, of the mission) in the upper left,",
+      "links": [
+        "https://images-assets.nasa.gov/image/PIA26403/PIA26403~medium.jpg",
+        "https://images-assets.nasa.gov/image/PIA26403/PIA26403~small.jpg",
+        "https://images-assets.nasa.gov/image/PIA26403/PIA26403~thumb.jpg",
+        "https://images-assets.nasa.gov/image/PIA26403/PIA26403~large.jpg",
+        "https://images-assets.nasa.gov/image/PIA26403/PIA26403~orig.jpg"
+      ],
+      "media": "photo",
+      "source": "nasa"
+    },
+    {
+      "index": 2,
+      "file": "bolumler/2026-12-07-curiosity-s-field-of-honeycomb-textured-polygons-o/adaylar/scene_051/aday_2.jpg",
+      "nasa_id": "PIA15106",
+      "title": "Head of Mast on Mars Rover Curiosity",
+      "center": "JPL",
+      "date": "2011-11-28",
+      "description": "This view of the head of the remote sensing mast on the Mars Science Laboratory mission rover, Curiosity, shows seven of the 17 cameras on the rover.",
+      "links": [
+        "https://images-assets.nasa.gov/image/PIA15106/PIA15106~small.jpg",
+        "https://images-assets.nasa.gov/image/PIA15106/PIA15106~thumb.jpg",
+        "https://images-assets.nasa.gov/image/PIA15106/PIA15106~orig.jpg"
+      ],
+      "media": "photo",
+      "source": "nasa"
+    },
+    {
+      "index": 3,
+      "file": "bolumler/2026-12-07-curiosity-s-field-of-honeycomb-textured-polygons-o/adaylar/scene_051/aday_3.jpg",
+      "nasa_id": "PIA17068",
+      "title": "Curiosity Mars Rover Drilling Into Its Second Rock",
+      "center": "JPL",
+      "date": "2013-06-05",
+      "description": "This frame from an animation from NASA Mars rover Curiosity shows the rover drilling into rock target Cumberland. The drilling was performed during the 279th Martian day, or sol, of the Curiosity work on Mars May 19, 2013.",
+      "links": [
+        "https://images-assets.nasa.gov/image/PIA17068/PIA17068~small.jpg",
+        "https://images-assets.nasa.gov/image/PIA17068/PIA17068~thumb.jpg",
+        "https://images-assets.nasa.gov/image/PIA17068/PIA17068~orig.jpg"
+      ],
+      "media": "photo",
+      "source": "nasa"
+    }
+  ]
+}

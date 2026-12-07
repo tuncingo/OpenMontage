@@ -1,26 +1,26 @@
 {
   "scene_id": 44,
   "media": "photo",
-  "scene_duration_s": 7.0,
-  "narration": "So here is what we do know. A field of tiles, each the size of a ball you could hold,",
-  "visual_brief": "Sweep across the PIA26729 panorama, bright",
-  "purpose": "outro",
-  "nasa_query": "PIA26729 Curiosity panorama",
+  "scene_duration_s": 5.1,
+  "narration": "Why would that help? At Pontours, the ridges were enriched in salts,",
+  "visual_brief": "Curiosity drill or sample site with white mineral veins in Gale rock, bright and sharp",
+  "purpose": "explain",
+  "nasa_query": "Curiosity mineral veins Gale",
   "candidates": [
     {
       "index": 0,
       "file": "bolumler/2026-12-07-curiosity-s-field-of-honeycomb-textured-polygons-o/adaylar/scene_044/aday_0.jpg",
-      "nasa_id": "PIA01540",
-      "title": "Hubble Clicks Images of Io Sweeping Across Jupiter",
+      "nasa_id": "PIA21261",
+      "title": "Possible Mud Cracks Preserved in Martian Rock",
       "center": "JPL",
-      "date": "1999-05-21",
-      "description": "Hubble Clicks Images of Io Sweeping Across Jupiter",
+      "date": "2017-01-17",
+      "description": "The network of cracks in this Martian rock slab called \"Old Soaker\" may have formed from the drying of a mud layer more than 3 billion years ago. The view spans about 4 feet (1.2 meters) left-to-right and combines three images taken by the Mars Hand Lens Imager (MAHLI) camera on the arm of NASA's Cu",
       "links": [
-        "https://images-assets.nasa.gov/image/PIA01540/PIA01540~medium.jpg",
-        "https://images-assets.nasa.gov/image/PIA01540/PIA01540~small.jpg",
-        "https://images-assets.nasa.gov/image/PIA01540/PIA01540~thumb.jpg",
-        "https://images-assets.nasa.gov/image/PIA01540/PIA01540~large.jpg",
-        "https://images-assets.nasa.gov/image/PIA01540/PIA01540~orig.jpg"
+        "https://images-assets.nasa.gov/image/PIA21261/PIA21261~medium.jpg",
+        "https://images-assets.nasa.gov/image/PIA21261/PIA21261~small.jpg",
+        "https://images-assets.nasa.gov/image/PIA21261/PIA21261~thumb.jpg",
+        "https://images-assets.nasa.gov/image/PIA21261/PIA21261~large.jpg",
+        "https://images-assets.nasa.gov/image/PIA21261/PIA21261~orig.jpg"
       ],
       "media": "photo",
       "source": "nasa"
@@ -28,15 +28,17 @@
     {
       "index": 1,
       "file": "bolumler/2026-12-07-curiosity-s-field-of-honeycomb-textured-polygons-o/adaylar/scene_044/aday_1.jpg",
-      "nasa_id": "PIA08191",
-      "title": "Shadow Strands",
+      "nasa_id": "PIA26516",
+      "title": "MARDI Peeks Under Curiosity",
       "center": "JPL",
-      "date": "2006-06-02",
-      "description": "The soft, sweeping shadows of Saturn C ring cover bright patches of clouds in the planet atmosphere. The shadow-throwing rings stretch across the view at bottom. The dark inner edge of the B ring is visible at top",
+      "date": "2024-12-19",
+      "description": "This pair of images shows the Martian surface captured by NASA's Curiosity rover using its Mars Descent Imager (MARDI) camera on Nov. 7, 2024, the 4,357th Martian day, or sol, of the mission. The raw image on the left has not been processed; on the right is the same image after being processed on Ea",
       "links": [
-        "https://images-assets.nasa.gov/image/PIA08191/PIA08191~small.jpg",
-        "https://images-assets.nasa.gov/image/PIA08191/PIA08191~thumb.jpg",
-        "https://images-assets.nasa.gov/image/PIA08191/PIA08191~orig.jpg"
+        "https://images-assets.nasa.gov/image/PIA26516/PIA26516~medium.jpg",
+        "https://images-assets.nasa.gov/image/PIA26516/PIA26516~small.jpg",
+        "https://images-assets.nasa.gov/image/PIA26516/PIA26516~thumb.jpg",
+        "https://images-assets.nasa.gov/image/PIA26516/PIA26516~large.jpg",
+        "https://images-assets.nasa.gov/image/PIA26516/PIA26516~orig.jpg"
       ],
       "media": "photo",
       "source": "nasa"
@@ -44,52 +46,76 @@
     {
       "index": 2,
       "file": "bolumler/2026-12-07-curiosity-s-field-of-honeycomb-textured-polygons-o/adaylar/scene_044/aday_2.jpg",
-      "nasa_id": "PIA11694",
-      "title": "Ring Shadows on Janus",
-      "center": "JPL",
-      "date": "2009-12-23",
-      "description": "Sunlight passing through the Cassini Division between Saturn A and B rings sweeps across and illuminates the surface of the moon Janus in this image captured by NASA Cassini spacecraft. Go to the Photojournal to view the animation.",
+      "nasa_id": "msl_4745_mahli",
+      "title": "MAHLI close-up sol 4745: polygons in the hollow",
+      "center": "NASA",
+      "date": "",
+      "description": "MAHLI colour close-up of polygonal rock",
       "links": [
-        "https://images-assets.nasa.gov/image/PIA11694/PIA11694~thumb.jpg",
-        "https://images-assets.nasa.gov/image/PIA11694/PIA11694~orig.jpg"
+        "https://assets.science.nasa.gov/dynamicimage/assets/science/missions/msl/2025/curiosity-rover-updates/december/https___mars.nasa.gov_msl-raw-images_msss_04745_mhli_4745MH0001900011703035C00_DXXX.jpg"
       ],
+      "full_url": "https://assets.science.nasa.gov/dynamicimage/assets/science/missions/msl/2025/curiosity-rover-updates/december/https___mars.nasa.gov_msl-raw-images_msss_04745_mhli_4745MH0001900011703035C00_DXXX.jpg",
       "media": "photo",
-      "source": "nasa"
+      "source": "science.nasa.gov (hand-added)",
+      "credit_line": "NASA/JPL-Caltech/MSSS",
+      "page": "https://science.nasa.gov/blog/curiosity-blog-sols-4743-4749-polygons-in-the-hollow/",
+      "label": "",
+      "license": "public domain (NASA)"
     },
     {
       "index": 3,
       "file": "bolumler/2026-12-07-curiosity-s-field-of-honeycomb-textured-polygons-o/adaylar/scene_044/aday_3.jpg",
-      "nasa_id": "PIA08245",
-      "title": "Inner C Ring",
-      "center": "JPL",
-      "date": "2006-08-17",
-      "description": "Bright ringlets and dark gaps at the inner edge of the C ring sweep across this scene. The C ring contains numerous plateaus -- broad ring regions that are bright and surrounded by fainter material",
+      "nasa_id": "msl_4827_mahli",
+      "title": "MAHLI colour close-up, sol 4827",
+      "center": "NASA",
+      "date": "",
+      "description": "",
       "links": [
-        "https://images-assets.nasa.gov/image/PIA08245/PIA08245~small.jpg",
-        "https://images-assets.nasa.gov/image/PIA08245/PIA08245~thumb.jpg",
-        "https://images-assets.nasa.gov/image/PIA08245/PIA08245~orig.jpg"
+        "https://assets.science.nasa.gov/dynamicimage/assets/science/missions/msl/2026/curiosity-rover-updates/march/https___mars.nasa.gov_msl-raw-images_msss_04827_mhli_4827MH0001710001704368R00_DXXX.jpg"
       ],
+      "full_url": "https://assets.science.nasa.gov/dynamicimage/assets/science/missions/msl/2026/curiosity-rover-updates/march/https___mars.nasa.gov_msl-raw-images_msss_04827_mhli_4827MH0001710001704368R00_DXXX.jpg",
       "media": "photo",
-      "source": "nasa"
+      "source": "science.nasa.gov (hand-added)",
+      "credit_line": "NASA/JPL-Caltech/MSSS",
+      "page": "https://science.nasa.gov/blog/curiosity-blog-sols-4825-4831-exploring-the-borderlands/",
+      "label": null,
+      "license": "public domain (NASA)"
     },
     {
       "index": 4,
       "file": "bolumler/2026-12-07-curiosity-s-field-of-honeycomb-textured-polygons-o/adaylar/scene_044/aday_4.jpg",
-      "nasa_id": "PIA26729",
-      "title": "PIA26729 Curiosity Mastcam panorama of the polygon field (sols 4930-4931)",
+      "nasa_id": "PIA26210",
+      "title": "PIA26210 Curiosity takes a last look at sulfur stones",
       "center": "NASA",
       "date": "",
-      "description": "340 Mastcam frames, polygon field, Valle Grande area",
+      "description": "",
       "links": [
-        "https://assets.science.nasa.gov/content/dam/science/psd/photojournal/pia/pia26/pia26729/PIA26729.png"
+        "https://assets.science.nasa.gov/content/dam/science/psd/photojournal/pia/pia26/pia26210/PIA26210.jpg"
       ],
-      "full_url": "https://assets.science.nasa.gov/content/dam/science/psd/photojournal/pia/pia26/pia26729/PIA26729.png",
+      "full_url": "https://assets.science.nasa.gov/content/dam/science/psd/photojournal/pia/pia26/pia26210/PIA26210.jpg",
       "media": "photo",
       "source": "science.nasa.gov (hand-added)",
       "credit_line": "NASA/JPL-Caltech/MSSS",
-      "page": "https://science.nasa.gov/photojournal/nasas-curiosity-discovers-a-field-of-martian-polygons/",
-      "label": "",
+      "page": "https://science.nasa.gov/photojournal/curiosity-takes-a-last-look-at-sulfur-stones/",
+      "label": null,
       "license": "public domain (NASA)"
+    },
+    {
+      "index": 5,
+      "file": "bolumler/2026-12-07-curiosity-s-field-of-honeycomb-textured-polygons-o/adaylar/scene_044/aday_5.jpg",
+      "nasa_id": "PIA21251",
+      "title": "Boron in Calcium Sulfate Vein at Catabola, Mars",
+      "center": "JPL",
+      "date": "2016-12-13",
+      "description": "The highest concentration of boron measured on Mars, as of late 2016, is in this mineral vein, called \"Catabola,\" examined with the Chemistry and Camera (ChemCam) instrument on NASA's Curiosity rover on Aug, 25, 2016, during Sol 1441 of the mission. This two-part illustration shows the context of th",
+      "links": [
+        "https://images-assets.nasa.gov/image/PIA21251/PIA21251~medium.jpg",
+        "https://images-assets.nasa.gov/image/PIA21251/PIA21251~small.jpg",
+        "https://images-assets.nasa.gov/image/PIA21251/PIA21251~thumb.jpg",
+        "https://images-assets.nasa.gov/image/PIA21251/PIA21251~orig.jpg"
+      ],
+      "media": "photo",
+      "source": "nasa"
     }
   ]
 }

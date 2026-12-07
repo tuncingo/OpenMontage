@@ -1,70 +1,114 @@
 {
   "scene_id": 27,
   "media": "video",
-  "scene_duration_s": 6.0,
-  "narration": "Four suspects, one crime scene. The team has not picked a winner.",
-  "visual_brief": "Colourful Mars from orbit, global rotation or high-res Mars Express colour flyover",
+  "scene_duration_s": 5,
+  "narration": "The authors read them as repeated wet and dry spells.",
+  "visual_brief": "NASA animation of ancient wet Mars with lakes in Gale crater, blue and green, not orange",
   "purpose": "cutaway",
-  "nasa_query": "Mars Express colour Mars",
+  "nasa_query": "ancient Mars lake Gale",
   "candidates": [
     {
       "index": 0,
       "file": "bolumler/2026-12-07-curiosity-s-field-of-honeycomb-textured-polygons-o/adaylar/scene_027/aday_0.jpg",
-      "nasa_id": "SVS-5199",
-      "title": "Moon Essentials: Libration in Latitude",
-      "center": "NASA SVS",
-      "date": "2024-06-24",
-      "description": "A 2-frame GIF showing the extremes of lunar libration in latitude. || liblat.gif (1080x1080) [1.1 MB] ||",
+      "nasa_id": "JPL-20210816-MSLf-0001-2160",
+      "title": "NASA’s Curiosity Mars Rover Finds A Changing Landscape",
+      "center": "JPL",
+      "date": "2021-08-16",
+      "description": "NASA’s Curiosity rover explores Mount Sharp, a 5-mile-tall (8-kilometer-tall) mountain within the basin of Gale Crater on Mars. Curiosity’s Deputy Project Scientist, Abigail Fraeman of NASA’s Jet Propulsion Laboratory in Southern California, gives viewers a descriptive tour of Curiosity's location. ",
       "links": [
-        "https://svs.gsfc.nasa.gov/vis/a000000/a005100/a005199/liblat.0001_print.jpg"
+        "https://images-assets.nasa.gov/video/JPL-20210816-MSLf-0001-2160/JPL-20210816-MSLf-0001-2160~large.jpg",
+        "https://images-assets.nasa.gov/video/JPL-20210816-MSLf-0001-2160/JPL-20210816-MSLf-0001-2160~medium.jpg",
+        "https://images-assets.nasa.gov/video/JPL-20210816-MSLf-0001-2160/JPL-20210816-MSLf-0001-2160~small.jpg",
+        "https://images-assets.nasa.gov/video/JPL-20210816-MSLf-0001-2160/JPL-20210816-MSLf-0001-2160~thumb.jpg"
       ],
       "media": "video",
-      "source": "svs",
-      "video_url": "https://svs.gsfc.nasa.gov/vis/a000000/a005100/a005199/libration_latitude_1080p30.mp4",
-      "duration_s": 90.0,
-      "width": 1920,
-      "height": 1080,
-      "credit_line": "NASA's Scientific Visualization Studio",
-      "page": "https://svs.gsfc.nasa.gov/5199/"
+      "source": "nasa-video",
+      "mp4": [
+        "http://images-assets.nasa.gov/video/JPL-20210816-MSLf-0001-2160/JPL-20210816-MSLf-0001-2160~large.mp4",
+        "http://images-assets.nasa.gov/video/JPL-20210816-MSLf-0001-2160/JPL-20210816-MSLf-0001-2160~medium.mp4",
+        "http://images-assets.nasa.gov/video/JPL-20210816-MSLf-0001-2160/JPL-20210816-MSLf-0001-2160~mobile.mp4",
+        "http://images-assets.nasa.gov/video/JPL-20210816-MSLf-0001-2160/JPL-20210816-MSLf-0001-2160~small.mp4",
+        "http://images-assets.nasa.gov/video/JPL-20210816-MSLf-0001-2160/JPL-20210816-MSLf-0001-2160~preview.mp4",
+        "http://images-assets.nasa.gov/video/JPL-20210816-MSLf-0001-2160/JPL-20210816-MSLf-0001-2160~orig.mp4"
+      ],
+      "duration_s": 172.5,
+      "width": 3840,
+      "height": 2160
     },
     {
       "index": 1,
       "file": "bolumler/2026-12-07-curiosity-s-field-of-honeycomb-textured-polygons-o/adaylar/scene_027/aday_1.jpg",
-      "nasa_id": "SVS-5195",
-      "title": "Moon Essentials: Libration in Longitude",
+      "nasa_id": "SVS-14886",
+      "title": "Artemis Science: Exploring the Moon’s South Pole",
       "center": "NASA SVS",
-      "date": "2024-06-24",
-      "description": "A 2-frame GIF showing the extremes of lunar libration in longitude. || liblon.gif (1080x1080) [1.1 MB] || ",
+      "date": "2025-08-22",
+      "description": "By sending astronauts to collect samples from the Moon’s South Pole, NASA’s Artemis missions may uncover clues to the formation of the solar system.Complete transcript available.Universal Production Music: “Transitions” by Harry Gregson Williams [BMI] and Ben Andrew [PRS]; “Love on the Moon” by Seba",
       "links": [
-        "https://svs.gsfc.nasa.gov/vis/a000000/a005100/a005195/liblon.0150_print.jpg"
+        "https://svs.gsfc.nasa.gov/vis/a010000/a014800/a014886/Artemis_Sci_Young_S_Pole_Preview.jpg"
       ],
       "media": "video",
       "source": "svs",
-      "video_url": "https://svs.gsfc.nasa.gov/vis/a000000/a005100/a005195/libration_longitude_1080p30.mp4",
-      "duration_s": 90.0,
-      "width": 1920,
-      "height": 1080,
+      "video_url": "https://svs.gsfc.nasa.gov/vis/a010000/a014800/a014886/14886_Artemis_Sci_Young_SPole_4K_Small.mp4",
+      "duration_s": 142.4,
+      "width": 3840,
+      "height": 2160,
       "credit_line": "NASA's Scientific Visualization Studio",
-      "page": "https://svs.gsfc.nasa.gov/5195/"
+      "page": "https://svs.gsfc.nasa.gov/14886/"
     },
     {
       "index": 2,
       "file": "bolumler/2026-12-07-curiosity-s-field-of-honeycomb-textured-polygons-o/adaylar/scene_027/aday_2.jpg",
-      "nasa_id": "PIA26726",
-      "title": "PIA26726 Perseverance panorama (APOD 27 June 2026)",
-      "center": "NASA",
-      "date": "",
-      "description": "",
+      "nasa_id": "SVS-31343",
+      "title": "Curiosity Mars rover panoramas",
+      "center": "NASA SVS",
+      "date": "2025-05-01",
+      "description": "Animated zoom and pans of two Curiosity Mars rover panoramas from February 7, 2025 and March 9, 2025.",
       "links": [
-        "https://assets.science.nasa.gov/dynamicimage/assets/science/cds/apod/apod/2026/june/PIA26726.jpg"
+        "https://svs.gsfc.nasa.gov/vis/a030000/a031300/a031343/mars_PIA26551_zoom_and_pan_1920x1080.jpg"
       ],
-      "full_url": "https://assets.science.nasa.gov/dynamicimage/assets/science/cds/apod/apod/2026/june/PIA26726.jpg",
+      "media": "video",
+      "source": "svs",
+      "video_url": "https://svs.gsfc.nasa.gov/vis/a030000/a031300/a031343/mars_PIA26551_zoom_and_pan_1080p30.mp4",
+      "duration_s": 60.0,
+      "width": 1920,
+      "height": 1080,
+      "credit_line": "NASA's Scientific Visualization Studio",
+      "page": "https://svs.gsfc.nasa.gov/31343/"
+    },
+    {
+      "index": 3,
+      "file": "bolumler/2026-12-07-curiosity-s-field-of-honeycomb-textured-polygons-o/adaylar/scene_027/aday_3.jpg",
+      "nasa_id": "PIA17596",
+      "title": "Possible Extent of Ancient Lake in Gale Crater, Mars",
+      "center": "JPL",
+      "date": "2013-12-09",
+      "description": "This illustration depicts a concept for the possible extent of an ancient lake inside Gale Crater. The base map combines image data from the Context Camera on NASA Mars Reconnaissance Orbiter and color information from Viking Orbiter imagery.",
+      "links": [
+        "https://images-assets.nasa.gov/image/PIA17596/PIA17596~medium.jpg",
+        "https://images-assets.nasa.gov/image/PIA17596/PIA17596~small.jpg",
+        "https://images-assets.nasa.gov/image/PIA17596/PIA17596~thumb.jpg",
+        "https://images-assets.nasa.gov/image/PIA17596/PIA17596~large.jpg",
+        "https://images-assets.nasa.gov/image/PIA17596/PIA17596~orig.jpg"
+      ],
       "media": "photo",
-      "source": "science.nasa.gov (hand-added)",
-      "credit_line": "NASA/JPL-Caltech/ASU/MSSS",
-      "page": "https://science.nasa.gov/image-article/apod-2026-june-27-mars-marathon-by-perseverance/",
-      "label": null,
-      "license": "public domain (NASA)"
+      "source": "nasa"
+    },
+    {
+      "index": 4,
+      "file": "bolumler/2026-12-07-curiosity-s-field-of-honeycomb-textured-polygons-o/adaylar/scene_027/aday_4.jpg",
+      "nasa_id": "PIA19080",
+      "title": "Simulated View of Gale Crater Lake on Mars",
+      "center": "JPL",
+      "date": "2014-12-08",
+      "description": "This simulation depicts a lake partially filling Mars Gale Crater, receiving runoff from snow melting on the crater rim, showing evidence that NASA Curiosity rover has found ancient streams, deltas and lakes.",
+      "links": [
+        "https://images-assets.nasa.gov/image/PIA19080/PIA19080~medium.jpg",
+        "https://images-assets.nasa.gov/image/PIA19080/PIA19080~small.jpg",
+        "https://images-assets.nasa.gov/image/PIA19080/PIA19080~thumb.jpg",
+        "https://images-assets.nasa.gov/image/PIA19080/PIA19080~orig.jpg"
+      ],
+      "media": "photo",
+      "source": "nasa"
     }
   ]
 }

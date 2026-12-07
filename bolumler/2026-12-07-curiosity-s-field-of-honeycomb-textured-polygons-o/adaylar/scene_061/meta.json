@@ -1,0 +1,118 @@
+{
+  "scene_id": 61,
+  "media": "video",
+  "scene_duration_s": 6,
+  "narration": "Maybe wet mud dried out. Maybe the ground cooled and warmed, again and again.",
+  "visual_brief": "Moving clip: Mars seasons, ice caps or sun cycle, colourful",
+  "purpose": "cutaway",
+  "nasa_query": "Mars polar ice cap",
+  "candidates": [
+    {
+      "index": 0,
+      "file": "bolumler/2026-12-07-curiosity-s-field-of-honeycomb-textured-polygons-o/adaylar/scene_061/aday_0.jpg",
+      "nasa_id": "SVS-31044",
+      "title": "Hubble Observations of the Red Planet",
+      "center": "NASA SVS",
+      "date": "2019-06-17",
+      "description": "Over the decades of its mission, the Hubble Space Telescope has observed our closest planetary neighbor, Mars, documenting its seasons, terrain, and storms. Hubble’s work complements that of spacecraft and lander missions to the Red Planet, making Mars the most observed world other than Earth. || ST",
+      "links": [
+        "https://svs.gsfc.nasa.gov/vis/a030000/a031000/a031044/STScI-H-MARS_hyperwall_print.jpg"
+      ],
+      "media": "video",
+      "source": "svs",
+      "video_url": "https://svs.gsfc.nasa.gov/vis/a030000/a031000/a031044/STScI-H-MARS_hyperwall-3840x2160.mp4",
+      "duration_s": 106.7,
+      "width": 3840,
+      "height": 2160,
+      "credit_line": "NASA's Scientific Visualization Studio",
+      "page": "https://svs.gsfc.nasa.gov/31044/"
+    },
+    {
+      "index": 1,
+      "file": "bolumler/2026-12-07-curiosity-s-field-of-honeycomb-textured-polygons-o/adaylar/scene_061/aday_1.jpg",
+      "nasa_id": "PIA01247",
+      "title": "Seasonal Changes in Mars North Polar Ice Cap",
+      "center": "JPL",
+      "date": "1998-05-02",
+      "description": "Seasonal Changes in Mars North Polar Ice Cap",
+      "links": [
+        "https://images-assets.nasa.gov/image/PIA01247/PIA01247~medium.jpg",
+        "https://images-assets.nasa.gov/image/PIA01247/PIA01247~small.jpg",
+        "https://images-assets.nasa.gov/image/PIA01247/PIA01247~thumb.jpg",
+        "https://images-assets.nasa.gov/image/PIA01247/PIA01247~large.jpg",
+        "https://images-assets.nasa.gov/image/PIA01247/PIA01247~orig.jpg"
+      ],
+      "media": "photo",
+      "source": "nasa"
+    },
+    {
+      "index": 2,
+      "file": "bolumler/2026-12-07-curiosity-s-field-of-honeycomb-textured-polygons-o/adaylar/scene_061/aday_2.jpg",
+      "nasa_id": "PIA10651",
+      "title": "How Thick is the North Polar Ice Cap on Mars?",
+      "center": "JPL",
+      "date": "2008-05-15",
+      "description": "How Thick is the North Polar Ice Cap on Mars?",
+      "links": [
+        "https://images-assets.nasa.gov/image/PIA10651/PIA10651~small.jpg",
+        "https://images-assets.nasa.gov/image/PIA10651/PIA10651~thumb.jpg",
+        "https://images-assets.nasa.gov/image/PIA10651/PIA10651~orig.jpg"
+      ],
+      "media": "photo",
+      "source": "nasa"
+    },
+    {
+      "index": 3,
+      "file": "bolumler/2026-12-07-curiosity-s-field-of-honeycomb-textured-polygons-o/adaylar/scene_061/aday_3.jpg",
+      "nasa_id": "mars2020_zl0_1629",
+      "title": "Perseverance Mastcam-Z view, Oct 2025",
+      "center": "NASA",
+      "date": "",
+      "description": "",
+      "links": [
+        "https://assets.science.nasa.gov/dynamicimage/assets/science/missions/mars2020/2025/perseverance-rover-updates/october-2025/Mars_Perseverance_ZL0_1629_0811552971_831EBY_N0790488ZCAM09712_1100LMJ.jpg"
+      ],
+      "full_url": "https://assets.science.nasa.gov/dynamicimage/assets/science/missions/mars2020/2025/perseverance-rover-updates/october-2025/Mars_Perseverance_ZL0_1629_0811552971_831EBY_N0790488ZCAM09712_1100LMJ.jpg",
+      "media": "photo",
+      "source": "science.nasa.gov (hand-added)",
+      "credit_line": "NASA/JPL-Caltech/ASU",
+      "page": "https://science.nasa.gov/blog/a-stranger-in-our-midst/",
+      "label": null,
+      "license": "public domain (NASA)"
+    },
+    {
+      "index": 4,
+      "file": "bolumler/2026-12-07-curiosity-s-field-of-honeycomb-textured-polygons-o/adaylar/scene_061/aday_4.jpg",
+      "nasa_id": "PIA24546",
+      "title": "Mastcam-Z Views Santa Cruz on Mars",
+      "center": "JPL",
+      "date": "2021-05-11",
+      "description": "NASA's Perseverance Mars rover used its dual-camera Mastcam-Z imager to capture this image of \"Santa Cruz,\" a hill about 1.5 miles (2.5 kilometers) away from the rover, on April 29, 2021, the 68th Martian day, or sol, of the mission. The entire scene is inside of Mars' Jezero Crater; the crater's ri",
+      "links": [
+        "https://images-assets.nasa.gov/image/PIA24546/PIA24546~small.jpg",
+        "https://images-assets.nasa.gov/image/PIA24546/PIA24546~thumb.jpg",
+        "https://images-assets.nasa.gov/image/PIA24546/PIA24546~orig.jpg"
+      ],
+      "media": "photo",
+      "source": "nasa"
+    },
+    {
+      "index": 5,
+      "file": "bolumler/2026-12-07-curiosity-s-field-of-honeycomb-textured-polygons-o/adaylar/scene_061/aday_5.jpg",
+      "nasa_id": "PIA26517",
+      "title": "MRO's HiRISE Views Frosty Martian Dunes",
+      "center": "JPL",
+      "date": "2024-12-20",
+      "description": "These Martian dunes in Mars' northern hemisphere were captured from above by NASA's Mars Reconnaissance Orbiter using its High-Resolution Imaging Science Experiment (HiRISE) camera on Sept. 8, 2022. Scientists use such images to track the amount of frost that settles on the landforms and then disapp",
+      "links": [
+        "https://images-assets.nasa.gov/image/PIA26517/PIA26517~medium.jpg",
+        "https://images-assets.nasa.gov/image/PIA26517/PIA26517~small.jpg",
+        "https://images-assets.nasa.gov/image/PIA26517/PIA26517~thumb.jpg",
+        "https://images-assets.nasa.gov/image/PIA26517/PIA26517~large.jpg",
+        "https://images-assets.nasa.gov/image/PIA26517/PIA26517~orig.jpg"
+      ],
+      "media": "photo",
+      "source": "nasa"
+    }
+  ]
+}

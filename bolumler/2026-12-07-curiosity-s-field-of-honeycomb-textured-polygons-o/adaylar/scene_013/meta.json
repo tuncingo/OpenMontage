@@ -1,24 +1,26 @@
 {
   "scene_id": 13,
-  "media": "video",
-  "scene_duration_s": 8.0,
-  "narration": "By April, a team blog was already reporting thousands of these polygons on rocks along the route.",
-  "visual_brief": "Curiosity traverse map or animation over Gale crater / Mount Sharp showing the route",
-  "purpose": "explain",
-  "nasa_query": "Curiosity traverse Mount Sharp",
+  "media": "photo",
+  "scene_duration_s": 5.0,
+  "narration": "That is how it looked in every image from a distance.",
+  "visual_brief": "Mars Express HRSC colour image of Mount Sharp / Gale region as the smooth look from afar, labelled Context: seen from orbit, not these polygons",
+  "purpose": "evidence",
+  "nasa_query": "Mars Express Gale crater",
   "candidates": [
     {
       "index": 0,
       "file": "bolumler/2026-12-07-curiosity-s-field-of-honeycomb-textured-polygons-o/adaylar/scene_013/aday_0.jpg",
-      "nasa_id": "PIA23041",
-      "title": "A Mars Buggy and a Moon Buggy",
+      "nasa_id": "PIA22208",
+      "title": "Locator Map for Features in Curiosity Panorama",
       "center": "JPL",
-      "date": "2019-01-31",
-      "description": "Side-by-side images depict NASA's Curiosity rover (left) and a moon buggy driven during the Apollo 16 mission. Moon buggies were used during the Apollo missions to carry astronauts, lunar samples and equipment. During the Apollo 17 mission, that equipment included the Traverse Gravimeter Experiment ",
+      "date": "2018-01-30",
+      "description": "This image of the northwestern portion of Mars' Gale Crater and terrain north of it, from the European Space Agency's Mars Express orbiter, provides a locator map for some features visible in an October 2017 panorama from NASA's Curiosity Mars rover (see PIA22210, Fig. 1). A blue star marks the rove",
       "links": [
-        "https://images-assets.nasa.gov/image/PIA23041/PIA23041~small.jpg",
-        "https://images-assets.nasa.gov/image/PIA23041/PIA23041~thumb.jpg",
-        "https://images-assets.nasa.gov/image/PIA23041/PIA23041~orig.jpg"
+        "https://images-assets.nasa.gov/image/PIA22208/PIA22208~medium.jpg",
+        "https://images-assets.nasa.gov/image/PIA22208/PIA22208~small.jpg",
+        "https://images-assets.nasa.gov/image/PIA22208/PIA22208~thumb.jpg",
+        "https://images-assets.nasa.gov/image/PIA22208/PIA22208~large.jpg",
+        "https://images-assets.nasa.gov/image/PIA22208/PIA22208~orig.tif"
       ],
       "media": "photo",
       "source": "nasa"
@@ -26,18 +28,56 @@
     {
       "index": 1,
       "file": "bolumler/2026-12-07-curiosity-s-field-of-honeycomb-textured-polygons-o/adaylar/scene_013/aday_1.jpg",
-      "nasa_id": "PIA21256",
-      "title": "Color Variations on Mount Sharp, Mars White Balanced",
+      "nasa_id": "PIA21255",
+      "title": "Now and Long Ago at Gale Crater, Mars Illustration",
       "center": "JPL",
       "date": "2016-12-13",
-      "description": "The foreground of this scene from the Mast Camera (Mastcam) on NASA's Curiosity Mars rover shows purple-hued rocks near the rover's late-2016 location on lower Mount Sharp. The scene's middle distance includes higher layers that are future destinations for the mission. Variations in color of the roc",
+      "description": "This pair of drawings depicts the same location on Mars at two points in time: now and billions of years ago. The location is in Gale Crater, near the Red Planet's equator. Since August 2012, NASA's Curiosity Mars rover mission has been investigating rock layers in the crater floor and in the crater",
       "links": [
-        "https://images-assets.nasa.gov/image/PIA21256/PIA21256~small.jpg",
-        "https://images-assets.nasa.gov/image/PIA21256/PIA21256~thumb.jpg",
-        "https://images-assets.nasa.gov/image/PIA21256/PIA21256~orig.jpg"
+        "https://images-assets.nasa.gov/image/PIA21255/PIA21255~small.jpg",
+        "https://images-assets.nasa.gov/image/PIA21255/PIA21255~thumb.jpg",
+        "https://images-assets.nasa.gov/image/PIA21255/PIA21255~orig.jpg"
       ],
       "media": "photo",
       "source": "nasa"
+    },
+    {
+      "index": 2,
+      "file": "bolumler/2026-12-07-curiosity-s-field-of-honeycomb-textured-polygons-o/adaylar/scene_013/aday_2.jpg",
+      "nasa_id": "msl_4928_ncam",
+      "title": "Navcam sol 4928: the smooth-looking area ahead",
+      "center": "NASA",
+      "date": "",
+      "description": "",
+      "links": [
+        "https://assets.science.nasa.gov/dynamicimage/assets/science/missions/msl/2026/curiosity-rover-updates/june/https___mars.nasa.gov_msl-raw-images_proj_msl_redops_ods_surface_sol_04928_opgs_edr_ncam_NLB_834986212EDR_F1222232NCAM00278M_.jpg"
+      ],
+      "full_url": "https://assets.science.nasa.gov/dynamicimage/assets/science/missions/msl/2026/curiosity-rover-updates/june/https___mars.nasa.gov_msl-raw-images_proj_msl_redops_ods_surface_sol_04928_opgs_edr_ncam_NLB_834986212EDR_F1222232NCAM00278M_.jpg",
+      "media": "photo",
+      "source": "science.nasa.gov (hand-added)",
+      "credit_line": "NASA/JPL-Caltech",
+      "page": "https://science.nasa.gov/blog/curiosity-blog-sols-4927-4933-lets-drive-to-that-smooth-area/",
+      "label": null,
+      "license": "public domain (NASA)"
+    },
+    {
+      "index": 3,
+      "file": "bolumler/2026-12-07-curiosity-s-field-of-honeycomb-textured-polygons-o/adaylar/scene_013/aday_3.jpg",
+      "nasa_id": "PIA26693",
+      "title": "PIA26693 Curiosity surveys the boxwork region",
+      "center": "NASA",
+      "date": "",
+      "description": "",
+      "links": [
+        "https://assets.science.nasa.gov/content/dam/science/psd/photojournal/pia/pia26/pia26693/PIA26693.png"
+      ],
+      "full_url": "https://assets.science.nasa.gov/content/dam/science/psd/photojournal/pia/pia26/pia26693/PIA26693.png",
+      "media": "photo",
+      "source": "science.nasa.gov (hand-added)",
+      "credit_line": "NASA/JPL-Caltech/MSSS",
+      "page": "https://science.nasa.gov/photojournal/curiosity-surveys-the-boxwork-region/",
+      "label": null,
+      "license": "public domain (NASA)"
     }
   ]
 }

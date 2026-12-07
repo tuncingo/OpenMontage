@@ -550,16 +550,19 @@ def secimleri_oku(d):
 
 def kucult_dev_png(yol, esik_mb=30, en=8000):
     """Huge PNGs (e.g. a 29240 px panorama, 300 MB) are re-saved as 8000 px JPG q92 so the repo and the renderer stay usable."""
-    if not yol.lower().endswith(".png") or os.path.getsize(yol) < esik_mb * 1024 * 1024:
+    if not yol.lower().endswith((".png", ".jpg", ".jpeg")):
         return yol
     from PIL import Image
     Image.MAX_IMAGE_PIXELS = None
+    if os.path.getsize(yol) < esik_mb * 1024 * 1024 and Image.open(yol).width <= 12000:
+        return yol
     im = Image.open(yol).convert("RGB")
     if im.width > en:
         im = im.resize((en, round(im.height * en / im.width)), Image.LANCZOS)
-    yeni = yol[:-4] + ".jpg"
+    yeni = os.path.splitext(yol)[0] + ".jpg"
     im.save(yeni, quality=92)
-    os.remove(yol)
+    if yeni != yol:
+        os.remove(yol)
     return yeni
 
 

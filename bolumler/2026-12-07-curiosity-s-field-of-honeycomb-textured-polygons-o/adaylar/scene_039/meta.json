@@ -1,72 +1,62 @@
 {
   "scene_id": 39,
-  "media": "video",
-  "scene_duration_s": 8.0,
-  "narration": "So where does the story stand? In mid November, the team posted that Curiosity had reached new rocks",
-  "visual_brief": "Colourful Curiosity animation of the rover climbing Mount Sharp",
-  "purpose": "evidence",
-  "nasa_query": "Curiosity climbing Mount Sharp",
+  "media": "photo",
+  "scene_duration_s": 5,
+  "narration": "Now the real question. How do you tell them apart?",
+  "visual_brief": "Curiosity self-portrait selfie with Mount Sharp, bright and sharp",
+  "purpose": "transition",
+  "nasa_query": "Curiosity self portrait",
   "candidates": [
     {
       "index": 0,
       "file": "bolumler/2026-12-07-curiosity-s-field-of-honeycomb-textured-polygons-o/adaylar/scene_039/aday_0.jpg",
-      "nasa_id": "JPL-20230803-MARSf-0001-Mars Report Curiosity Challenging Climb August 2023",
-      "title": "Curiosity Rover’s Most Challenging Climb Yet (Mars Report - August 2023)",
+      "nasa_id": "PIA20602",
+      "title": "Curiosity Self-Portrait at Okoruso Drill Hole",
       "center": "JPL",
-      "date": "2023-08-03",
-      "description": "NASA’s Curiosity rover recently made its most challenging climb on Mars. Curiosity faced a steep, slippery slope on its journey up Mount Sharp, so rover drivers had to come up with a creative detour. After the detour, Curiosity stopped by a new area with intriguing impact craters to explore. This ed",
+      "date": "2016-06-13",
+      "description": "This self-portrait of NASA's Curiosity Mars rover shows the vehicle at a drilled sample site called \"Okoruso,\" on the \"Naukluft Plateau\" of lower Mount Sharp. The scene combines multiple images taken with the rover's Mars Hand Lens Imager (MAHLI) on May 11, 2016, during the 1,338th Martian day, or s",
       "links": [
-        "https://images-assets.nasa.gov/video/JPL-20230803-MARSf-0001-Mars Report Curiosity Challenging Climb August 2023/JPL-20230803-MARSf-0001-Mars Report Curiosity Challenging Climb August 2023~large.jpg",
-        "https://images-assets.nasa.gov/video/JPL-20230803-MARSf-0001-Mars Report Curiosity Challenging Climb August 2023/JPL-20230803-MARSf-0001-Mars Report Curiosity Challenging Climb August 2023~medium.jpg",
-        "https://images-assets.nasa.gov/video/JPL-20230803-MARSf-0001-Mars Report Curiosity Challenging Climb August 2023/JPL-20230803-MARSf-0001-Mars Report Curiosity Challenging Climb August 2023~small.jpg",
-        "https://images-assets.nasa.gov/video/JPL-20230803-MARSf-0001-Mars Report Curiosity Challenging Climb August 2023/JPL-20230803-MARSf-0001-Mars Report Curiosity Challenging Climb August 2023~thumb.jpg"
+        "https://images-assets.nasa.gov/image/PIA20602/PIA20602~medium.jpg",
+        "https://images-assets.nasa.gov/image/PIA20602/PIA20602~small.jpg",
+        "https://images-assets.nasa.gov/image/PIA20602/PIA20602~thumb.jpg",
+        "https://images-assets.nasa.gov/image/PIA20602/PIA20602~large.jpg",
+        "https://images-assets.nasa.gov/image/PIA20602/PIA20602~orig.jpg"
       ],
-      "media": "video",
-      "source": "nasa-video",
-      "mp4": [
-        "http://images-assets.nasa.gov/video/JPL-20230803-MARSf-0001-Mars Report Curiosity Challenging Climb August 2023/JPL-20230803-MARSf-0001-Mars Report Curiosity Challenging Climb August 2023~large.mp4",
-        "http://images-assets.nasa.gov/video/JPL-20230803-MARSf-0001-Mars Report Curiosity Challenging Climb August 2023/JPL-20230803-MARSf-0001-Mars Report Curiosity Challenging Climb August 2023~medium.mp4",
-        "http://images-assets.nasa.gov/video/JPL-20230803-MARSf-0001-Mars Report Curiosity Challenging Climb August 2023/JPL-20230803-MARSf-0001-Mars Report Curiosity Challenging Climb August 2023~mobile.mp4",
-        "http://images-assets.nasa.gov/video/JPL-20230803-MARSf-0001-Mars Report Curiosity Challenging Climb August 2023/JPL-20230803-MARSf-0001-Mars Report Curiosity Challenging Climb August 2023~small.mp4",
-        "http://images-assets.nasa.gov/video/JPL-20230803-MARSf-0001-Mars Report Curiosity Challenging Climb August 2023/JPL-20230803-MARSf-0001-Mars Report Curiosity Challenging Climb August 2023~preview.mp4",
-        "http://images-assets.nasa.gov/video/JPL-20230803-MARSf-0001-Mars Report Curiosity Challenging Climb August 2023/JPL-20230803-MARSf-0001-Mars Report Curiosity Challenging Climb August 2023~orig.mp4"
-      ],
-      "duration_s": 177.7,
-      "width": 3840,
-      "height": 2160
+      "media": "photo",
+      "source": "nasa"
     },
     {
       "index": 1,
       "file": "bolumler/2026-12-07-curiosity-s-field-of-honeycomb-textured-polygons-o/adaylar/scene_039/aday_1.jpg",
-      "nasa_id": "SVS-11442",
-      "title": "Navigating Mars",
-      "center": "NASA SVS",
-      "date": "2014-01-16",
-      "description": "Getting around Mars isn’t easy. But since Curiosity landed on the planet on August 5, 2012, the six-wheeled rover has driven more than two miles over some rocky terrain. Its tracks are now pointing southwest toward the entrance to a mountain called Mount Sharp. The mountain rises 18,000 feet above t",
+      "nasa_id": "PIA16458",
+      "title": "Self-Portrait of Curiosity Stunt Double",
+      "center": "JPL",
+      "date": "2012-12-11",
+      "description": "Camera and robotic-arm maneuvers for taking a self-portrait of the NASA Curiosity rover on Mars were checked first, at NASA Jet Propulsion Laboratory in Pasadena, Calif., using the main test rover for the Curiosity.",
       "links": [
-        "https://svs.gsfc.nasa.gov/vis/a010000/a011400/a011442/sx.jpg"
+        "https://images-assets.nasa.gov/image/PIA16458/PIA16458~medium.jpg",
+        "https://images-assets.nasa.gov/image/PIA16458/PIA16458~small.jpg",
+        "https://images-assets.nasa.gov/image/PIA16458/PIA16458~thumb.jpg",
+        "https://images-assets.nasa.gov/image/PIA16458/PIA16458~large.jpg",
+        "https://images-assets.nasa.gov/image/PIA16458/PIA16458~orig.jpg"
       ],
-      "media": "video",
-      "source": "svs",
-      "video_url": "https://svs.gsfc.nasa.gov/vis/a010000/a011400/a011442/CuriosityPath-540-MASTER_high.mp4",
-      "duration_s": 128.3,
-      "width": 960,
-      "height": 540,
-      "credit_line": "NASA's Scientific Visualization Studio",
-      "page": "https://svs.gsfc.nasa.gov/11442/"
+      "media": "photo",
+      "source": "nasa"
     },
     {
       "index": 2,
       "file": "bolumler/2026-12-07-curiosity-s-field-of-honeycomb-textured-polygons-o/adaylar/scene_039/aday_2.jpg",
-      "nasa_id": "PIA20175",
-      "title": "Area with Silica-Rich Target Near Marias Pass on Mars",
+      "nasa_id": "PIA20603",
+      "title": "Curiosity Self-Portrait at Okoruso Drill Hole",
       "center": "JPL",
-      "date": "2015-12-17",
-      "description": "NASA Curiosity Mars rover used its Navigation Camera Navcam to capture this view partway back down a slope it climbed toward Marias Pass on lower Mount Sharp. The image was taken May 22, 2015.",
+      "date": "2016-06-13",
+      "description": "This self-portrait of NASA Curiosity Mars rover shows the vehicle at a drilled sample site called Okoruso, on the Naukluft Plateau of lower Mount Sharp.",
       "links": [
-        "https://images-assets.nasa.gov/image/PIA20175/PIA20175~small.jpg",
-        "https://images-assets.nasa.gov/image/PIA20175/PIA20175~thumb.jpg",
-        "https://images-assets.nasa.gov/image/PIA20175/PIA20175~orig.jpg"
+        "https://images-assets.nasa.gov/image/PIA20603/PIA20603~medium.jpg",
+        "https://images-assets.nasa.gov/image/PIA20603/PIA20603~small.jpg",
+        "https://images-assets.nasa.gov/image/PIA20603/PIA20603~thumb.jpg",
+        "https://images-assets.nasa.gov/image/PIA20603/PIA20603~large.jpg",
+        "https://images-assets.nasa.gov/image/PIA20603/PIA20603~orig.jpg"
       ],
       "media": "photo",
       "source": "nasa"
@@ -74,20 +64,36 @@
     {
       "index": 3,
       "file": "bolumler/2026-12-07-curiosity-s-field-of-honeycomb-textured-polygons-o/adaylar/scene_039/aday_3.jpg",
-      "nasa_id": "PIA23179",
-      "title": "Curiosity's Proposed Path up Mount Sharp",
+      "nasa_id": "PIA16238",
+      "title": "Preliminary Self-Portrait of Curiosity by Rover Arm Camera",
       "center": "JPL",
-      "date": "2019-05-15",
-      "description": "This animation shows a proposed route for NASA's Curiosity rover, which is climbing lower Mount Sharp on Mars. The annotated version of the map labels different regions that scientists working with the rover would like to explore in coming years. A flyover video explains them in more detail. Data us",
+      "date": "2012-11-01",
+      "description": "NASA Curiosity rover used the Mars Hand Lens Imager MAHLI to capture the set of thumbnail images stitched together to create this full-color self-portrait.",
       "links": [
-        "https://images-assets.nasa.gov/image/PIA23179/PIA23179~medium.jpg",
-        "https://images-assets.nasa.gov/image/PIA23179/PIA23179~small.jpg",
-        "https://images-assets.nasa.gov/image/PIA23179/PIA23179~thumb.jpg",
-        "https://images-assets.nasa.gov/image/PIA23179/PIA23179~large.jpg",
-        "https://images-assets.nasa.gov/image/PIA23179/PIA23179~orig.jpg"
+        "https://images-assets.nasa.gov/image/PIA16238/PIA16238~thumb.jpg",
+        "https://images-assets.nasa.gov/image/PIA16238/PIA16238~orig.jpg"
       ],
       "media": "photo",
       "source": "nasa"
+    },
+    {
+      "index": 4,
+      "file": "bolumler/2026-12-07-curiosity-s-field-of-honeycomb-textured-polygons-o/adaylar/scene_039/aday_4.jpg",
+      "nasa_id": "PIA26696",
+      "title": "PIA26696 Curiosity 360-degree view at 'Nevado Sajama' (boxwork region)",
+      "center": "NASA",
+      "date": "",
+      "description": "",
+      "links": [
+        "https://assets.science.nasa.gov/content/dam/science/psd/photojournal/pia/pia26/pia26696/PIA26696.jpg"
+      ],
+      "full_url": "https://assets.science.nasa.gov/content/dam/science/psd/photojournal/pia/pia26/pia26696/PIA26696.jpg",
+      "media": "photo",
+      "source": "science.nasa.gov (hand-added)",
+      "credit_line": "NASA/JPL-Caltech/MSSS",
+      "page": "https://science.nasa.gov/photojournal/curiosity-captures-a-360-degree-view-at-nevado-sajama/",
+      "label": null,
+      "license": "public domain (NASA)"
     }
   ]
 }

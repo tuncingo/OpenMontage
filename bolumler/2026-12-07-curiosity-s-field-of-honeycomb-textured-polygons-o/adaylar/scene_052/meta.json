@@ -1,0 +1,151 @@
+{
+  "scene_id": 52,
+  "media": "photo",
+  "scene_duration_s": 8,
+  "narration": "How the cracks meet is another clue geologists study. But nothing has been reported on it for this field.",
+  "visual_brief": "Curiosity Mastcam close-up of polygon junctions, bright, sharp",
+  "purpose": "explain",
+  "nasa_query": "Curiosity polygons Mastcam closeup",
+  "candidates": [
+    {
+      "index": 0,
+      "file": "bolumler/2026-12-07-curiosity-s-field-of-honeycomb-textured-polygons-o/adaylar/scene_052/aday_0.jpg",
+      "nasa_id": "PIA20169",
+      "title": "Rover Track in Sand Sheet Near Martian Sand Dune",
+      "center": "JPL",
+      "date": "2015-12-10",
+      "description": "The rippled surface of the first Martian sand dune ever studied up close fills this view of \"High Dune\" from the Mast Camera (Mastcam) on NASA's Curiosity rover. This site is part of the \"Bagnold Dunes\" field along the northwestern flank of Mount Sharp. The dunes are active, migrating up to about on",
+      "links": [
+        "https://images-assets.nasa.gov/image/PIA20169/PIA20169~medium.jpg",
+        "https://images-assets.nasa.gov/image/PIA20169/PIA20169~small.jpg",
+        "https://images-assets.nasa.gov/image/PIA20169/PIA20169~thumb.jpg",
+        "https://images-assets.nasa.gov/image/PIA20169/PIA20169~large.jpg",
+        "https://images-assets.nasa.gov/image/PIA20169/PIA20169~orig.jpg"
+      ],
+      "media": "photo",
+      "source": "nasa"
+    },
+    {
+      "index": 1,
+      "file": "bolumler/2026-12-07-curiosity-s-field-of-honeycomb-textured-polygons-o/adaylar/scene_052/aday_1.jpg",
+      "nasa_id": "PIA22326",
+      "title": "Curiosity Successfully Drills \"Duluth\"",
+      "center": "JPL",
+      "date": "2018-05-23",
+      "description": "A close-up image of a 2-inch-deep hole produced using a new drilling technique for NASA's Curiosity rover. The hole is about 0.6 inches (1.6 centimeters) in diameter. This image was taken by Curiosity's Mast Camera (Mastcam) on Sol 2057. It has been white balanced and contrast-enhanced. Curiosity dr",
+      "links": [
+        "https://images-assets.nasa.gov/image/PIA22326/PIA22326~small.jpg",
+        "https://images-assets.nasa.gov/image/PIA22326/PIA22326~thumb.jpg",
+        "https://images-assets.nasa.gov/image/PIA22326/PIA22326~orig.jpg"
+      ],
+      "media": "photo",
+      "source": "nasa"
+    },
+    {
+      "index": 2,
+      "file": "bolumler/2026-12-07-curiosity-s-field-of-honeycomb-textured-polygons-o/adaylar/scene_052/aday_2.jpg",
+      "nasa_id": "PIA20168",
+      "title": "High Dune is First Martian Dune Studied up Close",
+      "center": "JPL",
+      "date": "2015-12-10",
+      "description": "The rippled surface of the first Martian sand dune ever studied up close fills this view of \"High Dune\" from the Mast Camera (Mastcam) on NASA's Curiosity rover. This site is part of the \"Bagnold Dunes\" field along the northwestern flank of Mount Sharp. The dunes are active, migrating up to about on",
+      "links": [
+        "https://images-assets.nasa.gov/image/PIA20168/PIA20168~medium.jpg",
+        "https://images-assets.nasa.gov/image/PIA20168/PIA20168~small.jpg",
+        "https://images-assets.nasa.gov/image/PIA20168/PIA20168~thumb.jpg",
+        "https://images-assets.nasa.gov/image/PIA20168/PIA20168~orig.jpg"
+      ],
+      "media": "photo",
+      "source": "nasa"
+    },
+    {
+      "index": 3,
+      "file": "bolumler/2026-12-07-curiosity-s-field-of-honeycomb-textured-polygons-o/adaylar/scene_052/aday_3.jpg",
+      "nasa_id": "PIA19400",
+      "title": "Sunset in Mars Gale Crater",
+      "center": "JPL",
+      "date": "2015-05-08",
+      "description": "NASA's Curiosity Mars rover recorded this view of the sun setting at the close of the mission's 956th Martian day, or sol (April 15, 2015), from the rover's location in Gale Crater. This was the first sunset observed in color by Curiosity. The image comes from the left-eye camera of the rover's Mast",
+      "links": [
+        "https://images-assets.nasa.gov/image/PIA19400/PIA19400~small.jpg",
+        "https://images-assets.nasa.gov/image/PIA19400/PIA19400~thumb.jpg",
+        "https://images-assets.nasa.gov/image/PIA19400/PIA19400~orig.jpg"
+      ],
+      "media": "photo",
+      "source": "nasa"
+    },
+    {
+      "index": 4,
+      "file": "bolumler/2026-12-07-curiosity-s-field-of-honeycomb-textured-polygons-o/adaylar/scene_052/aday_4.jpg",
+      "nasa_id": "msl_4932_mcam",
+      "title": "Mastcam sol 4932: polygon ridges (team blog lead image)",
+      "center": "NASA",
+      "date": "",
+      "description": "Raw Mastcam frame used on the team blog",
+      "links": [
+        "https://assets.science.nasa.gov/dynamicimage/assets/science/missions/msl/2026/curiosity-rover-updates/june/https___mars.nasa.gov_msl-raw-images_msss_04932_mcam_4932MR1095440052503252C00_DXXX.jpg"
+      ],
+      "full_url": "https://assets.science.nasa.gov/dynamicimage/assets/science/missions/msl/2026/curiosity-rover-updates/june/https___mars.nasa.gov_msl-raw-images_msss_04932_mcam_4932MR1095440052503252C00_DXXX.jpg",
+      "media": "photo",
+      "source": "science.nasa.gov (hand-added)",
+      "credit_line": "NASA/JPL-Caltech/MSSS",
+      "page": "https://science.nasa.gov/blog/curiosity-blog-sols-4934-4940-in-the-land-of-the-polygons/",
+      "label": "",
+      "license": "public domain (NASA)"
+    },
+    {
+      "index": 5,
+      "file": "bolumler/2026-12-07-curiosity-s-field-of-honeycomb-textured-polygons-o/adaylar/scene_052/aday_5.jpg",
+      "nasa_id": "msl_4745_mahli",
+      "title": "MAHLI close-up sol 4745: polygons in the hollow",
+      "center": "NASA",
+      "date": "",
+      "description": "MAHLI colour close-up of polygonal rock",
+      "links": [
+        "https://assets.science.nasa.gov/dynamicimage/assets/science/missions/msl/2025/curiosity-rover-updates/december/https___mars.nasa.gov_msl-raw-images_msss_04745_mhli_4745MH0001900011703035C00_DXXX.jpg"
+      ],
+      "full_url": "https://assets.science.nasa.gov/dynamicimage/assets/science/missions/msl/2025/curiosity-rover-updates/december/https___mars.nasa.gov_msl-raw-images_msss_04745_mhli_4745MH0001900011703035C00_DXXX.jpg",
+      "media": "photo",
+      "source": "science.nasa.gov (hand-added)",
+      "credit_line": "NASA/JPL-Caltech/MSSS",
+      "page": "https://science.nasa.gov/blog/curiosity-blog-sols-4743-4749-polygons-in-the-hollow/",
+      "label": "",
+      "license": "public domain (NASA)"
+    },
+    {
+      "index": 6,
+      "file": "bolumler/2026-12-07-curiosity-s-field-of-honeycomb-textured-polygons-o/adaylar/scene_052/aday_6.jpg",
+      "nasa_id": "PIA16702",
+      "title": "Neighborhood for Curiosity First Drilling Campaign",
+      "center": "JPL",
+      "date": "2013-01-15",
+      "description": "This wide view of the John Klein location selected for the first rock drilling by NASA Mars rover Curiosity is a mosaic taken by Curiosity right Mast Camera Mastcam.",
+      "links": [
+        "https://images-assets.nasa.gov/image/PIA16702/PIA16702~medium.jpg",
+        "https://images-assets.nasa.gov/image/PIA16702/PIA16702~small.jpg",
+        "https://images-assets.nasa.gov/image/PIA16702/PIA16702~thumb.jpg",
+        "https://images-assets.nasa.gov/image/PIA16702/PIA16702~large.jpg",
+        "https://images-assets.nasa.gov/image/PIA16702/PIA16702~orig.jpg"
+      ],
+      "media": "photo",
+      "source": "nasa"
+    },
+    {
+      "index": 7,
+      "file": "bolumler/2026-12-07-curiosity-s-field-of-honeycomb-textured-polygons-o/adaylar/scene_052/aday_7.jpg",
+      "nasa_id": "PIA19958",
+      "title": "All Along the Fractures",
+      "center": "JPL",
+      "date": "2015-09-30",
+      "description": "This image from NASA Mars Reconnaissance Orbiter spacecraft provides information about erosion and movement of surface material, about wind and weather patterns, even about the soil grains and grain sizes. However, looking past the dunes, these images also reveal the nature of the substrate beneath.",
+      "links": [
+        "https://images-assets.nasa.gov/image/PIA19958/PIA19958~medium.jpg",
+        "https://images-assets.nasa.gov/image/PIA19958/PIA19958~small.jpg",
+        "https://images-assets.nasa.gov/image/PIA19958/PIA19958~thumb.jpg",
+        "https://images-assets.nasa.gov/image/PIA19958/PIA19958~orig.jpg"
+      ],
+      "media": "photo",
+      "source": "nasa"
+    }
+  ]
+}

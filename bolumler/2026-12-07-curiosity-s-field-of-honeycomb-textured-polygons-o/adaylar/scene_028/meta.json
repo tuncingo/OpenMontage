@@ -1,26 +1,26 @@
 {
   "scene_id": 28,
   "media": "photo",
-  "scene_duration_s": 5.0,
-  "narration": "Now the real question. How do you tell them apart?",
-  "visual_brief": "Curiosity self-portrait selfie with Mount Sharp, bright and sharp",
-  "purpose": "transition",
-  "nasa_query": "Curiosity self portrait",
+  "scene_duration_s": 7,
+  "narration": "So drying really happened at Gale. But nobody has shown it made this field.",
+  "visual_brief": "Return to the PIA26729 polygon field, a different crop from scene 1",
+  "purpose": "explain",
+  "nasa_query": "Curiosity Mars polygons field",
   "candidates": [
     {
       "index": 0,
       "file": "bolumler/2026-12-07-curiosity-s-field-of-honeycomb-textured-polygons-o/adaylar/scene_028/aday_0.jpg",
-      "nasa_id": "PIA20602",
-      "title": "Curiosity Self-Portrait at Okoruso Drill Hole",
+      "nasa_id": "PIA25860",
+      "title": "Illustration of the Capture, Containment, and Return System for Mars Sample Return",
       "center": "JPL",
-      "date": "2016-06-13",
-      "description": "This self-portrait of NASA's Curiosity Mars rover shows the vehicle at a drilled sample site called \"Okoruso,\" on the \"Naukluft Plateau\" of lower Mount Sharp. The scene combines multiple images taken with the rover's Mars Hand Lens Imager (MAHLI) on May 11, 2016, during the 1,338th Martian day, or s",
+      "date": "2023-04-20",
+      "description": "This illustration shows the proposed Capture, Containment, and Return System, a NASA payload on the European Space Agency's Earth Return Orbiter. As part of the Mars Sample Return Campaign, samples collected by NASA's Mars Perseverance Rover would be launched into Mars orbit within sealed tubes insi",
       "links": [
-        "https://images-assets.nasa.gov/image/PIA20602/PIA20602~medium.jpg",
-        "https://images-assets.nasa.gov/image/PIA20602/PIA20602~small.jpg",
-        "https://images-assets.nasa.gov/image/PIA20602/PIA20602~thumb.jpg",
-        "https://images-assets.nasa.gov/image/PIA20602/PIA20602~large.jpg",
-        "https://images-assets.nasa.gov/image/PIA20602/PIA20602~orig.jpg"
+        "https://images-assets.nasa.gov/image/PIA25860/PIA25860~medium.jpg",
+        "https://images-assets.nasa.gov/image/PIA25860/PIA25860~small.jpg",
+        "https://images-assets.nasa.gov/image/PIA25860/PIA25860~thumb.jpg",
+        "https://images-assets.nasa.gov/image/PIA25860/PIA25860~large.jpg",
+        "https://images-assets.nasa.gov/image/PIA25860/PIA25860~orig.jpg"
       ],
       "media": "photo",
       "source": "nasa"
@@ -28,17 +28,17 @@
     {
       "index": 1,
       "file": "bolumler/2026-12-07-curiosity-s-field-of-honeycomb-textured-polygons-o/adaylar/scene_028/aday_1.jpg",
-      "nasa_id": "PIA16458",
-      "title": "Self-Portrait of Curiosity Stunt Double",
+      "nasa_id": "PIA25894",
+      "title": " Artist's concept of the Capture, Containment, and Return System",
       "center": "JPL",
-      "date": "2012-12-11",
-      "description": "Camera and robotic-arm maneuvers for taking a self-portrait of the NASA Curiosity rover on Mars were checked first, at NASA Jet Propulsion Laboratory in Pasadena, Calif., using the main test rover for the Curiosity.",
+      "date": "2023-04-06",
+      "description": "This artist's concept shows the proposed Capture, Containment, and Return System, a NASA payload on the European Space Agency's Earth Return Orbiter. The payload is tasked with capturing the Orbiting Sample container, orienting it, sterilizing its exterior, and transferring it into a clean zone for ",
       "links": [
-        "https://images-assets.nasa.gov/image/PIA16458/PIA16458~medium.jpg",
-        "https://images-assets.nasa.gov/image/PIA16458/PIA16458~small.jpg",
-        "https://images-assets.nasa.gov/image/PIA16458/PIA16458~thumb.jpg",
-        "https://images-assets.nasa.gov/image/PIA16458/PIA16458~large.jpg",
-        "https://images-assets.nasa.gov/image/PIA16458/PIA16458~orig.jpg"
+        "https://images-assets.nasa.gov/image/PIA25894/PIA25894~medium.jpg",
+        "https://images-assets.nasa.gov/image/PIA25894/PIA25894~small.jpg",
+        "https://images-assets.nasa.gov/image/PIA25894/PIA25894~thumb.jpg",
+        "https://images-assets.nasa.gov/image/PIA25894/PIA25894~large.jpg",
+        "https://images-assets.nasa.gov/image/PIA25894/PIA25894~orig.jpg"
       ],
       "media": "photo",
       "source": "nasa"
@@ -46,17 +46,17 @@
     {
       "index": 2,
       "file": "bolumler/2026-12-07-curiosity-s-field-of-honeycomb-textured-polygons-o/adaylar/scene_028/aday_2.jpg",
-      "nasa_id": "PIA20603",
-      "title": "Curiosity Self-Portrait at Okoruso Drill Hole",
+      "nasa_id": "PIA25892",
+      "title": "Earth Return Orbiter Infographic",
       "center": "JPL",
-      "date": "2016-06-13",
-      "description": "This self-portrait of NASA Curiosity Mars rover shows the vehicle at a drilled sample site called Okoruso, on the Naukluft Plateau of lower Mount Sharp.",
+      "date": "2023-04-06",
+      "description": " The European Space Agency's (ESA) Earth Return Orbiter (ERO) would be the biggest spacecraft to ever orbit Mars. The spacecraft would also be the first interplanetary spacecraft to rendezvous and capture hardware launched from another planet and return it to the Earth's surface, making a full round",
       "links": [
-        "https://images-assets.nasa.gov/image/PIA20603/PIA20603~medium.jpg",
-        "https://images-assets.nasa.gov/image/PIA20603/PIA20603~small.jpg",
-        "https://images-assets.nasa.gov/image/PIA20603/PIA20603~thumb.jpg",
-        "https://images-assets.nasa.gov/image/PIA20603/PIA20603~large.jpg",
-        "https://images-assets.nasa.gov/image/PIA20603/PIA20603~orig.jpg"
+        "https://images-assets.nasa.gov/image/PIA25892/PIA25892~medium.jpg",
+        "https://images-assets.nasa.gov/image/PIA25892/PIA25892~small.jpg",
+        "https://images-assets.nasa.gov/image/PIA25892/PIA25892~thumb.jpg",
+        "https://images-assets.nasa.gov/image/PIA25892/PIA25892~large.jpg",
+        "https://images-assets.nasa.gov/image/PIA25892/PIA25892~orig.jpg"
       ],
       "media": "photo",
       "source": "nasa"
@@ -64,14 +64,125 @@
     {
       "index": 3,
       "file": "bolumler/2026-12-07-curiosity-s-field-of-honeycomb-textured-polygons-o/adaylar/scene_028/aday_3.jpg",
-      "nasa_id": "PIA16238",
-      "title": "Preliminary Self-Portrait of Curiosity by Rover Arm Camera",
+      "nasa_id": "PIA25891",
+      "title": "Artist's concept of the Earth Return Orbiter over Mars",
       "center": "JPL",
-      "date": "2012-11-01",
-      "description": "NASA Curiosity rover used the Mars Hand Lens Imager MAHLI to capture the set of thumbnail images stitched together to create this full-color self-portrait.",
+      "date": "2023-04-06",
+      "description": "The Earth Return Orbiter (ERO) is one of the flight missions making up the Mars Sample Return campaign to bring martian rock and atmospheric samples back to Earth. This European Space Agency (ESA) orbiter would be the first interplanetary spacecraft to capture samples in orbit and make a return trip",
       "links": [
-        "https://images-assets.nasa.gov/image/PIA16238/PIA16238~thumb.jpg",
-        "https://images-assets.nasa.gov/image/PIA16238/PIA16238~orig.jpg"
+        "https://images-assets.nasa.gov/image/PIA25891/PIA25891~medium.jpg",
+        "https://images-assets.nasa.gov/image/PIA25891/PIA25891~small.jpg",
+        "https://images-assets.nasa.gov/image/PIA25891/PIA25891~thumb.jpg",
+        "https://images-assets.nasa.gov/image/PIA25891/PIA25891~large.jpg",
+        "https://images-assets.nasa.gov/image/PIA25891/PIA25891~orig.jpg"
+      ],
+      "media": "photo",
+      "source": "nasa"
+    },
+    {
+      "index": 4,
+      "file": "bolumler/2026-12-07-curiosity-s-field-of-honeycomb-textured-polygons-o/adaylar/scene_028/aday_4.jpg",
+      "nasa_id": "PIA26729",
+      "title": "PIA26729 Curiosity Mastcam panorama of the polygon field (sols 4930-4931)",
+      "center": "NASA",
+      "date": "",
+      "description": "340 Mastcam frames, polygon field, Valle Grande area",
+      "links": [
+        "https://assets.science.nasa.gov/content/dam/science/psd/photojournal/pia/pia26/pia26729/PIA26729.png"
+      ],
+      "full_url": "https://assets.science.nasa.gov/content/dam/science/psd/photojournal/pia/pia26/pia26729/PIA26729.png",
+      "media": "photo",
+      "source": "science.nasa.gov (hand-added)",
+      "credit_line": "NASA/JPL-Caltech/MSSS",
+      "page": "https://science.nasa.gov/photojournal/nasas-curiosity-discovers-a-field-of-martian-polygons/",
+      "label": "",
+      "license": "public domain (NASA)"
+    },
+    {
+      "index": 5,
+      "file": "bolumler/2026-12-07-curiosity-s-field-of-honeycomb-textured-polygons-o/adaylar/scene_028/aday_5.jpg",
+      "nasa_id": "PIA26729_figA",
+      "title": "PIA26729 figure A: close crop of polygons",
+      "center": "NASA",
+      "date": "",
+      "description": "Crop of the polygon panorama",
+      "links": [
+        "https://assets.science.nasa.gov/content/dam/science/psd/photojournal/pia/pia26/pia26729/figures/PIA26729_figA.png"
+      ],
+      "full_url": "https://assets.science.nasa.gov/content/dam/science/psd/photojournal/pia/pia26/pia26729/figures/PIA26729_figA.png",
+      "media": "photo",
+      "source": "science.nasa.gov (hand-added)",
+      "credit_line": "NASA/JPL-Caltech/MSSS",
+      "page": "https://science.nasa.gov/photojournal/nasas-curiosity-discovers-a-field-of-martian-polygons/",
+      "label": "",
+      "license": "public domain (NASA)"
+    },
+    {
+      "index": 6,
+      "file": "bolumler/2026-12-07-curiosity-s-field-of-honeycomb-textured-polygons-o/adaylar/scene_028/aday_6.jpg",
+      "nasa_id": "msl_5073_mcam",
+      "title": "Mastcam sol 5073: the return of the polygons",
+      "center": "NASA",
+      "date": "",
+      "description": "",
+      "links": [
+        "https://assets.science.nasa.gov/dynamicimage/assets/science/missions/msl/2026/curiosity-rover-updates/november/msl-raw-images_msss_05073_mcam_5073ML1102670061307127E01_DXXX.jpg"
+      ],
+      "full_url": "https://assets.science.nasa.gov/dynamicimage/assets/science/missions/msl/2026/curiosity-rover-updates/november/msl-raw-images_msss_05073_mcam_5073ML1102670061307127E01_DXXX.jpg",
+      "media": "photo",
+      "source": "science.nasa.gov (hand-added)",
+      "credit_line": "NASA/JPL-Caltech/MSSS",
+      "page": "https://science.nasa.gov/blog/curiosity-blog-sols-5072-5076-the-return-of-the-polygons/",
+      "label": null,
+      "license": "public domain (NASA)"
+    },
+    {
+      "index": 7,
+      "file": "bolumler/2026-12-07-curiosity-s-field-of-honeycomb-textured-polygons-o/adaylar/scene_028/aday_7.jpg",
+      "nasa_id": "PIA26696",
+      "title": "PIA26696 Curiosity 360-degree view at 'Nevado Sajama' (boxwork region)",
+      "center": "NASA",
+      "date": "",
+      "description": "",
+      "links": [
+        "https://assets.science.nasa.gov/content/dam/science/psd/photojournal/pia/pia26/pia26696/PIA26696.jpg"
+      ],
+      "full_url": "https://assets.science.nasa.gov/content/dam/science/psd/photojournal/pia/pia26/pia26696/PIA26696.jpg",
+      "media": "photo",
+      "source": "science.nasa.gov (hand-added)",
+      "credit_line": "NASA/JPL-Caltech/MSSS",
+      "page": "https://science.nasa.gov/photojournal/curiosity-captures-a-360-degree-view-at-nevado-sajama/",
+      "label": null,
+      "license": "public domain (NASA)"
+    },
+    {
+      "index": 8,
+      "file": "bolumler/2026-12-07-curiosity-s-field-of-honeycomb-textured-polygons-o/adaylar/scene_028/aday_8.jpg",
+      "nasa_id": "PIA16105",
+      "title": "Layers at the Base of Mount Sharp",
+      "center": "JPL",
+      "date": "2012-08-27",
+      "description": "A chapter of the layered geological history of Mars is laid bare in this postcard from NASA Curiosity rover. The image shows the base of Mount Sharp, the rover eventual science destination.",
+      "links": [
+        "https://images-assets.nasa.gov/image/PIA16105/PIA16105~small.jpg",
+        "https://images-assets.nasa.gov/image/PIA16105/PIA16105~thumb.jpg",
+        "https://images-assets.nasa.gov/image/PIA16105/PIA16105~orig.jpg"
+      ],
+      "media": "photo",
+      "source": "nasa"
+    },
+    {
+      "index": 9,
+      "file": "bolumler/2026-12-07-curiosity-s-field-of-honeycomb-textured-polygons-o/adaylar/scene_028/aday_9.jpg",
+      "nasa_id": "PIA21256",
+      "title": "Color Variations on Mount Sharp, Mars White Balanced",
+      "center": "JPL",
+      "date": "2016-12-13",
+      "description": "The foreground of this scene from the Mast Camera (Mastcam) on NASA's Curiosity Mars rover shows purple-hued rocks near the rover's late-2016 location on lower Mount Sharp. The scene's middle distance includes higher layers that are future destinations for the mission. Variations in color of the roc",
+      "links": [
+        "https://images-assets.nasa.gov/image/PIA21256/PIA21256~small.jpg",
+        "https://images-assets.nasa.gov/image/PIA21256/PIA21256~thumb.jpg",
+        "https://images-assets.nasa.gov/image/PIA21256/PIA21256~orig.jpg"
       ],
       "media": "photo",
       "source": "nasa"

@@ -1,0 +1,105 @@
+{
+  "scene_id": 63,
+  "media": "photo",
+  "scene_duration_s": 4,
+  "narration": "Subscribe if you want to follow this one.",
+  "visual_brief": "Bright Mastcam crop of the polygon field",
+  "purpose": "outro",
+  "nasa_query": "Curiosity polygons Mastcam",
+  "candidates": [
+    {
+      "index": 0,
+      "file": "bolumler/2026-12-07-curiosity-s-field-of-honeycomb-textured-polygons-o/adaylar/scene_063/aday_0.jpg",
+      "nasa_id": "PIA21263",
+      "title": "Possible Signs of Ancient Drying in Martian Rock",
+      "center": "JPL",
+      "date": "2017-01-17",
+      "description": "A grid of small polygons on the Martian rock surface near the right edge of this view may have originated as cracks in drying mud more than 3 billion years ago. Multiple images from the Mast Camera (Mastcam) on NASA's Curiosity Mars rover were combined for this mosaic of a block called \"Squid Cove\" ",
+      "links": [
+        "https://images-assets.nasa.gov/image/PIA21263/PIA21263~medium.jpg",
+        "https://images-assets.nasa.gov/image/PIA21263/PIA21263~small.jpg",
+        "https://images-assets.nasa.gov/image/PIA21263/PIA21263~thumb.jpg",
+        "https://images-assets.nasa.gov/image/PIA21263/PIA21263~large.jpg",
+        "https://images-assets.nasa.gov/image/PIA21263/PIA21263~orig.jpg"
+      ],
+      "media": "photo",
+      "source": "nasa"
+    },
+    {
+      "index": 1,
+      "file": "bolumler/2026-12-07-curiosity-s-field-of-honeycomb-textured-polygons-o/adaylar/scene_063/aday_1.jpg",
+      "nasa_id": "PIA26729_figA",
+      "title": "PIA26729 figure A: close crop of polygons",
+      "center": "NASA",
+      "date": "",
+      "description": "Crop of the polygon panorama",
+      "links": [
+        "https://assets.science.nasa.gov/content/dam/science/psd/photojournal/pia/pia26/pia26729/figures/PIA26729_figA.png"
+      ],
+      "full_url": "https://assets.science.nasa.gov/content/dam/science/psd/photojournal/pia/pia26/pia26729/figures/PIA26729_figA.png",
+      "media": "photo",
+      "source": "science.nasa.gov (hand-added)",
+      "credit_line": "NASA/JPL-Caltech/MSSS",
+      "page": "https://science.nasa.gov/photojournal/nasas-curiosity-discovers-a-field-of-martian-polygons/",
+      "label": "",
+      "license": "public domain (NASA)"
+    },
+    {
+      "index": 2,
+      "file": "bolumler/2026-12-07-curiosity-s-field-of-honeycomb-textured-polygons-o/adaylar/scene_063/aday_2.jpg",
+      "nasa_id": "PIA26378",
+      "title": "PIA26378 Perseverance mid-climb view of Jezero crater",
+      "center": "NASA",
+      "date": "",
+      "description": "",
+      "links": [
+        "https://assets.science.nasa.gov/content/dam/science/psd/photojournal/pia/pia26/pia26378/PIA26378.jpg"
+      ],
+      "full_url": "https://assets.science.nasa.gov/content/dam/science/psd/photojournal/pia/pia26/pia26378/PIA26378.jpg",
+      "media": "photo",
+      "source": "science.nasa.gov (hand-added)",
+      "credit_line": "NASA/JPL-Caltech/ASU/MSSS",
+      "page": "https://science.nasa.gov/photojournal/perseverances-mid-climb-view-of-jezero-crater/",
+      "label": null,
+      "license": "public domain (NASA)"
+    },
+    {
+      "index": 3,
+      "file": "bolumler/2026-12-07-curiosity-s-field-of-honeycomb-textured-polygons-o/adaylar/scene_063/aday_3.jpg",
+      "nasa_id": "PIA23139",
+      "title": "PIA23139 Curiosity surveys the clay-bearing unit",
+      "center": "NASA",
+      "date": "",
+      "description": "",
+      "links": [
+        "https://assets.science.nasa.gov/content/dam/science/psd/photojournal/pia/pia23/pia23139/PIA23139.jpg"
+      ],
+      "full_url": "https://assets.science.nasa.gov/content/dam/science/psd/photojournal/pia/pia23/pia23139/PIA23139.jpg",
+      "media": "photo",
+      "source": "science.nasa.gov (hand-added)",
+      "credit_line": "NASA/JPL-Caltech/MSSS",
+      "page": "https://science.nasa.gov/photojournal/curiosity-surveys-the-clay-bearing-unit/",
+      "label": null,
+      "license": "public domain (NASA)"
+    },
+    {
+      "index": 4,
+      "file": "bolumler/2026-12-07-curiosity-s-field-of-honeycomb-textured-polygons-o/adaylar/scene_063/aday_4.jpg",
+      "nasa_id": "PIA26781",
+      "title": "PIA26781 Curiosity looks back after reaching an elevation milestone",
+      "center": "NASA",
+      "date": "",
+      "description": "",
+      "links": [
+        "https://assets.science.nasa.gov/content/dam/science/psd/photojournal/pia/pia26/pia26781/PIA26781.png"
+      ],
+      "full_url": "https://assets.science.nasa.gov/content/dam/science/psd/photojournal/pia/pia26/pia26781/PIA26781.png",
+      "media": "photo",
+      "source": "science.nasa.gov (hand-added)",
+      "credit_line": "NASA/JPL-Caltech/MSSS",
+      "page": "https://science.nasa.gov/photojournal/nasas-curiosity-looks-back-after-reaching-elevation-milestone/",
+      "label": null,
+      "license": "public domain (NASA)"
+    }
+  ]
+}

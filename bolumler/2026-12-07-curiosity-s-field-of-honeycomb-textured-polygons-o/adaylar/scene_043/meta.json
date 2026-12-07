@@ -1,147 +1,117 @@
 {
   "scene_id": 43,
-  "media": "video",
-  "scene_duration_s": 8.0,
-  "narration": "Five months after that panorama, I found no announced answer. That is real data from the rover. It is also early.",
-  "visual_brief": "Mars Express or MRO colour Mars landscape from orbit",
+  "media": "photo",
+  "scene_duration_s": 4,
+  "narration": "Close-up camera images were taken of both.",
+  "visual_brief": "MAHLI colour close-up of a Gale rock surface, sharp",
   "purpose": "explain",
-  "nasa_query": "Mars orbit colour flyover",
+  "nasa_query": "Curiosity MAHLI close-up",
   "candidates": [
     {
       "index": 0,
       "file": "bolumler/2026-12-07-curiosity-s-field-of-honeycomb-textured-polygons-o/adaylar/scene_043/aday_0.jpg",
-      "nasa_id": "ksc_080805_mro_smrekar7",
-      "title": "KSC-05-S-00256",
-      "center": "KSC",
-      "date": "2005-08-18",
-      "description": "Pawan from Sharjah: The spectrometers on MER-A and B split the visible light into many colors which identify minerals. How is the spectrometer on the MRO different from the ones on the two rovers? Okay. Yeah, on the rovers there are actually three different spectrometers looking at a whole bunch of ",
+      "nasa_id": "201408050016HQ",
+      "title": "Mars Up Close",
+      "center": "HQ",
+      "date": "2014-08-05",
+      "description": "Ken Edgett, principal investigator, MAHLI Camera, Mars Exploration Program, discusses what we’ve learned from Curiosity and the other Mars rovers during a “Mars Up Close” panel discussion, Tuesday, August 5, 2014, at the National Geographic Society headquarters in Washington. Photo Credit: (NASA/Bil",
       "links": [
-        "https://images-assets.nasa.gov/video/ksc_080805_mro_smrekar7/ksc_080805_mro_smrekar7~small.jpg",
-        "https://images-assets.nasa.gov/video/ksc_080805_mro_smrekar7/ksc_080805_mro_smrekar7~thumb.jpg"
+        "https://images-assets.nasa.gov/image/201408050016HQ/201408050016HQ~medium.jpg",
+        "https://images-assets.nasa.gov/image/201408050016HQ/201408050016HQ~small.jpg",
+        "https://images-assets.nasa.gov/image/201408050016HQ/201408050016HQ~thumb.jpg",
+        "https://images-assets.nasa.gov/image/201408050016HQ/201408050016HQ~large.jpg",
+        "https://images-assets.nasa.gov/image/201408050016HQ/201408050016HQ~orig.tif"
       ],
-      "media": "video",
-      "source": "nasa-video",
-      "mp4": [
-        "http://images-assets.nasa.gov/video/ksc_080805_mro_smrekar7/ksc_080805_mro_smrekar7~mobile.mp4",
-        "http://images-assets.nasa.gov/video/ksc_080805_mro_smrekar7/ksc_080805_mro_smrekar7~preview.mp4",
-        "http://images-assets.nasa.gov/video/ksc_080805_mro_smrekar7/ksc_080805_mro_smrekar7~orig.mp4"
-      ],
-      "duration_s": 102.6,
-      "width": 320,
-      "height": 212
+      "media": "photo",
+      "source": "nasa"
     },
     {
       "index": 1,
       "file": "bolumler/2026-12-07-curiosity-s-field-of-honeycomb-textured-polygons-o/adaylar/scene_043/aday_1.jpg",
-      "nasa_id": "ksc_080805_mro_smrekar13",
-      "title": "KSC-05-S-00262",
-      "center": "KSC",
-      "date": "2005-08-18",
-      "description": "Ifikratis from Athens: Are there any concerns for the deploying of the SHARAD radar as there were for the Mars Express MARSIS? Also, I would like to know if the SHARAD would be better in terms of depth and quality measurements than the Mars Express Orbiter. Okay. Well, the two instruments are both b",
+      "nasa_id": "201408050015HQ",
+      "title": "Mars Up Close",
+      "center": "HQ",
+      "date": "2014-08-05",
+      "description": "Ken Edgett, principal investigator, MAHLI Camera, Mars Exploration Program, discusses what we’ve learned from Curiosity and the other Mars rovers during a “Mars Up Close” panel discussion, Tuesday, August 5, 2014, at the National Geographic Society headquarters in Washington. Photo Credit: (NASA/Bil",
       "links": [
-        "https://images-assets.nasa.gov/video/ksc_080805_mro_smrekar13/ksc_080805_mro_smrekar13~small.jpg",
-        "https://images-assets.nasa.gov/video/ksc_080805_mro_smrekar13/ksc_080805_mro_smrekar13~thumb.jpg"
+        "https://images-assets.nasa.gov/image/201408050015HQ/201408050015HQ~medium.jpg",
+        "https://images-assets.nasa.gov/image/201408050015HQ/201408050015HQ~small.jpg",
+        "https://images-assets.nasa.gov/image/201408050015HQ/201408050015HQ~thumb.jpg",
+        "https://images-assets.nasa.gov/image/201408050015HQ/201408050015HQ~large.jpg",
+        "https://images-assets.nasa.gov/image/201408050015HQ/201408050015HQ~orig.tif"
       ],
-      "media": "video",
-      "source": "nasa-video",
-      "mp4": [
-        "http://images-assets.nasa.gov/video/ksc_080805_mro_smrekar13/ksc_080805_mro_smrekar13~mobile.mp4",
-        "http://images-assets.nasa.gov/video/ksc_080805_mro_smrekar13/ksc_080805_mro_smrekar13~preview.mp4",
-        "http://images-assets.nasa.gov/video/ksc_080805_mro_smrekar13/ksc_080805_mro_smrekar13~orig.mp4"
-      ],
-      "duration_s": 145.8,
-      "width": 320,
-      "height": 212
+      "media": "photo",
+      "source": "nasa"
     },
     {
       "index": 2,
       "file": "bolumler/2026-12-07-curiosity-s-field-of-honeycomb-textured-polygons-o/adaylar/scene_043/aday_2.jpg",
-      "nasa_id": "SVS-10757",
-      "title": "Intro to LIDAR 3D",
-      "center": "NASA SVS",
-      "date": "2011-04-14",
-      "description": "Want to know the 3D shape of terrain on another planet? Want to study the height and density of Earth's forests? An amazing tool called LIDAR can help. Learn more in this video!This video is presented in stereoscopic 3D for those who can view it. We've included left and right eye clips, a side-by-si",
+      "nasa_id": "PIA25828",
+      "title": "Curiosity Finds a Book-Like Rock",
+      "center": "JPL",
+      "date": "2023-05-08",
+      "description": "NASA's Curiosity Mars rover took this close-up view of a rock nicknamed \"Terra Firme\" that looks like the open pages of a book, on April 15, 2023, the 3,800th Martian day, or sol, of the mission, using the Mars Hand Lens Imager (MAHLI) on the end of its robotic arm. The rock is about an inch across ",
       "links": [
-        "https://svs.gsfc.nasa.gov/vis/a010000/a010700/a010757/lidar_3D_left_ipod_lg.00577_print.jpg"
+        "https://images-assets.nasa.gov/image/PIA25828/PIA25828~medium.jpg",
+        "https://images-assets.nasa.gov/image/PIA25828/PIA25828~small.jpg",
+        "https://images-assets.nasa.gov/image/PIA25828/PIA25828~thumb.jpg",
+        "https://images-assets.nasa.gov/image/PIA25828/PIA25828~orig.jpg"
       ],
-      "media": "video",
-      "source": "svs",
-      "video_url": "https://svs.gsfc.nasa.gov/vis/a010000/a010700/a010757/lidar_3D_left_nasacast.mp4",
-      "duration_s": 126.2,
-      "width": 320,
-      "height": 240,
-      "credit_line": "NASA's Scientific Visualization Studio",
-      "page": "https://svs.gsfc.nasa.gov/10757/"
+      "media": "photo",
+      "source": "nasa"
     },
     {
       "index": 3,
       "file": "bolumler/2026-12-07-curiosity-s-field-of-honeycomb-textured-polygons-o/adaylar/scene_043/aday_3.jpg",
-      "nasa_id": "SVS-648",
-      "title": "Polar Lander Landing Site (Curved Box) (False Color)",
-      "center": "NASA SVS",
-      "date": "1999-05-24",
-      "description": "Flyover of Mars Polar Lander landing site with false color texture || a000648.00010_print.png (720x480) [497.8 KB] || a000648_thm.png (80x40) [4.1 KB] || a000648_pre.jpg (320x238) [7.6 KB] || a000648_pre_searchweb.jpg (320x180) [59.1 KB] || a000648.webmhd.webm (960x540) [2.7 MB] || a000648.dv (720x4",
+      "nasa_id": "PIA26308",
+      "title": "Curiosity Views Rock Made of Sulfur at 'Snow Lake'",
+      "center": "JPL",
+      "date": "2024-07-18",
+      "description": "NASA's Curiosity Mars rover captured this close-up image of a rock nicknamed \"Snow Lake\" on June 8, 2024, the 4,209th Martian day, or sol, of the mission. The image was captured by Curiosity's Mars Hand Lens Imager (MAHLI), a camera on the end of the rover's robotic arm. Nine days before this image ",
       "links": [
-        "https://svs.gsfc.nasa.gov/vis/a000000/a000600/a000648/a000648_pre.jpg"
+        "https://images-assets.nasa.gov/image/PIA26308/PIA26308~medium.jpg",
+        "https://images-assets.nasa.gov/image/PIA26308/PIA26308~small.jpg",
+        "https://images-assets.nasa.gov/image/PIA26308/PIA26308~thumb.jpg",
+        "https://images-assets.nasa.gov/image/PIA26308/PIA26308~orig.jpg"
       ],
-      "media": "video",
-      "source": "svs",
-      "video_url": "https://svs.gsfc.nasa.gov/vis/a000000/a000600/a000648/a000648.mp4",
-      "duration_s": 15.0,
-      "width": 640,
-      "height": 480,
-      "credit_line": "NASA's Scientific Visualization Studio",
-      "page": "https://svs.gsfc.nasa.gov/648/"
+      "media": "photo",
+      "source": "nasa"
     },
     {
       "index": 4,
       "file": "bolumler/2026-12-07-curiosity-s-field-of-honeycomb-textured-polygons-o/adaylar/scene_043/aday_4.jpg",
-      "nasa_id": "PIA04802",
-      "title": "Mars Express, Artist Concept",
-      "center": "JPL",
-      "date": "2003-10-22",
-      "description": "The European Space Agency Mars Express spacecraft is depicted in orbit around Mars in this artist concept illustration. The spacecraft was launched June 2, 2003, from Baikonur, Kazakhstan, on a journey to arrive at Mars in December 2003. http://photojournal.jpl.nasa.gov/catalog/PIA04802",
+      "nasa_id": "msl_4745_mahli",
+      "title": "MAHLI close-up sol 4745: polygons in the hollow",
+      "center": "NASA",
+      "date": "",
+      "description": "MAHLI colour close-up of polygonal rock",
       "links": [
-        "https://images-assets.nasa.gov/image/PIA04802/PIA04802~medium.jpg",
-        "https://images-assets.nasa.gov/image/PIA04802/PIA04802~small.jpg",
-        "https://images-assets.nasa.gov/image/PIA04802/PIA04802~thumb.jpg",
-        "https://images-assets.nasa.gov/image/PIA04802/PIA04802~large.jpg",
-        "https://images-assets.nasa.gov/image/PIA04802/PIA04802~orig.jpg"
+        "https://assets.science.nasa.gov/dynamicimage/assets/science/missions/msl/2025/curiosity-rover-updates/december/https___mars.nasa.gov_msl-raw-images_msss_04745_mhli_4745MH0001900011703035C00_DXXX.jpg"
       ],
+      "full_url": "https://assets.science.nasa.gov/dynamicimage/assets/science/missions/msl/2025/curiosity-rover-updates/december/https___mars.nasa.gov_msl-raw-images_msss_04745_mhli_4745MH0001900011703035C00_DXXX.jpg",
       "media": "photo",
-      "source": "nasa"
+      "source": "science.nasa.gov (hand-added)",
+      "credit_line": "NASA/JPL-Caltech/MSSS",
+      "page": "https://science.nasa.gov/blog/curiosity-blog-sols-4743-4749-polygons-in-the-hollow/",
+      "label": "",
+      "license": "public domain (NASA)"
     },
     {
       "index": 5,
       "file": "bolumler/2026-12-07-curiosity-s-field-of-honeycomb-textured-polygons-o/adaylar/scene_043/aday_5.jpg",
-      "nasa_id": "PIA07944",
-      "title": "Mars Express Seen by Mars Global Surveyor",
-      "center": "JPL",
-      "date": "2005-05-19",
-      "description": "This picture of the European Space Agency Mars Express spacecraft by the Mars Orbiter Camera on NASA Mars Global Surveyor is from the first successful imaging of any spacecraft orbiting Mars taken by another spacecraft orbiting Mars.",
-      "links": [
-        "https://images-assets.nasa.gov/image/PIA07944/PIA07944~thumb.jpg",
-        "https://images-assets.nasa.gov/image/PIA07944/PIA07944~orig.jpg"
-      ],
-      "media": "photo",
-      "source": "nasa"
-    },
-    {
-      "index": 6,
-      "file": "bolumler/2026-12-07-curiosity-s-field-of-honeycomb-textured-polygons-o/adaylar/scene_043/aday_6.jpg",
-      "nasa_id": "PIA25988",
-      "title": "PIA25988 HiRISE: sedimentary fan in southeast Gale crater (orbit)",
+      "nasa_id": "PIA26697",
+      "title": "PIA26697 Curiosity studies nodules on boxwork formations",
       "center": "NASA",
       "date": "",
       "description": "",
       "links": [
-        "https://assets.science.nasa.gov/dynamicimage/assets/science/psd/photojournal/pia/pia25/pia25988/PIA25988.jpg"
+        "https://assets.science.nasa.gov/content/dam/science/psd/photojournal/pia/pia26/pia26697/PIA26697.jpg"
       ],
-      "full_url": "https://assets.science.nasa.gov/dynamicimage/assets/science/psd/photojournal/pia/pia25/pia25988/PIA25988.jpg",
+      "full_url": "https://assets.science.nasa.gov/content/dam/science/psd/photojournal/pia/pia26/pia26697/PIA26697.jpg",
       "media": "photo",
       "source": "science.nasa.gov (hand-added)",
-      "credit_line": "NASA/JPL-Caltech/University of Arizona",
-      "page": "https://science.nasa.gov/photojournal/a-sedimentary-fan-in-southeast-gale-crater/",
+      "credit_line": "NASA/JPL-Caltech/MSSS",
+      "page": "https://science.nasa.gov/photojournal/curiosity-studies-nodules-on-boxwork-formations/",
       "label": null,
       "license": "public domain (NASA)"
     }

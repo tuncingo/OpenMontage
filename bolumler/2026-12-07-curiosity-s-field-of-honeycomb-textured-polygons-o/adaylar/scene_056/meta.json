@@ -1,0 +1,68 @@
+{
+  "scene_id": 56,
+  "media": "photo",
+  "scene_duration_s": 8,
+  "narration": "I could find no paper on this field yet, only NASA releases, image captions and the team's own blog.",
+  "visual_brief": "Bright Mastcam crop of the polygon field with a slow pan, plain and honest",
+  "purpose": "evidence",
+  "nasa_query": "Curiosity polygon field Mastcam",
+  "candidates": [
+    {
+      "index": 0,
+      "file": "bolumler/2026-12-07-curiosity-s-field-of-honeycomb-textured-polygons-o/adaylar/scene_056/aday_0.jpg",
+      "nasa_id": "PIA26729",
+      "title": "PIA26729 Curiosity Mastcam panorama of the polygon field (sols 4930-4931)",
+      "center": "NASA",
+      "date": "",
+      "description": "340 Mastcam frames, polygon field, Valle Grande area",
+      "links": [
+        "https://assets.science.nasa.gov/content/dam/science/psd/photojournal/pia/pia26/pia26729/PIA26729.png"
+      ],
+      "full_url": "https://assets.science.nasa.gov/content/dam/science/psd/photojournal/pia/pia26/pia26729/PIA26729.png",
+      "media": "photo",
+      "source": "science.nasa.gov (hand-added)",
+      "credit_line": "NASA/JPL-Caltech/MSSS",
+      "page": "https://science.nasa.gov/photojournal/nasas-curiosity-discovers-a-field-of-martian-polygons/",
+      "label": "",
+      "license": "public domain (NASA)"
+    },
+    {
+      "index": 1,
+      "file": "bolumler/2026-12-07-curiosity-s-field-of-honeycomb-textured-polygons-o/adaylar/scene_056/aday_1.jpg",
+      "nasa_id": "PIA26729_figA",
+      "title": "PIA26729 figure A: close crop of polygons",
+      "center": "NASA",
+      "date": "",
+      "description": "Crop of the polygon panorama",
+      "links": [
+        "https://assets.science.nasa.gov/content/dam/science/psd/photojournal/pia/pia26/pia26729/figures/PIA26729_figA.png"
+      ],
+      "full_url": "https://assets.science.nasa.gov/content/dam/science/psd/photojournal/pia/pia26/pia26729/figures/PIA26729_figA.png",
+      "media": "photo",
+      "source": "science.nasa.gov (hand-added)",
+      "credit_line": "NASA/JPL-Caltech/MSSS",
+      "page": "https://science.nasa.gov/photojournal/nasas-curiosity-discovers-a-field-of-martian-polygons/",
+      "label": "",
+      "license": "public domain (NASA)"
+    },
+    {
+      "index": 2,
+      "file": "bolumler/2026-12-07-curiosity-s-field-of-honeycomb-textured-polygons-o/adaylar/scene_056/aday_2.jpg",
+      "nasa_id": "PIA26410",
+      "title": "PIA26410 Curiosity's view within Gediz Vallis channel",
+      "center": "NASA",
+      "date": "",
+      "description": "",
+      "links": [
+        "https://assets.science.nasa.gov/content/dam/science/psd/photojournal/pia/pia26/pia26410/PIA26410.jpg"
+      ],
+      "full_url": "https://assets.science.nasa.gov/content/dam/science/psd/photojournal/pia/pia26/pia26410/PIA26410.jpg",
+      "media": "photo",
+      "source": "science.nasa.gov (hand-added)",
+      "credit_line": "NASA/JPL-Caltech/MSSS",
+      "page": "https://science.nasa.gov/photojournal/curiositys-view-within-gediz-vallis-channel/",
+      "label": null,
+      "license": "public domain (NASA)"
+    }
+  ]
+}

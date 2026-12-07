@@ -2,146 +2,594 @@
  "selections": [
   {
    "scene_id": 1,
-   "chosen": 1,
-   "focus_x": 0.45,
-   "fit_score": 8,
-   "reason": "PIA26729 figA kırpması poligon zeminini yakın ve net gösteriyor; kanca sahnesi için parlak, dokulu bir seçim.",
-   "issues": [
-    "Sol alt köşede robotun güverte parçası ve kısmi 'SITY' yazısı görünüyor; kırpmada dikkat edilmeli."
-   ],
-   "note": "Parlaklık orta-yüksek, doku çok güçlü, turuncu-kahve ama dokulu; ilk kare için uygun."
+   "chosen": 2,
+   "focus_x": 0.5,
+   "fit_score": 7,
+   "reason": "Revizyon ataması (atama.json)",
+   "issues": [],
+   "note": "msl_4932_mcam_b"
   },
   {
    "scene_id": 2,
-   "chosen": 5,
+   "chosen": 0,
    "focus_x": 0.5,
-   "fit_score": 6,
-   "reason": "Board override: real NASA image PIA26726_b (resolution/shape fix)",
-   "issues": [
-    "Gerçek görsellerde ardışık üç tek tonlu (kahve) resim riski; renkli Mars küresi AI ile üretilmeli.",
-    "SVS Road Trip klibi 960x540 olduğu için 1280x720 şartını karşılamıyor."
-   ],
-   "note": "Komşu sahneler (1 ve 3) kahverengi; bu sahne renkli bir küre ile kırılmalı. [override: real image replaces -1/duplicate]"
+   "fit_score": 7,
+   "reason": "Revizyon ataması (atama.json)",
+   "issues": [],
+   "note": "PIA26729"
   },
   {
    "scene_id": 3,
    "chosen": 0,
    "focus_x": 0.5,
    "fit_score": 7,
-   "reason": "PIA26729 tam panoraması poligon alanının genişliğini gösteriyor ve yavaş pan için uygun.",
-   "issues": [
-    "Siyah kenarlar var (panorama dikdörtgen değil); ton bej-kahve, parlaklık orta."
-   ],
-   "note": "Parlaklık orta, doku iyi, ton kahverengi-bej; tek tonlu ama gri/beyaz cam değil."
+   "reason": "Revizyon ataması (atama.json)",
+   "issues": [],
+   "note": "SVS-31343",
+   "start_s": 5
   },
   {
    "scene_id": 4,
-   "chosen": 1,
+   "chosen": 0,
    "focus_x": 0.5,
-   "fit_score": 6,
-   "reason": "Board override: real NASA image msl_4827_mahli (no AI, no placeholder)",
-   "issues": [
-    "Bulutsu Mars konusuyla ilgisiz; ölçek grafiği (golf topu/tenis topu) AI ile üretilmeli."
-   ],
-   "note": "Renkli ama konu dışı; bu sahne grafik ağırlıklı. [override: real image replaces -1/duplicate]"
+   "fit_score": 7,
+   "reason": "Revizyon ataması (atama.json)",
+   "issues": [],
+   "note": "PIA26729"
   },
   {
    "scene_id": 5,
-   "chosen": 0,
+   "chosen": 2,
    "focus_x": 0.5,
-   "fit_score": 6,
-   "reason": "JPL 4K klibi Curiosity'nin Mount Sharp çevresindeki kaya alanlarını parlak ve dokulu gösteriyor; geçiş sahnesi için uygun, ancak 'sürüş' değil yüzey turu.",
-   "issues": [
-    "Klibin tamamında sunucu/anlatıcı görünüp görünmediği önizlemeden doğrulanamadı; başlangıçta kontrol edilmeli.",
-    "Araç sürüşü yerine kaya alanı gösteriyor."
-   ],
-   "note": "Parlaklık yüksek, doku güçlü, gri-mavi-bej tonları; kahverengi dizisini kırıyor.",
-   "start_s": 14
+   "fit_score": 7,
+   "reason": "Revizyon ataması (atama.json)",
+   "issues": [],
+   "note": "PIA16032"
   },
   {
    "scene_id": 6,
-   "chosen": 0,
-   "focus_x": 0.62,
-   "fit_score": 8,
-   "reason": "PIA26730 Miraflores tepesi net, parlak ve dokulu; konu sahnesi (6 m yüksekliğindeki kumlu tepe) ile birebir örtüşüyor.",
-   "issues": [
-    "Ev silueti ölçek grafiği olarak eklenmeli ve 'Illustration' etiketi konmalı (grafik, fotoğraf değil)."
-   ],
-   "note": "Parlaklık ve doku iyi; kahverengi ama koyu kayalar ve kum tonları ile çeşitli."
+   "chosen": 1,
+   "focus_x": 0.5,
+   "fit_score": 7,
+   "reason": "Revizyon ataması (atama.json)",
+   "issues": [],
+   "note": "msl_4827_mahli"
   },
   {
    "scene_id": 7,
-   "chosen": 2,
+   "chosen": 0,
    "focus_x": 0.5,
-   "fit_score": 4,
-   "reason": "Hareketli bir Mars uçuşu klibi yok; PIA23179 yol haritası 3D görüntüsü en az kötü aday ama tek tonlu sepya ve bir fotoğraf olarak kullanılacak.",
-   "issues": [
-    "Sepya tek tonlu; sahne hareketli klip istiyor, zoom/pan ile canlı tutulmalı.",
-    "Gün batımı klibi (SVS-11875) yarı Dünya gün batımı içerdiği ve Mars yarısı gri olduğu için reddedildi.",
-    "Hava aletleri klibi (SVS-11859) büyük başlık metni taşıdığı için reddedildi."
-   ],
-   "note": "Parlaklık orta; tek tonlu sepya; komşu sahne 6 kahverengi, sahne 8 AI ile kırılıyor."
+   "fit_score": 7,
+   "reason": "Revizyon ataması (atama.json)",
+   "issues": [],
+   "note": "JPL-20210816-MSLf-0001-2160",
+   "start_s": 28
   },
   {
    "scene_id": 8,
-   "chosen": 2,
+   "chosen": 7,
    "focus_x": 0.5,
-   "fit_score": 6,
-   "reason": "Board override: real NASA image msl_4928_ncam (no AI, no placeholder)",
-   "issues": [
-    "Gri harita metin etiketli ve cam gibi düz; çizim gerçek görüntü değil.",
-    "AI görseli: Mount Sharp'ın uzaktan pürüzsüz görünümü, 'Context' etiketiyle."
-   ],
-   "note": "Gri/tek tonlu adaylar reddedildi; AI görseli doku kırıcı olarak kullanılmalı. [override: real image replaces -1/duplicate]"
+   "fit_score": 7,
+   "reason": "Revizyon ataması (atama.json)",
+   "issues": [],
+   "note": "PIA16099"
   },
   {
    "scene_id": 9,
-   "chosen": 1,
+   "chosen": 0,
    "focus_x": 0.5,
-   "fit_score": 8,
-   "reason": "Board override: real NASA image msl_4745_mahli",
-   "issues": [
-    "Siyah kenar ve mozaik dikişleri var; kırpma ile düzeltilebilir."
-   ],
-   "note": "Parlaklık iyi, doku çok güçlü; kırmızımsı-kahve ama çatlaklı dokuyla çeşitli."
+   "fit_score": 7,
+   "reason": "Revizyon ataması (atama.json)",
+   "issues": [],
+   "note": "PIA26730"
   },
   {
    "scene_id": 10,
-   "chosen": 6,
-   "focus_x": 0.62,
-   "fit_score": 5,
-   "reason": "Mars Reconnaissance Orbiter klibi yok; PIA07242 yörünge sanatçı çizimi Mars yüzeyi ve kutup buzlarıyla konuya en yakın seçenek, fotoğraf yedeği olarak kullanılacak.",
-   "issues": [
-    "Sanatçı çizimi: ekranda 'Illustration' etiketi zorunlu.",
-    "Artemis II (SVS-20412) klibi Dünya-Ay yörüngesini gösteriyor, Mars değil; reddedildi.",
-    "KSC-05 klibi 320x212 ve metin/logo kartı; reddedildi.",
-    "Rüzgar klibi (SVS 'How Scientists Study Wind') şematik ve Mars MRO değil; reddedildi."
-   ],
-   "note": "Parlaklık ve renk iyi (turuncu Mars, beyaz kutup); sahne 9 ile sahne 11 arasında tonu kırıyor."
+   "chosen": 1,
+   "focus_x": 0.5,
+   "fit_score": 7,
+   "reason": "Revizyon ataması (atama.json)",
+   "issues": [],
+   "note": "PIA26477"
   },
   {
    "scene_id": 11,
-   "chosen": 1,
+   "chosen": 4,
    "focus_x": 0.5,
-   "fit_score": 9,
-   "reason": "Mastcam sol 4932 karesi bal peteği görünümünü net ve dokulu veriyor; sahnenin 'bal peteği' iddiası için en güçlü görsel.",
-   "issues": [
-    "Gri-mor tonlu ama dokulu; düz gri cam değil, yine de renk artırımı (en fazla +15%) yapılabilir."
-   ],
-   "note": "Parlaklık orta-yüksek, doku çok güçlü; gri ton önceki kahverengi sahneyi kırıyor."
+   "fit_score": 7,
+   "reason": "Revizyon ataması (atama.json)",
+   "issues": [],
+   "note": "PIA26210"
   },
   {
    "scene_id": 12,
+   "chosen": 2,
+   "focus_x": 0.5,
+   "fit_score": 7,
+   "reason": "Revizyon ataması (atama.json)",
+   "issues": [],
+   "note": "msl_4928_ncam"
+  },
+  {
+   "scene_id": 13,
+   "chosen": 3,
+   "focus_x": 0.5,
+   "fit_score": 7,
+   "reason": "Revizyon ataması (atama.json)",
+   "issues": [],
+   "note": "PIA26693"
+  },
+  {
+   "scene_id": 14,
+   "chosen": 1,
+   "focus_x": 0.5,
+   "fit_score": 7,
+   "reason": "Revizyon ataması (atama.json)",
+   "issues": [],
+   "note": "msl_4745_mahli"
+  },
+  {
+   "scene_id": 15,
+   "chosen": 6,
+   "focus_x": 0.5,
+   "fit_score": 7,
+   "reason": "Revizyon ataması (atama.json)",
+   "issues": [],
+   "note": "PIA07242"
+  },
+  {
+   "scene_id": 16,
+   "chosen": 3,
+   "focus_x": 0.5,
+   "fit_score": 7,
+   "reason": "Revizyon ataması (atama.json)",
+   "issues": [],
+   "note": "PIA25828"
+  },
+  {
+   "scene_id": 17,
+   "chosen": 4,
+   "focus_x": 0.5,
+   "fit_score": 7,
+   "reason": "Revizyon ataması (atama.json)",
+   "issues": [],
+   "note": "PIA20169"
+  },
+  {
+   "scene_id": 18,
+   "chosen": 8,
+   "focus_x": 0.5,
+   "fit_score": 7,
+   "reason": "Revizyon ataması (atama.json)",
+   "issues": [],
+   "note": "PIA21261"
+  },
+  {
+   "scene_id": 19,
+   "chosen": 3,
+   "focus_x": 0.5,
+   "fit_score": 7,
+   "reason": "Revizyon ataması (atama.json)",
+   "issues": [],
+   "note": "PIA19083"
+  },
+  {
+   "scene_id": 20,
    "chosen": 7,
    "focus_x": 0.5,
-   "fit_score": 6,
-   "reason": "Board override: real NASA image PIA26754 (no AI, no placeholder)",
-   "issues": [
-    "Perseverance paraşüt karesi konuyla ilgisiz.",
-    "'First Sounds from Mars' klipleri büyük başlık metni taşıyor.",
-    "Kontrol odası ve Times Square görüntüleri insan ağırlıklı/alakasız."
-   ],
-   "note": "Renkli ama konu dışı; AI görseli çokgen kırık zemini göstermeli. [override: real image replaces -1/duplicate]"
+   "fit_score": 7,
+   "reason": "Revizyon ataması (atama.json)",
+   "issues": [],
+   "note": "PIA16105"
+  },
+  {
+   "scene_id": 21,
+   "chosen": 7,
+   "focus_x": 0.5,
+   "fit_score": 7,
+   "reason": "Revizyon ataması (atama.json)",
+   "issues": [],
+   "note": "SVS-11592",
+   "start_s": 10
+  },
+  {
+   "scene_id": 22,
+   "chosen": 6,
+   "focus_x": 0.5,
+   "fit_score": 7,
+   "reason": "Revizyon ataması (atama.json)",
+   "issues": [],
+   "note": "PIA21262"
+  },
+  {
+   "scene_id": 23,
+   "chosen": 6,
+   "focus_x": 0.5,
+   "fit_score": 7,
+   "reason": "Revizyon ataması (atama.json)",
+   "issues": [],
+   "note": "PIA19080"
+  },
+  {
+   "scene_id": 24,
+   "chosen": 0,
+   "focus_x": 0.5,
+   "fit_score": 7,
+   "reason": "Revizyon ataması (atama.json)",
+   "issues": [],
+   "note": "PIA21263"
+  },
+  {
+   "scene_id": 25,
+   "chosen": 1,
+   "focus_x": 0.5,
+   "fit_score": 7,
+   "reason": "Revizyon ataması (atama.json)",
+   "issues": [],
+   "note": "PIA25915_figA"
+  },
+  {
+   "scene_id": 26,
+   "chosen": 0,
+   "focus_x": 0.5,
+   "fit_score": 7,
+   "reason": "Revizyon ataması (atama.json)",
+   "issues": [],
+   "note": "PIA25915"
+  },
+  {
+   "scene_id": 27,
+   "chosen": 3,
+   "focus_x": 0.5,
+   "fit_score": 7,
+   "reason": "Revizyon ataması (atama.json)",
+   "issues": [],
+   "note": "PIA17596"
+  },
+  {
+   "scene_id": 28,
+   "chosen": 9,
+   "focus_x": 0.5,
+   "fit_score": 7,
+   "reason": "Revizyon ataması (atama.json)",
+   "issues": [],
+   "note": "PIA21256"
+  },
+  {
+   "scene_id": 29,
+   "chosen": 10,
+   "focus_x": 0.5,
+   "fit_score": 7,
+   "reason": "Revizyon ataması (atama.json)",
+   "issues": [],
+   "note": "PIA26403"
+  },
+  {
+   "scene_id": 30,
+   "chosen": 7,
+   "focus_x": 0.5,
+   "fit_score": 7,
+   "reason": "Revizyon ataması (atama.json)",
+   "issues": [],
+   "note": "PIA23581"
+  },
+  {
+   "scene_id": 31,
+   "chosen": 5,
+   "focus_x": 0.5,
+   "fit_score": 7,
+   "reason": "Revizyon ataması (atama.json)",
+   "issues": [],
+   "note": "PIA25357"
+  },
+  {
+   "scene_id": 32,
+   "chosen": 4,
+   "focus_x": 0.5,
+   "fit_score": 7,
+   "reason": "Revizyon ataması (atama.json)",
+   "issues": [],
+   "note": "PIA26044"
+  },
+  {
+   "scene_id": 33,
+   "chosen": 7,
+   "focus_x": 0.5,
+   "fit_score": 7,
+   "reason": "Revizyon ataması (atama.json)",
+   "issues": [],
+   "note": "PIA24385"
+  },
+  {
+   "scene_id": 34,
+   "chosen": 1,
+   "focus_x": 0.5,
+   "fit_score": 7,
+   "reason": "Revizyon ataması (atama.json)",
+   "issues": [],
+   "note": "SVS-11442",
+   "start_s": 10
+  },
+  {
+   "scene_id": 35,
+   "chosen": 1,
+   "focus_x": 0.5,
+   "fit_score": 7,
+   "reason": "Revizyon ataması (atama.json)",
+   "issues": [],
+   "note": "PIA21043"
+  },
+  {
+   "scene_id": 36,
+   "chosen": 4,
+   "focus_x": 0.5,
+   "fit_score": 7,
+   "reason": "Revizyon ataması (atama.json)",
+   "issues": [],
+   "note": "PIA18609"
+  },
+  {
+   "scene_id": 37,
+   "chosen": 7,
+   "focus_x": 0.5,
+   "fit_score": 7,
+   "reason": "Revizyon ataması (atama.json)",
+   "issues": [],
+   "note": "PIA26516"
+  },
+  {
+   "scene_id": 38,
+   "chosen": 4,
+   "focus_x": 0.5,
+   "fit_score": 7,
+   "reason": "Revizyon ataması (atama.json)",
+   "issues": [],
+   "note": "JPL-20200303-MSLf-0001-Curiosity Rover Snaps Billion Pixel Panorama",
+   "start_s": 8
+  },
+  {
+   "scene_id": 39,
+   "chosen": 4,
+   "focus_x": 0.5,
+   "fit_score": 7,
+   "reason": "Revizyon ataması (atama.json)",
+   "issues": [],
+   "note": "PIA26696"
+  },
+  {
+   "scene_id": 40,
+   "chosen": 1,
+   "focus_x": 0.5,
+   "fit_score": 7,
+   "reason": "Revizyon ataması (atama.json)",
+   "issues": [],
+   "note": "PIA21252"
+  },
+  {
+   "scene_id": 41,
+   "chosen": 3,
+   "focus_x": 0.5,
+   "fit_score": 7,
+   "reason": "Revizyon ataması (atama.json)",
+   "issues": [],
+   "note": "PIA26637"
+  },
+  {
+   "scene_id": 42,
+   "chosen": 2,
+   "focus_x": 0.5,
+   "fit_score": 7,
+   "reason": "Revizyon ataması (atama.json)",
+   "issues": [],
+   "note": "PIA26638"
+  },
+  {
+   "scene_id": 43,
+   "chosen": 3,
+   "focus_x": 0.5,
+   "fit_score": 7,
+   "reason": "Revizyon ataması (atama.json)",
+   "issues": [],
+   "note": "PIA26308"
+  },
+  {
+   "scene_id": 44,
+   "chosen": 5,
+   "focus_x": 0.5,
+   "fit_score": 7,
+   "reason": "Revizyon ataması (atama.json)",
+   "issues": [],
+   "note": "PIA21251"
+  },
+  {
+   "scene_id": 45,
+   "chosen": 5,
+   "focus_x": 0.5,
+   "fit_score": 7,
+   "reason": "Revizyon ataması (atama.json)",
+   "issues": [],
+   "note": "PIA20267"
+  },
+  {
+   "scene_id": 46,
+   "chosen": 4,
+   "focus_x": 0.5,
+   "fit_score": 7,
+   "reason": "Revizyon ataması (atama.json)",
+   "issues": [],
+   "note": "PIA22326"
+  },
+  {
+   "scene_id": 47,
+   "chosen": 7,
+   "focus_x": 0.5,
+   "fit_score": 7,
+   "reason": "Revizyon ataması (atama.json)",
+   "issues": [],
+   "note": "PIA25917"
+  },
+  {
+   "scene_id": 48,
+   "chosen": 7,
+   "focus_x": 0.5,
+   "fit_score": 7,
+   "reason": "Revizyon ataması (atama.json)",
+   "issues": [],
+   "note": "PIA15106"
+  },
+  {
+   "scene_id": 49,
+   "chosen": 5,
+   "focus_x": 0.5,
+   "fit_score": 7,
+   "reason": "Revizyon ataması (atama.json)",
+   "issues": [],
+   "note": "mars2020_zl0_1629"
+  },
+  {
+   "scene_id": 50,
+   "chosen": 9,
+   "focus_x": 0.5,
+   "fit_score": 7,
+   "reason": "Revizyon ataması (atama.json)",
+   "issues": [],
+   "note": "PIA19676"
+  },
+  {
+   "scene_id": 51,
+   "chosen": 3,
+   "focus_x": 0.5,
+   "fit_score": 7,
+   "reason": "Revizyon ataması (atama.json)",
+   "issues": [],
+   "note": "PIA17068"
+  },
+  {
+   "scene_id": 52,
+   "chosen": 7,
+   "focus_x": 0.5,
+   "fit_score": 7,
+   "reason": "Revizyon ataması (atama.json)",
+   "issues": [],
+   "note": "PIA19958"
+  },
+  {
+   "scene_id": 53,
+   "chosen": 6,
+   "focus_x": 0.5,
+   "fit_score": 7,
+   "reason": "Revizyon ataması (atama.json)",
+   "issues": [],
+   "note": "PIA21256_b"
+  },
+  {
+   "scene_id": 54,
+   "chosen": 6,
+   "focus_x": 0.5,
+   "fit_score": 7,
+   "reason": "Revizyon ataması (atama.json)",
+   "issues": [],
+   "note": "PIA26378"
+  },
+  {
+   "scene_id": 55,
+   "chosen": 8,
+   "focus_x": 0.5,
+   "fit_score": 7,
+   "reason": "Revizyon ataması (atama.json)",
+   "issues": [],
+   "note": "PIA20602"
+  },
+  {
+   "scene_id": 56,
+   "chosen": 2,
+   "focus_x": 0.5,
+   "fit_score": 7,
+   "reason": "Revizyon ataması (atama.json)",
+   "issues": [],
+   "note": "PIA26410"
+  },
+  {
+   "scene_id": 57,
+   "chosen": 8,
+   "focus_x": 0.5,
+   "fit_score": 7,
+   "reason": "Revizyon ataması (atama.json)",
+   "issues": [],
+   "note": "SVS-31343",
+   "start_s": 38
+  },
+  {
+   "scene_id": 58,
+   "chosen": 6,
+   "focus_x": 0.5,
+   "fit_score": 7,
+   "reason": "Revizyon ataması (atama.json)",
+   "issues": [],
+   "note": "msl_4745_mahli"
+  },
+  {
+   "scene_id": 59,
+   "chosen": 5,
+   "focus_x": 0.5,
+   "fit_score": 7,
+   "reason": "Revizyon ataması (atama.json)",
+   "issues": [],
+   "note": "PIA16105"
+  },
+  {
+   "scene_id": 60,
+   "chosen": 6,
+   "focus_x": 0.5,
+   "fit_score": 7,
+   "reason": "Revizyon ataması (atama.json)",
+   "issues": [],
+   "note": "PIA20175"
+  },
+  {
+   "scene_id": 61,
+   "chosen": 5,
+   "focus_x": 0.5,
+   "fit_score": 7,
+   "reason": "Revizyon ataması (atama.json)",
+   "issues": [],
+   "note": "PIA26517"
+  },
+  {
+   "scene_id": 62,
+   "chosen": 5,
+   "focus_x": 0.5,
+   "fit_score": 7,
+   "reason": "Revizyon ataması (atama.json)",
+   "issues": [],
+   "note": "PIA23139"
+  },
+  {
+   "scene_id": 63,
+   "chosen": 4,
+   "focus_x": 0.5,
+   "fit_score": 7,
+   "reason": "Revizyon ataması (atama.json)",
+   "issues": [],
+   "note": "PIA26781"
+  },
+  {
+   "scene_id": 64,
+   "chosen": 8,
+   "focus_x": 0.5,
+   "fit_score": 7,
+   "reason": "Revizyon ataması (atama.json)",
+   "issues": [],
+   "note": "PIA19400"
+  },
+  {
+   "scene_id": 65,
+   "chosen": 7,
+   "focus_x": 0.5,
+   "fit_score": 7,
+   "reason": "Revizyon ataması (atama.json)",
+   "issues": [],
+   "note": "msl_4932_mcam_b"
   }
  ]
 }

@@ -1,24 +1,25 @@
 {
   "scene_id": 37,
   "media": "photo",
-  "scene_duration_s": 7.0,
-  "narration": "In November, the team said it expects to learn the composition of those cements.",
-  "visual_brief": "Curiosity SAM or CheMin instrument or drill hole photo, bright",
-  "purpose": "explain",
-  "nasa_query": "Curiosity CheMin SAM instrument",
+  "scene_duration_s": 3.0,
+  "narration": "And it could be some mix of them.",
+  "visual_brief": "Perseverance Mastcam-Z view of Jezero crater delta or rocks, bright and sharp, general Mars context",
+  "purpose": "cutaway",
+  "nasa_query": "Perseverance Mastcam-Z Jezero",
   "candidates": [
     {
       "index": 0,
       "file": "bolumler/2026-12-07-curiosity-s-field-of-honeycomb-textured-polygons-o/adaylar/scene_037/aday_0.jpg",
-      "nasa_id": "PIA16570",
-      "title": "Windblown Sand from the Rocknest Drift",
+      "nasa_id": "PIA25917",
+      "title": "Perseverance Finds a Hollowed-Out Rock",
       "center": "JPL",
-      "date": "2012-12-03",
-      "description": "NASA Mars rover Curiosity acquired close-up views of sands in the Rocknest wind drift to document the nature of the material that the rover scooped, sieved and delivered to the CheMin and SAM instruments in October and November 2012.",
+      "date": "2023-06-29",
+      "description": "NASA's Perseverance Mars rover spotted this hollowed-out rock in Jezero Crater using its Mastcam-Z instrument on June 26, 2023, the 836th Martian day, or sol, of the mission. Wind can erode all sorts of strange shapes by sandblasting rock surfaces over the course of eons. Arizona State University le",
       "links": [
-        "https://images-assets.nasa.gov/image/PIA16570/PIA16570~small.jpg",
-        "https://images-assets.nasa.gov/image/PIA16570/PIA16570~thumb.jpg",
-        "https://images-assets.nasa.gov/image/PIA16570/PIA16570~orig.jpg"
+        "https://images-assets.nasa.gov/image/PIA25917/PIA25917~medium.jpg",
+        "https://images-assets.nasa.gov/image/PIA25917/PIA25917~small.jpg",
+        "https://images-assets.nasa.gov/image/PIA25917/PIA25917~thumb.jpg",
+        "https://images-assets.nasa.gov/image/PIA25917/PIA25917~orig.jpg"
       ],
       "media": "photo",
       "source": "nasa"
@@ -26,17 +27,121 @@
     {
       "index": 1,
       "file": "bolumler/2026-12-07-curiosity-s-field-of-honeycomb-textured-polygons-o/adaylar/scene_037/aday_1.jpg",
-      "nasa_id": "PIA26403",
-      "title": "Curiosity's 42 Drill Holes",
+      "nasa_id": "PIA26475",
+      "title": "Proposed Route of Perseverance's Northern Rim Science Campaign",
       "center": "JPL",
-      "date": "2024-08-27",
-      "description": "NASA's Curiosity Mars rover has collected 42 powderized rock samples with the drill on the end of its robotic arm. This grid shows all 42 holes made by the drill when collecting the samples, from \"John Klein\" (drilled on Feb. 9, 2013, the 182nd Martian day, or sol, of the mission) in the upper left,",
+      "date": "2024-12-12",
+      "description": "NASA's Perseverance Mars rover used its Mastcam-Z camera system to capture this view as it was ascending to the rim of Jezero Crater on Dec. 5, 2024, the 1,349th Martian day, or sol, of the mission. The scene shows just how steep some of the slopes leading to the crater rim can be. Arizona State Uni",
       "links": [
-        "https://images-assets.nasa.gov/image/PIA26403/PIA26403~medium.jpg",
-        "https://images-assets.nasa.gov/image/PIA26403/PIA26403~small.jpg",
-        "https://images-assets.nasa.gov/image/PIA26403/PIA26403~thumb.jpg",
-        "https://images-assets.nasa.gov/image/PIA26403/PIA26403~large.jpg",
-        "https://images-assets.nasa.gov/image/PIA26403/PIA26403~orig.jpg"
+        "https://images-assets.nasa.gov/image/PIA26475/PIA26475~medium.jpg",
+        "https://images-assets.nasa.gov/image/PIA26475/PIA26475~small.jpg",
+        "https://images-assets.nasa.gov/image/PIA26475/PIA26475~thumb.jpg",
+        "https://images-assets.nasa.gov/image/PIA26475/PIA26475~large.jpg",
+        "https://images-assets.nasa.gov/image/PIA26475/PIA26475~orig.jpg"
+      ],
+      "media": "photo",
+      "source": "nasa"
+    },
+    {
+      "index": 2,
+      "file": "bolumler/2026-12-07-curiosity-s-field-of-honeycomb-textured-polygons-o/adaylar/scene_037/aday_2.jpg",
+      "nasa_id": "PIA24546",
+      "title": "Mastcam-Z Views Santa Cruz on Mars",
+      "center": "JPL",
+      "date": "2021-05-11",
+      "description": "NASA's Perseverance Mars rover used its dual-camera Mastcam-Z imager to capture this image of \"Santa Cruz,\" a hill about 1.5 miles (2.5 kilometers) away from the rover, on April 29, 2021, the 68th Martian day, or sol, of the mission. The entire scene is inside of Mars' Jezero Crater; the crater's ri",
+      "links": [
+        "https://images-assets.nasa.gov/image/PIA24546/PIA24546~small.jpg",
+        "https://images-assets.nasa.gov/image/PIA24546/PIA24546~thumb.jpg",
+        "https://images-assets.nasa.gov/image/PIA24546/PIA24546~orig.jpg"
+      ],
+      "media": "photo",
+      "source": "nasa"
+    },
+    {
+      "index": 3,
+      "file": "bolumler/2026-12-07-curiosity-s-field-of-honeycomb-textured-polygons-o/adaylar/scene_037/aday_3.jpg",
+      "nasa_id": "PIA24802",
+      "title": "Perseverance Captures Image of Kodiak",
+      "center": "JPL",
+      "date": "2021-12-13",
+      "description": "This enhanced-color image of Mars' Jezero Crater was taken by the Mastcam-Z instrument aboard NASA's Perseverance rover on April 18, 2021. The foreground flat-topped hill, informally named \"Kodiak,\" is 1.4 miles (2.2 kilometers) from the rover and 820 feet (250 meters) wide. It exposes ancient layer",
+      "links": [
+        "https://images-assets.nasa.gov/image/PIA24802/PIA24802~medium.jpg",
+        "https://images-assets.nasa.gov/image/PIA24802/PIA24802~small.jpg",
+        "https://images-assets.nasa.gov/image/PIA24802/PIA24802~thumb.jpg",
+        "https://images-assets.nasa.gov/image/PIA24802/PIA24802~large.jpg",
+        "https://images-assets.nasa.gov/image/PIA24802/PIA24802~orig.jpg"
+      ],
+      "media": "photo",
+      "source": "nasa"
+    },
+    {
+      "index": 4,
+      "file": "bolumler/2026-12-07-curiosity-s-field-of-honeycomb-textured-polygons-o/adaylar/scene_037/aday_4.jpg",
+      "nasa_id": "PIA16032",
+      "title": "Mount Sharp on the Horizon",
+      "center": "JPL",
+      "date": "2012-08-09",
+      "description": "This is a portion of the first color 360-degree panorama from NASA Curiosity showing the rover a mountain at the center of Gale Crater called Mount Sharp, can be seen in the distance, to the left, beginning to rise up.",
+      "links": [
+        "https://images-assets.nasa.gov/image/PIA16032/PIA16032~small.jpg",
+        "https://images-assets.nasa.gov/image/PIA16032/PIA16032~thumb.jpg",
+        "https://images-assets.nasa.gov/image/PIA16032/PIA16032~orig.jpg"
+      ],
+      "media": "photo",
+      "source": "nasa"
+    },
+    {
+      "index": 5,
+      "file": "bolumler/2026-12-07-curiosity-s-field-of-honeycomb-textured-polygons-o/adaylar/scene_037/aday_5.jpg",
+      "nasa_id": "PIA16101",
+      "title": "Landing Site Panorama, with the Heights of Mount Sharp",
+      "center": "JPL",
+      "date": "2012-08-27",
+      "description": "This color panorama shows a 360-degree view of the landing site of NASA Curiosity rover, including the highest part of Mount Sharp visible to the rover.",
+      "links": [
+        "https://images-assets.nasa.gov/image/PIA16101/PIA16101~medium.jpg",
+        "https://images-assets.nasa.gov/image/PIA16101/PIA16101~small.jpg",
+        "https://images-assets.nasa.gov/image/PIA16101/PIA16101~thumb.jpg",
+        "https://images-assets.nasa.gov/image/PIA16101/PIA16101~large.jpg",
+        "https://images-assets.nasa.gov/image/PIA16101/PIA16101~orig.jpg"
+      ],
+      "media": "photo",
+      "source": "nasa"
+    },
+    {
+      "index": 6,
+      "file": "bolumler/2026-12-07-curiosity-s-field-of-honeycomb-textured-polygons-o/adaylar/scene_037/aday_6.jpg",
+      "nasa_id": "PIA20169",
+      "title": "Rover Track in Sand Sheet Near Martian Sand Dune",
+      "center": "JPL",
+      "date": "2015-12-10",
+      "description": "The rippled surface of the first Martian sand dune ever studied up close fills this view of \"High Dune\" from the Mast Camera (Mastcam) on NASA's Curiosity rover. This site is part of the \"Bagnold Dunes\" field along the northwestern flank of Mount Sharp. The dunes are active, migrating up to about on",
+      "links": [
+        "https://images-assets.nasa.gov/image/PIA20169/PIA20169~medium.jpg",
+        "https://images-assets.nasa.gov/image/PIA20169/PIA20169~small.jpg",
+        "https://images-assets.nasa.gov/image/PIA20169/PIA20169~thumb.jpg",
+        "https://images-assets.nasa.gov/image/PIA20169/PIA20169~large.jpg",
+        "https://images-assets.nasa.gov/image/PIA20169/PIA20169~orig.jpg"
+      ],
+      "media": "photo",
+      "source": "nasa"
+    },
+    {
+      "index": 7,
+      "file": "bolumler/2026-12-07-curiosity-s-field-of-honeycomb-textured-polygons-o/adaylar/scene_037/aday_7.jpg",
+      "nasa_id": "PIA26516",
+      "title": "MARDI Peeks Under Curiosity",
+      "center": "JPL",
+      "date": "2024-12-19",
+      "description": "This pair of images shows the Martian surface captured by NASA's Curiosity rover using its Mars Descent Imager (MARDI) camera on Nov. 7, 2024, the 4,357th Martian day, or sol, of the mission. The raw image on the left has not been processed; on the right is the same image after being processed on Ea",
+      "links": [
+        "https://images-assets.nasa.gov/image/PIA26516/PIA26516~medium.jpg",
+        "https://images-assets.nasa.gov/image/PIA26516/PIA26516~small.jpg",
+        "https://images-assets.nasa.gov/image/PIA26516/PIA26516~thumb.jpg",
+        "https://images-assets.nasa.gov/image/PIA26516/PIA26516~large.jpg",
+        "https://images-assets.nasa.gov/image/PIA26516/PIA26516~orig.jpg"
       ],
       "media": "photo",
       "source": "nasa"

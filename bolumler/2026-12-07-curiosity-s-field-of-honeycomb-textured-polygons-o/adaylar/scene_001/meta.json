@@ -1,8 +1,8 @@
 {
   "scene_id": 1,
   "media": "photo",
-  "scene_duration_s": 9.0,
-  "narration": "Picture a floor of tiles, each one the width of a tennis ball, running all the way to the horizon.",
+  "scene_duration_s": 5.8,
+  "narration": "Picture a floor of tiles, each one the width of a tennis ball,",
   "visual_brief": "Brightest, sharpest Mastcam crop of the PIA26729 polygon field (sol 4930-4931), tiles running to the horizon, full brightness, frame 0 bright",
   "purpose": "hook",
   "nasa_query": "PIA26729 Curiosity polygons",
@@ -43,6 +43,25 @@
       "credit_line": "NASA/JPL-Caltech/MSSS",
       "page": "https://science.nasa.gov/photojournal/nasas-curiosity-discovers-a-field-of-martian-polygons/",
       "label": "",
+      "license": "public domain (NASA)"
+    },
+    {
+      "index": 2,
+      "file": "bolumler/2026-12-07-curiosity-s-field-of-honeycomb-textured-polygons-o/adaylar/scene_001/aday_2.jpg",
+      "nasa_id": "msl_4932_mcam_b",
+      "title": "Mastcam sol 4932: honeycomb polygon ridges (team blog lead image)",
+      "center": "NASA",
+      "date": "",
+      "description": "",
+      "links": [
+        "https://assets.science.nasa.gov/dynamicimage/assets/science/missions/msl/2026/curiosity-rover-updates/june/https___mars.nasa.gov_msl-raw-images_msss_04932_mcam_4932MR1095440052503252C00_DXXX.jpg"
+      ],
+      "full_url": "https://assets.science.nasa.gov/dynamicimage/assets/science/missions/msl/2026/curiosity-rover-updates/june/https___mars.nasa.gov_msl-raw-images_msss_04932_mcam_4932MR1095440052503252C00_DXXX.jpg",
+      "media": "photo",
+      "source": "science.nasa.gov (hand-added)",
+      "credit_line": "NASA/JPL-Caltech/MSSS",
+      "page": "https://science.nasa.gov/blog/curiosity-blog-sols-4934-4940-in-the-land-of-the-polygons/",
+      "label": null,
       "license": "public domain (NASA)"
     }
   ]

@@ -1,23 +1,26 @@
 {
   "scene_id": 23,
   "media": "photo",
-  "scene_duration_s": 8.0,
-  "narration": "Those are tens to hundreds of times wider than these tiles, so that is an analogy only.",
-  "visual_brief": "Phoenix lander view of polygonal ground at the Martian arctic, or another HiRISE polygon scene, different from scene 22",
-  "purpose": "explain",
-  "nasa_query": "Phoenix lander polygons",
+  "scene_duration_s": 7.5,
+  "narration": "This is the wet and dry kind. Mud shrinks as it dries, and it splits into polygons.",
+  "visual_brief": "Real photo of dried lakebed mud cracks on Earth (NASA Earth Observatory or USGS public-domain), bright, sharp",
+  "purpose": "evidence",
+  "nasa_query": "dried mud cracks",
   "candidates": [
     {
       "index": 0,
       "file": "bolumler/2026-12-07-curiosity-s-field-of-honeycomb-textured-polygons-o/adaylar/scene_023/aday_0.jpg",
-      "nasa_id": "PIA10792",
-      "title": "Animation of Panorama of Phoenix Landing Area Looking Southeast",
+      "nasa_id": "PIA21261",
+      "title": "Possible Mud Cracks Preserved in Martian Rock",
       "center": "JPL",
-      "date": "2008-06-13",
-      "description": "This panorama looks to the southeast and shows rocks casting shadows, polygons on the surface and as the image looks to the horizon, NASA Phoenix Mars Lander backshell gleams in the distance.",
+      "date": "2017-01-17",
+      "description": "The network of cracks in this Martian rock slab called \"Old Soaker\" may have formed from the drying of a mud layer more than 3 billion years ago. The view spans about 4 feet (1.2 meters) left-to-right and combines three images taken by the Mars Hand Lens Imager (MAHLI) camera on the arm of NASA's Cu",
       "links": [
-        "https://images-assets.nasa.gov/image/PIA10792/PIA10792~thumb.jpg",
-        "https://images-assets.nasa.gov/image/PIA10792/PIA10792~orig.jpg"
+        "https://images-assets.nasa.gov/image/PIA21261/PIA21261~medium.jpg",
+        "https://images-assets.nasa.gov/image/PIA21261/PIA21261~small.jpg",
+        "https://images-assets.nasa.gov/image/PIA21261/PIA21261~thumb.jpg",
+        "https://images-assets.nasa.gov/image/PIA21261/PIA21261~large.jpg",
+        "https://images-assets.nasa.gov/image/PIA21261/PIA21261~orig.jpg"
       ],
       "media": "photo",
       "source": "nasa"
@@ -25,17 +28,17 @@
     {
       "index": 1,
       "file": "bolumler/2026-12-07-curiosity-s-field-of-honeycomb-textured-polygons-o/adaylar/scene_023/aday_1.jpg",
-      "nasa_id": "PIA10713",
-      "title": "Color view to Northwest of Phoenix",
+      "nasa_id": "PIA21263",
+      "title": "Possible Signs of Ancient Drying in Martian Rock",
       "center": "JPL",
-      "date": "2008-05-28",
-      "description": "This approximate color view was obtained on sol 2 by the Surface Stereo Imager SSI on board NASA Mars Phoenix lander. The view is toward the northwest, showing polygonal terrain near the lander and out to the horizon.",
+      "date": "2017-01-17",
+      "description": "A grid of small polygons on the Martian rock surface near the right edge of this view may have originated as cracks in drying mud more than 3 billion years ago. Multiple images from the Mast Camera (Mastcam) on NASA's Curiosity Mars rover were combined for this mosaic of a block called \"Squid Cove\" ",
       "links": [
-        "https://images-assets.nasa.gov/image/PIA10713/PIA10713~medium.jpg",
-        "https://images-assets.nasa.gov/image/PIA10713/PIA10713~small.jpg",
-        "https://images-assets.nasa.gov/image/PIA10713/PIA10713~thumb.jpg",
-        "https://images-assets.nasa.gov/image/PIA10713/PIA10713~large.jpg",
-        "https://images-assets.nasa.gov/image/PIA10713/PIA10713~orig.jpg"
+        "https://images-assets.nasa.gov/image/PIA21263/PIA21263~medium.jpg",
+        "https://images-assets.nasa.gov/image/PIA21263/PIA21263~small.jpg",
+        "https://images-assets.nasa.gov/image/PIA21263/PIA21263~thumb.jpg",
+        "https://images-assets.nasa.gov/image/PIA21263/PIA21263~large.jpg",
+        "https://images-assets.nasa.gov/image/PIA21263/PIA21263~orig.jpg"
       ],
       "media": "photo",
       "source": "nasa"
@@ -43,14 +46,16 @@
     {
       "index": 2,
       "file": "bolumler/2026-12-07-curiosity-s-field-of-honeycomb-textured-polygons-o/adaylar/scene_023/aday_2.jpg",
-      "nasa_id": "PIA11007",
-      "title": "Full-Circle Color Panorama of Phoenix Landing Site on Northern Mars",
+      "nasa_id": "PIA19958",
+      "title": "All Along the Fractures",
       "center": "JPL",
-      "date": "2008-08-04",
-      "description": "The full-circle panorama in approximately true color taken by NASA Phoenix Mars Lander shows the polygonal patterning of ground at the landing area, similar to patterns in permafrost areas on Earth.",
+      "date": "2015-09-30",
+      "description": "This image from NASA Mars Reconnaissance Orbiter spacecraft provides information about erosion and movement of surface material, about wind and weather patterns, even about the soil grains and grain sizes. However, looking past the dunes, these images also reveal the nature of the substrate beneath.",
       "links": [
-        "https://images-assets.nasa.gov/image/PIA11007/PIA11007~thumb.jpg",
-        "https://images-assets.nasa.gov/image/PIA11007/PIA11007~orig.jpg"
+        "https://images-assets.nasa.gov/image/PIA19958/PIA19958~medium.jpg",
+        "https://images-assets.nasa.gov/image/PIA19958/PIA19958~small.jpg",
+        "https://images-assets.nasa.gov/image/PIA19958/PIA19958~thumb.jpg",
+        "https://images-assets.nasa.gov/image/PIA19958/PIA19958~orig.jpg"
       ],
       "media": "photo",
       "source": "nasa"
@@ -58,93 +63,76 @@
     {
       "index": 3,
       "file": "bolumler/2026-12-07-curiosity-s-field-of-honeycomb-textured-polygons-o/adaylar/scene_023/aday_3.jpg",
-      "nasa_id": "PIA09702",
-      "title": "Terrain Type for Phoenix Landing",
-      "center": "JPL",
-      "date": "2007-07-09",
-      "description": "This view shows the texture of the ground in the area that was favored as a landing site for NASA Phoenix Mars Lander mission. The pattern resembles permafrost terrain on Earth, where cycles of thawing and freezing cause cracking into polygon shapes.",
+      "nasa_id": "PIA25915",
+      "title": "PIA25915 Curiosity Mastcam: mud cracks at Pontours (Mars)",
+      "center": "NASA",
+      "date": "",
+      "description": "Hexagonal cracks, clay-sulfate transition",
       "links": [
-        "https://images-assets.nasa.gov/image/PIA09702/PIA09702~thumb.jpg",
-        "https://images-assets.nasa.gov/image/PIA09702/PIA09702~orig.jpg"
+        "https://assets.science.nasa.gov/content/dam/science/psd/photojournal/pia/pia25/pia25915/PIA25915.jpg"
       ],
+      "full_url": "https://assets.science.nasa.gov/content/dam/science/psd/photojournal/pia/pia25/pia25915/PIA25915.jpg",
       "media": "photo",
-      "source": "nasa"
+      "source": "science.nasa.gov (hand-added)",
+      "credit_line": "NASA/JPL-Caltech/MSSS",
+      "page": "https://science.nasa.gov/photojournal/curiosity-views-mud-cracks-in-the-clay-sulfate-transition-region/",
+      "label": "",
+      "license": "public domain (NASA)"
     },
     {
       "index": 4,
       "file": "bolumler/2026-12-07-curiosity-s-field-of-honeycomb-textured-polygons-o/adaylar/scene_023/aday_4.jpg",
-      "nasa_id": "PIA26044",
-      "title": "PIA26044 HiRISE: ice-exposing crater surrounded by polygon terrain (metre-scale)",
+      "nasa_id": "PIA21261",
+      "title": "PIA21261 Old Soaker: possible mud cracks (Mars)",
       "center": "NASA",
       "date": "",
-      "description": "",
+      "description": "Possible mud cracks in Gale mudstone (2017)",
       "links": [
-        "https://assets.science.nasa.gov/dynamicimage/assets/science/psd/photojournal/pia/pia26/pia26044/PIA26044.jpg"
+        "https://assets.science.nasa.gov/dynamicimage/assets/science/psd/mars/resources/detail_files/2/6/26037_E3-pia21261-web.jpg"
       ],
-      "full_url": "https://assets.science.nasa.gov/dynamicimage/assets/science/psd/photojournal/pia/pia26/pia26044/PIA26044.jpg",
+      "full_url": "https://assets.science.nasa.gov/dynamicimage/assets/science/psd/mars/resources/detail_files/2/6/26037_E3-pia21261-web.jpg",
       "media": "photo",
       "source": "science.nasa.gov (hand-added)",
-      "credit_line": "NASA/JPL-Caltech/University of Arizona",
-      "page": "https://science.nasa.gov/photojournal/ice-exposing-impact-crater-surrounded-by-polygon-terrain/",
+      "credit_line": "NASA/JPL-Caltech/MSSS",
+      "page": "https://science.nasa.gov/resource/old-soaker/",
       "label": "",
       "license": "public domain (NASA)"
     },
     {
       "index": 5,
       "file": "bolumler/2026-12-07-curiosity-s-field-of-honeycomb-textured-polygons-o/adaylar/scene_023/aday_5.jpg",
-      "nasa_id": "PIA25357",
-      "title": "PIA25357 HiRISE: spring fans and polygons",
+      "nasa_id": "PIA07119",
+      "title": "PIA07119 Polygon/cracked sedimentary rock (Mars orbiter view)",
       "center": "NASA",
       "date": "",
-      "description": "",
+      "description": "Polygonal cracked layered rock on Mars, orbital view",
       "links": [
-        "https://assets.science.nasa.gov/content/dam/science/psd/photojournal/pia/pia25/pia25357/PIA25357.jpg"
+        "https://assets.science.nasa.gov/dynamicimage/assets/science/psd/photojournal/pia/pia07/pia07119/PIA07119.jpg"
       ],
-      "full_url": "https://assets.science.nasa.gov/content/dam/science/psd/photojournal/pia/pia25/pia25357/PIA25357.jpg",
+      "full_url": "https://assets.science.nasa.gov/dynamicimage/assets/science/psd/photojournal/pia/pia07/pia07119/PIA07119.jpg",
       "media": "photo",
       "source": "science.nasa.gov (hand-added)",
-      "credit_line": "NASA/JPL-Caltech/University of Arizona",
-      "page": "https://science.nasa.gov/photojournal/spring-fans-and-polygons/",
-      "label": "",
+      "credit_line": "NASA/JPL/Malin Space Science Systems",
+      "page": "https://science.nasa.gov/photojournal/polygoncracked-sedimentary-rock/",
+      "label": null,
       "license": "public domain (NASA)"
     },
     {
       "index": 6,
       "file": "bolumler/2026-12-07-curiosity-s-field-of-honeycomb-textured-polygons-o/adaylar/scene_023/aday_6.jpg",
-      "nasa_id": "PIA23581",
-      "title": "PIA23581 HiRISE: polygonal patterns highlighted by frost",
-      "center": "NASA",
-      "date": "",
-      "description": "",
+      "nasa_id": "PIA19080",
+      "title": "Simulated View of Gale Crater Lake on Mars",
+      "center": "JPL",
+      "date": "2014-12-08",
+      "description": "This simulation depicts a lake partially filling Mars Gale Crater, receiving runoff from snow melting on the crater rim, showing evidence that NASA Curiosity rover has found ancient streams, deltas and lakes.",
       "links": [
-        "https://assets.science.nasa.gov/content/dam/science/psd/photojournal/pia/pia23/pia23581/PIA23581.jpg"
+        "https://images-assets.nasa.gov/image/PIA19080/PIA19080~medium.jpg",
+        "https://images-assets.nasa.gov/image/PIA19080/PIA19080~small.jpg",
+        "https://images-assets.nasa.gov/image/PIA19080/PIA19080~thumb.jpg",
+        "https://images-assets.nasa.gov/image/PIA19080/PIA19080~orig.jpg"
       ],
-      "full_url": "https://assets.science.nasa.gov/content/dam/science/psd/photojournal/pia/pia23/pia23581/PIA23581.jpg",
       "media": "photo",
-      "source": "science.nasa.gov (hand-added)",
-      "credit_line": "NASA/JPL-Caltech/University of Arizona",
-      "page": "https://science.nasa.gov/photojournal/polygonal-patterns-highlighted-by-frost/",
-      "label": "",
-      "license": "public domain (NASA)"
-    },
-    {
-      "index": 7,
-      "file": "bolumler/2026-12-07-curiosity-s-field-of-honeycomb-textured-polygons-o/adaylar/scene_023/aday_7.jpg",
-      "nasa_id": "PIA24385",
-      "title": "PIA24385 On Frozen Ground (Mars)",
-      "center": "NASA",
-      "date": "",
-      "description": "",
-      "links": [
-        "https://assets.science.nasa.gov/content/dam/science/psd/photojournal/pia/pia24/pia24385/PIA24385.jpg"
-      ],
-      "full_url": "https://assets.science.nasa.gov/content/dam/science/psd/photojournal/pia/pia24/pia24385/PIA24385.jpg",
-      "media": "photo",
-      "source": "science.nasa.gov (hand-added)",
-      "credit_line": "NASA/JPL-Caltech/University of Arizona",
-      "page": "https://science.nasa.gov/photojournal/on-frozen-ground/",
-      "label": "",
-      "license": "public domain (NASA)"
+      "source": "nasa"
     }
   ]
 }

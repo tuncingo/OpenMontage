@@ -44,45 +44,66 @@ S11. Orbital polygon work, used as an analogy only: https://ui.adsabs.harvard.ed
 Images: NASA/JPL-Caltech/MSSS. Music: Sir Cubworth - The Long Voyage to Outer Space (YouTube Audio Library).
 
 Image & video credits:
-NASA Earth Observatory / NASA/JPL/University of Arizona — eo_8786
-NASA's Scientific Visualization Studio — SVS-31227
+NASA's Scientific Visualization Studio — SVS-11442
+NASA's Scientific Visualization Studio — SVS-11592
 NASA's Scientific Visualization Studio — SVS-31343
-NASA's Scientific Visualization Studio — SVS-3896
+NASA/JPL — JPL-20200303-MSLf-0001-Curiosity Rover Snaps Billion Pixel Panorama
 NASA/JPL — JPL-20210816-MSLf-0001-2160
 NASA/JPL — PIA07242
-NASA/JPL — PIA15103
+NASA/JPL — PIA15106
+NASA/JPL — PIA16032
+NASA/JPL — PIA16099
 NASA/JPL — PIA16105
+NASA/JPL — PIA17068
+NASA/JPL — PIA17596
+NASA/JPL — PIA18609
 NASA/JPL — PIA19080
+NASA/JPL — PIA19083
+NASA/JPL — PIA19400
 NASA/JPL — PIA19676
+NASA/JPL — PIA19958
+NASA/JPL — PIA20169
+NASA/JPL — PIA20175
+NASA/JPL — PIA20267
 NASA/JPL — PIA20602
+NASA/JPL — PIA21043
 NASA/JPL — PIA21251
+NASA/JPL — PIA21252
 NASA/JPL — PIA21256
 NASA/JPL — PIA21261
+NASA/JPL — PIA21262
 NASA/JPL — PIA21263
-NASA/JPL — PIA23179
-NASA/JPL — PIA24264
+NASA/JPL — PIA22326
+NASA/JPL — PIA25828
 NASA/JPL — PIA25917
 NASA/JPL — PIA26308
 NASA/JPL — PIA26403
-NASA/JPL-Caltech — PIA26754
-NASA/JPL-Caltech — msl_4861_ncam
+NASA/JPL — PIA26516
+NASA/JPL — PIA26517
 NASA/JPL-Caltech — msl_4928_ncam
 NASA/JPL-Caltech/ASU — mars2020_zl0_1629
-NASA/JPL-Caltech/ASU/MSSS — PIA26726
-NASA/JPL-Caltech/ASU/MSSS — PIA26726_b
+NASA/JPL-Caltech/ASU/MSSS — PIA26378
+NASA/JPL-Caltech/LANL — PIA26637
+NASA/JPL-Caltech/LANL — PIA26638
 NASA/JPL-Caltech/MSSS — PIA21256_b
+NASA/JPL-Caltech/MSSS — PIA23139
+NASA/JPL-Caltech/MSSS — PIA25915
 NASA/JPL-Caltech/MSSS — PIA25915_figA
+NASA/JPL-Caltech/MSSS — PIA26210
+NASA/JPL-Caltech/MSSS — PIA26410
+NASA/JPL-Caltech/MSSS — PIA26477
+NASA/JPL-Caltech/MSSS — PIA26693
+NASA/JPL-Caltech/MSSS — PIA26696
 NASA/JPL-Caltech/MSSS — PIA26729
-NASA/JPL-Caltech/MSSS — PIA26729_c
-NASA/JPL-Caltech/MSSS — PIA26729_figA
 NASA/JPL-Caltech/MSSS — PIA26730
+NASA/JPL-Caltech/MSSS — PIA26781
 NASA/JPL-Caltech/MSSS — msl_4745_mahli
 NASA/JPL-Caltech/MSSS — msl_4827_mahli
-NASA/JPL-Caltech/MSSS — msl_4932_mcam
+NASA/JPL-Caltech/MSSS — msl_4932_mcam_b
 NASA/JPL-Caltech/University of Arizona — PIA23581
 NASA/JPL-Caltech/University of Arizona — PIA24385
 NASA/JPL-Caltech/University of Arizona — PIA25357
-NASA/JPL-Caltech/University of Arizona — PIA25988
+NASA/JPL-Caltech/University of Arizona — PIA26044
 
 Music: Sir Cubworth - The Long Voyage to Outer Space (YouTube Audio Library)
 ```

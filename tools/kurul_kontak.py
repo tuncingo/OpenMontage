@@ -1,7 +1,7 @@
 #!/usr/bin/env python3
 """Pre-render contact sheets: one frame every 3 s of the planned timeline (production.json + assets/), 36 frames per sheet,
-with the picture-only mean luma per frame. Writes bolumler/<kod>/kontak/kontak_N.jpg and prints frame-0/mean/p10/low-luma
-frames. Pictures only (no overlays) and without Ken-Burns motion, so it is a planning check, not the section D render check.
+with the mean luma of the picture per frame (labels excluded). Writes bolumler/<kod>/kontak/kontak_N.jpg and prints frame-0/mean/p10/low-luma
+frames. Pictures plus on-screen labels (no graphics) and without Ken-Burns motion, so it is a planning check, not the section D render check.
 Usage: python3 tools/kurul_kontak.py <kod>
 """
 import json, os, subprocess, sys
@@ -33,7 +33,15 @@ def main(kod, step=3, cols=6, per=36):
     while t < total:
         s = next((x for x in sc if x["start_s"] <= t < x["start_s"] + x["duration_s"]), sc[-1])
         im = frame(s, max(0, t - s["start_s"])).resize((384, 216))
-        g = list(im.convert("L").resize((64, 36)).tobytes())
+        im0 = im.copy()
+        off = t - s["start_s"]
+        dd = ImageDraw.Draw(im)
+        for o in s.get("overlays") or []:  # on-screen labels so the sheet shows ILLUSTRATION / EARTH / CONTEXT tags
+            if float(o.get("in_s", 0)) <= off < float(o.get("out_s", 99)):
+                y = {"top": 6, "center": 100, "lower-third": 160}.get(o.get("position"), 196)
+                dd.rectangle((4, y - 1, 4 + 5.6 * len(o["text"]) + 6, y + 12), fill=(0, 0, 0))
+                dd.text((7, y), o["text"], fill=(255, 255, 255))
+        g = list(im0.convert("L").resize((64, 36)).tobytes())
         frames.append((t, s["id"], im, sum(g) / len(g)))
         t += step
     for pi in range(0, len(frames), per):

@@ -1,47 +1,116 @@
 {
   "scene_id": 11,
-  "media": "photo",
-  "scene_duration_s": 10.0,
-  "narration": "Another team member said it looked like the top of a giant Martian honeycomb. That is a comparison for the eye.",
-  "visual_brief": "Mastcam polygonal ridges image, sol 4932 (team blog lead image), the honeycomb look",
-  "purpose": "evidence",
-  "nasa_query": "Curiosity polygonal ridges Mastcam",
+  "media": "video",
+  "scene_duration_s": 6,
+  "narration": "The tiles wrap around its base. But here is what makes it stranger.",
+  "visual_brief": "Colourful Mars Express style fly-over of Mars terrain, a new moving clip at the second hook",
+  "purpose": "transition",
+  "nasa_query": "Mars Express flyover Mars",
   "candidates": [
     {
       "index": 0,
       "file": "bolumler/2026-12-07-curiosity-s-field-of-honeycomb-textured-polygons-o/adaylar/scene_011/aday_0.jpg",
-      "nasa_id": "PIA21263",
-      "title": "Possible Signs of Ancient Drying in Martian Rock",
-      "center": "JPL",
-      "date": "2017-01-17",
-      "description": "A grid of small polygons on the Martian rock surface near the right edge of this view may have originated as cracks in drying mud more than 3 billion years ago. Multiple images from the Mast Camera (Mastcam) on NASA's Curiosity Mars rover were combined for this mosaic of a block called \"Squid Cove\" ",
+      "nasa_id": "SVS-11875",
+      "title": "NASA On Air: NASA’s Curiosity Sees Blue Sunset On Mars (5/21/2015)",
+      "center": "NASA SVS",
+      "date": "2015-05-21",
+      "description": "LEAD: NASA’s Curiosity rover captured its first Mars sunset in color and indicates the sky is blue.1. This Martian sunset sequence was captured over seven minutes on April 15, 2015.2. Why is it blue?3. On Earth our sunsets are red because the molecules in the atmosphere scatter or filter out the blu",
       "links": [
-        "https://images-assets.nasa.gov/image/PIA21263/PIA21263~medium.jpg",
-        "https://images-assets.nasa.gov/image/PIA21263/PIA21263~small.jpg",
-        "https://images-assets.nasa.gov/image/PIA21263/PIA21263~thumb.jpg",
-        "https://images-assets.nasa.gov/image/PIA21263/PIA21263~large.jpg",
-        "https://images-assets.nasa.gov/image/PIA21263/PIA21263~orig.jpg"
+        "https://svs.gsfc.nasa.gov/vis/a010000/a011800/a011875/WC_MarsSunset-1920-MASTER_iPad_1920x0180_print.jpg"
+      ],
+      "media": "video",
+      "source": "svs",
+      "video_url": "https://svs.gsfc.nasa.gov/vis/a010000/a011800/a011875/WC_MarsSunset-1920-MASTER_baron.mp4",
+      "duration_s": 16.0,
+      "width": 1920,
+      "height": 1080,
+      "credit_line": "NASA's Scientific Visualization Studio",
+      "page": "https://svs.gsfc.nasa.gov/11875/"
+    },
+    {
+      "index": 1,
+      "file": "bolumler/2026-12-07-curiosity-s-field-of-honeycomb-textured-polygons-o/adaylar/scene_011/aday_1.jpg",
+      "nasa_id": "SVS-11859",
+      "title": "NASA On Air: NASA Mars Rover Weather Data Bolsters Case For Salty Water (4/17/2015)",
+      "center": "NASA SVS",
+      "date": "2015-04-17",
+      "description": "LEAD: A year’s worth of weather data from Mars indicates conditions are favorable for small quantities of salty water (brine) to form at night at Gale crater.1. Mars’ soil contains perchlorate salts that can pull water vapor out of the air. On cold nights when the relative humidity is high, they pul",
+      "links": [
+        "https://svs.gsfc.nasa.gov/vis/a010000/a011800/a011859/WC-Mars-1920-MASTER_iPad_1920x0180_print.jpg"
+      ],
+      "media": "video",
+      "source": "svs",
+      "video_url": "https://svs.gsfc.nasa.gov/vis/a010000/a011800/a011859/WC-Mars-1920-MASTER_baron.mp4",
+      "duration_s": 25.0,
+      "width": 1920,
+      "height": 1080,
+      "credit_line": "NASA's Scientific Visualization Studio",
+      "page": "https://svs.gsfc.nasa.gov/11859/"
+    },
+    {
+      "index": 2,
+      "file": "bolumler/2026-12-07-curiosity-s-field-of-honeycomb-textured-polygons-o/adaylar/scene_011/aday_2.jpg",
+      "nasa_id": "PIA23179",
+      "title": "Curiosity's Proposed Path up Mount Sharp",
+      "center": "JPL",
+      "date": "2019-05-15",
+      "description": "This animation shows a proposed route for NASA's Curiosity rover, which is climbing lower Mount Sharp on Mars. The annotated version of the map labels different regions that scientists working with the rover would like to explore in coming years. A flyover video explains them in more detail. Data us",
+      "links": [
+        "https://images-assets.nasa.gov/image/PIA23179/PIA23179~medium.jpg",
+        "https://images-assets.nasa.gov/image/PIA23179/PIA23179~small.jpg",
+        "https://images-assets.nasa.gov/image/PIA23179/PIA23179~thumb.jpg",
+        "https://images-assets.nasa.gov/image/PIA23179/PIA23179~large.jpg",
+        "https://images-assets.nasa.gov/image/PIA23179/PIA23179~orig.jpg"
       ],
       "media": "photo",
       "source": "nasa"
     },
     {
-      "index": 1,
-      "file": "bolumler/2026-12-07-curiosity-s-field-of-honeycomb-textured-polygons-o/adaylar/scene_011/aday_1.jpg",
-      "nasa_id": "msl_4932_mcam",
-      "title": "Mastcam sol 4932: polygon ridges (team blog lead image)",
+      "index": 3,
+      "file": "bolumler/2026-12-07-curiosity-s-field-of-honeycomb-textured-polygons-o/adaylar/scene_011/aday_3.jpg",
+      "nasa_id": "JPL-20240329-MSLf-0001-Curiosity_Reaches_Gediz_Vallis_Channel_360_8k",
+      "title": "NASA’s Curiosity Rover Reaches Gediz Vallis Channel (360 View)",
+      "center": "JPL",
+      "date": "2024-03-29",
+      "description": "Drag your mouse or move your phone to look around within this 360-degree panorama provided by NASA’s Curiosity Mars rover. This view was captured at Gediz Vallis channel, a feature that formed billions of years ago during one of the last wet periods seen on this part of the Red Planet. Curiosity cap",
+      "links": [
+        "https://images-assets.nasa.gov/video/JPL-20240329-MSLf-0001-Curiosity_Reaches_Gediz_Vallis_Channel_360_8k/JPL-20240329-MSLf-0001-Curiosity_Reaches_Gediz_Vallis_Channel_360_8k~large.jpg",
+        "https://images-assets.nasa.gov/video/JPL-20240329-MSLf-0001-Curiosity_Reaches_Gediz_Vallis_Channel_360_8k/JPL-20240329-MSLf-0001-Curiosity_Reaches_Gediz_Vallis_Channel_360_8k~medium.jpg",
+        "https://images-assets.nasa.gov/video/JPL-20240329-MSLf-0001-Curiosity_Reaches_Gediz_Vallis_Channel_360_8k/JPL-20240329-MSLf-0001-Curiosity_Reaches_Gediz_Vallis_Channel_360_8k~small.jpg",
+        "https://images-assets.nasa.gov/video/JPL-20240329-MSLf-0001-Curiosity_Reaches_Gediz_Vallis_Channel_360_8k/JPL-20240329-MSLf-0001-Curiosity_Reaches_Gediz_Vallis_Channel_360_8k~thumb.jpg"
+      ],
+      "media": "video",
+      "source": "nasa-video",
+      "mp4": [
+        "http://images-assets.nasa.gov/video/JPL-20240329-MSLf-0001-Curiosity_Reaches_Gediz_Vallis_Channel_360_8k/JPL-20240329-MSLf-0001-Curiosity_Reaches_Gediz_Vallis_Channel_360_8k~large.mp4",
+        "http://images-assets.nasa.gov/video/JPL-20240329-MSLf-0001-Curiosity_Reaches_Gediz_Vallis_Channel_360_8k/JPL-20240329-MSLf-0001-Curiosity_Reaches_Gediz_Vallis_Channel_360_8k~medium.mp4",
+        "http://images-assets.nasa.gov/video/JPL-20240329-MSLf-0001-Curiosity_Reaches_Gediz_Vallis_Channel_360_8k/JPL-20240329-MSLf-0001-Curiosity_Reaches_Gediz_Vallis_Channel_360_8k~mobile.mp4",
+        "http://images-assets.nasa.gov/video/JPL-20240329-MSLf-0001-Curiosity_Reaches_Gediz_Vallis_Channel_360_8k/JPL-20240329-MSLf-0001-Curiosity_Reaches_Gediz_Vallis_Channel_360_8k~small.mp4",
+        "http://images-assets.nasa.gov/video/JPL-20240329-MSLf-0001-Curiosity_Reaches_Gediz_Vallis_Channel_360_8k/JPL-20240329-MSLf-0001-Curiosity_Reaches_Gediz_Vallis_Channel_360_8k~preview.mp4",
+        "http://images-assets.nasa.gov/video/JPL-20240329-MSLf-0001-Curiosity_Reaches_Gediz_Vallis_Channel_360_8k/JPL-20240329-MSLf-0001-Curiosity_Reaches_Gediz_Vallis_Channel_360_8k~orig.mp4",
+        "http://images-assets.nasa.gov/video/JPL-20240329-MSLf-0001-Curiosity_Reaches_Gediz_Vallis_Channel_360_8k/JPL-20240329-MSLf-0001-Curiosity_Reaches_Gediz_Vallis_Channel_360_8k~orig.mp4"
+      ],
+      "duration_s": 90.0,
+      "width": 7680,
+      "height": 4320
+    },
+    {
+      "index": 4,
+      "file": "bolumler/2026-12-07-curiosity-s-field-of-honeycomb-textured-polygons-o/adaylar/scene_011/aday_4.jpg",
+      "nasa_id": "PIA26210",
+      "title": "PIA26210 Curiosity takes a last look at sulfur stones",
       "center": "NASA",
       "date": "",
-      "description": "Raw Mastcam frame used on the team blog",
+      "description": "",
       "links": [
-        "https://assets.science.nasa.gov/dynamicimage/assets/science/missions/msl/2026/curiosity-rover-updates/june/https___mars.nasa.gov_msl-raw-images_msss_04932_mcam_4932MR1095440052503252C00_DXXX.jpg"
+        "https://assets.science.nasa.gov/content/dam/science/psd/photojournal/pia/pia26/pia26210/PIA26210.jpg"
       ],
-      "full_url": "https://assets.science.nasa.gov/dynamicimage/assets/science/missions/msl/2026/curiosity-rover-updates/june/https___mars.nasa.gov_msl-raw-images_msss_04932_mcam_4932MR1095440052503252C00_DXXX.jpg",
+      "full_url": "https://assets.science.nasa.gov/content/dam/science/psd/photojournal/pia/pia26/pia26210/PIA26210.jpg",
       "media": "photo",
       "source": "science.nasa.gov (hand-added)",
       "credit_line": "NASA/JPL-Caltech/MSSS",
-      "page": "https://science.nasa.gov/blog/curiosity-blog-sols-4934-4940-in-the-land-of-the-polygons/",
-      "label": "",
+      "page": "https://science.nasa.gov/photojournal/curiosity-takes-a-last-look-at-sulfur-stones/",
+      "label": null,
       "license": "public domain (NASA)"
     }
   ]

@@ -1,26 +1,24 @@
 {
   "scene_id": 19,
-  "media": "photo",
-  "scene_duration_s": 7.0,
-  "narration": "So drying really happened at Gale. But nobody has shown it made this field.",
-  "visual_brief": "Return to the PIA26729 polygon field, a different crop from scene 1",
+  "media": "video",
+  "scene_duration_s": 8,
+  "narration": "By April, a team blog was already reporting thousands of these polygons on rocks along the route.",
+  "visual_brief": "Curiosity traverse map or animation over Gale crater / Mount Sharp showing the route",
   "purpose": "explain",
-  "nasa_query": "Curiosity Mars polygons field",
+  "nasa_query": "Curiosity traverse Mount Sharp",
   "candidates": [
     {
       "index": 0,
       "file": "bolumler/2026-12-07-curiosity-s-field-of-honeycomb-textured-polygons-o/adaylar/scene_019/aday_0.jpg",
-      "nasa_id": "PIA25860",
-      "title": "Illustration of the Capture, Containment, and Return System for Mars Sample Return",
+      "nasa_id": "PIA23041",
+      "title": "A Mars Buggy and a Moon Buggy",
       "center": "JPL",
-      "date": "2023-04-20",
-      "description": "This illustration shows the proposed Capture, Containment, and Return System, a NASA payload on the European Space Agency's Earth Return Orbiter. As part of the Mars Sample Return Campaign, samples collected by NASA's Mars Perseverance Rover would be launched into Mars orbit within sealed tubes insi",
+      "date": "2019-01-31",
+      "description": "Side-by-side images depict NASA's Curiosity rover (left) and a moon buggy driven during the Apollo 16 mission. Moon buggies were used during the Apollo missions to carry astronauts, lunar samples and equipment. During the Apollo 17 mission, that equipment included the Traverse Gravimeter Experiment ",
       "links": [
-        "https://images-assets.nasa.gov/image/PIA25860/PIA25860~medium.jpg",
-        "https://images-assets.nasa.gov/image/PIA25860/PIA25860~small.jpg",
-        "https://images-assets.nasa.gov/image/PIA25860/PIA25860~thumb.jpg",
-        "https://images-assets.nasa.gov/image/PIA25860/PIA25860~large.jpg",
-        "https://images-assets.nasa.gov/image/PIA25860/PIA25860~orig.jpg"
+        "https://images-assets.nasa.gov/image/PIA23041/PIA23041~small.jpg",
+        "https://images-assets.nasa.gov/image/PIA23041/PIA23041~thumb.jpg",
+        "https://images-assets.nasa.gov/image/PIA23041/PIA23041~orig.jpg"
       ],
       "media": "photo",
       "source": "nasa"
@@ -28,17 +26,15 @@
     {
       "index": 1,
       "file": "bolumler/2026-12-07-curiosity-s-field-of-honeycomb-textured-polygons-o/adaylar/scene_019/aday_1.jpg",
-      "nasa_id": "PIA25894",
-      "title": " Artist's concept of the Capture, Containment, and Return System",
+      "nasa_id": "PIA21256",
+      "title": "Color Variations on Mount Sharp, Mars White Balanced",
       "center": "JPL",
-      "date": "2023-04-06",
-      "description": "This artist's concept shows the proposed Capture, Containment, and Return System, a NASA payload on the European Space Agency's Earth Return Orbiter. The payload is tasked with capturing the Orbiting Sample container, orienting it, sterilizing its exterior, and transferring it into a clean zone for ",
+      "date": "2016-12-13",
+      "description": "The foreground of this scene from the Mast Camera (Mastcam) on NASA's Curiosity Mars rover shows purple-hued rocks near the rover's late-2016 location on lower Mount Sharp. The scene's middle distance includes higher layers that are future destinations for the mission. Variations in color of the roc",
       "links": [
-        "https://images-assets.nasa.gov/image/PIA25894/PIA25894~medium.jpg",
-        "https://images-assets.nasa.gov/image/PIA25894/PIA25894~small.jpg",
-        "https://images-assets.nasa.gov/image/PIA25894/PIA25894~thumb.jpg",
-        "https://images-assets.nasa.gov/image/PIA25894/PIA25894~large.jpg",
-        "https://images-assets.nasa.gov/image/PIA25894/PIA25894~orig.jpg"
+        "https://images-assets.nasa.gov/image/PIA21256/PIA21256~small.jpg",
+        "https://images-assets.nasa.gov/image/PIA21256/PIA21256~thumb.jpg",
+        "https://images-assets.nasa.gov/image/PIA21256/PIA21256~orig.jpg"
       ],
       "media": "photo",
       "source": "nasa"
@@ -46,95 +42,46 @@
     {
       "index": 2,
       "file": "bolumler/2026-12-07-curiosity-s-field-of-honeycomb-textured-polygons-o/adaylar/scene_019/aday_2.jpg",
-      "nasa_id": "PIA25892",
-      "title": "Earth Return Orbiter Infographic",
+      "nasa_id": "JPL-20230208-MSLf-0001-Curiosity_Finds_New_Clues_to_Mars_Watery_Past",
+      "title": "NASA’s Curiosity Rover Finds New Clues to Mars’ Watery Past",
       "center": "JPL",
-      "date": "2023-04-06",
-      "description": " The European Space Agency's (ESA) Earth Return Orbiter (ERO) would be the biggest spacecraft to ever orbit Mars. The spacecraft would also be the first interplanetary spacecraft to rendezvous and capture hardware launched from another planet and return it to the Earth's surface, making a full round",
+      "date": "2023-02-08",
+      "description": "NASA’s Curiosity Mars rover has discovered lots of evidence of ancient lakes on the Red Planet – and this recent panorama shows intriguing new clues. ",
       "links": [
-        "https://images-assets.nasa.gov/image/PIA25892/PIA25892~medium.jpg",
-        "https://images-assets.nasa.gov/image/PIA25892/PIA25892~small.jpg",
-        "https://images-assets.nasa.gov/image/PIA25892/PIA25892~thumb.jpg",
-        "https://images-assets.nasa.gov/image/PIA25892/PIA25892~large.jpg",
-        "https://images-assets.nasa.gov/image/PIA25892/PIA25892~orig.jpg"
+        "https://images-assets.nasa.gov/video/JPL-20230208-MSLf-0001-Curiosity_Finds_New_Clues_to_Mars_Watery_Past/JPL-20230208-MSLf-0001-Curiosity_Finds_New_Clues_to_Mars_Watery_Past~large.jpg",
+        "https://images-assets.nasa.gov/video/JPL-20230208-MSLf-0001-Curiosity_Finds_New_Clues_to_Mars_Watery_Past/JPL-20230208-MSLf-0001-Curiosity_Finds_New_Clues_to_Mars_Watery_Past~medium.jpg",
+        "https://images-assets.nasa.gov/video/JPL-20230208-MSLf-0001-Curiosity_Finds_New_Clues_to_Mars_Watery_Past/JPL-20230208-MSLf-0001-Curiosity_Finds_New_Clues_to_Mars_Watery_Past~small.jpg",
+        "https://images-assets.nasa.gov/video/JPL-20230208-MSLf-0001-Curiosity_Finds_New_Clues_to_Mars_Watery_Past/JPL-20230208-MSLf-0001-Curiosity_Finds_New_Clues_to_Mars_Watery_Past~thumb.jpg"
       ],
-      "media": "photo",
-      "source": "nasa"
+      "media": "video",
+      "source": "nasa-video",
+      "mp4": [
+        "http://images-assets.nasa.gov/video/JPL-20230208-MSLf-0001-Curiosity_Finds_New_Clues_to_Mars_Watery_Past/JPL-20230208-MSLf-0001-Curiosity_Finds_New_Clues_to_Mars_Watery_Past~large.mp4",
+        "http://images-assets.nasa.gov/video/JPL-20230208-MSLf-0001-Curiosity_Finds_New_Clues_to_Mars_Watery_Past/JPL-20230208-MSLf-0001-Curiosity_Finds_New_Clues_to_Mars_Watery_Past~medium.mp4",
+        "http://images-assets.nasa.gov/video/JPL-20230208-MSLf-0001-Curiosity_Finds_New_Clues_to_Mars_Watery_Past/JPL-20230208-MSLf-0001-Curiosity_Finds_New_Clues_to_Mars_Watery_Past~mobile.mp4",
+        "http://images-assets.nasa.gov/video/JPL-20230208-MSLf-0001-Curiosity_Finds_New_Clues_to_Mars_Watery_Past/JPL-20230208-MSLf-0001-Curiosity_Finds_New_Clues_to_Mars_Watery_Past~small.mp4",
+        "http://images-assets.nasa.gov/video/JPL-20230208-MSLf-0001-Curiosity_Finds_New_Clues_to_Mars_Watery_Past/JPL-20230208-MSLf-0001-Curiosity_Finds_New_Clues_to_Mars_Watery_Past~preview.mp4",
+        "http://images-assets.nasa.gov/video/JPL-20230208-MSLf-0001-Curiosity_Finds_New_Clues_to_Mars_Watery_Past/JPL-20230208-MSLf-0001-Curiosity_Finds_New_Clues_to_Mars_Watery_Past~orig.mp4"
+      ],
+      "duration_s": 190.4,
+      "width": 3840,
+      "height": 2160
     },
     {
       "index": 3,
       "file": "bolumler/2026-12-07-curiosity-s-field-of-honeycomb-textured-polygons-o/adaylar/scene_019/aday_3.jpg",
-      "nasa_id": "PIA25891",
-      "title": "Artist's concept of the Earth Return Orbiter over Mars",
+      "nasa_id": "PIA19083",
+      "title": "Mount Sharp Buttes and Layers From Near Darwin",
       "center": "JPL",
-      "date": "2023-04-06",
-      "description": "The Earth Return Orbiter (ERO) is one of the flight missions making up the Mars Sample Return campaign to bring martian rock and atmospheric samples back to Earth. This European Space Agency (ESA) orbiter would be the first interplanetary spacecraft to capture samples in orbit and make a return trip",
+      "date": "2014-12-11",
+      "description": "This view from the Mastcam on NASA Curiosity Mars rover shows dramatic buttes and layers on the lower flank of Mount Sharp. It was taken on Sept. 7, 2013, from near the waypoint called Darwin on the route toward an entry point to the mountain.",
       "links": [
-        "https://images-assets.nasa.gov/image/PIA25891/PIA25891~medium.jpg",
-        "https://images-assets.nasa.gov/image/PIA25891/PIA25891~small.jpg",
-        "https://images-assets.nasa.gov/image/PIA25891/PIA25891~thumb.jpg",
-        "https://images-assets.nasa.gov/image/PIA25891/PIA25891~large.jpg",
-        "https://images-assets.nasa.gov/image/PIA25891/PIA25891~orig.jpg"
+        "https://images-assets.nasa.gov/image/PIA19083/PIA19083~small.jpg",
+        "https://images-assets.nasa.gov/image/PIA19083/PIA19083~thumb.jpg",
+        "https://images-assets.nasa.gov/image/PIA19083/PIA19083~orig.jpg"
       ],
       "media": "photo",
       "source": "nasa"
-    },
-    {
-      "index": 4,
-      "file": "bolumler/2026-12-07-curiosity-s-field-of-honeycomb-textured-polygons-o/adaylar/scene_019/aday_4.jpg",
-      "nasa_id": "PIA26729",
-      "title": "PIA26729 Curiosity Mastcam panorama of the polygon field (sols 4930-4931)",
-      "center": "NASA",
-      "date": "",
-      "description": "340 Mastcam frames, polygon field, Valle Grande area",
-      "links": [
-        "https://assets.science.nasa.gov/content/dam/science/psd/photojournal/pia/pia26/pia26729/PIA26729.png"
-      ],
-      "full_url": "https://assets.science.nasa.gov/content/dam/science/psd/photojournal/pia/pia26/pia26729/PIA26729.png",
-      "media": "photo",
-      "source": "science.nasa.gov (hand-added)",
-      "credit_line": "NASA/JPL-Caltech/MSSS",
-      "page": "https://science.nasa.gov/photojournal/nasas-curiosity-discovers-a-field-of-martian-polygons/",
-      "label": "",
-      "license": "public domain (NASA)"
-    },
-    {
-      "index": 5,
-      "file": "bolumler/2026-12-07-curiosity-s-field-of-honeycomb-textured-polygons-o/adaylar/scene_019/aday_5.jpg",
-      "nasa_id": "PIA26729_figA",
-      "title": "PIA26729 figure A: close crop of polygons",
-      "center": "NASA",
-      "date": "",
-      "description": "Crop of the polygon panorama",
-      "links": [
-        "https://assets.science.nasa.gov/content/dam/science/psd/photojournal/pia/pia26/pia26729/figures/PIA26729_figA.png"
-      ],
-      "full_url": "https://assets.science.nasa.gov/content/dam/science/psd/photojournal/pia/pia26/pia26729/figures/PIA26729_figA.png",
-      "media": "photo",
-      "source": "science.nasa.gov (hand-added)",
-      "credit_line": "NASA/JPL-Caltech/MSSS",
-      "page": "https://science.nasa.gov/photojournal/nasas-curiosity-discovers-a-field-of-martian-polygons/",
-      "label": "",
-      "license": "public domain (NASA)"
-    },
-    {
-      "index": 6,
-      "file": "bolumler/2026-12-07-curiosity-s-field-of-honeycomb-textured-polygons-o/adaylar/scene_019/aday_6.jpg",
-      "nasa_id": "msl_5073_mcam",
-      "title": "Mastcam sol 5073: the return of the polygons",
-      "center": "NASA",
-      "date": "",
-      "description": "",
-      "links": [
-        "https://assets.science.nasa.gov/dynamicimage/assets/science/missions/msl/2026/curiosity-rover-updates/november/msl-raw-images_msss_05073_mcam_5073ML1102670061307127E01_DXXX.jpg"
-      ],
-      "full_url": "https://assets.science.nasa.gov/dynamicimage/assets/science/missions/msl/2026/curiosity-rover-updates/november/msl-raw-images_msss_05073_mcam_5073ML1102670061307127E01_DXXX.jpg",
-      "media": "photo",
-      "source": "science.nasa.gov (hand-added)",
-      "credit_line": "NASA/JPL-Caltech/MSSS",
-      "page": "https://science.nasa.gov/blog/curiosity-blog-sols-5072-5076-the-return-of-the-polygons/",
-      "label": null,
-      "license": "public domain (NASA)"
     }
   ]
 }

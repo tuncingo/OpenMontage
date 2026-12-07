@@ -1,0 +1,146 @@
+{
+  "scene_id": 53,
+  "media": "video",
+  "scene_duration_s": 8,
+  "narration": "So where does the story stand? In mid November, the team posted that Curiosity had reached new rocks",
+  "visual_brief": "Colourful Curiosity animation of the rover climbing Mount Sharp",
+  "purpose": "evidence",
+  "nasa_query": "Curiosity climbing Mount Sharp",
+  "candidates": [
+    {
+      "index": 0,
+      "file": "bolumler/2026-12-07-curiosity-s-field-of-honeycomb-textured-polygons-o/adaylar/scene_053/aday_0.jpg",
+      "nasa_id": "JPL-20230803-MARSf-0001-Mars Report Curiosity Challenging Climb August 2023",
+      "title": "Curiosity Rover’s Most Challenging Climb Yet (Mars Report - August 2023)",
+      "center": "JPL",
+      "date": "2023-08-03",
+      "description": "NASA’s Curiosity rover recently made its most challenging climb on Mars. Curiosity faced a steep, slippery slope on its journey up Mount Sharp, so rover drivers had to come up with a creative detour. After the detour, Curiosity stopped by a new area with intriguing impact craters to explore. This ed",
+      "links": [
+        "https://images-assets.nasa.gov/video/JPL-20230803-MARSf-0001-Mars Report Curiosity Challenging Climb August 2023/JPL-20230803-MARSf-0001-Mars Report Curiosity Challenging Climb August 2023~large.jpg",
+        "https://images-assets.nasa.gov/video/JPL-20230803-MARSf-0001-Mars Report Curiosity Challenging Climb August 2023/JPL-20230803-MARSf-0001-Mars Report Curiosity Challenging Climb August 2023~medium.jpg",
+        "https://images-assets.nasa.gov/video/JPL-20230803-MARSf-0001-Mars Report Curiosity Challenging Climb August 2023/JPL-20230803-MARSf-0001-Mars Report Curiosity Challenging Climb August 2023~small.jpg",
+        "https://images-assets.nasa.gov/video/JPL-20230803-MARSf-0001-Mars Report Curiosity Challenging Climb August 2023/JPL-20230803-MARSf-0001-Mars Report Curiosity Challenging Climb August 2023~thumb.jpg"
+      ],
+      "media": "video",
+      "source": "nasa-video",
+      "mp4": [
+        "http://images-assets.nasa.gov/video/JPL-20230803-MARSf-0001-Mars Report Curiosity Challenging Climb August 2023/JPL-20230803-MARSf-0001-Mars Report Curiosity Challenging Climb August 2023~large.mp4",
+        "http://images-assets.nasa.gov/video/JPL-20230803-MARSf-0001-Mars Report Curiosity Challenging Climb August 2023/JPL-20230803-MARSf-0001-Mars Report Curiosity Challenging Climb August 2023~medium.mp4",
+        "http://images-assets.nasa.gov/video/JPL-20230803-MARSf-0001-Mars Report Curiosity Challenging Climb August 2023/JPL-20230803-MARSf-0001-Mars Report Curiosity Challenging Climb August 2023~mobile.mp4",
+        "http://images-assets.nasa.gov/video/JPL-20230803-MARSf-0001-Mars Report Curiosity Challenging Climb August 2023/JPL-20230803-MARSf-0001-Mars Report Curiosity Challenging Climb August 2023~small.mp4",
+        "http://images-assets.nasa.gov/video/JPL-20230803-MARSf-0001-Mars Report Curiosity Challenging Climb August 2023/JPL-20230803-MARSf-0001-Mars Report Curiosity Challenging Climb August 2023~preview.mp4",
+        "http://images-assets.nasa.gov/video/JPL-20230803-MARSf-0001-Mars Report Curiosity Challenging Climb August 2023/JPL-20230803-MARSf-0001-Mars Report Curiosity Challenging Climb August 2023~orig.mp4"
+      ],
+      "duration_s": 177.7,
+      "width": 3840,
+      "height": 2160
+    },
+    {
+      "index": 1,
+      "file": "bolumler/2026-12-07-curiosity-s-field-of-honeycomb-textured-polygons-o/adaylar/scene_053/aday_1.jpg",
+      "nasa_id": "SVS-11442",
+      "title": "Navigating Mars",
+      "center": "NASA SVS",
+      "date": "2014-01-16",
+      "description": "Getting around Mars isn’t easy. But since Curiosity landed on the planet on August 5, 2012, the six-wheeled rover has driven more than two miles over some rocky terrain. Its tracks are now pointing southwest toward the entrance to a mountain called Mount Sharp. The mountain rises 18,000 feet above t",
+      "links": [
+        "https://svs.gsfc.nasa.gov/vis/a010000/a011400/a011442/sx.jpg"
+      ],
+      "media": "video",
+      "source": "svs",
+      "video_url": "https://svs.gsfc.nasa.gov/vis/a010000/a011400/a011442/CuriosityPath-540-MASTER_high.mp4",
+      "duration_s": 128.3,
+      "width": 960,
+      "height": 540,
+      "credit_line": "NASA's Scientific Visualization Studio",
+      "page": "https://svs.gsfc.nasa.gov/11442/"
+    },
+    {
+      "index": 2,
+      "file": "bolumler/2026-12-07-curiosity-s-field-of-honeycomb-textured-polygons-o/adaylar/scene_053/aday_2.jpg",
+      "nasa_id": "PIA20175",
+      "title": "Area with Silica-Rich Target Near Marias Pass on Mars",
+      "center": "JPL",
+      "date": "2015-12-17",
+      "description": "NASA Curiosity Mars rover used its Navigation Camera Navcam to capture this view partway back down a slope it climbed toward Marias Pass on lower Mount Sharp. The image was taken May 22, 2015.",
+      "links": [
+        "https://images-assets.nasa.gov/image/PIA20175/PIA20175~small.jpg",
+        "https://images-assets.nasa.gov/image/PIA20175/PIA20175~thumb.jpg",
+        "https://images-assets.nasa.gov/image/PIA20175/PIA20175~orig.jpg"
+      ],
+      "media": "photo",
+      "source": "nasa"
+    },
+    {
+      "index": 3,
+      "file": "bolumler/2026-12-07-curiosity-s-field-of-honeycomb-textured-polygons-o/adaylar/scene_053/aday_3.jpg",
+      "nasa_id": "PIA23179",
+      "title": "Curiosity's Proposed Path up Mount Sharp",
+      "center": "JPL",
+      "date": "2019-05-15",
+      "description": "This animation shows a proposed route for NASA's Curiosity rover, which is climbing lower Mount Sharp on Mars. The annotated version of the map labels different regions that scientists working with the rover would like to explore in coming years. A flyover video explains them in more detail. Data us",
+      "links": [
+        "https://images-assets.nasa.gov/image/PIA23179/PIA23179~medium.jpg",
+        "https://images-assets.nasa.gov/image/PIA23179/PIA23179~small.jpg",
+        "https://images-assets.nasa.gov/image/PIA23179/PIA23179~thumb.jpg",
+        "https://images-assets.nasa.gov/image/PIA23179/PIA23179~large.jpg",
+        "https://images-assets.nasa.gov/image/PIA23179/PIA23179~orig.jpg"
+      ],
+      "media": "photo",
+      "source": "nasa"
+    },
+    {
+      "index": 4,
+      "file": "bolumler/2026-12-07-curiosity-s-field-of-honeycomb-textured-polygons-o/adaylar/scene_053/aday_4.jpg",
+      "nasa_id": "PIA26781",
+      "title": "PIA26781 Curiosity looks back after reaching an elevation milestone",
+      "center": "NASA",
+      "date": "",
+      "description": "",
+      "links": [
+        "https://assets.science.nasa.gov/content/dam/science/psd/photojournal/pia/pia26/pia26781/PIA26781.png"
+      ],
+      "full_url": "https://assets.science.nasa.gov/content/dam/science/psd/photojournal/pia/pia26/pia26781/PIA26781.png",
+      "media": "photo",
+      "source": "science.nasa.gov (hand-added)",
+      "credit_line": "NASA/JPL-Caltech/MSSS",
+      "page": "https://science.nasa.gov/photojournal/nasas-curiosity-looks-back-after-reaching-elevation-milestone/",
+      "label": null,
+      "license": "public domain (NASA)"
+    },
+    {
+      "index": 5,
+      "file": "bolumler/2026-12-07-curiosity-s-field-of-honeycomb-textured-polygons-o/adaylar/scene_053/aday_5.jpg",
+      "nasa_id": "PIA23971",
+      "title": "Curiosity Captures a Spaghetti Western Landscape on Mars",
+      "center": "JPL",
+      "date": "2020-08-03",
+      "description": "This wide panorama was taken by NASA's Curiosity Mars rover on Dec. 19, 2019, the 2,620th Martian day, or sol, of the mission. On the righthand foreground is Western Butte; the ridge with a crusty cap in the background is the Greenheugh pediment, which Curiosity ascended in March of 2020. The rover'",
+      "links": [
+        "https://images-assets.nasa.gov/image/PIA23971/PIA23971~thumb.jpg",
+        "https://images-assets.nasa.gov/image/PIA23971/PIA23971~orig.jpg"
+      ],
+      "media": "photo",
+      "source": "nasa"
+    },
+    {
+      "index": 6,
+      "file": "bolumler/2026-12-07-curiosity-s-field-of-honeycomb-textured-polygons-o/adaylar/scene_053/aday_6.jpg",
+      "nasa_id": "PIA21256_b",
+      "title": "PIA21256 Color variations on Mount Sharp (white balanced)",
+      "center": "NASA",
+      "date": "",
+      "description": "",
+      "links": [
+        "https://images-assets.nasa.gov/image/PIA21256/PIA21256~orig.jpg"
+      ],
+      "full_url": "https://images-assets.nasa.gov/image/PIA21256/PIA21256~orig.jpg",
+      "media": "photo",
+      "source": "science.nasa.gov (hand-added)",
+      "credit_line": "NASA/JPL-Caltech/MSSS",
+      "page": "https://photojournal.jpl.nasa.gov/catalog/PIA21256",
+      "label": null,
+      "license": "public domain (NASA)"
+    }
+  ]
+}

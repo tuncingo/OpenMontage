@@ -1,116 +1,117 @@
 {
   "scene_id": 38,
-  "media": "photo",
-  "scene_duration_s": 8.0,
-  "narration": "How the cracks meet is another clue geologists study. But nothing has been reported on it for this field.",
-  "visual_brief": "Curiosity Mastcam close-up of polygon junctions, bright, sharp",
-  "purpose": "explain",
-  "nasa_query": "Curiosity polygons Mastcam closeup",
+  "media": "video",
+  "scene_duration_s": 6,
+  "narration": "Four suspects, one crime scene. The team has not picked a winner.",
+  "visual_brief": "Colourful Mars from orbit, global rotation or high-res Mars Express colour flyover",
+  "purpose": "cutaway",
+  "nasa_query": "Mars Express colour Mars",
   "candidates": [
     {
       "index": 0,
       "file": "bolumler/2026-12-07-curiosity-s-field-of-honeycomb-textured-polygons-o/adaylar/scene_038/aday_0.jpg",
-      "nasa_id": "PIA20169",
-      "title": "Rover Track in Sand Sheet Near Martian Sand Dune",
-      "center": "JPL",
-      "date": "2015-12-10",
-      "description": "The rippled surface of the first Martian sand dune ever studied up close fills this view of \"High Dune\" from the Mast Camera (Mastcam) on NASA's Curiosity rover. This site is part of the \"Bagnold Dunes\" field along the northwestern flank of Mount Sharp. The dunes are active, migrating up to about on",
+      "nasa_id": "SVS-5199",
+      "title": "Moon Essentials: Libration in Latitude",
+      "center": "NASA SVS",
+      "date": "2024-06-24",
+      "description": "A 2-frame GIF showing the extremes of lunar libration in latitude. || liblat.gif (1080x1080) [1.1 MB] ||",
       "links": [
-        "https://images-assets.nasa.gov/image/PIA20169/PIA20169~medium.jpg",
-        "https://images-assets.nasa.gov/image/PIA20169/PIA20169~small.jpg",
-        "https://images-assets.nasa.gov/image/PIA20169/PIA20169~thumb.jpg",
-        "https://images-assets.nasa.gov/image/PIA20169/PIA20169~large.jpg",
-        "https://images-assets.nasa.gov/image/PIA20169/PIA20169~orig.jpg"
+        "https://svs.gsfc.nasa.gov/vis/a000000/a005100/a005199/liblat.0001_print.jpg"
       ],
-      "media": "photo",
-      "source": "nasa"
+      "media": "video",
+      "source": "svs",
+      "video_url": "https://svs.gsfc.nasa.gov/vis/a000000/a005100/a005199/libration_latitude_1080p30.mp4",
+      "duration_s": 90.0,
+      "width": 1920,
+      "height": 1080,
+      "credit_line": "NASA's Scientific Visualization Studio",
+      "page": "https://svs.gsfc.nasa.gov/5199/"
     },
     {
       "index": 1,
       "file": "bolumler/2026-12-07-curiosity-s-field-of-honeycomb-textured-polygons-o/adaylar/scene_038/aday_1.jpg",
-      "nasa_id": "PIA22326",
-      "title": "Curiosity Successfully Drills \"Duluth\"",
-      "center": "JPL",
-      "date": "2018-05-23",
-      "description": "A close-up image of a 2-inch-deep hole produced using a new drilling technique for NASA's Curiosity rover. The hole is about 0.6 inches (1.6 centimeters) in diameter. This image was taken by Curiosity's Mast Camera (Mastcam) on Sol 2057. It has been white balanced and contrast-enhanced. Curiosity dr",
+      "nasa_id": "SVS-5195",
+      "title": "Moon Essentials: Libration in Longitude",
+      "center": "NASA SVS",
+      "date": "2024-06-24",
+      "description": "A 2-frame GIF showing the extremes of lunar libration in longitude. || liblon.gif (1080x1080) [1.1 MB] || ",
       "links": [
-        "https://images-assets.nasa.gov/image/PIA22326/PIA22326~small.jpg",
-        "https://images-assets.nasa.gov/image/PIA22326/PIA22326~thumb.jpg",
-        "https://images-assets.nasa.gov/image/PIA22326/PIA22326~orig.jpg"
+        "https://svs.gsfc.nasa.gov/vis/a000000/a005100/a005195/liblon.0150_print.jpg"
       ],
-      "media": "photo",
-      "source": "nasa"
+      "media": "video",
+      "source": "svs",
+      "video_url": "https://svs.gsfc.nasa.gov/vis/a000000/a005100/a005195/libration_longitude_1080p30.mp4",
+      "duration_s": 90.0,
+      "width": 1920,
+      "height": 1080,
+      "credit_line": "NASA's Scientific Visualization Studio",
+      "page": "https://svs.gsfc.nasa.gov/5195/"
     },
     {
       "index": 2,
       "file": "bolumler/2026-12-07-curiosity-s-field-of-honeycomb-textured-polygons-o/adaylar/scene_038/aday_2.jpg",
-      "nasa_id": "PIA20168",
-      "title": "High Dune is First Martian Dune Studied up Close",
-      "center": "JPL",
-      "date": "2015-12-10",
-      "description": "The rippled surface of the first Martian sand dune ever studied up close fills this view of \"High Dune\" from the Mast Camera (Mastcam) on NASA's Curiosity rover. This site is part of the \"Bagnold Dunes\" field along the northwestern flank of Mount Sharp. The dunes are active, migrating up to about on",
+      "nasa_id": "PIA26726",
+      "title": "PIA26726 Perseverance panorama (APOD 27 June 2026)",
+      "center": "NASA",
+      "date": "",
+      "description": "",
       "links": [
-        "https://images-assets.nasa.gov/image/PIA20168/PIA20168~medium.jpg",
-        "https://images-assets.nasa.gov/image/PIA20168/PIA20168~small.jpg",
-        "https://images-assets.nasa.gov/image/PIA20168/PIA20168~thumb.jpg",
-        "https://images-assets.nasa.gov/image/PIA20168/PIA20168~orig.jpg"
+        "https://assets.science.nasa.gov/dynamicimage/assets/science/cds/apod/apod/2026/june/PIA26726.jpg"
       ],
+      "full_url": "https://assets.science.nasa.gov/dynamicimage/assets/science/cds/apod/apod/2026/june/PIA26726.jpg",
       "media": "photo",
-      "source": "nasa"
+      "source": "science.nasa.gov (hand-added)",
+      "credit_line": "NASA/JPL-Caltech/ASU/MSSS",
+      "page": "https://science.nasa.gov/image-article/apod-2026-june-27-mars-marathon-by-perseverance/",
+      "label": null,
+      "license": "public domain (NASA)"
     },
     {
       "index": 3,
       "file": "bolumler/2026-12-07-curiosity-s-field-of-honeycomb-textured-polygons-o/adaylar/scene_038/aday_3.jpg",
-      "nasa_id": "PIA19400",
-      "title": "Sunset in Mars Gale Crater",
-      "center": "JPL",
-      "date": "2015-05-08",
-      "description": "NASA's Curiosity Mars rover recorded this view of the sun setting at the close of the mission's 956th Martian day, or sol (April 15, 2015), from the rover's location in Gale Crater. This was the first sunset observed in color by Curiosity. The image comes from the left-eye camera of the rover's Mast",
+      "nasa_id": "PIA23139",
+      "title": "PIA23139 Curiosity surveys the clay-bearing unit",
+      "center": "NASA",
+      "date": "",
+      "description": "",
       "links": [
-        "https://images-assets.nasa.gov/image/PIA19400/PIA19400~small.jpg",
-        "https://images-assets.nasa.gov/image/PIA19400/PIA19400~thumb.jpg",
-        "https://images-assets.nasa.gov/image/PIA19400/PIA19400~orig.jpg"
+        "https://assets.science.nasa.gov/content/dam/science/psd/photojournal/pia/pia23/pia23139/PIA23139.jpg"
       ],
+      "full_url": "https://assets.science.nasa.gov/content/dam/science/psd/photojournal/pia/pia23/pia23139/PIA23139.jpg",
       "media": "photo",
-      "source": "nasa"
+      "source": "science.nasa.gov (hand-added)",
+      "credit_line": "NASA/JPL-Caltech/MSSS",
+      "page": "https://science.nasa.gov/photojournal/curiosity-surveys-the-clay-bearing-unit/",
+      "label": null,
+      "license": "public domain (NASA)"
     },
     {
       "index": 4,
       "file": "bolumler/2026-12-07-curiosity-s-field-of-honeycomb-textured-polygons-o/adaylar/scene_038/aday_4.jpg",
-      "nasa_id": "msl_4932_mcam",
-      "title": "Mastcam sol 4932: polygon ridges (team blog lead image)",
-      "center": "NASA",
-      "date": "",
-      "description": "Raw Mastcam frame used on the team blog",
+      "nasa_id": "JPL-20200303-MSLf-0001-Curiosity Rover Snaps Billion Pixel Panorama",
+      "title": "NASA’s Curiosity Mars Rover’s 1.8 Billion-Pixel Panorama",
+      "center": "JPL",
+      "date": "2020-03-03",
+      "description": "NASA Curiosity Project Scientist Ashwin Vasavada guides this tour of the rover's view of the Martian surface. This panorama showcases \"Glen Torridon,\" a region on the side of Mount Sharp that Curiosity is exploring. The panorama was taken between Nov. 24 and Dec. 1, 2019, when the Curiosity team was",
       "links": [
-        "https://assets.science.nasa.gov/dynamicimage/assets/science/missions/msl/2026/curiosity-rover-updates/june/https___mars.nasa.gov_msl-raw-images_msss_04932_mcam_4932MR1095440052503252C00_DXXX.jpg"
+        "https://images-assets.nasa.gov/video/JPL-20200303-MSLf-0001-Curiosity Rover Snaps Billion Pixel Panorama/JPL-20200303-MSLf-0001-Curiosity Rover Snaps Billion Pixel Panorama~large.jpg",
+        "https://images-assets.nasa.gov/video/JPL-20200303-MSLf-0001-Curiosity Rover Snaps Billion Pixel Panorama/JPL-20200303-MSLf-0001-Curiosity Rover Snaps Billion Pixel Panorama~medium.jpg",
+        "https://images-assets.nasa.gov/video/JPL-20200303-MSLf-0001-Curiosity Rover Snaps Billion Pixel Panorama/JPL-20200303-MSLf-0001-Curiosity Rover Snaps Billion Pixel Panorama~small.jpg",
+        "https://images-assets.nasa.gov/video/JPL-20200303-MSLf-0001-Curiosity Rover Snaps Billion Pixel Panorama/JPL-20200303-MSLf-0001-Curiosity Rover Snaps Billion Pixel Panorama~thumb.jpg"
       ],
-      "full_url": "https://assets.science.nasa.gov/dynamicimage/assets/science/missions/msl/2026/curiosity-rover-updates/june/https___mars.nasa.gov_msl-raw-images_msss_04932_mcam_4932MR1095440052503252C00_DXXX.jpg",
-      "media": "photo",
-      "source": "science.nasa.gov (hand-added)",
-      "credit_line": "NASA/JPL-Caltech/MSSS",
-      "page": "https://science.nasa.gov/blog/curiosity-blog-sols-4934-4940-in-the-land-of-the-polygons/",
-      "label": "",
-      "license": "public domain (NASA)"
-    },
-    {
-      "index": 5,
-      "file": "bolumler/2026-12-07-curiosity-s-field-of-honeycomb-textured-polygons-o/adaylar/scene_038/aday_5.jpg",
-      "nasa_id": "msl_4745_mahli",
-      "title": "MAHLI close-up sol 4745: polygons in the hollow",
-      "center": "NASA",
-      "date": "",
-      "description": "MAHLI colour close-up of polygonal rock",
-      "links": [
-        "https://assets.science.nasa.gov/dynamicimage/assets/science/missions/msl/2025/curiosity-rover-updates/december/https___mars.nasa.gov_msl-raw-images_msss_04745_mhli_4745MH0001900011703035C00_DXXX.jpg"
+      "media": "video",
+      "source": "nasa-video",
+      "mp4": [
+        "http://images-assets.nasa.gov/video/JPL-20200303-MSLf-0001-Curiosity Rover Snaps Billion Pixel Panorama/JPL-20200303-MSLf-0001-Curiosity Rover Snaps Billion Pixel Panorama~large.mp4",
+        "http://images-assets.nasa.gov/video/JPL-20200303-MSLf-0001-Curiosity Rover Snaps Billion Pixel Panorama/JPL-20200303-MSLf-0001-Curiosity Rover Snaps Billion Pixel Panorama~medium.mp4",
+        "http://images-assets.nasa.gov/video/JPL-20200303-MSLf-0001-Curiosity Rover Snaps Billion Pixel Panorama/JPL-20200303-MSLf-0001-Curiosity Rover Snaps Billion Pixel Panorama~mobile.mp4",
+        "http://images-assets.nasa.gov/video/JPL-20200303-MSLf-0001-Curiosity Rover Snaps Billion Pixel Panorama/JPL-20200303-MSLf-0001-Curiosity Rover Snaps Billion Pixel Panorama~small.mp4",
+        "http://images-assets.nasa.gov/video/JPL-20200303-MSLf-0001-Curiosity Rover Snaps Billion Pixel Panorama/JPL-20200303-MSLf-0001-Curiosity Rover Snaps Billion Pixel Panorama~preview.mp4",
+        "http://images-assets.nasa.gov/video/JPL-20200303-MSLf-0001-Curiosity Rover Snaps Billion Pixel Panorama/JPL-20200303-MSLf-0001-Curiosity Rover Snaps Billion Pixel Panorama~orig.mp4"
       ],
-      "full_url": "https://assets.science.nasa.gov/dynamicimage/assets/science/missions/msl/2025/curiosity-rover-updates/december/https___mars.nasa.gov_msl-raw-images_msss_04745_mhli_4745MH0001900011703035C00_DXXX.jpg",
-      "media": "photo",
-      "source": "science.nasa.gov (hand-added)",
-      "credit_line": "NASA/JPL-Caltech/MSSS",
-      "page": "https://science.nasa.gov/blog/curiosity-blog-sols-4743-4749-polygons-in-the-hollow/",
-      "label": "",
-      "license": "public domain (NASA)"
+      "duration_s": 189.3,
+      "width": 3840,
+      "height": 2160
     }
   ]
 }

@@ -1,48 +1,82 @@
 {
   "scene_id": 42,
-  "media": "photo",
-  "scene_duration_s": 8.0,
-  "narration": "I could find no paper on this field yet, only NASA releases, image captions and the team's own blog.",
-  "visual_brief": "Bright Mastcam crop of the polygon field with a slow pan, plain and honest",
-  "purpose": "evidence",
-  "nasa_query": "Curiosity polygon field Mastcam",
+  "media": "video",
+  "scene_duration_s": 4.3,
+  "narration": "and at the centres of the polygons, to see whether they differ.",
+  "visual_brief": "ChemCam laser shot on a rock, RMI close-up or laser animation, then ridges versus centres",
+  "purpose": "explain",
+  "nasa_query": "Curiosity ChemCam laser",
   "candidates": [
     {
       "index": 0,
       "file": "bolumler/2026-12-07-curiosity-s-field-of-honeycomb-textured-polygons-o/adaylar/scene_042/aday_0.jpg",
-      "nasa_id": "PIA26729",
-      "title": "PIA26729 Curiosity Mastcam panorama of the polygon field (sols 4930-4931)",
-      "center": "NASA",
-      "date": "",
-      "description": "340 Mastcam frames, polygon field, Valle Grande area",
+      "nasa_id": "PIA16072",
+      "title": "Curiosity First Rock Star",
+      "center": "JPL",
+      "date": "2012-08-17",
+      "description": "This mosaic image shows the first target NASA Curiosity rover aims to zap ChemCam instrument. ChemCam will be firing a laser at this rock, provisionally named N165, and analyzing the glowing, ionized gas, called plasma, that the laser excites.",
       "links": [
-        "https://assets.science.nasa.gov/content/dam/science/psd/photojournal/pia/pia26/pia26729/PIA26729.png"
+        "https://images-assets.nasa.gov/image/PIA16072/PIA16072~medium.jpg",
+        "https://images-assets.nasa.gov/image/PIA16072/PIA16072~small.jpg",
+        "https://images-assets.nasa.gov/image/PIA16072/PIA16072~thumb.jpg",
+        "https://images-assets.nasa.gov/image/PIA16072/PIA16072~large.jpg",
+        "https://images-assets.nasa.gov/image/PIA16072/PIA16072~orig.jpg"
       ],
-      "full_url": "https://assets.science.nasa.gov/content/dam/science/psd/photojournal/pia/pia26/pia26729/PIA26729.png",
       "media": "photo",
-      "source": "science.nasa.gov (hand-added)",
-      "credit_line": "NASA/JPL-Caltech/MSSS",
-      "page": "https://science.nasa.gov/photojournal/nasas-curiosity-discovers-a-field-of-martian-polygons/",
-      "label": "",
-      "license": "public domain (NASA)"
+      "source": "nasa"
     },
     {
       "index": 1,
       "file": "bolumler/2026-12-07-curiosity-s-field-of-honeycomb-textured-polygons-o/adaylar/scene_042/aday_1.jpg",
-      "nasa_id": "PIA26729_figA",
-      "title": "PIA26729 figure A: close crop of polygons",
+      "nasa_id": "PIA15103",
+      "title": "Schematic of Laser-Induced Breakdown Spectroscopy",
+      "center": "JPL",
+      "date": "2011-11-28",
+      "description": "This image illustrates the principals of a technique called laser-induced breakdown spectroscopy, which the Chemistry and Camera ChemCam instrument onboard NASA rover, Curiosity, will use on Mars.",
+      "links": [
+        "https://images-assets.nasa.gov/image/PIA15103/PIA15103~small.jpg",
+        "https://images-assets.nasa.gov/image/PIA15103/PIA15103~thumb.jpg",
+        "https://images-assets.nasa.gov/image/PIA15103/PIA15103~orig.jpg"
+      ],
+      "media": "photo",
+      "source": "nasa"
+    },
+    {
+      "index": 2,
+      "file": "bolumler/2026-12-07-curiosity-s-field-of-honeycomb-textured-polygons-o/adaylar/scene_042/aday_2.jpg",
+      "nasa_id": "PIA26638",
+      "title": "PIA26638 ChemCam RMI view of the summit and cliffs beyond Gale crater",
       "center": "NASA",
       "date": "",
-      "description": "Crop of the polygon panorama",
+      "description": "ChemCam Remote Micro-Imager mosaic (real instrument image, not the ridges)",
       "links": [
-        "https://assets.science.nasa.gov/content/dam/science/psd/photojournal/pia/pia26/pia26729/figures/PIA26729_figA.png"
+        "https://assets.science.nasa.gov/content/dam/science/psd/photojournal/pia/pia26/pia26638/PIA26638.jpg"
       ],
-      "full_url": "https://assets.science.nasa.gov/content/dam/science/psd/photojournal/pia/pia26/pia26729/figures/PIA26729_figA.png",
+      "full_url": "https://assets.science.nasa.gov/content/dam/science/psd/photojournal/pia/pia26/pia26638/PIA26638.jpg",
       "media": "photo",
       "source": "science.nasa.gov (hand-added)",
-      "credit_line": "NASA/JPL-Caltech/MSSS",
-      "page": "https://science.nasa.gov/photojournal/nasas-curiosity-discovers-a-field-of-martian-polygons/",
-      "label": "",
+      "credit_line": "NASA/JPL-Caltech/LANL",
+      "page": "https://science.nasa.gov/photojournal/curiositys-chemcam-views-summit-and-cliffs-beyond-gale-crater/",
+      "label": null,
+      "license": "public domain (NASA)"
+    },
+    {
+      "index": 3,
+      "file": "bolumler/2026-12-07-curiosity-s-field-of-honeycomb-textured-polygons-o/adaylar/scene_042/aday_3.jpg",
+      "nasa_id": "PIA26637",
+      "title": "PIA26637 ChemCam RMI view of ancient river channel Peace Vallis",
+      "center": "NASA",
+      "date": "",
+      "description": "ChemCam Remote Micro-Imager mosaic",
+      "links": [
+        "https://assets.science.nasa.gov/content/dam/science/psd/photojournal/pia/pia26/pia26637/PIA26637.jpg"
+      ],
+      "full_url": "https://assets.science.nasa.gov/content/dam/science/psd/photojournal/pia/pia26/pia26637/PIA26637.jpg",
+      "media": "photo",
+      "source": "science.nasa.gov (hand-added)",
+      "credit_line": "NASA/JPL-Caltech/LANL",
+      "page": "https://science.nasa.gov/photojournal/curiositys-chemcam-views-ancient-river-channel-peace-vallis/",
+      "label": null,
       "license": "public domain (NASA)"
     }
   ]
