@@ -11,7 +11,12 @@ Python standart kütüphanesiyle yapılır (numpy/PIL gerekmez).
 10. yüzdeliği (p10) raporlanır. Ara sahnelerin koyu kalması (kanal/ogrenilenler.md, bölüm C-g) böyle yakalanır. Ayrıca bilgi
 amaçlı "tek ton oranı": karedeki dolu (V>=0.15) piksellerin turuncu/kahverengi ton aralığındaki (hue 10-55°, doygunluk >= 0.25)
 yüzdesi; oranı >= 0.6 olan saniyeler "tek tonlu" sayılır ve en uzun ardışık dizisi raporlanır (eşik değil, çeşitlilik göstergesi).
-Eşikler kanal/ayarlar.json: `short_first_frame_min_luma`, `short_mean_luma_min`, `short_p10_luma_min`.
+Kontrast: her saniyedeki karenin luma standart sapması (0-255) ayrıca ölçülür ve raporlanır (ortalama, min, p10). Ama tüm karenin std'si
+düz beyaz/gri ("cam gibi") kareyi yakalamaz (beyaz küre + siyah uzay zemini yüksek std verir; kalibrasyon seti std ile ayrılmıyor), bu yüzden
+karar "doku" ile verilir: resim alanındaki (luma >= 30) komşu pikseller arası ortalama luma farkı. Gri/beyaz saniye (doygunluk < 0.10, alan >= 0.4)
+olan videolarda bu saniyelerin p10 dokusu eşiğin altındaysa ya da "cam gibi" saniye (gri/beyaz ve doku < 5.4) sayısı sınırı aşarsa uyarılır (bölüm C-j).
+Eşikler kanal/ayarlar.json: `short_first_frame_min_luma`, `short_mean_luma_min`, `short_p10_luma_min`, `short_p10_gray_texture_min`,
+`short_max_glass_seconds`, `glass_min_area`, `glass_max_saturation`, `glass_max_texture`.
 
 Kullanım:
   python3 tools/kurul_luma.py <video.mp4> [<video2.mp4> ...] [--min 52] [--png out_dir] [--ilk-kare-only] [--tablo]
@@ -90,6 +95,54 @@ def saniye_kareleri(video: str):
     return [(w, h, r.stdout[i:i + n]) for i in range(0, len(r.stdout) - n + 1, n)]
 
 
+def luma_std(rgb: bytes) -> float:
+    """Karenin kontrastı: BT.709 luma'nın standart sapması (0-255). Düz beyaz/gri ("cam gibi") kare ~0'a yakındır."""
+    n = len(rgb) // 3
+    if n == 0:
+        raise ValueError("boş kare")
+    y = [0.2126 * rgb[i] + 0.7152 * rgb[i + 1] + 0.0722 * rgb[i + 2] for i in range(0, n * 3, 3)]
+    m = sum(y) / n
+    return (sum((v - m) ** 2 for v in y) / n) ** 0.5
+
+
+DARK_Y = 30  # resim alanı: luma >= 30 olan pikseller (siyah uzay zemini dışarıda kalır)
+
+
+def kare_doku(w: int, h: int, rgb: bytes):
+    """(doku, doygunluk, alan): resim alanındaki (luma >= 30) komşu pikseller arası ortalama mutlak luma farkı ("doku"/yerel kontrast, 0-255),
+    resim alanı piksellerinin ortalama doygunluğu (0-1) ve resim alanının kare içindeki payı (0-1).
+    Düz beyaz/gri ("cam gibi") kare: yüksek alan, doygunluk ~0, doku çok düşük. (Karenin tamamının luma std'si bunu yakalamaz: beyaz küre +
+    siyah uzay zemini yüksek std verir.)"""
+    n = w * h
+    y = [0.2126 * rgb[i] + 0.7152 * rgb[i + 1] + 0.0722 * rgb[i + 2] for i in range(0, n * 3, 3)]
+    fark = adet = 0
+    for r in range(h):
+        taban = r * w
+        for c in range(w - 1):
+            a, b = y[taban + c], y[taban + c + 1]
+            if a >= DARK_Y and b >= DARK_Y:
+                fark += abs(a - b)
+                adet += 1
+    for r in range(h - 1):
+        taban = r * w
+        for c in range(w):
+            a, b = y[taban + c], y[taban + w + c]
+            if a >= DARK_Y and b >= DARK_Y:
+                fark += abs(a - b)
+                adet += 1
+    dolu = [i for i in range(n) if y[i] >= DARK_Y]
+    sat = 0.0
+    for i in dolu:
+        sat += colorsys.rgb_to_hsv(rgb[3 * i] / 255.0, rgb[3 * i + 1] / 255.0, rgb[3 * i + 2] / 255.0)[1]
+    return (fark / adet if adet else 0.0, sat / len(dolu) if dolu else 0.0, len(dolu) / n)
+
+
+def cam_kare_mi(doku: float, doygunluk: float, alan: float) -> bool:
+    """Düz beyaz/gri, dokusuz kare mi? Eşikler kanal/ayarlar.json (kalibrasyon: kanal/ogrenilenler.md C-j)."""
+    return (alan >= ayar("glass_min_area", 0.4) and doygunluk < ayar("glass_max_saturation", 0.10)
+            and doku < ayar("glass_max_texture", 5.4))
+
+
 def tek_ton_orani(rgb: bytes) -> float:
     """Dolu piksellerin (V >= 0.15) turuncu/kahverengi aralığındaki (hue 10-55 derece, doygunluk >= 0.25) oranı. Her ikinci piksel örneklenir."""
     toplam = turuncu = 0
@@ -118,12 +171,21 @@ def video_istatistik(video: str) -> dict:
     """Tüm video: saniyede bir kare; luma ortalaması/min/p10, tek ton oranı ve tek tonlu saniyelerin en uzun dizisi."""
     kareler = saniye_kareleri(video)
     luma = [luma_hesapla(b) for _, _, b in kareler]
+    kontrast = [luma_std(b) for _, _, b in kareler]
+    doku_ = [kare_doku(w, h, b) for w, h, b in kareler]
+    cam = [cam_kare_mi(*d) for d in doku_]
+    gri_doku = [d[0] for d, c in zip(doku_, cam) if d[1] < ayar("glass_max_saturation", 0.10) and d[2] >= ayar("glass_min_area", 0.4)]
     ton = [tek_ton_orani(b) for _, _, b in kareler]
     kosu = en_uzun = 0
     for t in ton:
         kosu = kosu + 1 if t >= 0.6 else 0
         en_uzun = max(en_uzun, kosu)
     return {"kare_sayisi": len(kareler), "luma_ort": sum(luma) / len(luma), "luma_min": min(luma), "luma_p10": yuzdelik(luma, 10),
+            "kontrast": kontrast, "kontrast_ort": sum(kontrast) / len(kontrast), "kontrast_min": min(kontrast),
+            "kontrast_p10": yuzdelik(kontrast, 10),
+            "doku": [d[0] for d in doku_], "doygunluk": [d[1] for d in doku_], "alan": [d[2] for d in doku_],
+            "cam_sn": sum(cam), "cam_saniyeleri": [i for i, c in enumerate(cam) if c],
+            "gri_sn": len(gri_doku), "gri_doku_p10": yuzdelik(gri_doku, 10) if gri_doku else None,
             "ton_ort": sum(ton) / len(ton), "tek_ton_sn": sum(1 for t in ton if t >= 0.6), "tek_ton_en_uzun": en_uzun,
             "luma": luma, "ton": ton}
 
@@ -154,6 +216,8 @@ def main(argv=None) -> int:
     esik = a.min if a.min is not None else varsayilan_esik()
     ort_min = ayar("short_mean_luma_min", 0.0)
     p10_min = ayar("short_p10_luma_min", 0.0)
+    gri_min = ayar("short_p10_gray_texture_min", 0.0)
+    cam_max = ayar("short_max_glass_seconds", 1e9)
     kotu = 0
     for v in a.videolar:
         ad = os.path.basename(v)
@@ -169,6 +233,8 @@ def main(argv=None) -> int:
         if a.tablo:
             if st:
                 print(f"{ad}\tilk {ilk:.1f}\tort {st['luma_ort']:.1f}\tmin {st['luma_min']:.1f}\tp10 {st['luma_p10']:.1f}\t"
+                      f"kont_ort {st['kontrast_ort']:.1f}\tkont_min {st['kontrast_min']:.1f}\tkont_p10 {st['kontrast_p10']:.1f}\t"
+                      f"gri_sn {st['gri_sn']}\tgri_doku_p10 {('-' if st['gri_doku_p10'] is None else format(st['gri_doku_p10'], '.2f'))}\tcam_sn {st['cam_sn']}\t"
                       f"ton_ort {st['ton_ort']:.2f}\ttek_ton_sn {st['tek_ton_sn']}/{st['kare_sayisi']}\ten_uzun {st['tek_ton_en_uzun']}")
             else:
                 print(f"{ad}\tilk {ilk:.1f}")
@@ -181,9 +247,13 @@ def main(argv=None) -> int:
                 sorunlar.append(f"video ortalaması koyu: luma {st['luma_ort']:.1f} < {ort_min:g} (bölüm C-g)")
             if st["luma_p10"] < p10_min:
                 sorunlar.append(f"en koyu %10'luk dilim çok koyu: p10 luma {st['luma_p10']:.1f} < {p10_min:g} (bölüm C-g)")
+            if st["gri_doku_p10"] is not None and st["gri_doku_p10"] < gri_min:
+                sorunlar.append(f"düz beyaz/gri, dokusuz kareler: gri/beyaz saniyelerin p10 kontrastı (doku) {st['gri_doku_p10']:.2f} < {gri_min:g} (bölüm C-j)")
+            if st["cam_sn"] > cam_max:
+                sorunlar.append(f"{st['cam_sn']} 'cam gibi' saniye (düz beyaz/gri, dokusuz; en çok {cam_max:g}): {st['cam_saniyeleri']} (bölüm C-j)")
         bilgi = ""
         if st:
-            bilgi = (f" · ort {st['luma_ort']:.1f}, min {st['luma_min']:.1f}, p10 {st['luma_p10']:.1f} · tek ton: ort {st['ton_ort']:.2f}, "
+            bilgi = (f" · ort {st['luma_ort']:.1f}, min {st['luma_min']:.1f}, p10 {st['luma_p10']:.1f} · kontrast(std) ort {st['kontrast_ort']:.1f}, min {st['kontrast_min']:.1f}, p10 {st['kontrast_p10']:.1f} · gri/beyaz {st['gri_sn']} sn, doku p10 {('-' if st['gri_doku_p10'] is None else format(st['gri_doku_p10'], '.2f'))}, cam gibi {st['cam_sn']} sn · tek ton: ort {st['ton_ort']:.2f}, "
                      f"{st['tek_ton_sn']}/{st['kare_sayisi']} sn tek tonlu, en uzun dizi {st['tek_ton_en_uzun']} sn (bilgi)")
         if sorunlar:
             kotu += 1

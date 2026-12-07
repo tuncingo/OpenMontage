@@ -32,5 +32,10 @@
   "short_target_max_s": 45,
   "short_first_frame_min_luma": 52,
   "short_mean_luma_min": 60,
-  "short_p10_luma_min": 25
+  "short_p10_luma_min": 25,
+  "glass_min_area": 0.4,
+  "glass_max_saturation": 0.1,
+  "glass_max_texture": 5.4,
+  "short_p10_gray_texture_min": 5.1,
+  "short_max_glass_seconds": 3
 }

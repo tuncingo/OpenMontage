@@ -195,7 +195,7 @@ A 2026 modelling paper (first a preprint, later published in The Astrophysical J
 Full episode on the channel.
 #Shorts
 
-Credits: NASA/JPL; NASA/GSFC
+Credits: NASA/JPL-Caltech (Mariner 10, Galileo, Magellan); NASA/ESA Hubble Space Telescope; NASA's Scientific Visualization Studio (Parker Solar Probe WISPR: NASA/APL/NRL); NASA/GSFC (Saturn's rings, shown for comparison)
 Music: Sir Cubworth - The Long Voyage to Outer Space (YouTube Audio Library)
 ```
 **Sabitlenmiş yorum:**
@@ -232,7 +232,7 @@ Venus turns once in about 243 Earth days and circles the Sun in about 225. Becau
 Full episode on the channel.
 #Shorts
 
-Credits: NASA/JPL
+Credits: NASA/JPL-Caltech (Mariner 10, Galileo, Magellan); NASA/ESA Hubble Space Telescope; NASA's Scientific Visualization Studio (Parker Solar Probe WISPR: NASA/APL/NRL)
 Music: Sir Cubworth - The Long Voyage to Outer Space (YouTube Audio Library)
 ```
 **Sabitlenmiş yorum:**

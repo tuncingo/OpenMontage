@@ -103,3 +103,25 @@ Calibration of the whole-video thresholds (one frame per second; measured 2026-1
 
 Thresholds: mean >= 60 (midpoint between the brightest bad mean, 56.6, and the darkest good mean, 63.5) and p10 >= 25 (midpoint between 22.3 and 28.0). The one-tone share is NOT a pass/fail threshold: the lava tube Short is one-toned (33 of 59 seconds) and still performed well, so it only reports variety (a second counts as one-toned from a share of 0.6; the longest run is reported). Third render of the ring and 117-day Shorts (varied, undarkened): ring first frame 77.8, mean 107.5, p10 43.8, one-tone share 0.29; 117 days first frame 102.9, mean 124.6, p10 64.4, share 0.14.
 
+Third lesson from the Venus Shorts (Dec 2026): after the pictures were brightened and varied, some scenes were still "glassy" — flat white/grey, textureless and without contrast: the Mariner 10 white-light cloud layer (PIA23791), MESSENGER's flyby (PIA10124) and grey WISPR frames (ring Short about 12-15 s and 21-23 s; 117-days Short about 4-6 s and 23-26 s). The brightness check missed them because the frames were bright.
+
+j) **No flat white/grey, textureless ("glass") frames.** Venus is featureless in white light; for texture use UV clouds (Mariner 10, Galileo, Hubble), colour-coded Magellan radar, Galileo NIMS false-colour maps and WISPR/Magellan composites — never the white-light cloud layer on its own. The same picture appears at most twice in one Short. `tools/kurul_luma.py` measures the per-second frame contrast: the luma standard deviation of the whole frame is reported (mean, min, p10), but it cannot decide — a white globe on black space has a high standard deviation, and the calibration set is not separable with it (table below). The decision uses TEXTURE: the mean absolute luma difference between neighbouring pixels inside the picture area (luma >= 30). A second is "glass" when the picture area is at least 40 % of the frame, its mean saturation is below 0.10 (grey/white) and its texture is below **5.4** (`glass_max_texture`); the p10 of the texture of a video's grey/white seconds must be at least **5.1** (`short_p10_gray_texture_min`) and at most **3** glass seconds are allowed (`short_max_glass_seconds`). Saturated smooth frames (the lava tube Short's orange radar images) are not glass; they are reported as "one-tone" for information only.
+
+Calibration of the contrast thresholds (measured 2026-12-07, one frame per second, `python3 tools/kurul_luma.py --tablo <videos>`):
+
+| Video | Role | std p10 (whole frame) | grey/white seconds | texture p10 of those | glass seconds |
+|---|---|---|---|---|---|
+| merkur_short1_23km | good | 27.5 | 28 | 6.22 | 0 |
+| merkur_short3_glitch | good | 16.9 | 8 | 6.46 | 0 |
+| venus_short4_lava_tube | good | 17.4 | 0 | - | 0 |
+| venus_short1_backwards | bad (dark) | 15.2 | 0 | - | 0 |
+| venus_short2_ring, 3rd render (glassy) | bad | 32.1 | 10 | 4.03 | 7 (12-15 s, 21-23 s) |
+| venus_short3_117days, 3rd render (glassy) | bad | 39.5 | 9 | 2.54 | 7 (4-6 s, 23-26 s) |
+| venus_short2_ring, 2nd render | bad (dark) | 13.1 | 0 | - | 0 |
+| venus_short3_117days, 2nd render | bad (dark) | 16.6 | 0 | - | 0 |
+| venus_short2_ring, 1st render | bad (dark) | 12.6 | 0 | - | 0 |
+| venus_short3_117days, 1st render | bad (dark) | 13.8 | 0 | - | 0 |
+| (info) merkur_short2_400streaks | - | 17.3 | 22 | 8.61 | 0 |
+
+Why the whole-frame contrast (the "p10 contrast" asked for) is reported but not used as a pass/fail threshold: the good Shorts have p10 values of 16.9-27.5 and the glassy renders 32.1 and 39.5 — higher than the good ones — so no threshold passes all good and fails all bad videos. The dark old renders (std p10 12.6-16.6) are already caught by the luma checks. Texture of grey/white seconds separates the set: good 6.22-6.46, bad 4.03 and 2.54, so the threshold is the midpoint 5.1; at frame level the flattest glass second measured 5.01 and the flattest textured grey second of a good Short 5.83, so 5.4; glass seconds: good 0, bad 7, so at most 3. Fourth render (varied, textured; ring/117 days): ring first frame 77.8, mean 83.4, p10 48.2, glass seconds 1, grey-second texture p10 6.16; 117 days first frame 102.9, mean 90.4, p10 51.0, glass seconds 0, grey-second texture p10 10.07.
+

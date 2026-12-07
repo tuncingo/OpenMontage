@@ -48,7 +48,7 @@
               "t1": 3.5,
               "focus_x": 0.5,
               "asset": "ek/ek_mariner10_uv.jpg",
-              "credit": "NASA/JPL (Mariner 10)"
+              "credit": "NASA/JPL-Caltech (Mariner 10)"
             },
             {
               "t0": 3.5,
@@ -72,9 +72,9 @@
             {
               "t0": 3,
               "t1": 6,
-              "focus_x": 0.4,
-              "asset": "ek/ek_mariner10_white.jpg",
-              "credit": "NASA/JPL (Mariner 10)"
+              "focus_x": 0.5,
+              "asset": "ek/ek_nims_nightside.jpg",
+              "credit": "NASA/JPL (Galileo NIMS)"
             }
           ]
         },
@@ -84,8 +84,8 @@
             {
               "t0": 0,
               "t1": 2.6,
-              "focus_x": 0.4,
-              "asset": "ek/ek_parker_wispr_c.mp4",
+              "focus_x": 0.5,
+              "asset": "ek/ek_wispr_magellan.mp4",
               "credit": "NASA SVS / NASA/APL/NRL (Parker WISPR)"
             },
             {
@@ -93,7 +93,7 @@
               "t1": 5.1,
               "focus_x": 0.5,
               "asset": "ek/ek_magellan_color.jpg",
-              "credit": "NASA/JPL (Magellan)"
+              "credit": "NASA/JPL-Caltech (Magellan)"
             }
           ]
         },
@@ -104,22 +104,22 @@
               "t0": 0,
               "t1": 3,
               "focus_x": 0.5,
-              "asset": "ek/ek_wispr_magellan.mp4",
-              "credit": "NASA SVS / NASA/APL/NRL (Parker WISPR)"
+              "asset": "ek/ek_galileo_clouds.jpg",
+              "credit": "NASA/JPL (Galileo)"
             },
             {
               "t0": 3,
               "t1": 5.5,
               "focus_x": 0.5,
-              "asset": "ek/ek_messenger_flyby.jpg",
-              "credit": "NASA/JHUAPL/CIW (MESSENGER)"
+              "asset": "ek/ek_wispr_magellan.mp4",
+              "credit": "NASA SVS / NASA/APL/NRL (Parker WISPR)"
             },
             {
               "t0": 5.5,
               "t1": 7,
               "focus_x": 0.5,
               "asset": "ek/ek_mariner10_uv.jpg",
-              "credit": "NASA/JPL (Mariner 10)"
+              "credit": "NASA/JPL-Caltech (Mariner 10)"
             }
           ]
         },
@@ -136,15 +136,22 @@
             },
             {
               "t0": 2.4,
-              "t1": 8,
+              "t1": 5.2,
               "focus_x": 0.5,
-              "asset": "ek/ek_parker_globe.mp4",
+              "asset": "ek/ek_parker_globe_late.mp4",
+              "credit": "NASA SVS / NASA/APL"
+            },
+            {
+              "t0": 5.2,
+              "t1": 8,
+              "focus_x": 0.55,
+              "asset": "ek/ek_parker_cgi_gold.mp4",
               "credit": "NASA SVS / NASA/APL"
             }
           ]
         }
       ],
-      "gorsel_notu": "2026-12-06: anlatım ve iddialar aynı; yalnızca görsel sırası değişti: 27 Mariner 10 UV → Hubble UV; 28 Parker CGI (altın) → Mariner 10 (beyaz); 29 Parker WISPR (gri video) → Magellan renkli; 30 WISPR+Magellan klibi → MESSENGER (beyaz) → Mariner 10 UV; 31 Satürn halkası (karşılaştırma, 2,4 sn) → Parker CGI Venüs küresi. Her adım en çok 5,6 sn (Parker CGI küre, sahne 31) ve diğerleri ≤4,2 sn → bkz. t0/t1 (ölçüm sonrası düzeltme: siyah uzay zeminli adım ve koyu Satürn kareleri p10 luma'yı düşürdüğü için çıkarıldı/kısaltıldı)."
+      "gorsel_notu": "2026-12-07 (4. sürüm): anlatım ve iddialar aynı; yalnızca görsel sırası değişti. Düz beyaz/gri 'cam gibi' kareler çıkarıldı (Mariner 10 beyaz PIA23791, MESSENGER PIA10124, Parker WISPR gri klibi). 27: Mariner 10 UV → Hubble UV; 28: Parker CGI (altın) → Galileo NIMS (renkli); 29: WISPR+Magellan klibi → Magellan renk kodlu radar; 30: Galileo bulutlar → WISPR+Magellan klibi → Mariner 10 UV; 31: Satürn halkası (karşılaştırma) → Parker CGI Venüs küresi → Parker CGI (altın). Hiçbir görsel 2 kereden fazla geçmiyor."
     },
     {
       "n": 3,
@@ -174,21 +181,21 @@
               "t1": 3.5,
               "focus_x": 0.5,
               "asset": "ek/ek_magellan_color.jpg",
-              "credit": "NASA/JPL (Magellan)"
+              "credit": "NASA/JPL-Caltech (Magellan)"
             },
             {
               "t0": 3.5,
               "t1": 6.5,
-              "focus_x": 0.4,
-              "asset": "ek/ek_parker_wispr_c.mp4",
+              "focus_x": 0.5,
+              "asset": "ek/ek_wispr_magellan.mp4",
               "credit": "NASA SVS / NASA/APL/NRL (Parker WISPR)"
             },
             {
               "t0": 6.5,
               "t1": 9,
-              "focus_x": 0.45,
-              "asset": "ek/ek_mariner10_white.jpg",
-              "credit": "NASA/JPL (Mariner 10)"
+              "focus_x": 0.5,
+              "asset": "ek/ek_galileo_clouds.jpg",
+              "credit": "NASA/JPL (Galileo)"
             }
           ]
         },
@@ -199,7 +206,7 @@
               "t0": 0,
               "t1": 3.5,
               "focus_x": 0.5,
-              "asset": "ek/ek_parker_globe.mp4",
+              "asset": "ek/ek_parker_globe_late.mp4",
               "credit": "NASA SVS / NASA/APL"
             },
             {
@@ -226,19 +233,19 @@
               "t1": 4,
               "focus_x": 0.5,
               "asset": "ek/ek_mariner10_uv.jpg",
-              "credit": "NASA/JPL (Mariner 10)"
+              "credit": "NASA/JPL-Caltech (Mariner 10)"
             },
             {
               "t0": 4,
               "t1": 8,
               "focus_x": 0.5,
-              "asset": "ek/ek_messenger_flyby.jpg",
-              "credit": "NASA/JHUAPL/CIW (MESSENGER)"
+              "asset": "ek/ek_nims_nightside.jpg",
+              "credit": "NASA/JPL (Galileo NIMS)"
             }
           ]
         }
       ],
-      "gorsel_notu": "2026-12-06: anlatım ve iddialar aynı; yalnızca görsel sırası değişti: 8 Magellan renkli → Parker WISPR (gri video) → Mariner 10 (beyaz); 9 Parker CGI küre (krem) → Hubble UV (mor) → Parker CGI (altın); 10 Mariner 10 UV (mavi-beyaz) → MESSENGER (beyaz). Her adım en çok 4 sn."
+      "gorsel_notu": "2026-12-07 (4. sürüm): anlatım ve iddialar aynı; yalnızca görsel sırası değişti. Düz beyaz/gri 'cam gibi' kareler çıkarıldı (Mariner 10 beyaz PIA23791, MESSENGER PIA10124, Parker WISPR gri klibi). 8: Magellan renk kodlu radar → WISPR+Magellan klibi → Galileo bulutlar; 9: Parker CGI Venüs küresi → Hubble UV → Parker CGI (altın); 10: Mariner 10 UV → Galileo NIMS (renkli). UV/bulut görüntüleri yüzey anlatımının arkasında değil (anlatımda yüzey yok)."
     }
   ],
   "notes": "Sıra: 1) 'Venus spins backwards' (en güçlü, genel kanca), 2) 'Sunrise every 117 days', 3) 'A moon, torn into a ring?'. Aralık: Short'lar arasında en az 24 saat (hafta içi, Ay temalı Short'ların zayıf performansı nedeniyle ring Short'u sona). Öneri: 1. Short bölüm yayınından ~1 saat sonra veya aynı gün; öneri saat 16:00 TR = 08:00 ET / 05:00 PT / 13:00 UK (Aralık: ET = UTC-5, PT = UTC-8, UK = UTC+0, TR = UTC+3); 2. Short ertesi gün 16:00 TR (08:00 ET / 05:00 PT / 13:00 UK); 3. Short sonraki gün aynı saatte. Not: bu saatler genel en iyi uygulama varsayımıdır, kanalın kendi ölçümü değildir; Studio Analytics verisi gelince güncelle. ABD için 20:00-22:00 TR (12:00-14:00 ET, 09:00-11:00 PT) alternatifi de denenebilir. Uyarı: kanal öğrenimleri Ay konusunun yorgun olduğunu söylüyor; 2. Short 'Venüs'ün hipotetik ayı' olarak çerçevelendi, ay vurgusu hook'ta soru işaretiyle ve '2026 model' alt satırıyla tutuldu. İddialar senaryodaki gibi çekingen: 'may', 'hypothetical', 'one paper (preprint, later journal)'; 'two studies' ifadesi hiçbir yerde yok."

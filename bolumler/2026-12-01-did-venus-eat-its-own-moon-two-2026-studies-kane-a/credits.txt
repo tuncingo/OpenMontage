@@ -28,11 +28,12 @@ NASA/JSC — S91-50688
 
 Music: Sir Cubworth - The Long Voyage to Outer Space (YouTube Audio Library)
 
-Additional images and clips for the Venus Shorts (ring, 117 days), added 2026-12-06:
-NASA/JPL-Caltech — Venus from Mariner 10 (science.nasa.gov/gallery/venus, venus_from_mariner_10)
-NASA/JPL-Caltech — PIA23791, Venus from Mariner 10
+Additional images and clips for the Venus Shorts (ring, 117 days), version of 2026-12-07:
+NASA/JPL-Caltech — Venus from Mariner 10, enhanced ultraviolet clouds (science.nasa.gov/gallery/venus, venus_from_mariner_10)
 NASA, ESA, Hubble Space Telescope — opo9516g, Venus in ultraviolet light (Hubble, 1995)
-NASA/JPL-Caltech — PIA00159, Venus in multiple colours from Magellan radar
-NASA/JHUAPL/Carnegie Institution of Washington — PIA10124, Venus approached by MESSENGER
+NASA/JPL-Caltech — PIA00159, Venus in multiple colours from Magellan radar data
+NASA/JPL — PIA00112, Venus nightside through the Near Infrared Mapping Spectrometer (Galileo NIMS, false colour)
+NASA/JPL — PIA00072, Venus cloud patterns colorized and filtered (Galileo SSI)
 NASA's Scientific Visualization Studio — SVS-14095, Parker Solar Probe WISPR views of Venus (NASA/Johns Hopkins APL/Naval Research Laboratory; clean version without text)
 NASA/GSFC — GSFC_20181217_Saturn_m12672_Rings (Saturn's rings, shown "for comparison")
+(Removed on 2026-12-07 because flat white/grey frames: PIA23791 Mariner 10 white, PIA10124 MESSENGER, grey WISPR clips.)

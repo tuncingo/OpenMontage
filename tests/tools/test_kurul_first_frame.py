@@ -184,3 +184,65 @@ def test_ilk_sahne_gorsel_adimi_oncelikli(tmp_path):
     assert ad == "parlak.png" and deger >= luma.varsayilan_esik()
     deger, ad = kurul.ilk_sahne_parlakligi(str(tmp_path), {}, 7)  # adım yoksa sahnenin kendi görseli
     assert ad == "scene_007.png" and deger < luma.varsayilan_esik()
+
+
+# ---------------------------------------------------------------- "cam gibi" (düz beyaz/gri, dokusuz) kareler (bölüm C-j)
+# Measured 2026-12-07 with `python3 tools/kurul_luma.py --tablo ...`: p10 of the texture of the grey/white seconds, and number of glass seconds.
+GRI_DOKU_P10 = {  # videos that have grey/white seconds
+    "merkur_short1_23km": 6.22,   # good
+    "merkur_short3_glitch": 6.46,  # good
+    "venus_short2_ring_3_render": 4.03,  # bad: Mariner 10 white globe, grey WISPR clip
+    "venus_short3_117days_3_render": 2.54,  # bad: Mariner 10 white globe, MESSENGER white orb
+}
+CAM_SN = {"merkur_short1_23km": 0, "merkur_short3_glitch": 0, "venus_short4_lava_tube": 0,
+          "venus_short2_ring_3_render": 7, "venus_short3_117days_3_render": 7}
+# Frame level (seconds): flat glass frames reach at most 5.01, textured grey frames of the good Shorts start at 5.83.
+CAM_KARE_EN_YUKSEK, GRI_KARE_EN_DUSUK = 5.01, 5.83
+
+
+def _gurultu_videosu(tmp_path, ad, grilik):
+    """Dokulu gri video: gürültü + ortalama gri."""
+    p = tmp_path / ad
+    subprocess.run(["ffmpeg", "-v", "error", "-y", "-f", "lavfi", "-i", f"color=c={grilik}:s=108x192:d=2:r=10", "-vf",
+                    "noise=c0s=60:c0f=t+u,format=yuv420p", str(p)], check=True)
+    return str(p)
+
+
+def test_cam_esikleri_olculen_degerlerin_ortasinda():
+    gri_min = luma.ayar("short_p10_gray_texture_min", 0)
+    iyi = [v for k, v in GRI_DOKU_P10.items() if k.startswith("merkur")]
+    kotu = [v for k, v in GRI_DOKU_P10.items() if k.startswith("venus")]
+    assert max(kotu) < gri_min <= min(iyi)
+    assert abs(gri_min - (max(kotu) + min(iyi)) / 2) <= 0.1
+    tek = luma.ayar("glass_max_texture", 0)
+    assert CAM_KARE_EN_YUKSEK < tek <= GRI_KARE_EN_DUSUK
+    assert abs(tek - (CAM_KARE_EN_YUKSEK + GRI_KARE_EN_DUSUK) / 2) <= 0.1
+    en_cok = luma.ayar("short_max_glass_seconds", -1)
+    assert max(v for k, v in CAM_SN.items() if k.startswith(("merkur", "venus_short4"))) <= en_cok < min(v for k, v in CAM_SN.items() if "render" in k)
+
+
+def test_kare_doku_duz_ve_dokulu():
+    w, h = 108, 192
+    duz_beyaz = bytes([235, 235, 235] * (w * h))
+    duz_turuncu = bytes([200, 120, 40] * (w * h))
+    cizgili = bytes(([60, 60, 60] * w + [220, 220, 220] * w) * (h // 2))  # satır satır koyu/açık: yüksek doku
+    d, sat, alan = luma.kare_doku(w, h, duz_beyaz)
+    assert d == 0 and sat == pytest.approx(0, abs=0.01) and alan == pytest.approx(1)
+    assert luma.cam_kare_mi(d, sat, alan)  # düz beyaz = cam gibi
+    d2, sat2, alan2 = luma.kare_doku(w, h, duz_turuncu)
+    assert not luma.cam_kare_mi(d2, sat2, alan2)  # düz ama doygun renk: cam gibi değil (tek ton bilgisi ayrı)
+    d3, sat3, alan3 = luma.kare_doku(w, h, cizgili)
+    assert d3 > 20 and not luma.cam_kare_mi(d3, sat3, alan3)
+    assert luma.kare_doku(w, h, bytes(w * h * 3))[2] == 0  # siyah kare: resim alanı yok
+    assert not luma.cam_kare_mi(0.0, 0.0, 0.0)
+
+
+def test_video_duz_gri_cam_gibi_ve_main_uyarir(tmp_path):
+    duz = _iki_parcali_video(tmp_path, "duz.mp4", "0xE8E8E8", 3, "0xE8E8E8", 3)
+    dokulu = _gurultu_videosu(tmp_path, "dokulu.mp4", "0xC8C8C8")
+    st = luma.video_istatistik(duz)
+    assert st["cam_sn"] == 6 and st["gri_sn"] == 6 and st["gri_doku_p10"] < 1
+    assert luma.main([duz]) == 1  # parlak ama düz: ışık eşiğini geçse de cam gibi uyarısı
+    st2 = luma.video_istatistik(dokulu)
+    assert st2["cam_sn"] == 0 and st2["gri_doku_p10"] > luma.ayar("short_p10_gray_texture_min", 0)
+    assert luma.main([dokulu]) == 0
