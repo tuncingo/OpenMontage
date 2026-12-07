@@ -168,3 +168,10 @@ S11. Orbital polygon work, used as an analogy only: https://ui.adsabs.harvard.ed
 Images: NASA/JPL-Caltech/MSSS. Music: Sir Cubworth - The Long Voyage to Outer Space (YouTube Audio Library).
 
 **Etiketler:** Curiosity rover, Mars polygons, Mars honeycomb, Mount Sharp, Gale crater, Mars mud cracks, NASA Mars, Mars geology, Miraflores butte, Mars mystery, Mars rover 2026
+
+## Tur 3 notu (2026-12-07, Tunç onaylı düzeltme)
+- Tur 2 majörleri giderildi; doğrulayıcı tur 3 (yalnızca değişen cümleler): 8,5, kritik yok, 5 minör (`hakem/dogrulayici_tur3.json`).
+- Kaynak bulunamadığı için çıkarılanlar: "years and a drilled sample", "4-5 kenarlı hücreler", "nothing biological", Pontours için 3,8 milyar yıl ("billions of years" olarak yumuşatıldı), T/Y kesişim paragrafı (tek cümleye indi; Stein 2018'e "tek döngü" atfı kaldırıldı).
+- **Tam metin doğrulanamadı:** Stein 2018 (Geology) ve Rapin 2023 (Nature) tam metinleri açılamadı (Nature girişe yönlendiriyor; OSTI/Caltech/ResearchSquare erişilemedi). İddialar yalnızca özet/NASA bülteni düzeyinde; yayından önce tam metinle kontrol edilmeli. Ayrıntı: `research.md` "Tam metin kontrolü".
+- Açık minörler: [S1] atfı yalnızca sıcaklık döngüsünü destekliyor; "çimento / eski çatlağın hayaleti" anlatıcı çıkarımı; "onlarca-yüzlerce kat" kendi hesabımız; Mars Express "uzaktan pürüzsüz" görüntüsü doğrulanmadı.
+- `tools/audio/kokoro_tts.py` değişikliği (narration_* ayarlarını geri alıyordu) `git checkout` ile atıldı; commit'e girmedi.
