@@ -1,0 +1,234 @@
+{
+  "history": [
+    {
+      "round": 1,
+      "avg": 6.83,
+      "min": 6.5,
+      "critical": 1,
+      "decision": "revise",
+      "reviews": [
+        {
+          "role": "dogrulayici",
+          "name": "Doğrulayıcı",
+          "score": 7.0,
+          "verdict": "revise",
+          "summary": "Senaryo genel olarak kaynaklara sadik ve belirsizlikleri durustce isaretliyor; ancak 'binlerce kat daha buyuk' sayisal olarak yanlis ve birkac ince/desteksiz ifade var.",
+          "claims": {
+            "verified": 24,
+            "disputed": 1,
+            "unsupported": 3
+          },
+          "issues": [
+            {
+              "severity": "critical",
+              "quote": "But those are thousands of times bigger than these, so treat that only as an analogy.",
+              "problem": "Orbital poligonlar metre ile onlarca metre; Valle Grande poligonlari 4-10 cm. Oran yaklasik 10-1000 kat, 'binlerce kat' yanlis.",
+              "fix": "Say 'tens to hundreds of times bigger than these' (or 'far bigger than these'), keep the analogy-only caveat."
+            },
+            {
+              "severity": "minor",
+              "quote": "that are usually blamed on ground that freezes and contracts",
+              "problem": "Arastirma notu 'many' diyor (kaynak: HiRISE ve Gale calismalari), 'usually' abartili.",
+              "fix": "Change to 'that many studies blame on ground that freezes and contracts'."
+            },
+            {
+              "severity": "minor",
+              "quote": "Later, wind wore away the softer rock around them.",
+              "problem": "Kaynaklarda asinma var, ama 'ruzgar' belirtilmemis; desteksiz ayrinti.",
+              "fix": "Say 'Later, erosion wore away the softer rock around them.'"
+            },
+            {
+              "severity": "minor",
+              "quote": "In the 2018 work, cracks meeting in a T shape fitted a single drying event. Cracks meeting in a Y, forming hexagons, fitted repeated cycles.",
+              "problem": "Y/altigen ve tekrarli dongu bulgusu 2018 degil 2023 (Rapin) calismasina ait; cumle ikisini karistiriyor.",
+              "fix": "Write 'In the 2018 work, T-shaped junctions fitted a single drying event. In the 2023 work, Y-shaped hexagons fitted repeated cycles.'"
+            },
+            {
+              "severity": "minor",
+              "quote": "Nobody knows how this pattern formed. NASA says so plainly. [S1]",
+              "problem": "NASA 'bilinmiyor' demiyor; olusum surecini olcmeye calistiklarini ve ipuclari umduklarini soyluyor. 'Plainly' fazla guclu.",
+              "fix": "Rephrase: 'NASA says the team is still working out how it formed.'"
+            },
+            {
+              "severity": "minor",
+              "quote": "Maybe it was an ancient drying lake.",
+              "problem": "Arastirma notu 'ancient lake' demeyin diyor; kesinlesmemis bir kanit olarak sunulabilir.",
+              "fix": "Replace with 'Maybe it was drying mud.' or mark it explicitly as only one of several possibilities."
+            },
+            {
+              "severity": "minor",
+              "quote": "It is bigger than anything this rover has crossed before.",
+              "problem": "NASA 'bu kadar cok bir arada hic gormedi' diyor; 'bigger than anything crossed' parafraz ve daha onceki 2025-2026 bloglarini yansitmiyor (poligonlar bir yildir tekrarlayan tema).",
+              "fix": "Say 'It is more of these than the rover has ever seen in one place.'"
+            },
+            {
+              "severity": "minor",
+              "quote": "That is what NASA's Curiosity rover found on Mars in June.",
+              "problem": "Panorama Haziran'da cekildi ama ekip Nisan 2026 blogunda zaten 'binlerce poligon' bildirmisti; 'found in June' hafif yaniltici.",
+              "fix": "Say 'imaged in a 360-degree panorama in June' and optionally note polygons were spotted earlier in the year."
+            }
+          ]
+        },
+        {
+          "role": "supheci",
+          "name": "Şüpheci Hakem",
+          "score": 7.0,
+          "verdict": "revise",
+          "summary": "Metin kanıt düzeyini genel olarak dürüstçe aktarıyor (hakemli makale yok, hipotezler açık), ancak sonda 'en büyük' iddiasına kayıyor, araştırmanın açıkça yasakladığı 'antik göl' ifadesini kullanıyor ve 2018/2023 makaleleri arasında atıf hatası yapıyor.",
+          "issues": [
+            {
+              "severity": "major",
+              "quote": "It is bigger than anything this rover has crossed before.",
+              "problem": "NASA 'hiç bu kadar çok bir arada görülmedi' diyor; 'en büyük' ifadesi araştırmaya göre yalnızca medyanın yorumu. Senaryo başta doğru ifadeyi kullanıp sonda abartılı medya versiyonuna kayıyor. Ayrıca 'crossed' alan ölçüsü ima ediyor, kaynakta böyle bir ölçüm yok.",
+              "fix": "Replace with: \"Curiosity has never seen this many in one place.\""
+            },
+            {
+              "severity": "major",
+              "quote": "Maybe it was an ancient drying lake.",
+              "problem": "Araştırma notu açıkça 'ancient lake deme' diyor. Kuruma hipotezi göl gerektirmez (çamur düzlüğü, mevsimsel ıslanma vb.); bu ifade ayrıca dört hipotez arasında kurumaya ayrıcalık tanıyan ve izleyicinin aklında kalacak tek somut görüntüyü veriyor.",
+              "fix": "Replace with: \"Maybe wet sediment dried out.\" and keep the four options in parallel, equally concrete wording."
+            },
+            {
+              "severity": "major",
+              "quote": "In the 2018 work, cracks meeting in a T shape fitted a single drying event. Cracks meeting in a Y, forming hexagons, fitted repeated cycles.",
+              "problem": "Atıf hatası: T-kavşak/tek döngü Stein 2018'den, Y-kavşak/altıgen/tekrarlı döngü ise Rapin 2023 (Pontours) çalışmasından geliyor. Metin ikisini de 2018'e bağlıyor. Ayrıca bu iki makale yalnızca özet/snippet üzerinden okunmuş; tam metin doğrulaması yok.",
+              "fix": "Write: \"In the 2018 study, cracks meeting in T shapes fitted a single drying event. In the 2023 study, cracks meeting in Y shapes, forming hexagons, fitted repeated wet-dry cycles.\" Have someone with full-text access confirm both points before publishing."
+            },
+            {
+              "severity": "major",
+              "quote": "But those are thousands of times bigger than these, so treat that only as an analogy.",
+              "problem": "Sayısal hata: metreden onlarca metreye kadar olan poligonlar, 4-10 cm'lik poligonlardan doğrusal olarak yaklaşık 10 ile birkaç yüz kat arası büyüktür, 'binlerce kat' değil. Kanalın kendisi abartı yapmamalı.",
+              "fix": "Replace with \"tens to hundreds of times wider than these\" or simply \"metres across instead of centimetres\"."
+            },
+            {
+              "severity": "major",
+              "quote": "But that is not even the strangest part. The team did not expect any of this.",
+              "problem": "Abartı ve bağlam eksikliği. Ekip yaklaşık bir yıldır Gale'de poligon görüyor (Mayıs 2025 'honeycombs and waffles', Aralık 2025, Nisan 2026'da 'binlerce poligon'). Beklenmeyen şey, bu belirli birimin pürüzsüz değil poligonlarla kaplı olmasıydı. 'Hiçbirini beklemiyorlardı' cümlesi yenilik algısını şişiriyor. Bu bağlamın verilmemesi açılıştaki 'small clusters before' ifadesini de yanıltıcı kılıyor.",
+              "fix": "Write: \"The team expected this particular patch to be smooth, plain rock. Polygons have turned up along Curiosity's route for more than a year, but never covering this much ground.\""
+            },
+            {
+              "severity": "minor",
+              "quote": "There is a fifth possibility, and it comes from reading the 2023 work. The cracks may have formed one way, then filled with mineral cement. Later, wind wore away the softer rock around them.",
+              "problem": "Bu bir 'beşinci oluşum mekanizması' değil, herhangi bir çatlak kökeninin üstüne binen bir korunma/erozyon senaryosu; 'beşinci şüpheli' olarak çerçevelemek hipotez yapısını bulandırıyor. 'Rüzgar' da kaynakta yok; araştırma yalnızca 'erozyon' diyor.",
+              "fix": "Reframe: \"Whatever made the cracks, there is a second layer to the story. They may later have filled with mineral cement, and erosion then stripped the softer rock around them...\" Replace \"wind\" with \"erosion\"."
+            },
+            {
+              "severity": "minor",
+              "quote": "The obvious suspect is mud.",
+              "problem": "'Obvious' kelimesi, NASA'nın ve araştırmanın 'kazanan seçilmemeli' çizgisine karşın kurumaya öncelik veriyor. Kuruma, Gale'de kanıtlanmış bir süreç olduğu için ilk sıraya konabilir ama 'apaçık' denmemeli.",
+              "fix": "Use \"The most familiar suspect is mud\" or \"The first suspect, because Curiosity has seen it before, is mud.\""
+            },
+            {
+              "severity": "minor",
+              "quote": "The team's own words: like the top of a giant Martian honeycomb.",
+              "problem": "'Petek' benzetmesi altıgen düzen ve hatta biyoloji çağrışımı yapabilir; araştırma notu poligonların çoğunun 4-5 kenarlı olduğunu ve benzetmenin görsel olduğunu vurgulamamızı istiyor.",
+              "fix": "Add: \"That's a visual comparison only: many of the cells have four or five sides, not six, and nothing here is biological.\""
+            },
+            {
+              "severity": "minor",
+              "quote": "Now the question that decides everything.",
+              "problem": "Hafif abartı. Ölçümler alanı daraltabilir ama araştırma tek bir ölçümün meseleyi çözeceğini söylemiyor; metin sonra kendisi de 'it would not prove drying by itself' diyor.",
+              "fix": "Use \"Now the real question: how do you tell these suspects apart?\""
+            },
+            {
+              "severity": "minor",
+              "quote": "Only up close did it turn out to be covered in cracks, veins and thin layers, all too small to see from a distance.",
+              "problem": "'Yörüngeden görünmüyor' iddiası tek bir blog yazısına (Schwenzer) dayanıyor; görsel ekip HiRISE görüntüsü kullanma eğiliminde olabilir. Kaynak tek olduğu için iddia ekibe atfedilmeli.",
+              "fix": "Write \"...all, as the team put it, too small to see in orbital or mast-camera images.\" Also add a board note: no orbital shot may be presented as showing the polygons."
+            },
+            {
+              "severity": "minor",
+              "quote": "In April 2026, NASA reported that Curiosity had found seven organic molecules never before seen on Mars",
+              "problem": "Bu cümle bir JPL bülteninin yalnızca arama snippet'ine dayanıyor (sayfa tam açılmadı). Ayrıca poligon hikâyesine katkısı yok ve 'ilgisi yok' demesine rağmen izleyicide yaşam çağrışımı uyandırıyor; kanal 3 Kasım'da bu konuyu zaten işledi.",
+              "fix": "Either cut the sentence, or fetch the 21 Apr 2026 release in full to verify 'seven' and the caveat before keeping it."
+            }
+          ]
+        },
+        {
+          "role": "hikaye",
+          "name": "Hikâye Editörü",
+          "score": 6.5,
+          "verdict": "revise",
+          "summary": "Açılış (tenis topu ölçeği) somut ve güçlü, 'kimse bilmiyor' çerçevesi ve dört şüpheli metaforu iyi çalışıyor. Ancak orta bölüm kaynak/uyarı ve çıkarım paragraflarıyla çöküyor, ikinci kanca 60. saniyeye kayıyor, kapanış öncesi organik molekül cümlesi akışı kesiyor ve görsel çeşitlilik planı yok.",
+          "issues": [
+            {
+              "severity": "major",
+              "quote": "But that is not even the strangest part. The team did not expect any of this.",
+              "problem": "İkinci kanca 30-60 sn penceresinin en sonunda (yaklaşık 55-60. sn) geliyor; pencerenin büyük kısmı Miraflores'in boyut betimlemesiyle geçiyor. Gerçek sürpriz ('pürüzsüz görünüyordu') 60 sn sonrasına düşüyor.",
+              "fix": "Cut the butte description to one sentence and move 'Nobody knows how this pattern formed' up to about 25 s. Land the re-hook by about 40 s: 'From orbit this ground looked smooth. The team drove here expecting plain rock.' Cue a new visual there (orbit-style context shot, then a sharp Mastcam or MAHLI close-up)."
+            },
+            {
+              "severity": "major",
+              "quote": "Before we go further, I owe you a clear line between what is solid and what is not. There is no peer reviewed paper on these polygons that I could find.",
+              "problem": "Bu uyarı videonun ilk dakikasının hemen ardına, merak yeni kurulmuşken konuyor ve tempoyu öldürüyor; ayrıca uyarı videoda üç kez tekrarlanıyor (burada, 'I found no announced answer' ve 'a paper that survives review'). Büyük bir ayrılma noktası.",
+              "fix": "Shrink to two short sentences ('Important: no peer reviewed paper on this field exists yet that I could find. What we have is NASA releases and the team's own blog.') and place it after the first suspect, or merge it into the 'where the story stands' section. Drop the repeats."
+            },
+            {
+              "severity": "major",
+              "quote": "A peer reviewed study in 2018 described ancient mud cracks, and a 2023 paper in Nature described hexagonal cracks at a place called Pontours, which the authors read as repeated wet and dry cycles.",
+              "problem": "Tek cümlede iki yıl, bir dergi ve bir yer adı; uzun ve TTS için ağır, uzman olmayan izleyici için bilgi yükü fazla. 'Pontours' telaffuzu da riskli.",
+              "fix": "Split into two short sentences: 'Curiosity has already found real mud cracks in Gale crater. A 2023 Nature paper described hexagon-shaped ones at a spot called Pontours.' Put the year of 2018 in the description, not the narration."
+            },
+            {
+              "severity": "major",
+              "quote": "Here is where I have to be careful. The next few ideas are my own inference, from how the earlier papers worked.",
+              "problem": "Bu 'Look at the junctions...' bloğu videonun en soyut kısmı: T/Y kesişimleri, çatlak daralması, katman derinliği. Altında gösterilecek gerçek görsel yok, sonunda da 'Whether the team can read them here, I cannot say' diyerek merak boşluğunu boşa çıkarıyor. İzleyicinin en çok bırakacağı yer burası (fifth possibility + Mars orbital polygon sapmasıyla birlikte yaklaşık 3-4 dk'lık düşük enerji).",
+              "fix": "Cut to 3 to 4 sentences about one clear test: ridges versus centres, plus one visual junction example (T versus Y with Pontours and Old Soaker photos). Delete the 'orbital polygons thousands of times bigger' paragraph or make it one sentence. Keep the honest label but shorter."
+            },
+            {
+              "severity": "major",
+              "quote": "Temperature has a long track record on Mars. Orbital images show huge polygons, metres to tens of metres wide, that are usually blamed on ground that freezes and contracts.",
+              "problem": "Fikirden fikre sürekli sıçrama: dört şüpheli, sonra beşinci, sonra ölçek farkı olan analoji, sonra ölçüm. Paragraf sırası anlatı çizgisini bölüyor; 'four suspects' çerçevesi 'fifth possibility' ile bozuluyor.",
+              "fix": "Fold the 'cement ghost' idea into suspect four (mineral shrinkage and cement) so the count stays four. Reduce the orbital-polygon analogy to one sentence inside the temperature suspect, or cut it."
+            },
+            {
+              "severity": "major",
+              "quote": "One more sentence, to keep the record honest. In April 2026, NASA reported that Curiosity had found seven organic molecules never before seen on Mars",
+              "problem": "Konuyla ilgisiz organik molekül cümlesi, kapanışa hemen önce duygusal tırmanışı kesiyor ve 'no link' diyerek kendi kendini bozuyor; izleyiciye hiçbir şey kazandırmıyor, yanlış beklenti de yaratabilir.",
+              "fix": "Delete it from the narration (it can live in the pinned comment or description) or, if the channel wants a cross-link, move it earlier as a 5 s aside. Go straight from 'And that tells you something about how science actually works' to the 'what we do know' summary."
+            },
+            {
+              "severity": "major",
+              "quote": "Close-up camera images were taken of both.",
+              "problem": "Görsel standart: konu yalnızca Gale'in turuncu-kahve durağan Mastcam fotoğraflarına dayanıyor (araştırma: video yok, yörüngeden polygon görüntüsü yok, Dünya analoğu bulunamadı). Senaryoda yaklaşık 6 sn'de bir değişecek farklı görüntü türlerini taşıyacak sahneler (MAHLI makro, ChemCam RMI siyah-beyaz, Pontours/Old Soaker çatlakları, Dünya kuru çamur fotoğrafı) planlanmamış; soyut çıkarım bölümü neredeyse görselsiz.",
+              "fix": "Add a visual plan before approval: PIA26729 pan and crop zoom, PIA26730 with a scale overlay, MAHLI macro close-ups, ChemCam RMI black-and-white, Pontours and Old Soaker photos, a clearly labelled Earth dried-mud photo (licence checked), a bright-ground schematic of the four processes labelled 'Illustration'. Open on the brightest Mastcam panorama frame (frame 0 luma at least 52). No picture should hold longer than 6 s."
+            },
+            {
+              "severity": "minor",
+              "quote": "Picture a tennis ball. Now picture a floor tiled with thousands of tennis-ball-sized tiles, running in every direction, all the way to the horizon.",
+              "problem": "Kanca somut ve iyi, fakat 'tiles' ve 'floor' benzetmesi iki cümlede tekrar ediyor ve gizem ('kimse açıklayamıyor') ilk 30 sn'de ancak 'Nobody knows' ile geliyor, o da yaklaşık 48. sn'de.",
+              "fix": "Tighten: 'Picture a floor of tennis-ball-sized tiles, running to the horizon. On Mars. And nobody can say how it got there.' Then the NASA 'never this many' line."
+            },
+            {
+              "severity": "minor",
+              "quote": "[EVIDENCE: Never this many in one place]\nIn the middle of that field stands a sand-capped butte called Miraflores.",
+              "problem": "Kanıt etiketi 'never this many' cümlesinin değil, sonraki Miraflores paragrafının başına yerleşmiş; izleyicide eşleşme hatası yaratır.",
+              "fix": "Move the EVIDENCE tag to just before 'That is what NASA's Curiosity rover found on Mars in June.' and tag the butte separately or not at all."
+            },
+            {
+              "severity": "minor",
+              "quote": "That is five months after the big panorama of 340 stitched camera frames.",
+              "problem": "340 kare ilk kez burada geçiyor; geri çağrı (callback) olmadığı için sıradan kalıyor.",
+              "fix": "Introduce '340 stitched photos' in the opening panorama beat (first 30 s) so this line becomes a real callback, or cut it to 'That is five months after the panorama.'"
+            },
+            {
+              "severity": "minor",
+              "quote": "And that tells you something about how science actually works. A rover can photograph a puzzle in an afternoon.",
+              "problem": "Genel bir bilim-felsefesi cümlesi; ilk bölümlerde kurulan 'kimse bilmiyor' hissini yeniden vurgulamak yerine yatay kalıyor.",
+              "fix": "Make it concrete: 'The rover took the picture in two days. The answer may take years, and a drilled sample.' One sentence only."
+            },
+            {
+              "severity": "minor",
+              "quote": "If a single measurement can settle it, which one would you want the rover to take? Tell us in the comments, and subscribe to Rebel Minds Cosmos for the answer when it arrives.",
+              "problem": "Soru güçlü ve katılım yaratır, ama aynı cümlede yorum + abone çağrısı iki ayrı istek; 'cevap geldiğinde' vaadi de zorlanmış.",
+              "fix": "Keep the question as the final beat, then one short CTA: 'Subscribe if you want to follow this one.' End on the open question, not the subscribe ask."
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "round": 1,
+  "decision": "revise",
+  "avg": 6.83
+}
