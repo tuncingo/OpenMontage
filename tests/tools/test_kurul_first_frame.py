@@ -246,3 +246,45 @@ def test_video_duz_gri_cam_gibi_ve_main_uyarir(tmp_path):
     st2 = luma.video_istatistik(dokulu)
     assert st2["cam_sn"] == 0 and st2["gri_doku_p10"] > luma.ayar("short_p10_gray_texture_min", 0)
     assert luma.main([dokulu]) == 0
+
+
+# ---------------------------------------------------------------- uzun videolar (bölüm D): 2 sn'de bir kare, long_* eşikleri
+def _uzun_video(tmp_path, ad, renk, sure, gurultu=True):
+    p = tmp_path / ad
+    vf = "noise=c0s=60:c0f=t+u,format=yuv420p" if gurultu else "format=yuv420p"
+    subprocess.run(["ffmpeg", "-v", "error", "-y", "-f", "lavfi", "-i", f"color=c={renk}:s=108x192:d={sure}:r=1", "-vf", vf, str(p)], check=True)
+    return str(p)
+
+
+def test_ornekleme_adimi_kisa_ve_uzun():
+    assert luma.ornekleme_adimi(59) == 1 and luma.ornekleme_adimi(120) == 1
+    assert luma.ornekleme_adimi(121) == 2 and luma.ornekleme_adimi(462) == 2
+
+
+def test_long_esikleri_ayarlarda_ve_short_ile_ayni_ilkeyle():
+    a = json.loads((ROOT / "kanal" / "ayarlar.json").read_text(encoding="utf-8"))
+    for k in ("long_video_min_s", "long_sample_step_s", "long_first_frame_min_luma", "long_mean_luma_min", "long_p10_luma_min",
+              "long_p10_gray_texture_min", "long_max_glass_share"):
+        assert k in a, k
+    # Shorts'un kalibre eşikleri uzun videoya aynen uygulanır; cam payı: kötü Shorts %21-26, iyiler %0 -> orta nokta ~%10
+    assert a["long_mean_luma_min"] == a["short_mean_luma_min"] and a["long_p10_luma_min"] == a["short_p10_luma_min"]
+    assert a["long_p10_gray_texture_min"] == a["short_p10_gray_texture_min"] and a["long_first_frame_min_luma"] == a["short_first_frame_min_luma"]
+    assert 0 < a["long_max_glass_share"] <= (7 / 33 + 0) / 2 + 0.01
+
+
+def test_uzun_video_orneklenir_ve_long_esikleri_uygulanir(tmp_path):
+    iyi = _uzun_video(tmp_path, "iyi_uzun.mp4", "0xC8A060", 130)  # 130 sn, parlak ve dokulu
+    st = luma.video_istatistik(iyi)
+    assert st["uzun"] and st["adim_s"] == 2 and st["kare_sayisi"] in (65, 66) and st["sure_s"] == pytest.approx(130, abs=1)
+    assert st["cam_sn"] == 0 and st["cam_pay"] == 0
+    assert luma.main([iyi]) == 0
+    koyu = _uzun_video(tmp_path, "koyu_uzun.mp4", "0x14100C", 130)
+    assert luma.main([koyu]) == 1  # long_mean_luma_min / long_p10_luma_min / ilk kare
+
+
+def test_uzun_videoda_cam_payi_oransaldir(tmp_path):
+    duz = _uzun_video(tmp_path, "duz_uzun.mp4", "0xE8E8E8", 130, gurultu=False)
+    st = luma.video_istatistik(duz)
+    assert st["uzun"] and st["cam_pay"] == pytest.approx(1.0)
+    assert luma.main([duz]) == 1
+    assert luma.main(["--tablo", duz]) == 0

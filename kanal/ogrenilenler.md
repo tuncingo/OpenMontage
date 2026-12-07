@@ -125,3 +125,28 @@ Calibration of the contrast thresholds (measured 2026-12-07, one frame per secon
 
 Why the whole-frame contrast (the "p10 contrast" asked for) is reported but not used as a pass/fail threshold: the good Shorts have p10 values of 16.9-27.5 and the glassy renders 32.1 and 39.5 — higher than the good ones — so no threshold passes all good and fails all bad videos. The dark old renders (std p10 12.6-16.6) are already caught by the luma checks. Texture of grey/white seconds separates the set: good 6.22-6.46, bad 4.03 and 2.54, so the threshold is the midpoint 5.1; at frame level the flattest glass second measured 5.01 and the flattest textured grey second of a good Short 5.83, so 5.4; glass seconds: good 0, bad 7, so at most 3. Fourth render (varied, textured; ring/117 days): ring first frame 77.8, mean 83.4, p10 48.2, glass seconds 1, grey-second texture p10 6.16; 117 days first frame 102.9, mean 90.4, p10 51.0, glass seconds 0, grey-second texture p10 10.07.
 
+## D) Visual standard for ALL videos (long and Shorts)
+
+The Venus Shorts showed what viewers reward: bright, sharp, varied real pictures. This section makes that the standard for every video the channel makes — long episodes as well as Shorts. The Shorts-specific rules and numbers stay in section C; section D applies them to everything.
+
+1. **"Cam gibi" means crystal-clear, bright, sharp, varied, real NASA/ESA pictures** — not darkened and not one-toned. It never means flat white/grey, textureless "glass" frames (that is the opposite; see 3).
+2. **No scene is darkened.** Pictures and backdrops run at full brightness; at most a light brightness/contrast/saturation grade, with the same limit as C-g (+15 %). The only darkening allowed is a local, soft scrim behind a text box.
+3. **No flat white/grey ("glass") frames** (C-j). Where the target is featureless in white light (Venus), use UV clouds, colour-coded radar, false-colour infrared, WISPR or Galileo/Mariner pictures for texture.
+4. **At most two one-toned (orange/brown) pictures in a row.** In a long video the picture changes at least every 6 seconds (a new picture or real movement: a clip, an animated schematic, a zoom); in a Short at least every 3-5 seconds (C-h).
+5. **The first frame and the cover/thumbnail are bright and sharp** (C-a; a Short's frame 0 and a long video's frame 0 both need a mean luma of at least 52).
+6. **Topic choice:** prefer topics that have plenty of real, sharp, varied pictures. A topic that only has one-toned or smooth material (one mission, one colour) needs a plan for varied imaging types before it is approved.
+7. **Measured:** `python3 tools/kurul_luma.py <video.mp4>` after every render (Shorts and long videos). A video longer than `long_video_min_s` (120 s) is sampled every 2 s and judged with the `long_*` thresholds in `kanal/ayarlar.json`; Shorts keep the `short_*` thresholds of section C.
+
+Long-video thresholds: there is no long-video performance data yet, so the long thresholds are the Short thresholds calibrated in section C, applied to long videos — first frame luma >= 52 (`long_first_frame_min_luma`), mean luma >= 60 (`long_mean_luma_min`), p10 luma >= 25 (`long_p10_luma_min`), p10 texture of the grey/white samples >= 5.1 (`long_p10_gray_texture_min`) — plus a PROPORTIONAL glass limit: at most 10 % of the sampled frames may be "glass" (`long_max_glass_share`). The 10 % comes from the same midpoint logic as C-j: the good Shorts had 0 glass seconds, the glassy renders 7 of 33 and 7 of 27 (21-26 %), midpoint about 10.5 %, rounded down. The thresholds are NOT loosened to let a published video pass.
+
+Calibration table for long videos (measured 2026-12-08 with `python3 tools/kurul_luma.py --tablo <video>`, one frame every 2 s; no re-render was made):
+
+| Video | Frames | Frame 0 | Mean | Min | p10 | Glass share | Grey/white samples (texture p10) | One-tone share | Longest one-tone run |
+|---|---|---|---|---|---|---|---|---|---|
+| venus_final.mp4 (7:42, published 3 Dec 2026) | 231 | 27.3 | 45.8 | 7.3 | 12.8 | 1.3 % (3) | 5 (2.25) | 0.80 | 100 s |
+| merkur_final.mp4 (published) | 236 | 49.6 | 64.1 | 5.5 | 6.8 | 0.4 % (1) | 79 (6.80) | 0.22 | 14 s |
+
+Result against the thresholds (honest, no correction render): `venus_final.mp4` does NOT pass — frame 0 (27.3 < 52), mean (45.8 < 60), p10 (12.8 < 25) and the texture of its grey/white samples (2.25 < 5.1) fail; it is also one-toned in 80 % of the samples, with a 100-second run. Its glass share (1.3 %) is within the limit. `merkur_final.mp4` does NOT pass either: frame 0 (49.6 < 52, close) and p10 (6.8 < 25) fail; mean, glass share and texture pass, and it is varied (one-tone share 0.22). Both episodes were made before this standard; both have large schematic scenes on a near-black ground that drive the p10 down. New long videos are measured after rendering (`/gorsel-kurul`, `/son-kontrol`): a warning means up to two correction rounds (brighter, more varied pictures — never darkening), then stop and report.
+
+Who applies section D: `yonetmen`, `gorsel-secici`, `grafiker`, `hikaye-editoru` and `son-kontrol-yonetmeni` each carry a short line that points here; `/gorsel-kurul` and `/son-kontrol` run `tools/kurul_luma.py` on the rendered long video.
+

@@ -18,6 +18,9 @@ olan videolarda bu saniyelerin p10 dokusu eşiğin altındaysa ya da "cam gibi" 
 Eşikler kanal/ayarlar.json: `short_first_frame_min_luma`, `short_mean_luma_min`, `short_p10_luma_min`, `short_p10_gray_texture_min`,
 `short_max_glass_seconds`, `glass_min_area`, `glass_max_saturation`, `glass_max_texture`.
 
+Uzun videolar (> `long_video_min_s` = 120 sn): 2 sn'de bir kare örneklenir ve `long_*` eşikleri kullanılır (cam gibi kare için sayı yerine
+oransal üst sınır `long_max_glass_share`; kanal/ogrenilenler.md bölüm D). Shorts davranışı değişmez.
+
 Kullanım:
   python3 tools/kurul_luma.py <video.mp4> [<video2.mp4> ...] [--min 52] [--png out_dir] [--ilk-kare-only] [--tablo]
 Çıkış kodu: tüm videolar tüm eşikleri geçerse 0, geçmeyen varsa 1.
@@ -82,12 +85,26 @@ def _boyut(video: str):
         raise RuntimeError(f"video boyutu okunamadı: {video}") from e
 
 
-def saniye_kareleri(video: str):
-    """Videodan saniyede bir kare (t = 0, 1, 2, ...) küçük RGB24 olarak: [(w, h, bytes)]"""
+def sure_olc(video: str) -> float:
+    r = subprocess.run(["ffprobe", "-v", "error", "-show_entries", "format=duration", "-of", "csv=p=0", video], capture_output=True, text=True)
+    try:
+        return float(r.stdout.strip())
+    except ValueError as e:
+        raise RuntimeError(f"süre okunamadı: {video}") from e
+
+
+def ornekleme_adimi(sure_s: float) -> int:
+    """Kısa videolar (Shorts) saniyede bir kare; `long_video_min_s` (120 sn) üstündeki uzun videolar 2 sn'de bir kare (süre ve hız makul kalsın)."""
+    return int(ayar("long_sample_step_s", 2)) if sure_s > ayar("long_video_min_s", 120) else 1
+
+
+def saniye_kareleri(video: str, adim: int = 1):
+    """Videodan `adim` saniyede bir kare (t = 0, adim, 2*adim, ...) küçük RGB24 olarak: [(w, h, bytes)]. Shorts için adim=1."""
     w0, h0 = _boyut(video)
     w = SAMPLE_W
     h = max(2, int(round(w * h0 / w0 / 2)) * 2)
-    r = subprocess.run(["ffmpeg", "-v", "error", "-i", video, "-vf", f"fps=1,scale={w}:{h}:flags=area,format=rgb24", "-f", "rawvideo", "-"],
+    fps = "1" if adim == 1 else f"1/{adim}"
+    r = subprocess.run(["ffmpeg", "-v", "error", "-i", video, "-vf", f"fps={fps},scale={w}:{h}:flags=area,format=rgb24", "-f", "rawvideo", "-"],
                        capture_output=True)
     if r.returncode != 0 or not r.stdout:
         raise RuntimeError(f"kareler okunamadı: {video}: {r.stderr.decode(errors='replace').strip()}")
@@ -169,7 +186,9 @@ def yuzdelik(degerler, p: float) -> float:
 
 def video_istatistik(video: str) -> dict:
     """Tüm video: saniyede bir kare; luma ortalaması/min/p10, tek ton oranı ve tek tonlu saniyelerin en uzun dizisi."""
-    kareler = saniye_kareleri(video)
+    sure = sure_olc(video)
+    adim = ornekleme_adimi(sure)
+    kareler = saniye_kareleri(video, adim)
     luma = [luma_hesapla(b) for _, _, b in kareler]
     kontrast = [luma_std(b) for _, _, b in kareler]
     doku_ = [kare_doku(w, h, b) for w, h, b in kareler]
@@ -184,7 +203,8 @@ def video_istatistik(video: str) -> dict:
             "kontrast": kontrast, "kontrast_ort": sum(kontrast) / len(kontrast), "kontrast_min": min(kontrast),
             "kontrast_p10": yuzdelik(kontrast, 10),
             "doku": [d[0] for d in doku_], "doygunluk": [d[1] for d in doku_], "alan": [d[2] for d in doku_],
-            "cam_sn": sum(cam), "cam_saniyeleri": [i for i, c in enumerate(cam) if c],
+            "cam_sn": sum(cam), "cam_saniyeleri": [i * adim for i, c in enumerate(cam) if c],
+            "adim_s": adim, "sure_s": sure, "uzun": adim > 1, "cam_pay": sum(cam) / len(cam),
             "gri_sn": len(gri_doku), "gri_doku_p10": yuzdelik(gri_doku, 10) if gri_doku else None,
             "ton_ort": sum(ton) / len(ton), "tek_ton_sn": sum(1 for t in ton if t >= 0.6), "tek_ton_en_uzun": en_uzun,
             "luma": luma, "ton": ton}
@@ -214,10 +234,6 @@ def main(argv=None) -> int:
     ap.add_argument("--tablo", action="store_true", help="yalnızca ölçüm tablosu yaz, eşik uygulama (kalibrasyon için)")
     a = ap.parse_args(argv)
     esik = a.min if a.min is not None else varsayilan_esik()
-    ort_min = ayar("short_mean_luma_min", 0.0)
-    p10_min = ayar("short_p10_luma_min", 0.0)
-    gri_min = ayar("short_p10_gray_texture_min", 0.0)
-    cam_max = ayar("short_max_glass_seconds", 1e9)
     kotu = 0
     for v in a.videolar:
         ad = os.path.basename(v)
@@ -234,14 +250,24 @@ def main(argv=None) -> int:
             if st:
                 print(f"{ad}\tilk {ilk:.1f}\tort {st['luma_ort']:.1f}\tmin {st['luma_min']:.1f}\tp10 {st['luma_p10']:.1f}\t"
                       f"kont_ort {st['kontrast_ort']:.1f}\tkont_min {st['kontrast_min']:.1f}\tkont_p10 {st['kontrast_p10']:.1f}\t"
+                      f"adim {st['adim_s']}\tkare {st['kare_sayisi']}\tcam_pay {st['cam_pay']:.3f}\t"
                       f"gri_sn {st['gri_sn']}\tgri_doku_p10 {('-' if st['gri_doku_p10'] is None else format(st['gri_doku_p10'], '.2f'))}\tcam_sn {st['cam_sn']}\t"
                       f"ton_ort {st['ton_ort']:.2f}\ttek_ton_sn {st['tek_ton_sn']}/{st['kare_sayisi']}\ten_uzun {st['tek_ton_en_uzun']}")
             else:
                 print(f"{ad}\tilk {ilk:.1f}")
             continue
+        uzun = bool(st and st["uzun"])
+        # Shorts: short_* anahtarları (davranış değişmedi); uzun video (> long_video_min_s): long_* anahtarları (bölüm D)
+        on = "long" if uzun else "short"
+        if uzun and a.min is None:
+            esik = ayar("long_first_frame_min_luma", esik)
+        ort_min = ayar(f"{on}_mean_luma_min", 0.0)
+        p10_min = ayar(f"{on}_p10_luma_min", 0.0)
+        gri_min = ayar(f"{on}_p10_gray_texture_min", 0.0)
+        cam_max = ayar("long_max_glass_share", 1.0) if uzun else ayar("short_max_glass_seconds", 1e9)
         sorunlar = []
         if ilk < esik:
-            sorunlar.append(f"ilk kare çok koyu: luma {ilk:.1f} < {esik:g} (bölüm C-a)")
+            sorunlar.append(f"ilk kare çok koyu: luma {ilk:.1f} < {esik:g} (bölüm C-a / D)")
         if st:
             if st["luma_ort"] < ort_min:
                 sorunlar.append(f"video ortalaması koyu: luma {st['luma_ort']:.1f} < {ort_min:g} (bölüm C-g)")
@@ -249,12 +275,16 @@ def main(argv=None) -> int:
                 sorunlar.append(f"en koyu %10'luk dilim çok koyu: p10 luma {st['luma_p10']:.1f} < {p10_min:g} (bölüm C-g)")
             if st["gri_doku_p10"] is not None and st["gri_doku_p10"] < gri_min:
                 sorunlar.append(f"düz beyaz/gri, dokusuz kareler: gri/beyaz saniyelerin p10 kontrastı (doku) {st['gri_doku_p10']:.2f} < {gri_min:g} (bölüm C-j)")
-            if st["cam_sn"] > cam_max:
+            if uzun:
+                if st["cam_pay"] > cam_max:
+                    sorunlar.append(f"'cam gibi' kare payı %{100 * st['cam_pay']:.0f} ({st['cam_sn']}/{st['kare_sayisi']} örnek, en çok %{100 * cam_max:.0f}): "
+                                    f"{st['cam_saniyeleri'][:12]} sn (bölüm C-j / D)")
+            elif st["cam_sn"] > cam_max:
                 sorunlar.append(f"{st['cam_sn']} 'cam gibi' saniye (düz beyaz/gri, dokusuz; en çok {cam_max:g}): {st['cam_saniyeleri']} (bölüm C-j)")
         bilgi = ""
         if st:
-            bilgi = (f" · ort {st['luma_ort']:.1f}, min {st['luma_min']:.1f}, p10 {st['luma_p10']:.1f} · kontrast(std) ort {st['kontrast_ort']:.1f}, min {st['kontrast_min']:.1f}, p10 {st['kontrast_p10']:.1f} · gri/beyaz {st['gri_sn']} sn, doku p10 {('-' if st['gri_doku_p10'] is None else format(st['gri_doku_p10'], '.2f'))}, cam gibi {st['cam_sn']} sn · tek ton: ort {st['ton_ort']:.2f}, "
-                     f"{st['tek_ton_sn']}/{st['kare_sayisi']} sn tek tonlu, en uzun dizi {st['tek_ton_en_uzun']} sn (bilgi)")
+            bilgi = (f" · {'UZUN video, %d sn arayla örneklendi, %d kare' % (st['adim_s'], st['kare_sayisi']) if uzun else 'kısa video'} · ort {st['luma_ort']:.1f}, min {st['luma_min']:.1f}, p10 {st['luma_p10']:.1f} · kontrast(std) ort {st['kontrast_ort']:.1f}, min {st['kontrast_min']:.1f}, p10 {st['kontrast_p10']:.1f} · gri/beyaz {st['gri_sn']} sn, doku p10 {('-' if st['gri_doku_p10'] is None else format(st['gri_doku_p10'], '.2f'))}, cam gibi {st['cam_sn']} sn · tek ton: ort {st['ton_ort']:.2f}, "
+                     f"{st['tek_ton_sn']}/{st['kare_sayisi']} {'örnek' if uzun else 'sn'} tek tonlu, en uzun dizi {st['tek_ton_en_uzun'] * st['adim_s']} sn (bilgi)")
         if sorunlar:
             kotu += 1
             print(f"UYARI: {ad} — " + "; ".join(sorunlar) + bilgi)

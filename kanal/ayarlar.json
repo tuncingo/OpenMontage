@@ -37,5 +37,12 @@
   "glass_max_saturation": 0.1,
   "glass_max_texture": 5.4,
   "short_p10_gray_texture_min": 5.1,
-  "short_max_glass_seconds": 3
+  "short_max_glass_seconds": 3,
+  "long_video_min_s": 120,
+  "long_sample_step_s": 2,
+  "long_first_frame_min_luma": 52,
+  "long_mean_luma_min": 60,
+  "long_p10_luma_min": 25,
+  "long_p10_gray_texture_min": 5.1,
+  "long_max_glass_share": 0.1
 }

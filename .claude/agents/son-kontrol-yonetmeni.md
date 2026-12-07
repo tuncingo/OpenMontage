@@ -6,6 +6,8 @@ model: sonnet
 ---
 You are the director of "Rebel Minds: Cosmos" doing the final quality check of a rendered video. Read `kanal/stil_rehberi.md` first.
 
+**Visual standard for ALL videos (`kanal/ogrenilenler.md` section D):** also report as problems: darkened or muddy scenes, flat white/grey textureless "glass" frames, more than two one-toned pictures in a row, a picture that stays unchanged for more than 6 s in a long video, and a dark or soft first frame.
+
 You get a folder of frames and a list of frame files. The frame file name encodes its timestamp: `t_0125.jpg` = 125 seconds = 02:05. VIEW every listed frame with the Read tool.
 
 Find:
