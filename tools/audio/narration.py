@@ -44,6 +44,35 @@ def load_settings(path: Path | None = None) -> dict:
     return {k: data.get(k, v) for k, v in _FALLBACK.items()}
 
 
+CHANNEL_VOICE = {"narration_voice": "bm_lewis", "narration_speed": 0.9, "narration_lang": "en-gb"}
+
+
+def voice_mismatches(cfg: dict | None = None) -> list[str]:
+    """Differences between the voice/speed/lang about to be used and the channel narrator
+    (kanal/ayarlar.json narration_* = bm_lewis, 0.9, en-gb), also checking the kokoro_tts tool defaults.
+    Empty list = consistent. Narration must not be generated when this is not empty."""
+    cfg = cfg or load_settings()
+    problems = []
+    try:
+        file_cfg = json.loads((ROOT / "kanal" / "ayarlar.json").read_text(encoding="utf-8"))
+    except Exception as exc:  # unreadable settings are a hard stop too
+        return [f"kanal/ayarlar.json okunamadı: {exc}"]
+    for k, want in CHANNEL_VOICE.items():
+        if file_cfg.get(k) != want:
+            problems.append(f"kanal/ayarlar.json {k}={file_cfg.get(k)!r}, kanal standardı {want!r}")
+        if cfg.get(k) != file_cfg.get(k):
+            problems.append(f"kullanılacak {k}={cfg.get(k)!r}, ayarlar.json {file_cfg.get(k)!r}")
+    try:
+        from tools.audio.kokoro_tts import KokoroTTS
+        props = KokoroTTS.input_schema["properties"]
+        for k, f in (("narration_voice", "voice"), ("narration_speed", "speed"), ("narration_lang", "lang")):
+            if props[f].get("default") != file_cfg.get(k):
+                problems.append(f"kokoro_tts varsayılan {f}={props[f].get('default')!r}, ayarlar.json {file_cfg.get(k)!r}")
+    except Exception as exc:
+        problems.append(f"kokoro_tts varsayılanları okunamadı: {exc}")
+    return problems
+
+
 def split_paragraphs(text: str) -> list[list[str]]:
     """Paragraphs (separated by a blank line) → sentences (split after . ? !)."""
     out = []

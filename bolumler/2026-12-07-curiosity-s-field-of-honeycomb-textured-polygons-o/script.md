@@ -39,7 +39,7 @@ The team has said what it is measuring. Curiosity's chemistry instruments have b
 
 Why would that help? At Pontours, the ridges were enriched in salts, which pointed to cracks filled by mineral-rich water. That alone would not prove drying. But it would narrow the field. [S8][S9]
 
-The ridges here may be a mineral cement that filled old cracks, then stood up as the softer rock around them wore away. If so, the honeycomb could be the ghost of an older crack pattern. That reading comes from the 2023 work, not from a statement about this field. [S7][S8]
+Here is one possibility, and it is our own inference, not a finding. The team's blog calls these ridges cements. So they could be mineral that filled old cracks, and then outlasted the softer rock around them. If so, the honeycomb might tell us how cracks were preserved, not how they first formed. [S7]
 
 In November, the team said it expects to learn the composition of those cements. [S7] How the cracks meet is another clue geologists study. But nothing has been reported on it for this field.
 
@@ -93,3 +93,4 @@ Rule: no more than two consecutive orange-brown Gale stills; picture changes at 
 - Miraflores "right in the middle" yerine "Nearby"; ölçek: tenis topu ilk 60 sn içinde, golf/tenis topu aralığı, butte için iki katlı ev. Kimlik bilgisi tek kısa cümle (kısa tutuldu). Yedinci kaynak (S7) tarihi yalnızca ikincil siteyle doğrulandı. Tek kaynaklı iddialar: "yörüngeden görünmez" (S5), "Mid November" tarihi (S7), "bir karışım olabilir" (yalnızca ikincil özet, anlatıda iddia değil serbest yorum).
 - Görsel çeşitlilik: Visual notes bölümü eklendi (MRO HiRISE farklı tip etiketiyle, Perseverance/Jezero, Mars Express, Dünya çamur/permafrost fotoğrafları "Earth" etiketli, parlak "Illustration" mekanizma şeması; arka arkaya en fazla iki turuncu Gale karesi). Güçlü görselin varlığı doğrulanmayanlar notlarda işaretlendi.
 - 2018 makale kaynağı tablo sayfası yerine DOI ile verildi. Hedef uzunluk yaklaşık 1120 kelime.
+- "Ridges may be mineral cement" paragrafı (satır ~42): 2023 çalışmasına yapılan atıf kaldırıldı; artık açıkça "one possibility, and it is our own inference, not a finding" olarak sunuluyor ve çatlakların nasıl OLUŞTUĞU değil nasıl KORUNDUĞU ile ilgili olduğu belirtiliyor. Yalnızca [S7] atfı kaldı (ekip blogu bu sırtlar için "cements" diyor); [S8] kaldırıldı. Sonraki paragraf ("those cements") tutarlı, kelime sayısı yaklaşık aynı.

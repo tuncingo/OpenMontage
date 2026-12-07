@@ -90,6 +90,10 @@ def main() -> None:
     out = os.path.join(ROOT, "projects", a.kod, "assets", "audio", "scenes")
     os.makedirs(out, exist_ok=True)
     cfg = narration.load_settings()
+    sorunlar = narration.voice_mismatches(cfg)
+    if sorunlar:
+        sys.exit("SES KONTROLÜ BAŞARISIZ, anlatım üretilmedi:\n  - " + "\n  - ".join(sorunlar))
+    print(f"SES KONTROLÜ: {cfg['narration_voice']} x{cfg['narration_speed']} {cfg['narration_lang']} (ayarlar.json ile uyumlu)")
     scenes = json.load(open(os.path.join(ep, "production.json"), encoding="utf-8"))["scenes"]
     texts = [norm(s["narration"]) for s in scenes]
     paras = script_paragraphs(os.path.join(ep, "script.md"))

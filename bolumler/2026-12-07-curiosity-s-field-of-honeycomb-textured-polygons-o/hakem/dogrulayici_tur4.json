@@ -1,0 +1,7 @@
+{"score": 8.5, "verdict": "pass",
+ "summary": "Yeniden yazılan 'ridge cement' paragrafı artık fikri 2023 çalışmasına atfetmiyor, açıkça 'bizim çıkarımımız' diye işaretli; [S7] 'cements' kelimesini ve 'bileşimini öğrenmeyi bekliyor' ifadesini destekliyor. 'Preserved, not formed' çerçevesi 'might' ile temkinli, aşırı iddia yok; yalnızca iki küçük kesinlik/atıf notu var.",
+ "claims": {"verified": 4, "disputed": 0, "unsupported": 1},
+ "issues": [
+  {"severity": "minor", "quote": "The team's blog calls these ridges cements.", "problem": "[S7] (17 Kas) 'cements forming the ridges' ifadesini kullanıyor, ama konu yeni kayalardaki poligonlar ('a few months earlier' bulunanlara benzer); 'these ridges' Valle Grande ridge'lerini birebir kastediyormuş gibi okunabilir. Araştırma notu da bunu tek kaynaklı olarak işaretliyor.", "fix": "Say 'The team's latest blog calls the ridges on similar polygons cements.'"},
+  {"severity": "minor", "quote": "How the cracks meet is another clue geologists study. But nothing has been reported on it for this field.", "problem": "Kaynak etiketi yok. 'Nothing reported' araştırma notuyla uyumlu (kavşak geometrisi bildirilmemiş), ancak 'clue geologists study' notlarda 2018/2023 makalelerinden çıkarım olarak işaretli, tam metin doğrulanmadı; ayrıca notlar tek başına kavşak açısının ayırt edici olmadığını söylüyor.", "fix": "Append '[S8]' to the first clause or soften to 'How the cracks meet is one more clue, though not a decisive one.'"}
+ ]}
