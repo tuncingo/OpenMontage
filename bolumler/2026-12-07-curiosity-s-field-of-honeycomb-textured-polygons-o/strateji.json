@@ -1,0 +1,68 @@
+{
+  "titles": [
+    "Mars Has a Floor of Tiles. The Cause Is Still Open",
+    "Curiosity Found a Sea of Tiles on Mars. Why?",
+    "Four Suspects for Mars's Honeycomb Floor",
+    "340 Photos of Mars Tiles, and Still No Answer",
+    "Curiosity's Honeycomb Floor: Four Suspects, No Verdict"
+  ],
+  "recommended_title": "Mars Has a Floor of Tiles. The Cause Is Still Open",
+  "thumbnail": {
+    "headline": "A FLOOR OF TILES",
+    "concept": "Tek odak: PIA26729 panoramasindan (veya en parlak Mastcam karesinden) ufka dogru uzanan cilgin derecede keskin poligon zemini, ortada Miraflores buttesi kucuk. Basligi buyuk beyaz buyuk harflerle koy; 'TILES' kelimesini turuncu #FF6A00 yap, bir adet turkuaz #22D3EE ince ok tek bir karoya isaret etsin (olcek: top boyunda). Parlak ve yuksek kontrast olmali (bolum D); karanlik zemin yok. Dunya/Ay globu kullanma, kanalin baska hicbir kapagiyla ayni gorsel olmasin. 'Largest ever', 'solved' veya yasam ima eden hicbir sey yok.",
+    "image_prompt": "16:9 wide, ultra-sharp real-looking Martian ground-level panorama of a vast field of small honeycomb-patterned polygonal rock tiles in orange-tan tones stretching to the horizon, a small sand-capped butte far in the middle distance, bright daylight, high contrast, crisp texture, shallow cinematic depth of field with foreground tiles in focus, clear pale sky, no text, no logos, no spacecraft, no people"
+  },
+  "cover_concepts": [
+    {
+      "type": "number",
+      "headline": "4 SUSPECTS",
+      "idea": "Dort surec (kuruma, sicaklik, gomulme, mineral buzulmesi) NASA'nin kendi listesi ve senaryoda [S1] ile destekli, yani 4 sayisi durust. Sol yarida parlak Mastcam poligon zemini, sagda 4 ince turkuaz cizgi/nokta ile dort ipucu; sayi buyuk beyaz, 'SUSPECTS' turuncu. Kazanan degil, aday listesi; 'solved' ima edilmez. Alternatif sayi: '340 PHOTOS' (panorama 340 fotograftan, [S1][S2])."
+    },
+    {
+      "type": "mystery",
+      "headline": "WHAT CRACKED IT?",
+      "idea": "Acik soru gercek: ekip hala nasil olustugunu cozmeye calisiyor [S1][S7]. Yakin cekim MAHLI/Mastcam poligon dokusu, parlak; kelime 3 sozcuk oldugu icin soru isareti kurali (ogrenilenler A-2) uygun. 'Cracked' gozlenen cizikleri anlatir, yasam ya da buyuk bir kesif iddia etmez. Sahte tehdit yok."
+    },
+    {
+      "type": "clean",
+      "headline": "MARTIAN HONEYCOMB",
+      "idea": "Tek nesne: bir avuc poligonun keskin makro goruntusu ve elde tutulabilir bir topun olcegi icin kucuk bir turkuaz olcek cizgisi (yalnizca senaryodaki 'tennis-ball-sized/few centimetres' ile uyumlu). Cok bosluk, ince cizgi. Baslik bir gorsel benzetme; senaryo 'nothing here is biological' diyor, bu yuzden kapakta bal peteginin biyolojik degil gorunum benzetmesi oldugunu 'honeycomb' kelimesini tirnakla yazmadan, ama aciklamada belirterek dengele. Hafif parlak, karanlik zemin degil."
+    }
+  ],
+  "pinned_comment": "If a single measurement could settle where Curiosity's honeycomb tiles came from, which one would you want the rover to take: the chemistry of the ridges, the polygon centres, or the way the cracks meet? Everything here is from NASA releases and the team's blog, and there is no peer-reviewed paper on this field yet. All sources are in the description.",
+  "description": "Curiosity imaged a floor of small, honeycomb-textured polygons on Mount Sharp, and NASA says it has never seen this many in one place. The team is still working out how the pattern formed.\n\nThis episode walks through the four processes NASA lists (drying, temperature, burial and mineral shrinkage), what the rover is measuring to tell them apart, and what is still open. Note: there is no peer-reviewed paper on this particular field yet. The sources are NASA releases, image captions and the team's own blog. The 'honeycomb' name is a visual comparison only; nothing here is biological.\n\nCHAPTERS\n0:00 A floor of tiles on Mars\n0:35 Never this many in one place\n1:10 The team expected smooth rock\n1:55 Suspect one: drying\n2:55 Temperature, burial and mineral shrinkage\n3:55 Cracks filled with cement?\n4:40 How do you tell them apart?\n5:55 Where the story stands in November\n6:50 The open question\n\nSOURCES\nS1. NASA JPL release (29 Jul 2026, press release, not peer reviewed): https://www.jpl.nasa.gov/news/nasas-curiosity-mars-rover-discovers-field-of-honeycomb-textures/\nS2. PIA26729 caption: https://www.jpl.nasa.gov/images/pia26729-nasas-curiosity-discovers-a-field-of-martian-polygons/\nS3. PIA26730 caption (Miraflores butte): https://www.jpl.nasa.gov/images/pia26730-nasas-curiosity-views-a-sand-capped-butte/\nS4. Curiosity blog, sols 4934-4940 (1 Jul 2026): https://science.nasa.gov/blog/curiosity-blog-sols-4934-4940-in-the-land-of-the-polygons/\nS5. Curiosity blog, sols 4927-4933 (24 Jun 2026): https://science.nasa.gov/blog/curiosity-blog-sols-4927-4933-lets-drive-to-that-smooth-area\nS6. Curiosity blog, sols 4859-4866 (14 Apr 2026): https://science.nasa.gov/blog/curiosity-blog-sols-4859-4866-one-small-crater-and-thousands-of-polygons/ and sols 4529-4531 (6 May 2025): https://science.nasa.gov/blog/sols-4529-4531-honeycombs-and-waffles-on-mars/\nS7. Curiosity blog, sols 5072-5076 (Nov 2026): https://science.nasa.gov/blog/curiosity-blog-sols-5072-5076-the-return-of-the-polygons/\nS8. NASA JPL release (9 Aug 2023): https://www.jpl.nasa.gov/news/cracks-in-ancient-martian-mud-surprise-nasas-curiosity-rover-team/\nS9. Rapin et al. 2023, Nature (peer reviewed; read from the abstract): https://doi.org/10.1038/s41586-023-06220-3\nS10. Stein et al. 2018, Geology, doi 10.1130/G40005.1 (peer reviewed; read from the abstract): https://www.osti.gov/pages/biblio/1508553-img66738-table\nS11. Orbital polygon work, used as an analogy only: https://ui.adsabs.harvard.edu/abs/2010Icar..206..229L\n\nImages: NASA/JPL-Caltech/MSSS. Music: Sir Cubworth - The Long Voyage to Outer Space (YouTube Audio Library).",
+  "tags": [
+    "Curiosity rover",
+    "Mars polygons",
+    "Mars honeycomb",
+    "Mount Sharp",
+    "Gale crater",
+    "Mars mud cracks",
+    "NASA Mars",
+    "Mars geology",
+    "Miraflores butte",
+    "Mars mystery",
+    "Mars rover 2026"
+  ],
+  "chapters": [
+    {"time_estimate": "0:00", "title": "A floor of tiles on Mars"},
+    {"time_estimate": "0:35", "title": "Never this many in one place"},
+    {"time_estimate": "1:10", "title": "The team expected smooth rock"},
+    {"time_estimate": "1:55", "title": "Suspect one: drying"},
+    {"time_estimate": "2:55", "title": "Temperature, burial and mineral shrinkage"},
+    {"time_estimate": "3:55", "title": "Cracks filled with cement?"},
+    {"time_estimate": "4:40", "title": "How do you tell them apart?"},
+    {"time_estimate": "5:55", "title": "Where the story stands in November"},
+    {"time_estimate": "6:50", "title": "The open question"}
+  ],
+  "originality": {
+    "score": 7,
+    "risk": "low",
+    "similar_to": [
+      "3 Nov 2026 Mars biosignature (ayni gezegen, farkli soru: biyoimza degil jeolojik surec)",
+      "NASA/JPL 29 Jul 2026 basin aciklamasi ve haber/kisa video ozetleri (yaygin 'Mars honeycomb' haber videolari)"
+    ],
+    "notes": "Konu kanalin onceki bolumlerinin hicbiriyle ortusmuyor (Ay, Venus, yildizlararasi nesneler, Mars biyoimzasi). Mars biyoimzasi bolumu yasam sorusuydu; bu bolum dort jeolojik surecin ve ayirt etme testinin anlatimi, yani cekirdek soru farkli. Konu tekrari uyarisi yok. Ozgunluk gucu: (1) dort suprecin tek tek ele alinmasi ve ayirt etme olcutu; (2) 2018 T kavsagi ve 2023 Y kavsagi karsilastirmasi kanalin kendi, acikca 'cikarim' diye etiketlenmis fikri; (3) hakemli makalenin olmadigini dogrudan soylemesi. Kitlesel uretilen uzay videolari genelde 'Mars'ta insanligi sasirtan bulgu' tarzi hizli haber ozeti, bu bolum ise kaynak etiketli ve temkinli, dolayisiyla 'generic/template' riski dusuk. Dikkat edilecek iki nokta: (a) sadece basin bulteni ve blog var, hakemli makale yok; baslik ve kapak 'largest ever', 'solved', yasam ima etmemeli (hazirlanan metinler uymaktadir); (b) gorsel cesitlilik: Mars yuzeyi tek tonlu turuncu/kahve olabilir (ogrenilenler D-4/D-6), siyah-beyaz ChemCam RMI, MAHLI makro, Dunya kuru camur fotografi (Earth etiketli, lisans kontrollu) ve parlak zeminli 'Illustration' semasi ile iki tonlu seriyi kir. Ayrica kayitli 2023 Nature ve 2018 Geology makaleleri yalnizca ozetten okundu; yayindan once tam metin teyidi onerilir. Demonetizasyon riski dusuk: kendi anlatim, kendi kurgu, orijinal cikarim ve belge; NASA gorselleri kamu malidir, krediler aciklamada."
+  },
+  "posting_notes": "ONERILEN YAYIN ZAMANI (varsayim, olcum degil; kanalin henuz yeterli kendi verisi yok): Persembe 10 Aralik 2026, 15:00 ET. Kullanilan ofsetler: TR = UTC+3, ET = UTC-5, PT = UTC-8, UK = UTC+0. Yani 10 Aralik 15:00 ET = 12:00 PT = 20:00 UK = 23:00 TR. Gerekce: ABD hafta ici ogleden sonrasi, izleyici akisi icin genel iyi uygulama. Bu saat sizin icin gec (23:00 TR); YouTube Studio'da 'Zamanla' ile onceden planlayin. Daha erken alternatif: Carsamba 9 Aralik 14:00 ET = 11:00 PT = 19:00 UK = 22:00 TR, ama o gun Venus Short'u (9 Aralik) yayinda olacagi icin Persembe daha temiz. Bu hafta ABD resmi tatili veya buyuk bir haber gunu yok (Aralik ortasi; Noel alisveris sezonu baslangici, genel dikkat dagilmasi olabilir). Kanal verisi olustugunda YouTube Analytics > Kitle > 'Izleyicilerinizin YouTube'da oldugu zamanlar' ve ulke dagilimina gore bu saati guncelleyin.\n\nSABITLENMIS YORUM (Ingilizce, yayinla birlikte sabitleyin): \"If a single measurement could settle where Curiosity's honeycomb tiles came from, which one would you want the rover to take: the chemistry of the ridges, the polygon centres, or the way the cracks meet? Everything here is from NASA releases and the team's blog, and there is no peer-reviewed paper on this field yet. All sources are in the description.\"\n\nBASLIK/KAPAK NOTU: Kapakta 'largest ever', 'solved', yasam ima eden sozcuk veya karsilastirma yok. Ogrenilenler A kurallarina uyuldu: 2-4 sozcuk, eylemli ifade (CRACKED), soru yalnizca 3 sozcuk. Onerilen kapak: 'A FLOOR OF TILES' (ana) ya da 'WHAT CRACKED IT?' ile A/B test. 'honeycomb' gorsel benzetmedir, kapakta biyolojik bir sey ima edilmemeli.\n\nSHORTS KESIM FIKIRLERI (zaman kodlari bolum ~7 dk 30 sn varsayimina gore tahmini; render sonrasi sahne sinirlarina gore /shorts kesin kesimi belirler; her Short bir cumlenin basinda baslayip sonunda biter, 40-45 sn hedef, 3 sn'de gorsel degisimi):\n1) 0:00-0:40 'A FLOOR OF TILES' acilisi: tenis topu boyutunda karolar, 340 fotograf, 'never this many in one place'. Kanca: 'TENNIS-BALL TILES' / sub: 'ON MARS'. En guclu kesim (Mars ve 'dead world' sorusu kanalin guclu temalari).\n2) 1:55-2:35 'Four suspects': kuruma, sicaklik, gomulme, mineral buzulmesi. Kanca: '4 SUSPECTS' / sub: 'ONE FIELD'. Kimlik bilgisi tek cumle.\n3) 4:40-5:25 'The cracks meet in Y or T?': 2018 T kavsagi ve 2023 Y kavsagi. Dikkat: 'my own inference' ifadesini kesimde de koru. Kanca: 'T OR Y?' / sub: 'HOW CRACKS MEET'.\n4) 5:55-6:35 'No answer five months later': 340 fotografli panorama, hakemli makale yok, 'rover took the picture in two days; answer may take years'. Kanca: 'TWO DAYS. YEARS?' / sub: 'STILL OPEN'.\nBes numarali kesim gerekirse: 1:10-1:50 'expected smooth rock' (yakindan cikan catlaklar).\n\nSHORTS TAKVIMI (ET 10:00 = 15:00 UTC = 18:00 TR = 07:00 PT = 15:00 UK, ofsetler yukaridaki gibi): Cuma 11 Aralik 10:00 ET (18:00 TR) Short 1; Pazartesi 14 Aralik 10:00 ET (18:00 TR) Short 2; Carsamba 16 Aralik 10:00 ET (18:00 TR) Short 3; Cuma 18 Aralik 10:00 ET (18:00 TR) Short 4. Bu saatler sizin icin uygundur ve ABD sabahina denk gelir. Venus Short'lari 8 ve 9 Aralik'ta yayinda; aralarinda yeterli bosluk var. Short'larin her biri Mars konusunu uzun videoya baglamali ('Full episode on the channel').\n\nGORSEL UYARI: ogrenilenler D (parlak, keskin, cesitli, karartma yok). Mars yuzeyi turuncu ise iki ardisik tek tonlu goruntuyu gecme; ChemCam RMI siyah-beyaz, MAHLI makro, Pontours/Old Soaker ve Earth etiketli camur catlagi ile degistir. Yorungeden poligon gosterme (senaryo notu). Acilis kare en parlak Mastcam karesi olmali (ortalama luma >= 52)."
+}

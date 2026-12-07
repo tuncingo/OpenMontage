@@ -226,9 +226,194 @@
           ]
         }
       ]
+    },
+    {
+      "round": 2,
+      "avg": 7.0,
+      "min": 7.0,
+      "critical": 0,
+      "decision": "needs_human",
+      "reviews": [
+        {
+          "role": "dogrulayici",
+          "name": "Doğrulayıcı",
+          "score": 7.0,
+          "verdict": "revise",
+          "summary": "Taslak büyük ölçüde araştırma notlarıyla uyumlu; kritik hata yok, önceki turdaki hatalar düzeltilmiş. Ancak kaynaksız iki iddia (4-5 kenarlı hücreler, 'örnek delme gerekebilir') ve birkaç zayıf atıf kaldı.",
+          "claims": {
+            "verified": 24,
+            "disputed": 0,
+            "unsupported": 3
+          },
+          "issues": [
+            {
+              "severity": "major",
+              "quote": "The answer may take years, and a drilled sample.",
+              "problem": "Hiçbir kaynak yanıtın yıllar süreceğini veya sondaj örneği gerektireceğini söylemiyor; [S2] bunu desteklemiyor. Tahmin, olgu gibi sunulmuş.",
+              "fix": "Cut the sentence, or reframe it as the narrator's own opinion without a citation, e.g. 'The rover took the picture in two days. The answer is taking longer.'"
+            },
+            {
+              "severity": "major",
+              "quote": "Many of the cells have four or five sides, not six, and nothing here is biological. [S2]",
+              "problem": "'4-5 kenarlı' bilgisi yalnızca araştırma notlarında (yanlış anlama bölümü) kaynaksız duruyor; PIA26729 başlığında yer aldığı doğrulanmadı. 'Nothing here is biological' de NASA'nın açık ifadesi değil, editoryal bir değerlendirme.",
+              "fix": "Either drop the sides claim, or soften to 'Honeycomb is only a visual comparison; the cells are irregular polygons, not neat hexagons' and remove [S2] unless the caption is confirmed to say this. Replace 'nothing here is biological' with 'no source links this texture to life'."
+            },
+            {
+              "severity": "minor",
+              "quote": "Right in the middle stands a sand-capped butte called Miraflores",
+              "problem": "Kaynak yalnızca poligonların butte'ün etrafını sardığını söylüyor; butte'ün panoramanın 'tam ortasında' olduğu desteklenmiyor. Ayrıca Miraflores 11 Haziran'da ayrı bir 11 karelik mozaikle görüntülendi.",
+              "fix": "Say 'Nearby stands a sand-capped butte called Miraflores, about six metres tall. The tiles wrap around its base.'"
+            },
+            {
+              "severity": "minor",
+              "quote": "Both papers were read only from abstracts, so treat that as a lead, not a result.",
+              "problem": "Araştırma notlarına göre makaleler özetten bile değil, arama özetlerinden (snippet) okundu; Nature makalesi tam metin açılamadı.",
+              "fix": "Change to 'I could not read the full text of either paper, only summaries'."
+            },
+            {
+              "severity": "minor",
+              "quote": "Orbital images show Martian polygons metres across, which many studies blame on ground that freezes and contracts. [S1][S11]",
+              "problem": "[S1] yörünge poligonlarını desteklemiyor; yalnızca [S11] (2010 Icarus özeti, tam okunmadı) destekliyor. 'Rock expands in the day and contracts at night' genel bilgi, kaynaksız.",
+              "fix": "Cite only [S11] for the orbital sentence and [S1] for 'temperature cycling' as a suspect."
+            },
+            {
+              "severity": "minor",
+              "quote": "In mid November, the team posted that Curiosity had reached new rocks",
+              "problem": "17 Kasım yayın tarihi yalnızca ikincil kaynaktan teyitli; planlama tarihi 13 Kasım. 'Mid November' güvenli ama araştırma bunu 'olası' diye işaretliyor.",
+              "fix": "Keep 'mid November' (acceptable) and confirm the S7 page date before publishing."
+            },
+            {
+              "severity": "minor",
+              "quote": "The fourth is mineral shrinkage. Minerals that lose water can shrink. [S1][S7]",
+              "problem": "[S1] 'sediment shrinkage' diyor, 'mineral shrinkage/water loss from minerals' ifadesi yalnızca [S7]'de; ayrıca NASA'nın dört maddelik listesiyle S7 listesi birebir aynı değil.",
+              "fix": "Phrase as 'sediment or mineral shrinkage' to match both sources."
+            }
+          ]
+        },
+        {
+          "role": "supheci",
+          "name": "Şüpheci Hakem",
+          "score": 7.0,
+          "verdict": "revise",
+          "summary": "İkinci taslak büyük ölçüde dürüst: kanıt düzeyi (hakemsiz basın bülteni ve blog), dört hipotezin eşitliği ve çıkarım/ekip ifadesi ayrımı açıkça verilmiş. Ancak kaynakta olmayan bir spekülasyon atıflı sunuluyor ve sıcaklık hipotezi iki farklı mekanizma arasında karıştırılıyor; küçük düzeltmelerle yayımlanabilir.",
+          "issues": [
+            {
+              "severity": "major",
+              "quote": "The rover took the picture in two days. The answer may take years, and a drilled sample. [S2]",
+              "problem": "S2 (PIA26729 açıklaması) ne 'yıllar' ne de 'sondaj örneği' gerektiğini söylüyor. Araştırma notlarında sondaj (CheMin/SAM) yalnızca yazarın çıkarımı olarak işaretlenmiş. Spekülasyon NASA kaynağına dayanıyormuş gibi sunuluyor; kanalın 'çıkarımı etiketle' ilkesine aykırı.",
+              "fix": "Either drop the sentence or reframe it as the narrator's own guess without a citation: \"The rover took the picture in two days. My guess is the answer will take much longer, perhaps a drilled sample, though the team hasn't said so.\" Remove [S2] from that line."
+            },
+            {
+              "severity": "major",
+              "quote": "Rock expands in the day and contracts at night, and over time that can crack it. Orbital images show Martian polygons metres across, which many studies blame on ground that freezes and contracts.",
+              "problem": "NASA yalnızca 'temperature cycling' diyor; günlük kaya genleşmesi senaryosu kaynakta yok. Ardından gelen yörünge analojisi ise buz zengini zeminin kışın termal büzülmesi, yani farklı bir mekanizma. İki mekanizma tek 'sıcaklık' şüphelisi altında birleştirilip yörünge çalışmaları günlük kaya çatlamasını destekliyormuş gibi görünüyor. Ayrıca 'freezes and contracts' ifadesi donma ile termal büzülmeyi karıştırıyor.",
+              "fix": "Say: \"The second suspect is temperature cycling: repeated heating and cooling can crack material. NASA doesn't specify the exact version. From orbit, scientists see much larger polygons, metres across, that many studies attribute to frozen, ice-rich ground contracting in extreme cold, a different setting and tens to hundreds of times wider, so it is an analogy only.\""
+            },
+            {
+              "severity": "minor",
+              "quote": "Many of the cells have four or five sides, not six, and nothing here is biological. [S2]",
+              "problem": "'Dört-beş kenar' iddiası araştırma notlarında kaynaksız bir genel not olarak duruyor; PIA26729 açıklamasının bunu söylediği doğrulanmamış. Atıf doğrulanmamış bir iddiayı destekliyor gibi görünüyor.",
+              "fix": "Either verify the side count against the PIA26729 image/caption, or soften to an uncited, hedged phrasing: \"It's a visual comparison only: the cells are not all neat hexagons, and nothing here is biological.\""
+            },
+            {
+              "severity": "minor",
+              "quote": "Only up close did the cracks, veins and thin layers appear, all, as the team put it, too small to see in orbital or mast camera images. [S4][S5]",
+              "problem": "Videonun geri kalanı Mastcam (mast camera) panoramasında poligonların göründüğünü söylüyor; bu alıntı izleyiciye çelişki gibi gelir. Ayrıca alıntı yalnızca S5'e ait (tek kaynak), S4 değil.",
+              "fix": "Clarify distance: \"...too small to see in orbital images or in mast camera images taken from afar\" (or \"until the rover drove up to it\"), and cite only [S5] for the quote, [S4] for the 'smooth unit expected' point."
+            },
+            {
+              "severity": "minor",
+              "quote": "Maybe wet sediment dried out. Maybe it was cold. Maybe it was pressure, or chemistry. Maybe it was several at once.",
+              "problem": "Hipotez 'sıcaklık döngüsü', 'soğuk' değil; kapanışta yanlış basitleştiriliyor. 'Several at once' ifadesi araştırmada tek ikincil kaynağa (Popular Science) dayanıyor; anlatıcının kendi olasılığı olarak sunulması kabul edilebilir ama mekanizma adı doğru olmalı.",
+              "fix": "Change \"Maybe it was cold\" to \"Maybe it was heating and cooling\"."
+            },
+            {
+              "severity": "minor",
+              "quote": "Picture a floor of tennis-ball-sized tiles, running to the horizon. On Mars. And nobody can say how it got there.",
+              "problem": "'Nobody can say' (başlıkta da 'Nobody Can Say Why') hafif abartılı: ekibin hipotezleri ve test planı var, sadece henüz sonuç yok. Ayrıca 'to the horizon' NASA'nın 'all directions' ifadesinin dramatize edilmiş hali.",
+              "fix": "Use \"And nobody can yet say how it got there.\" and in the title \"...and No One Knows Why Yet\"; consider \"stretching in every direction\" instead of \"to the horizon\"."
+            },
+            {
+              "severity": "minor",
+              "quote": "And the people who know Mars best have a list of explanations, a plan to test them, and no verdict yet.",
+              "problem": "'Mars'ı en iyi bilenler' otoriteye başvuru tonunda ve gereksiz; ekip kendi verisini bloglarda tartışıyor, bağımsız doğrulama (hakemli yayın) henüz yok — bu kontrast ana mesajla uyumlu olmalı.",
+              "fix": "Replace with \"And the rover team has a list of explanations, measurements under way, and no verdict yet.\""
+            },
+            {
+              "severity": "minor",
+              "quote": "S10. https://www.osti.gov/pages/biblio/1508553-img66738-table (Stein et al. 2018, Geology, doi 10.1130/G40005.1, peer reviewed; year for description, not narration)",
+              "problem": "Kaynak URL'si bir tablo/görsel alt sayfasına işaret ediyor ve makale yalnızca özet parçalarından okunmuş. Junction (T/Y) iddiası anlatımda bu kaynağa dayanıyor.",
+              "fix": "Cite the DOI link https://doi.org/10.1130/G40005.1 as the primary source, and before publication have someone confirm in the full text that Old Soaker cracks are described with T-junctions consistent with a single drying event."
+            }
+          ]
+        },
+        {
+          "role": "hikaye",
+          "name": "Hikâye Editörü",
+          "score": 7.0,
+          "verdict": "revise",
+          "summary": "Açılış kancası güçlü ve somut (tenis topu boyutunda fayanslar, ufka kadar); ikinci kanca 55-58. saniyede sınırda kalıyor. 'Dört şüpheli' ve özellikle T/Y kavşağı çıkarımı bölümünde izleyici kaybı riski yüksek; kapanışta 'henüz cevap yok' mesajı çok tekrarlanıyor ve görsel çeşitlilik planı sadece durağan, turuncu-kahverengi karelere dayanıyor.",
+          "issues": [
+            {
+              "severity": "major",
+              "quote": "Here is where I have to be careful. The next idea is my own inference, not the team's. Look at where the cracks meet. In the 2018 study, cracks meeting in T shapes fitted a single drying event. In the 2023 study, cracks meeting in Y shapes, forming hexagons, fitted repeated wet and dry cycles. [S10][S9] If the same clues are readable here, they could help separate drying from heat or burial. I cannot say whether they are. Both papers were read only from abstracts, so treat that as a lead, not a result.",
+              "problem": "Videonun en yoğun ve en soyut paragrafı: iki makale, iki yıl, iki şekil, çıkarım uyarısı ve 'özetten okundu' itirafı arka arkaya. Uzman olmayan izleyici burada en çok kopar (ana nokta: Pontours bölümünden hemen sonra tekrar kimyaya dönülüyor). 'Abstracts only' bilgisi seyirciye değil açıklamaya/sabit yoruma ait.",
+              "fix": "Cut to about three short sentences: 'Here is one idea that is mine, not the team's. Look at where cracks meet. Cracks that meet in T shapes point to one drying event; cracks that meet in Y shapes, to many. If this field shows one pattern, it could point to drying, but I cannot say it does.' Move the 'read only from abstracts' caveat to the description and pinned comment; make it a single visual (a T and a Y drawn on a bright ground, labelled Illustration)."
+            },
+            {
+              "severity": "major",
+              "quote": "The third is burial. Sediment under heavy layers gets squeezed, pushing water out, and it can crack. [S1]\n\nThe fourth is mineral shrinkage. Minerals that lose water can shrink. [S1][S7]",
+              "problem": "Dört şüpheli listesinde birincisi ayrıntılı (mud crack, Pontours), üçüncü ve dördüncüsü tek cümlelik ders kitabı tanımı; ritim bir katalog gibi düşüyor, izleyici için görsel ya da merak yok. Ardından 'ikinci katman' paragrafı (çimento, erozyon, 'ghost of an older crack pattern') dördüncü şüpheli bölümünü bulanıklaştırıyor ve 'four suspects' çerçevesini bozuyor.",
+              "fix": "Give suspects three and four one concrete everyday image each (e.g. a wet sponge squeezed under a heavy book; a clay pot drying out) and one visual each. Move the cement/erosion 'ghost' idea after the ridge chemistry section where it explains why ridges are measured, or trim it to two sentences."
+            },
+            {
+              "severity": "major",
+              "quote": "[EVIDENCE: Never this many in one place]\nNASA's Curiosity rover imaged it in a three hundred and sixty degree panorama in June, stitched from three hundred and forty photos.",
+              "problem": "Görsel standart (ogrenilenler D): hikaye yalnızca durağan Gale yüzeyi fotoğraflarına (turuncu-kahverengi) dayanıyor, video yok; uzun videoda her 6 sn'de resim değişimi için yeterli gerçek ve çeşitli görsel garanti değil. Yedi dakikalık anlatı için PIA26729, PIA26730 ve birkaç MAHLI karesi tekrar eder.",
+              "fix": "Lock a visual inventory before production: Mastcam colour panorama crops, MAHLI macro, ChemCam RMI black-and-white, Pontours and Old Soaker photos, a real Earth dried-mud photo labelled Earth, Curiosity selfie, Mount Sharp and Gale crater orbital context (HiRISE/CTX, labelled as context), SVS Gale animation, a bright-ground four-process schematic labelled Illustration. Open on the brightest Mastcam frame (luma >= 52). Never show the polygons 'from orbit'."
+            },
+            {
+              "severity": "minor",
+              "quote": "And NASA says the team is still working out how the pattern formed. [S1]\n\nBut here is what makes it stranger.",
+              "problem": "İkinci kanca ('stranger') yaklaşık 55-58. saniyede, 30-60 sn penceresinin son ucunda. Hemen önündeki 'still working out' cümlesi düz bir bilgi ve gerilimi düşürüyor; Miraflores paragrafı da yeni bir kanca değil, sakin bir ölçek bilgisi. Yeni görsel işareti (pürüzsüz bir yamaçtan yakın çekim poligona) planlanmalı.",
+              "fix": "Move the 'stranger' turn about 10 s earlier: drop or merge the 'still working out' line into the Miraflores paragraph, and give the smooth-rock reveal a clear visual cut (smooth orbital-looking slope to a MAHLI close-up of cracks). Add a house or giraffe comparison for the 6 m butte to raise the stakes."
+            },
+            {
+              "severity": "minor",
+              "quote": "Curiosity has seen small clusters like this before. But NASA says never this many in one place.",
+              "problem": "'Never this many in one place' fikri üç kez geliyor (açılış, ikinci paragraf, kapanış) ve 'polygons turned up for more than a year... But never covering this much ground' ile dördüncü kez; mesaj tekrarı ilerledikçe etkisini yitiriyor.",
+              "fix": "Keep it once in the second paragraph and once in the close. Replace the 'more than a year' sentence with a new fact (e.g. the April blog's 'thousands of polygons along the route') or cut it."
+            },
+            {
+              "severity": "major",
+              "quote": "One more honest note. I could find no peer reviewed paper on this field yet. What we have is NASA releases, image captions and the team's own blog. That is real data from the rover. It is also early. [S1][S2][S7]\n\nAnd as of today, I found no announced answer. That is five months after that panorama of three hundred and forty photos. [S2][S7]",
+              "problem": "Son bölümde 'henüz cevap yok' mesajı üst üste beş kez söyleniyor (still discussing, no peer reviewed paper, no announced answer, answer may take years, no verdict yet). Sonuç kısmı tatmin edici bir ödeme yerine tekrar eden uyarılara dönüyor; izleyici bitişten önce enerji kaybeder. Ayrıca iki uyarıyı ayrı paragraflara bölmek ritmi parçalıyor.",
+              "fix": "Merge into one short beat: 'There is no paper on this field yet, only NASA releases and the team's blog, and five months on, no announced answer.' Then go straight to 'The rover took the picture in two days. The answer may take years.' and cut the 'So here is what we do know' recap to two sentences, ending on the 'Maybe...' list."
+            },
+            {
+              "severity": "minor",
+              "quote": "Four suspects, one crime scene. NASA does not pick a winner, and neither will I.",
+              "problem": "Güzel bir cümle ama 'ikinci katman' paragrafından hemen sonra geliyor ve 'neither will I' ses tonunda biraz savunmacı; ayrıca 'Now the real question. How do you tell them apart?' açık döngüsü güçlü ama hemen ardından Nov. blog ve kimya bilgisiyle yavaşça ödeniyor.",
+              "fix": "Keep 'Four suspects, one crime scene.' and cut 'and neither will I'. Open the ridge/centre measurement section with a concrete image: the rover firing a laser at a ridge, then at a polygon centre, and ask what difference would mean."
+            },
+            {
+              "severity": "minor",
+              "quote": "Each tile is only a few centimetres across.",
+              "problem": "Açılıştaki 'tennis-ball-sized' ile 'a few centimetres' ve sonda 'a ball you could hold' tutarlı ama NASA iki farklı aralık veriyor (4-8 / 5-10 cm); TTS'te 'centimetres' sonrası ölçek karşılaştırması yok ve rakam kulağa soyut geliyor.",
+              "fix": "Say 'about the width of a golf ball to a tennis ball' once in paragraph two and keep the later mentions as 'tile'. Use one human-scale picture (hand next to a Mastcam crop of the tiles, labelled Illustration)."
+            },
+            {
+              "severity": "minor",
+              "quote": "A 2023 paper in Nature described hexagon-shaped ones at a spot called Pontours, which the authors read as repeated wet and dry cycles.",
+              "problem": "Yıl, dergi ve yer adı tek cümlede, 'Pontours' ve 'Miraflores' gibi adlar TTS'te okunuşu zor; ardından 2018 ve 2023 çalışmaları ikinci kez geliyor (T/Y paragrafı).",
+              "fix": "Say 'A study in Nature' once; later refer to it as 'the Pontours study'. Add phonetic respelling for TTS (Pon-TOOR; Mee-rah-FLOR-ess) in the narration notes."
+            }
+          ]
+        }
+      ]
     }
   ],
-  "round": 1,
-  "decision": "revise",
-  "avg": 6.83
+  "round": 2,
+  "decision": "needs_human",
+  "avg": 7.0
 }
