@@ -58,4 +58,4 @@ Tüm görseller gerçek NASA/JPL/ESA arşiv görselleridir (yapay zeka görseli 
 ## Notlar
 - Earth analogue: yalnızca sahne 21, NASA Earth Observatory (kamu malı), ekranda MARS/EARTH etiketli. Wikimedia Commons ve USGS bu oturumda ağ politikasıyla erişilemediği için kullanılmadı; lisanslı bir Earth çamur-çatlağı fotoğrafı bulunamadı, sahne 15 gerçek bir Gale (Old Soaker) görüntüsüyle karşılandı.
 - Mars Express görüntüsü bulunamadı (ESA arama sayfası betik tabanlı); sahne 8 gerçek bir Curiosity Navcam görüntüsüyle karşılandı.
-- PIA26729 (340 Mastcam karesi) 8000 px genişliğe küçültüldü; sahneler arası 16:9 kırpmalar  içinde.
+- PIA26729 (340 Mastcam karesi) 8000 px genişliğe küçültüldü; sahneler arası 16:9 kırpmalar kirpmalar.json içinde (kaynak/PIA26729_8000.jpg).
