@@ -1,0 +1,55 @@
+{
+  "score": 7,
+  "verdict": "revise",
+  "summary": "İkinci taslak büyük ölçüde dürüst: kanıt düzeyi (hakemsiz basın bülteni ve blog), dört hipotezin eşitliği ve çıkarım/ekip ifadesi ayrımı açıkça verilmiş. Ancak kaynakta olmayan bir spekülasyon atıflı sunuluyor ve sıcaklık hipotezi iki farklı mekanizma arasında karıştırılıyor; küçük düzeltmelerle yayımlanabilir.",
+  "issues": [
+    {
+      "severity": "major",
+      "quote": "The rover took the picture in two days. The answer may take years, and a drilled sample. [S2]",
+      "problem": "S2 (PIA26729 açıklaması) ne 'yıllar' ne de 'sondaj örneği' gerektiğini söylüyor. Araştırma notlarında sondaj (CheMin/SAM) yalnızca yazarın çıkarımı olarak işaretlenmiş. Spekülasyon NASA kaynağına dayanıyormuş gibi sunuluyor; kanalın 'çıkarımı etiketle' ilkesine aykırı.",
+      "fix": "Either drop the sentence or reframe it as the narrator's own guess without a citation: \"The rover took the picture in two days. My guess is the answer will take much longer, perhaps a drilled sample, though the team hasn't said so.\" Remove [S2] from that line."
+    },
+    {
+      "severity": "major",
+      "quote": "Rock expands in the day and contracts at night, and over time that can crack it. Orbital images show Martian polygons metres across, which many studies blame on ground that freezes and contracts.",
+      "problem": "NASA yalnızca 'temperature cycling' diyor; günlük kaya genleşmesi senaryosu kaynakta yok. Ardından gelen yörünge analojisi ise buz zengini zeminin kışın termal büzülmesi, yani farklı bir mekanizma. İki mekanizma tek 'sıcaklık' şüphelisi altında birleştirilip yörünge çalışmaları günlük kaya çatlamasını destekliyormuş gibi görünüyor. Ayrıca 'freezes and contracts' ifadesi donma ile termal büzülmeyi karıştırıyor.",
+      "fix": "Say: \"The second suspect is temperature cycling: repeated heating and cooling can crack material. NASA doesn't specify the exact version. From orbit, scientists see much larger polygons, metres across, that many studies attribute to frozen, ice-rich ground contracting in extreme cold, a different setting and tens to hundreds of times wider, so it is an analogy only.\""
+    },
+    {
+      "severity": "minor",
+      "quote": "Many of the cells have four or five sides, not six, and nothing here is biological. [S2]",
+      "problem": "'Dört-beş kenar' iddiası araştırma notlarında kaynaksız bir genel not olarak duruyor; PIA26729 açıklamasının bunu söylediği doğrulanmamış. Atıf doğrulanmamış bir iddiayı destekliyor gibi görünüyor.",
+      "fix": "Either verify the side count against the PIA26729 image/caption, or soften to an uncited, hedged phrasing: \"It's a visual comparison only: the cells are not all neat hexagons, and nothing here is biological.\""
+    },
+    {
+      "severity": "minor",
+      "quote": "Only up close did the cracks, veins and thin layers appear, all, as the team put it, too small to see in orbital or mast camera images. [S4][S5]",
+      "problem": "Videonun geri kalanı Mastcam (mast camera) panoramasında poligonların göründüğünü söylüyor; bu alıntı izleyiciye çelişki gibi gelir. Ayrıca alıntı yalnızca S5'e ait (tek kaynak), S4 değil.",
+      "fix": "Clarify distance: \"...too small to see in orbital images or in mast camera images taken from afar\" (or \"until the rover drove up to it\"), and cite only [S5] for the quote, [S4] for the 'smooth unit expected' point."
+    },
+    {
+      "severity": "minor",
+      "quote": "Maybe wet sediment dried out. Maybe it was cold. Maybe it was pressure, or chemistry. Maybe it was several at once.",
+      "problem": "Hipotez 'sıcaklık döngüsü', 'soğuk' değil; kapanışta yanlış basitleştiriliyor. 'Several at once' ifadesi araştırmada tek ikincil kaynağa (Popular Science) dayanıyor; anlatıcının kendi olasılığı olarak sunulması kabul edilebilir ama mekanizma adı doğru olmalı.",
+      "fix": "Change \"Maybe it was cold\" to \"Maybe it was heating and cooling\"."
+    },
+    {
+      "severity": "minor",
+      "quote": "Picture a floor of tennis-ball-sized tiles, running to the horizon. On Mars. And nobody can say how it got there.",
+      "problem": "'Nobody can say' (başlıkta da 'Nobody Can Say Why') hafif abartılı: ekibin hipotezleri ve test planı var, sadece henüz sonuç yok. Ayrıca 'to the horizon' NASA'nın 'all directions' ifadesinin dramatize edilmiş hali.",
+      "fix": "Use \"And nobody can yet say how it got there.\" and in the title \"...and No One Knows Why Yet\"; consider \"stretching in every direction\" instead of \"to the horizon\"."
+    },
+    {
+      "severity": "minor",
+      "quote": "And the people who know Mars best have a list of explanations, a plan to test them, and no verdict yet.",
+      "problem": "'Mars'ı en iyi bilenler' otoriteye başvuru tonunda ve gereksiz; ekip kendi verisini bloglarda tartışıyor, bağımsız doğrulama (hakemli yayın) henüz yok — bu kontrast ana mesajla uyumlu olmalı.",
+      "fix": "Replace with \"And the rover team has a list of explanations, measurements under way, and no verdict yet.\""
+    },
+    {
+      "severity": "minor",
+      "quote": "S10. https://www.osti.gov/pages/biblio/1508553-img66738-table (Stein et al. 2018, Geology, doi 10.1130/G40005.1, peer reviewed; year for description, not narration)",
+      "problem": "Kaynak URL'si bir tablo/görsel alt sayfasına işaret ediyor ve makale yalnızca özet parçalarından okunmuş. Junction (T/Y) iddiası anlatımda bu kaynağa dayanıyor.",
+      "fix": "Cite the DOI link https://doi.org/10.1130/G40005.1 as the primary source, and before publication have someone confirm in the full text that Old Soaker cracks are described with T-junctions consistent with a single drying event."
+    }
+  ]
+}
