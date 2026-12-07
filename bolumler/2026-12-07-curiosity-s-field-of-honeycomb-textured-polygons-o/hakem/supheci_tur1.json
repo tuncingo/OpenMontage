@@ -1,0 +1,73 @@
+{
+  "score": 7,
+  "verdict": "revise",
+  "summary": "Metin kanıt düzeyini genel olarak dürüstçe aktarıyor (hakemli makale yok, hipotezler açık), ancak sonda 'en büyük' iddiasına kayıyor, araştırmanın açıkça yasakladığı 'antik göl' ifadesini kullanıyor ve 2018/2023 makaleleri arasında atıf hatası yapıyor.",
+  "issues": [
+    {
+      "severity": "major",
+      "quote": "It is bigger than anything this rover has crossed before.",
+      "problem": "NASA 'hiç bu kadar çok bir arada görülmedi' diyor; 'en büyük' ifadesi araştırmaya göre yalnızca medyanın yorumu. Senaryo başta doğru ifadeyi kullanıp sonda abartılı medya versiyonuna kayıyor. Ayrıca 'crossed' alan ölçüsü ima ediyor, kaynakta böyle bir ölçüm yok.",
+      "fix": "Replace with: \"Curiosity has never seen this many in one place.\""
+    },
+    {
+      "severity": "major",
+      "quote": "Maybe it was an ancient drying lake.",
+      "problem": "Araştırma notu açıkça 'ancient lake deme' diyor. Kuruma hipotezi göl gerektirmez (çamur düzlüğü, mevsimsel ıslanma vb.); bu ifade ayrıca dört hipotez arasında kurumaya ayrıcalık tanıyan ve izleyicinin aklında kalacak tek somut görüntüyü veriyor.",
+      "fix": "Replace with: \"Maybe wet sediment dried out.\" and keep the four options in parallel, equally concrete wording."
+    },
+    {
+      "severity": "major",
+      "quote": "In the 2018 work, cracks meeting in a T shape fitted a single drying event. Cracks meeting in a Y, forming hexagons, fitted repeated cycles.",
+      "problem": "Atıf hatası: T-kavşak/tek döngü Stein 2018'den, Y-kavşak/altıgen/tekrarlı döngü ise Rapin 2023 (Pontours) çalışmasından geliyor. Metin ikisini de 2018'e bağlıyor. Ayrıca bu iki makale yalnızca özet/snippet üzerinden okunmuş; tam metin doğrulaması yok.",
+      "fix": "Write: \"In the 2018 study, cracks meeting in T shapes fitted a single drying event. In the 2023 study, cracks meeting in Y shapes, forming hexagons, fitted repeated wet-dry cycles.\" Have someone with full-text access confirm both points before publishing."
+    },
+    {
+      "severity": "major",
+      "quote": "But those are thousands of times bigger than these, so treat that only as an analogy.",
+      "problem": "Sayısal hata: metreden onlarca metreye kadar olan poligonlar, 4-10 cm'lik poligonlardan doğrusal olarak yaklaşık 10 ile birkaç yüz kat arası büyüktür, 'binlerce kat' değil. Kanalın kendisi abartı yapmamalı.",
+      "fix": "Replace with \"tens to hundreds of times wider than these\" or simply \"metres across instead of centimetres\"."
+    },
+    {
+      "severity": "major",
+      "quote": "But that is not even the strangest part. The team did not expect any of this.",
+      "problem": "Abartı ve bağlam eksikliği. Ekip yaklaşık bir yıldır Gale'de poligon görüyor (Mayıs 2025 'honeycombs and waffles', Aralık 2025, Nisan 2026'da 'binlerce poligon'). Beklenmeyen şey, bu belirli birimin pürüzsüz değil poligonlarla kaplı olmasıydı. 'Hiçbirini beklemiyorlardı' cümlesi yenilik algısını şişiriyor. Bu bağlamın verilmemesi açılıştaki 'small clusters before' ifadesini de yanıltıcı kılıyor.",
+      "fix": "Write: \"The team expected this particular patch to be smooth, plain rock. Polygons have turned up along Curiosity's route for more than a year, but never covering this much ground.\""
+    },
+    {
+      "severity": "minor",
+      "quote": "There is a fifth possibility, and it comes from reading the 2023 work. The cracks may have formed one way, then filled with mineral cement. Later, wind wore away the softer rock around them.",
+      "problem": "Bu bir 'beşinci oluşum mekanizması' değil, herhangi bir çatlak kökeninin üstüne binen bir korunma/erozyon senaryosu; 'beşinci şüpheli' olarak çerçevelemek hipotez yapısını bulandırıyor. 'Rüzgar' da kaynakta yok; araştırma yalnızca 'erozyon' diyor.",
+      "fix": "Reframe: \"Whatever made the cracks, there is a second layer to the story. They may later have filled with mineral cement, and erosion then stripped the softer rock around them...\" Replace \"wind\" with \"erosion\"."
+    },
+    {
+      "severity": "minor",
+      "quote": "The obvious suspect is mud.",
+      "problem": "'Obvious' kelimesi, NASA'nın ve araştırmanın 'kazanan seçilmemeli' çizgisine karşın kurumaya öncelik veriyor. Kuruma, Gale'de kanıtlanmış bir süreç olduğu için ilk sıraya konabilir ama 'apaçık' denmemeli.",
+      "fix": "Use \"The most familiar suspect is mud\" or \"The first suspect, because Curiosity has seen it before, is mud.\""
+    },
+    {
+      "severity": "minor",
+      "quote": "The team's own words: like the top of a giant Martian honeycomb.",
+      "problem": "'Petek' benzetmesi altıgen düzen ve hatta biyoloji çağrışımı yapabilir; araştırma notu poligonların çoğunun 4-5 kenarlı olduğunu ve benzetmenin görsel olduğunu vurgulamamızı istiyor.",
+      "fix": "Add: \"That's a visual comparison only: many of the cells have four or five sides, not six, and nothing here is biological.\""
+    },
+    {
+      "severity": "minor",
+      "quote": "Now the question that decides everything.",
+      "problem": "Hafif abartı. Ölçümler alanı daraltabilir ama araştırma tek bir ölçümün meseleyi çözeceğini söylemiyor; metin sonra kendisi de 'it would not prove drying by itself' diyor.",
+      "fix": "Use \"Now the real question: how do you tell these suspects apart?\""
+    },
+    {
+      "severity": "minor",
+      "quote": "Only up close did it turn out to be covered in cracks, veins and thin layers, all too small to see from a distance.",
+      "problem": "'Yörüngeden görünmüyor' iddiası tek bir blog yazısına (Schwenzer) dayanıyor; görsel ekip HiRISE görüntüsü kullanma eğiliminde olabilir. Kaynak tek olduğu için iddia ekibe atfedilmeli.",
+      "fix": "Write \"...all, as the team put it, too small to see in orbital or mast-camera images.\" Also add a board note: no orbital shot may be presented as showing the polygons."
+    },
+    {
+      "severity": "minor",
+      "quote": "In April 2026, NASA reported that Curiosity had found seven organic molecules never before seen on Mars",
+      "problem": "Bu cümle bir JPL bülteninin yalnızca arama snippet'ine dayanıyor (sayfa tam açılmadı). Ayrıca poligon hikâyesine katkısı yok ve 'ilgisi yok' demesine rağmen izleyicide yaşam çağrışımı uyandırıyor; kanal 3 Kasım'da bu konuyu zaten işledi.",
+      "fix": "Either cut the sentence, or fetch the 21 Apr 2026 release in full to verify 'seven' and the caveat before keeping it."
+    }
+  ]
+}
