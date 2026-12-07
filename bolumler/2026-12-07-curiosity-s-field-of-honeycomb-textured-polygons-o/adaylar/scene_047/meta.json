@@ -60,6 +60,25 @@
       ],
       "media": "photo",
       "source": "nasa"
+    },
+    {
+      "index": 3,
+      "file": "bolumler/2026-12-07-curiosity-s-field-of-honeycomb-textured-polygons-o/adaylar/scene_047/aday_3.jpg",
+      "nasa_id": "mars2020_zl0_1629",
+      "title": "Perseverance Mastcam-Z view, Oct 2025",
+      "center": "NASA",
+      "date": "",
+      "description": "",
+      "links": [
+        "https://assets.science.nasa.gov/dynamicimage/assets/science/missions/mars2020/2025/perseverance-rover-updates/october-2025/Mars_Perseverance_ZL0_1629_0811552971_831EBY_N0790488ZCAM09712_1100LMJ.jpg"
+      ],
+      "full_url": "https://assets.science.nasa.gov/dynamicimage/assets/science/missions/mars2020/2025/perseverance-rover-updates/october-2025/Mars_Perseverance_ZL0_1629_0811552971_831EBY_N0790488ZCAM09712_1100LMJ.jpg",
+      "media": "photo",
+      "source": "science.nasa.gov (hand-added)",
+      "credit_line": "NASA/JPL-Caltech/ASU",
+      "page": "https://science.nasa.gov/blog/a-stranger-in-our-midst/",
+      "label": null,
+      "license": "public domain (NASA)"
     }
   ]
 }

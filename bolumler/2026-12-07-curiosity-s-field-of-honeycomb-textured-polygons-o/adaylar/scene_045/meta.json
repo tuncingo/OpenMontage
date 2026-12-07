@@ -57,6 +57,25 @@
       ],
       "media": "photo",
       "source": "nasa"
+    },
+    {
+      "index": 3,
+      "file": "bolumler/2026-12-07-curiosity-s-field-of-honeycomb-textured-polygons-o/adaylar/scene_045/aday_3.jpg",
+      "nasa_id": "PIA26263",
+      "title": "PIA26263 Eastern Candor Chasma (HiRISE colour)",
+      "center": "NASA",
+      "date": "",
+      "description": "",
+      "links": [
+        "https://assets.science.nasa.gov/dynamicimage/assets/science/psd/photojournal/pia/pia26/pia26263/figures/PIA26263_fig1.png"
+      ],
+      "full_url": "https://assets.science.nasa.gov/dynamicimage/assets/science/psd/photojournal/pia/pia26/pia26263/figures/PIA26263_fig1.png",
+      "media": "photo",
+      "source": "science.nasa.gov (hand-added)",
+      "credit_line": "NASA/JPL-Caltech/University of Arizona",
+      "page": "https://science.nasa.gov/photojournal/eastern-candor-chasma-5/",
+      "label": null,
+      "license": "public domain (NASA)"
     }
   ]
 }

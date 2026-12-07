@@ -64,6 +64,63 @@
       ],
       "media": "photo",
       "source": "nasa"
+    },
+    {
+      "index": 3,
+      "file": "bolumler/2026-12-07-curiosity-s-field-of-honeycomb-textured-polygons-o/adaylar/scene_002/aday_3.jpg",
+      "nasa_id": "PIA26305",
+      "title": "PIA26305 Odyssey THEMIS colour view of Olympus Mons",
+      "center": "NASA",
+      "date": "",
+      "description": "",
+      "links": [
+        "https://assets.science.nasa.gov/dynamicimage/assets/science/psd/photojournal/pia/pia26/pia26305/PIA26305.jpg"
+      ],
+      "full_url": "https://assets.science.nasa.gov/dynamicimage/assets/science/psd/photojournal/pia/pia26/pia26305/PIA26305.jpg",
+      "media": "photo",
+      "source": "science.nasa.gov (hand-added)",
+      "credit_line": "NASA/JPL-Caltech/ASU",
+      "page": "https://science.nasa.gov/photojournal/odysseys-themis-views-olympus-mons/",
+      "label": null,
+      "license": "public domain (NASA)"
+    },
+    {
+      "index": 4,
+      "file": "bolumler/2026-12-07-curiosity-s-field-of-honeycomb-textured-polygons-o/adaylar/scene_002/aday_4.jpg",
+      "nasa_id": "PIA22210",
+      "title": "PIA22210 Wide-angle Mastcam panorama from ridge, Gale crater",
+      "center": "NASA",
+      "date": "",
+      "description": "",
+      "links": [
+        "https://assets.science.nasa.gov/dynamicimage/assets/science/psd/photojournal/pia/pia22/pia22210/PIA22210.jpg"
+      ],
+      "full_url": "https://assets.science.nasa.gov/dynamicimage/assets/science/psd/photojournal/pia/pia22/pia22210/PIA22210.jpg",
+      "media": "photo",
+      "source": "science.nasa.gov (hand-added)",
+      "credit_line": "NASA/JPL-Caltech/MSSS",
+      "page": "https://science.nasa.gov/photojournal/wide-angle-panorama-from-ridge-in-mars-gale-crater/",
+      "label": null,
+      "license": "public domain (NASA)"
+    },
+    {
+      "index": 5,
+      "file": "bolumler/2026-12-07-curiosity-s-field-of-honeycomb-textured-polygons-o/adaylar/scene_002/aday_5.jpg",
+      "nasa_id": "PIA26726_b",
+      "title": "PIA26726 Perseverance panorama (APOD 27 June 2026)",
+      "center": "NASA",
+      "date": "",
+      "description": "",
+      "links": [
+        "https://assets.science.nasa.gov/dynamicimage/assets/science/cds/apod/apod/2026/june/PIA26726.jpg"
+      ],
+      "full_url": "https://assets.science.nasa.gov/dynamicimage/assets/science/cds/apod/apod/2026/june/PIA26726.jpg",
+      "media": "photo",
+      "source": "science.nasa.gov (hand-added)",
+      "credit_line": "NASA/JPL-Caltech/ASU/MSSS",
+      "page": "https://science.nasa.gov/image-article/apod-2026-june-27-mars-marathon-by-perseverance/",
+      "label": null,
+      "license": "public domain (NASA)"
     }
   ]
 }

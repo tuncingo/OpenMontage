@@ -203,5 +203,230 @@
   "label": null,
   "nasa_id": "PIA07119",
   "license": "public domain (NASA)"
+ },
+ {
+  "scenes": [
+   4,
+   32
+  ],
+  "url": "https://assets.science.nasa.gov/dynamicimage/assets/science/missions/msl/2026/curiosity-rover-updates/march/https___mars.nasa.gov_msl-raw-images_msss_04827_mhli_4827MH0001710001704368R00_DXXX.jpg",
+  "title": "MAHLI colour close-up, sol 4827",
+  "credit_line": "NASA/JPL-Caltech/MSSS",
+  "page": "https://science.nasa.gov/blog/curiosity-blog-sols-4825-4831-exploring-the-borderlands/",
+  "description": "",
+  "label": null,
+  "nasa_id": "msl_4827_mahli",
+  "license": "public domain (NASA)"
+ },
+ {
+  "scenes": [
+   8
+  ],
+  "url": "https://assets.science.nasa.gov/dynamicimage/assets/science/missions/msl/2026/curiosity-rover-updates/june/https___mars.nasa.gov_msl-raw-images_proj_msl_redops_ods_surface_sol_04928_opgs_edr_ncam_NLB_834986212EDR_F1222232NCAM00278M_.jpg",
+  "title": "Navcam sol 4928: the smooth-looking area ahead",
+  "credit_line": "NASA/JPL-Caltech",
+  "page": "https://science.nasa.gov/blog/curiosity-blog-sols-4927-4933-lets-drive-to-that-smooth-area/",
+  "description": "",
+  "label": null,
+  "nasa_id": "msl_4928_ncam",
+  "license": "public domain (NASA)"
+ },
+ {
+  "scenes": [
+   19,
+   34
+  ],
+  "url": "https://assets.science.nasa.gov/dynamicimage/assets/science/missions/msl/2026/curiosity-rover-updates/november/msl-raw-images_msss_05073_mcam_5073ML1102670061307127E01_DXXX.jpg",
+  "title": "Mastcam sol 5073: the return of the polygons",
+  "credit_line": "NASA/JPL-Caltech/MSSS",
+  "page": "https://science.nasa.gov/blog/curiosity-blog-sols-5072-5076-the-return-of-the-polygons/",
+  "description": "",
+  "label": null,
+  "nasa_id": "msl_5073_mcam",
+  "license": "public domain (NASA)"
+ },
+ {
+  "scenes": [
+   40
+  ],
+  "url": "https://assets.science.nasa.gov/dynamicimage/assets/science/missions/msl/2026/curiosity-rover-updates/november/https___mars.nasa.gov_msl-raw-images_msss_05077_mcam_5077ML1102810451307258C00_DXXX.jpg",
+  "title": "Mastcam sol 5077: investigating the layers",
+  "credit_line": "NASA/JPL-Caltech/MSSS",
+  "page": "https://science.nasa.gov/blog/curiosity-blog-sols-5077-5083-investigating-the-layers/",
+  "description": "",
+  "label": null,
+  "nasa_id": "msl_5077_mcam",
+  "license": "public domain (NASA)"
+ },
+ {
+  "scenes": [
+   2
+  ],
+  "url": "https://assets.science.nasa.gov/dynamicimage/assets/science/psd/photojournal/pia/pia26/pia26305/PIA26305.jpg",
+  "title": "PIA26305 Odyssey THEMIS colour view of Olympus Mons",
+  "credit_line": "NASA/JPL-Caltech/ASU",
+  "page": "https://science.nasa.gov/photojournal/odysseys-themis-views-olympus-mons/",
+  "description": "",
+  "label": null,
+  "nasa_id": "PIA26305",
+  "license": "public domain (NASA)"
+ },
+ {
+  "scenes": [
+   12
+  ],
+  "url": "https://assets.science.nasa.gov/dynamicimage/assets/science/psd/photojournal/pia/pia26/pia26754/PIA26754.png",
+  "title": "PIA26754 Perseverance trip to Broom Point",
+  "credit_line": "NASA/JPL-Caltech",
+  "page": "https://science.nasa.gov/photojournal/perseverances-trip-to-broom-point/",
+  "description": "",
+  "label": null,
+  "nasa_id": "PIA26754",
+  "license": "public domain (NASA)"
+ },
+ {
+  "scenes": [
+   17
+  ],
+  "url": "https://assets.science.nasa.gov/content/dam/science/psd/photojournal/pia/pia25/pia25915/figures/PIA25915_figA.jpg",
+  "title": "PIA25915 fig A: Pontours mud-crack close view (Mars)",
+  "credit_line": "NASA/JPL-Caltech/MSSS",
+  "page": "https://science.nasa.gov/photojournal/curiosity-views-mud-cracks-in-the-clay-sulfate-transition-region/",
+  "description": "",
+  "label": null,
+  "nasa_id": "PIA25915_figA",
+  "license": "public domain (NASA)"
+ },
+ {
+  "scenes": [
+   27
+  ],
+  "url": "https://assets.science.nasa.gov/dynamicimage/assets/science/cds/apod/apod/2026/june/PIA26726.jpg",
+  "title": "PIA26726 Perseverance panorama (APOD 27 June 2026)",
+  "credit_line": "NASA/JPL-Caltech/ASU/MSSS",
+  "page": "https://science.nasa.gov/image-article/apod-2026-june-27-mars-marathon-by-perseverance/",
+  "description": "",
+  "label": null,
+  "nasa_id": "PIA26726",
+  "license": "public domain (NASA)"
+ },
+ {
+  "scenes": [
+   43
+  ],
+  "url": "https://assets.science.nasa.gov/dynamicimage/assets/science/psd/photojournal/pia/pia25/pia25988/PIA25988.jpg",
+  "title": "PIA25988 HiRISE: sedimentary fan in southeast Gale crater (orbit)",
+  "credit_line": "NASA/JPL-Caltech/University of Arizona",
+  "page": "https://science.nasa.gov/photojournal/a-sedimentary-fan-in-southeast-gale-crater/",
+  "description": "",
+  "label": null,
+  "nasa_id": "PIA25988",
+  "license": "public domain (NASA)"
+ },
+ {
+  "scenes": [
+   47
+  ],
+  "url": "https://assets.science.nasa.gov/dynamicimage/assets/science/missions/mars2020/2025/perseverance-rover-updates/october-2025/Mars_Perseverance_ZL0_1629_0811552971_831EBY_N0790488ZCAM09712_1100LMJ.jpg",
+  "title": "Perseverance Mastcam-Z view, Oct 2025",
+  "credit_line": "NASA/JPL-Caltech/ASU",
+  "page": "https://science.nasa.gov/blog/a-stranger-in-our-midst/",
+  "description": "",
+  "label": null,
+  "nasa_id": "mars2020_zl0_1629",
+  "license": "public domain (NASA)"
+ },
+ {
+  "scenes": [
+   2,
+   36
+  ],
+  "url": "https://assets.science.nasa.gov/dynamicimage/assets/science/psd/photojournal/pia/pia22/pia22210/PIA22210.jpg",
+  "title": "PIA22210 Wide-angle Mastcam panorama from ridge, Gale crater",
+  "credit_line": "NASA/JPL-Caltech/MSSS",
+  "page": "https://science.nasa.gov/photojournal/wide-angle-panorama-from-ridge-in-mars-gale-crater/",
+  "description": "",
+  "label": null,
+  "nasa_id": "PIA22210",
+  "license": "public domain (NASA)"
+ },
+ {
+  "scenes": [
+   33
+  ],
+  "url": "https://assets.science.nasa.gov/dynamicimage/assets/science/psd/photojournal/pia/pia25/pia25451/PIA25451.jpg",
+  "title": "PIA25451 Candor Chasma, Valles Marineris (orbiter)",
+  "credit_line": "NASA/JPL-Caltech/University of Arizona",
+  "page": "https://science.nasa.gov/photojournal/pj-candor-chasma-28/",
+  "description": "",
+  "label": null,
+  "nasa_id": "PIA25451",
+  "license": "public domain (NASA)"
+ },
+ {
+  "scenes": [
+   45
+  ],
+  "url": "https://assets.science.nasa.gov/dynamicimage/assets/science/psd/photojournal/pia/pia26/pia26263/figures/PIA26263_fig1.png",
+  "title": "PIA26263 Eastern Candor Chasma (HiRISE colour)",
+  "credit_line": "NASA/JPL-Caltech/University of Arizona",
+  "page": "https://science.nasa.gov/photojournal/eastern-candor-chasma-5/",
+  "description": "",
+  "label": null,
+  "nasa_id": "PIA26263",
+  "license": "public domain (NASA)"
+ },
+ {
+  "scenes": [
+   20
+  ],
+  "url": "https://assets.science.nasa.gov/dynamicimage/assets/science/psd/photojournal/pia/pia23/pia23581/PIA23581.jpg",
+  "title": "PIA23581 HiRISE: polygonal patterns highlighted by frost",
+  "credit_line": "NASA/JPL-Caltech/University of Arizona",
+  "page": "https://science.nasa.gov/photojournal/polygonal-patterns-highlighted-by-frost/",
+  "description": "",
+  "label": null,
+  "nasa_id": "PIA23581",
+  "license": "public domain (NASA)"
+ },
+ {
+  "scenes": [
+   36
+  ],
+  "url": "https://images-assets.nasa.gov/image/PIA21256/PIA21256~orig.jpg",
+  "title": "PIA21256 Color variations on Mount Sharp (white balanced)",
+  "credit_line": "NASA/JPL-Caltech/MSSS",
+  "page": "https://photojournal.jpl.nasa.gov/catalog/PIA21256",
+  "description": "",
+  "label": null,
+  "nasa_id": "PIA21256_b",
+  "license": "public domain (NASA)"
+ },
+ {
+  "scenes": [
+   2
+  ],
+  "url": "https://assets.science.nasa.gov/dynamicimage/assets/science/cds/apod/apod/2026/june/PIA26726.jpg",
+  "title": "PIA26726 Perseverance panorama (APOD 27 June 2026)",
+  "credit_line": "NASA/JPL-Caltech/ASU/MSSS",
+  "page": "https://science.nasa.gov/image-article/apod-2026-june-27-mars-marathon-by-perseverance/",
+  "description": "",
+  "label": null,
+  "nasa_id": "PIA26726_b",
+  "license": "public domain (NASA)"
+ },
+ {
+  "scenes": [
+   34,
+   40
+  ],
+  "url": "https://assets.science.nasa.gov/content/dam/science/psd/photojournal/pia/pia26/pia26729/PIA26729.png",
+  "title": "PIA26729 Curiosity Mastcam panorama of the polygon field (sols 4930-4931)",
+  "credit_line": "NASA/JPL-Caltech/MSSS",
+  "page": "https://science.nasa.gov/photojournal/nasas-curiosity-discovers-a-field-of-martian-polygons/",
+  "description": "",
+  "label": null,
+  "nasa_id": "PIA26729_c",
+  "license": "public domain (NASA)"
  }
 ]

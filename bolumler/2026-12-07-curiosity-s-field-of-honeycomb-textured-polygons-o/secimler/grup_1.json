@@ -1,112 +1,147 @@
 {
-  "selections": [
-    {
-      "scene_id": 1,
-      "chosen": 1,
-      "focus_x": 0.45,
-      "fit_score": 8,
-      "reason": "PIA26729 figA kırpması poligon zeminini yakın ve net gösteriyor; kanca sahnesi için parlak, dokulu bir seçim.",
-      "issues": ["Sol alt köşede robotun güverte parçası ve kısmi 'SITY' yazısı görünüyor; kırpmada dikkat edilmeli."],
-      "note": "Parlaklık orta-yüksek, doku çok güçlü, turuncu-kahve ama dokulu; ilk kare için uygun."
-    },
-    {
-      "scene_id": 2,
-      "chosen": -1,
-      "focus_x": 0.5,
-      "fit_score": 0,
-      "reason": "Uygun gerçek video yok; SVS hendek panoraması (aday 0) turuncu-kahve olup 3. sahnede aynı tonlu pano ile üst üste üç kahverengi resim oluşturacağı için AI görseli tercih edildi.",
-      "issues": ["Gerçek görsellerde ardışık üç tek tonlu (kahve) resim riski; renkli Mars küresi AI ile üretilmeli.", "SVS Road Trip klibi 960x540 olduğu için 1280x720 şartını karşılamıyor."],
-      "note": "Komşu sahneler (1 ve 3) kahverengi; bu sahne renkli bir küre ile kırılmalı."
-    },
-    {
-      "scene_id": 3,
-      "chosen": 0,
-      "focus_x": 0.5,
-      "fit_score": 7,
-      "reason": "PIA26729 tam panoraması poligon alanının genişliğini gösteriyor ve yavaş pan için uygun.",
-      "issues": ["Siyah kenarlar var (panorama dikdörtgen değil); ton bej-kahve, parlaklık orta."],
-      "note": "Parlaklık orta, doku iyi, ton kahverengi-bej; tek tonlu ama gri/beyaz cam değil."
-    },
-    {
-      "scene_id": 4,
-      "chosen": -1,
-      "focus_x": 0.5,
-      "fit_score": 0,
-      "reason": "Tek aday Hubble'ın Little Gem bulutsusu; Mars sahnesi için alakasız olduğu ve ölçek grafiği gerektirdiği için AI görseli kullanılmalı.",
-      "issues": ["Bulutsu Mars konusuyla ilgisiz; ölçek grafiği (golf topu/tenis topu) AI ile üretilmeli."],
-      "note": "Renkli ama konu dışı; bu sahne grafik ağırlıklı."
-    },
-    {
-      "scene_id": 5,
-      "chosen": 0,
-      "focus_x": 0.5,
-      "fit_score": 6,
-      "reason": "JPL 4K klibi Curiosity'nin Mount Sharp çevresindeki kaya alanlarını parlak ve dokulu gösteriyor; geçiş sahnesi için uygun, ancak 'sürüş' değil yüzey turu.",
-      "issues": ["Klibin tamamında sunucu/anlatıcı görünüp görünmediği önizlemeden doğrulanamadı; başlangıçta kontrol edilmeli.", "Araç sürüşü yerine kaya alanı gösteriyor."],
-      "note": "Parlaklık yüksek, doku güçlü, gri-mavi-bej tonları; kahverengi dizisini kırıyor."
-    },
-    {
-      "scene_id": 6,
-      "chosen": 0,
-      "focus_x": 0.62,
-      "fit_score": 8,
-      "reason": "PIA26730 Miraflores tepesi net, parlak ve dokulu; konu sahnesi (6 m yüksekliğindeki kumlu tepe) ile birebir örtüşüyor.",
-      "issues": ["Ev silueti ölçek grafiği olarak eklenmeli ve 'Illustration' etiketi konmalı (grafik, fotoğraf değil)."],
-      "note": "Parlaklık ve doku iyi; kahverengi ama koyu kayalar ve kum tonları ile çeşitli."
-    },
-    {
-      "scene_id": 7,
-      "chosen": 2,
-      "focus_x": 0.5,
-      "fit_score": 4,
-      "reason": "Hareketli bir Mars uçuşu klibi yok; PIA23179 yol haritası 3D görüntüsü en az kötü aday ama tek tonlu sepya ve bir fotoğraf olarak kullanılacak.",
-      "issues": ["Sepya tek tonlu; sahne hareketli klip istiyor, zoom/pan ile canlı tutulmalı.", "Gün batımı klibi (SVS-11875) yarı Dünya gün batımı içerdiği ve Mars yarısı gri olduğu için reddedildi.", "Hava aletleri klibi (SVS-11859) büyük başlık metni taşıdığı için reddedildi."],
-      "note": "Parlaklık orta; tek tonlu sepya; komşu sahne 6 kahverengi, sahne 8 AI ile kırılıyor."
-    },
-    {
-      "scene_id": 8,
-      "chosen": -1,
-      "focus_x": 0.5,
-      "fit_score": 0,
-      "reason": "PIA22208 gri harita ve PIA21255 çizim etiketli ve yüzey dokusu göstermiyor; 'uzaktan pürüzsüz görünüm' için uygun gerçek HRSC görüntüsü yok.",
-      "issues": ["Gri harita metin etiketli ve cam gibi düz; çizim gerçek görüntü değil.", "AI görseli: Mount Sharp'ın uzaktan pürüzsüz görünümü, 'Context' etiketiyle."],
-      "note": "Gri/tek tonlu adaylar reddedildi; AI görseli doku kırıcı olarak kullanılmalı."
-    },
-    {
-      "scene_id": 9,
-      "chosen": 0,
-      "focus_x": 0.5,
-      "fit_score": 8,
-      "reason": "PIA21261 'Old Soaker' MAHLI yakın çekimi çatlakları ve ince katmanları net gösteriyor; sahne brifine tam uygun.",
-      "issues": ["Siyah kenar ve mozaik dikişleri var; kırpma ile düzeltilebilir."],
-      "note": "Parlaklık iyi, doku çok güçlü; kırmızımsı-kahve ama çatlaklı dokuyla çeşitli."
-    },
-    {
-      "scene_id": 10,
-      "chosen": 6,
-      "focus_x": 0.62,
-      "fit_score": 5,
-      "reason": "Mars Reconnaissance Orbiter klibi yok; PIA07242 yörünge sanatçı çizimi Mars yüzeyi ve kutup buzlarıyla konuya en yakın seçenek, fotoğraf yedeği olarak kullanılacak.",
-      "issues": ["Sanatçı çizimi: ekranda 'Illustration' etiketi zorunlu.", "Artemis II (SVS-20412) klibi Dünya-Ay yörüngesini gösteriyor, Mars değil; reddedildi.", "KSC-05 klibi 320x212 ve metin/logo kartı; reddedildi.", "Rüzgar klibi (SVS 'How Scientists Study Wind') şematik ve Mars MRO değil; reddedildi."],
-      "note": "Parlaklık ve renk iyi (turuncu Mars, beyaz kutup); sahne 9 ile sahne 11 arasında tonu kırıyor."
-    },
-    {
-      "scene_id": 11,
-      "chosen": 1,
-      "focus_x": 0.5,
-      "fit_score": 9,
-      "reason": "Mastcam sol 4932 karesi bal peteği görünümünü net ve dokulu veriyor; sahnenin 'bal peteği' iddiası için en güçlü görsel.",
-      "issues": ["Gri-mor tonlu ama dokulu; düz gri cam değil, yine de renk artırımı (en fazla +15%) yapılabilir."],
-      "note": "Parlaklık orta-yüksek, doku çok güçlü; gri ton önceki kahverengi sahneyi kırıyor."
-    },
-    {
-      "scene_id": 12,
-      "chosen": -1,
-      "focus_x": 0.5,
-      "fit_score": 0,
-      "reason": "Uygun Mars yüzey klibi yok; Perseverance iniş klibi paraşüt görüntüsü, diğer adaylar metin kartı, kontrol odası veya Times Square.",
-      "issues": ["Perseverance paraşüt karesi konuyla ilgisiz.", "'First Sounds from Mars' klipleri büyük başlık metni taşıyor.", "Kontrol odası ve Times Square görüntüleri insan ağırlıklı/alakasız."],
-      "note": "Renkli ama konu dışı; AI görseli çokgen kırık zemini göstermeli."
-    }
-  ]
+ "selections": [
+  {
+   "scene_id": 1,
+   "chosen": 1,
+   "focus_x": 0.45,
+   "fit_score": 8,
+   "reason": "PIA26729 figA kırpması poligon zeminini yakın ve net gösteriyor; kanca sahnesi için parlak, dokulu bir seçim.",
+   "issues": [
+    "Sol alt köşede robotun güverte parçası ve kısmi 'SITY' yazısı görünüyor; kırpmada dikkat edilmeli."
+   ],
+   "note": "Parlaklık orta-yüksek, doku çok güçlü, turuncu-kahve ama dokulu; ilk kare için uygun."
+  },
+  {
+   "scene_id": 2,
+   "chosen": 5,
+   "focus_x": 0.5,
+   "fit_score": 6,
+   "reason": "Board override: real NASA image PIA26726_b (resolution/shape fix)",
+   "issues": [
+    "Gerçek görsellerde ardışık üç tek tonlu (kahve) resim riski; renkli Mars küresi AI ile üretilmeli.",
+    "SVS Road Trip klibi 960x540 olduğu için 1280x720 şartını karşılamıyor."
+   ],
+   "note": "Komşu sahneler (1 ve 3) kahverengi; bu sahne renkli bir küre ile kırılmalı. [override: real image replaces -1/duplicate]"
+  },
+  {
+   "scene_id": 3,
+   "chosen": 0,
+   "focus_x": 0.5,
+   "fit_score": 7,
+   "reason": "PIA26729 tam panoraması poligon alanının genişliğini gösteriyor ve yavaş pan için uygun.",
+   "issues": [
+    "Siyah kenarlar var (panorama dikdörtgen değil); ton bej-kahve, parlaklık orta."
+   ],
+   "note": "Parlaklık orta, doku iyi, ton kahverengi-bej; tek tonlu ama gri/beyaz cam değil."
+  },
+  {
+   "scene_id": 4,
+   "chosen": 1,
+   "focus_x": 0.5,
+   "fit_score": 6,
+   "reason": "Board override: real NASA image msl_4827_mahli (no AI, no placeholder)",
+   "issues": [
+    "Bulutsu Mars konusuyla ilgisiz; ölçek grafiği (golf topu/tenis topu) AI ile üretilmeli."
+   ],
+   "note": "Renkli ama konu dışı; bu sahne grafik ağırlıklı. [override: real image replaces -1/duplicate]"
+  },
+  {
+   "scene_id": 5,
+   "chosen": 0,
+   "focus_x": 0.5,
+   "fit_score": 6,
+   "reason": "JPL 4K klibi Curiosity'nin Mount Sharp çevresindeki kaya alanlarını parlak ve dokulu gösteriyor; geçiş sahnesi için uygun, ancak 'sürüş' değil yüzey turu.",
+   "issues": [
+    "Klibin tamamında sunucu/anlatıcı görünüp görünmediği önizlemeden doğrulanamadı; başlangıçta kontrol edilmeli.",
+    "Araç sürüşü yerine kaya alanı gösteriyor."
+   ],
+   "note": "Parlaklık yüksek, doku güçlü, gri-mavi-bej tonları; kahverengi dizisini kırıyor.",
+   "start_s": 14
+  },
+  {
+   "scene_id": 6,
+   "chosen": 0,
+   "focus_x": 0.62,
+   "fit_score": 8,
+   "reason": "PIA26730 Miraflores tepesi net, parlak ve dokulu; konu sahnesi (6 m yüksekliğindeki kumlu tepe) ile birebir örtüşüyor.",
+   "issues": [
+    "Ev silueti ölçek grafiği olarak eklenmeli ve 'Illustration' etiketi konmalı (grafik, fotoğraf değil)."
+   ],
+   "note": "Parlaklık ve doku iyi; kahverengi ama koyu kayalar ve kum tonları ile çeşitli."
+  },
+  {
+   "scene_id": 7,
+   "chosen": 2,
+   "focus_x": 0.5,
+   "fit_score": 4,
+   "reason": "Hareketli bir Mars uçuşu klibi yok; PIA23179 yol haritası 3D görüntüsü en az kötü aday ama tek tonlu sepya ve bir fotoğraf olarak kullanılacak.",
+   "issues": [
+    "Sepya tek tonlu; sahne hareketli klip istiyor, zoom/pan ile canlı tutulmalı.",
+    "Gün batımı klibi (SVS-11875) yarı Dünya gün batımı içerdiği ve Mars yarısı gri olduğu için reddedildi.",
+    "Hava aletleri klibi (SVS-11859) büyük başlık metni taşıdığı için reddedildi."
+   ],
+   "note": "Parlaklık orta; tek tonlu sepya; komşu sahne 6 kahverengi, sahne 8 AI ile kırılıyor."
+  },
+  {
+   "scene_id": 8,
+   "chosen": 2,
+   "focus_x": 0.5,
+   "fit_score": 6,
+   "reason": "Board override: real NASA image msl_4928_ncam (no AI, no placeholder)",
+   "issues": [
+    "Gri harita metin etiketli ve cam gibi düz; çizim gerçek görüntü değil.",
+    "AI görseli: Mount Sharp'ın uzaktan pürüzsüz görünümü, 'Context' etiketiyle."
+   ],
+   "note": "Gri/tek tonlu adaylar reddedildi; AI görseli doku kırıcı olarak kullanılmalı. [override: real image replaces -1/duplicate]"
+  },
+  {
+   "scene_id": 9,
+   "chosen": 1,
+   "focus_x": 0.5,
+   "fit_score": 8,
+   "reason": "Board override: real NASA image msl_4745_mahli",
+   "issues": [
+    "Siyah kenar ve mozaik dikişleri var; kırpma ile düzeltilebilir."
+   ],
+   "note": "Parlaklık iyi, doku çok güçlü; kırmızımsı-kahve ama çatlaklı dokuyla çeşitli."
+  },
+  {
+   "scene_id": 10,
+   "chosen": 6,
+   "focus_x": 0.62,
+   "fit_score": 5,
+   "reason": "Mars Reconnaissance Orbiter klibi yok; PIA07242 yörünge sanatçı çizimi Mars yüzeyi ve kutup buzlarıyla konuya en yakın seçenek, fotoğraf yedeği olarak kullanılacak.",
+   "issues": [
+    "Sanatçı çizimi: ekranda 'Illustration' etiketi zorunlu.",
+    "Artemis II (SVS-20412) klibi Dünya-Ay yörüngesini gösteriyor, Mars değil; reddedildi.",
+    "KSC-05 klibi 320x212 ve metin/logo kartı; reddedildi.",
+    "Rüzgar klibi (SVS 'How Scientists Study Wind') şematik ve Mars MRO değil; reddedildi."
+   ],
+   "note": "Parlaklık ve renk iyi (turuncu Mars, beyaz kutup); sahne 9 ile sahne 11 arasında tonu kırıyor."
+  },
+  {
+   "scene_id": 11,
+   "chosen": 1,
+   "focus_x": 0.5,
+   "fit_score": 9,
+   "reason": "Mastcam sol 4932 karesi bal peteği görünümünü net ve dokulu veriyor; sahnenin 'bal peteği' iddiası için en güçlü görsel.",
+   "issues": [
+    "Gri-mor tonlu ama dokulu; düz gri cam değil, yine de renk artırımı (en fazla +15%) yapılabilir."
+   ],
+   "note": "Parlaklık orta-yüksek, doku çok güçlü; gri ton önceki kahverengi sahneyi kırıyor."
+  },
+  {
+   "scene_id": 12,
+   "chosen": 7,
+   "focus_x": 0.5,
+   "fit_score": 6,
+   "reason": "Board override: real NASA image PIA26754 (no AI, no placeholder)",
+   "issues": [
+    "Perseverance paraşüt karesi konuyla ilgisiz.",
+    "'First Sounds from Mars' klipleri büyük başlık metni taşıyor.",
+    "Kontrol odası ve Times Square görüntüleri insan ağırlıklı/alakasız."
+   ],
+   "note": "Renkli ama konu dışı; AI görseli çokgen kırık zemini göstermeli. [override: real image replaces -1/duplicate]"
+  }
+ ]
 }

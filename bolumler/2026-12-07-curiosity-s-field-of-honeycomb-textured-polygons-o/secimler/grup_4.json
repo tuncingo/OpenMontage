@@ -1,14 +1,153 @@
-{"selections": [
-{"scene_id": 37, "chosen": 1, "focus_x": 0.5, "fit_score": 7, "reason": "Curiosity'nin kuma açtığı 42 delik fotoğrafı, parlak ve renkli; matkap deliği temasına uyuyor.", "issues": ["Sahne CheMin/SAM cihazı istiyor; bulunan aday cihaz değil, delik ızgarası.", "Ortadaki delikler küçük; kırpmada tek delik öne çıkarılabilir."], "note": "Parlak, renkli (gri, turuncu, kahve karışık), keskin; tek tonlu değil."},
-{"scene_id": 38, "chosen": 4, "focus_x": 0.5, "fit_score": 8, "reason": "Mastcam'in gri, keskin poligon sırtları çatı birleşimlerini tam gösteriyor; kenar kesişmeleri anlatımla birebir örtüşüyor.", "issues": ["Siyah-beyaz kare; sıcak renk yok, ama doku çok güçlü, camsı değil."], "note": "Gri ama yüksek dokulu; turuncu-kahve tekrarını kırıyor."},
-{"scene_id": 39, "chosen": 3, "focus_x": 0.6, "fit_score": 4, "reason": "Video adayları uygun değil (biri Mars değil, biri 960x540, biri siyah-beyaz); yolu gösteren harita tek sepya ton ama konuyla ilgili.", "issues": ["Video yerine fotoğraf kullanılıyor; uygun klip yok.", "Sepya tek tonlu; sahnenin önceki sahnesiyle turuncu-kahve üst üste gelmemeli.", "Video aday 0 (JPL klip) önizlemesi Mars değil, mavi gökyüzünde bir cihaz gösteriyor; başlıkla uyuşmuyor, elenmeli."], "note": "Sepya-turuncu tek tonlu, parlaklık orta; doku düşük ama yol çizgisi net."},
-{"scene_id": 40, "chosen": 0, "focus_x": 0.7, "fit_score": 7, "reason": "Squid Cove'daki pembe-kırmızı kayaç üzerindeki poligon çatlakları, sahnenin 'küçük eşit poligonlar' anlatımına uyuyor.", "issues": ["Koyu kum zemin ağırlıklı; kırpmada poligonlu kaya dilimine odaklanmak gerekir.", "Aynı görüntü (msl_4932) sahne 38'de kullanıldığı için bu sahnede Squid Cove seçildi."], "note": "Pembe-kırmızı ve koyu kum, doku güçlü, keskin; tek ton değil."},
-{"scene_id": 41, "chosen": 4, "focus_x": 0.4, "fit_score": 7, "reason": "Belva Krateri'nin yavaş kaydırmalı 4K panoraması, Perseverance'ın geniş Mars manzarası geçiş sahnesi için uygun ve süre yeterli (62 s).", "issues": ["Turuncu ağırlıklı; sahne 42 ile iki turuncu üst üste gelebilir, sahne 43 araya girer.", "Önizlemede sol-orta kayada odak var; kırpma buraya yakın kalmalı."], "start_s": 0, "note": "Turuncu-kahve ama dokulu kaya ve gökyüzü; 3840x2160, parlak ve keskin."},
-{"scene_id": 42, "chosen": 1, "focus_x": 0.45, "fit_score": 7, "reason": "PIA26729 mozaiğinin poligon alanından yakın kırpma; çatlaklar net, 'kanıt' anlatımına uygun.", "issues": ["Aynı panoramanın parçası; sahne 44 de tam panoramayı kullanıyor, iki sahne aynı görüntü bölgesini paylaşıyor.", "Turuncu-kırmızı; sahne 41 ile iki turuncu üst üste."], "note": "Turuncu-kırmızı ama poligon dokusu çok belirgin, keskin."},
-{"scene_id": 43, "chosen": -1, "focus_x": 0.5, "fit_score": 2, "reason": "Uygun gerçek Mars yörünge görüntüsü yok; videolar çözünürlük ya da içerik açısından elendi, fotoğraflar sanat çizimi veya karanlık.", "issues": ["Video 3 (SVS-648) 640x480, 1280x720 sınırının altında; renkli false-color ama elendi.", "Mars Express sanat çizimi (PIA04802) gerçek görüntü değil, kullanılmadı.", "PIA07944 karanlık siyah zemin üzerinde küçük gri nesne; parlak değil.", "Kanallardaki dağ / haritalar işe yaramıyor; AI prompt kullanılmalı."], "note": "Sahne AI görseliyle yapılmalı; kalan adaylar karanlık ya da düşük çözünürlüklü."},
-{"scene_id": 44, "chosen": 4, "focus_x": 0.5, "fit_score": 6, "reason": "PIA26729 panoraması, 'tiles' anlatımı için yatay kaydırmanın doğal hedefi; diğer adaylar (Satürn halkaları, Io, Janus) konuyla ilgisiz.", "issues": ["Sahne 42 ile aynı panoramanın parçası kullanılıyor.", "Turuncu tek ton; sahne 45 de turuncu olduğu için iki turuncu üst üste gelebilir, sahne 46 kırmızı-kahve dokulu.", "Panorama kenarlarında siyah köşeler var; kırpmada kaçınılmalı."], "note": "Turuncu-kahve ama dokulu ve parlak, poligon alanı net; sahne 45 ile bir sonraki tek ton sınırı yakın."},
-{"scene_id": 45, "chosen": 0, "focus_x": 0.6, "fit_score": 6, "reason": "SVS Gale panoraması 1920x1080, 60 s; sahne 4 s olduğu için yeterli, Mount Sharp yamacı bağlamı var.", "issues": ["Sepya-turuncu, sisli; tek ton. Sahne 44 ile iki turuncu üst üste.", "Alternatif Sutton render'ı (PIA23375) 640x360 ve parlak mavi-kahve şema, daha düşük çözünürlük nedeniyle seçilmedi."], "note": "Turuncu-sis tonu; doku orta, ama bright ve keskin, 1920x1080."},
-{"scene_id": 46, "chosen": 2, "focus_x": 0.5, "fit_score": 7, "reason": "Marias Pass'taki iki kayaç türünün birleştiği yer; parlak, renkli katmanlı kaya dokusu, 'liste ve plan' anlatımına uygun.", "issues": ["Kırmızı-kahve ağırlıklı ama gri ve bej katmanlar tonu kırıyor; önceki sahneyle iki turuncu sınırı."], "note": "Parlak, katmanlı, dokulu, renkli; tek tonlu değil."},
-{"scene_id": 47, "chosen": -1, "focus_x": 0.5, "fit_score": 2, "reason": "Mevsim/kutup buzu klipleri üzerinde baskın yazı var (Hubble Mars montajı, Hubble kutup başlığı); tek fotoğraf ise veri haritası.", "issues": ["SVS Hubble Mars (aday 0) önizlemesinde büyük yıl ve 'Orbiting' yazıları var, elendi.", "Hubble kutup başlıklı (aday 1) baskı yazı içeriyor.", "Kalın kutup kalınlığı haritası (aday 2) grafik; sıcak renkli bir Mars görüntüsü değil.", "AI prompt kullanılmalı."], "note": "Uygun, yazısız, parlak bir Mars mevsim görüntüsü yok."},
-{"scene_id": 48, "chosen": 0, "focus_x": 0.5, "fit_score": 7, "reason": "Mastcam-Z 360 derecelik panorama; Perseverance güverte ve parlak Jezero çevresi, 'basınç ya da kimya' anlatımı için renkli ve parlak.", "issues": ["Önde beyaz rover güvertesi var; ön plan parlak, kırpmada Jezero kayalıklarına da yer bırakılmalı."], "note": "Turuncu-beyaz-kırmızı karışımı, keskin ve parlak; tek tonlu değil."}
-]}
+{
+ "selections": [
+  {
+   "scene_id": 37,
+   "chosen": 1,
+   "focus_x": 0.5,
+   "fit_score": 7,
+   "reason": "Curiosity'nin kuma açtığı 42 delik fotoğrafı, parlak ve renkli; matkap deliği temasına uyuyor.",
+   "issues": [
+    "Sahne CheMin/SAM cihazı istiyor; bulunan aday cihaz değil, delik ızgarası.",
+    "Ortadaki delikler küçük; kırpmada tek delik öne çıkarılabilir."
+   ],
+   "note": "Parlak, renkli (gri, turuncu, kahve karışık), keskin; tek tonlu değil."
+  },
+  {
+   "scene_id": 38,
+   "chosen": 4,
+   "focus_x": 0.5,
+   "fit_score": 8,
+   "reason": "Board override: real NASA image msl_4932_mcam",
+   "issues": [
+    "Siyah-beyaz kare; sıcak renk yok, ama doku çok güçlü, camsı değil."
+   ],
+   "note": "Gri ama yüksek dokulu; turuncu-kahve tekrarını kırıyor. [override: real image replaces -1/duplicate]"
+  },
+  {
+   "scene_id": 39,
+   "chosen": 3,
+   "focus_x": 0.6,
+   "fit_score": 4,
+   "reason": "Video adayları uygun değil (biri Mars değil, biri 960x540, biri siyah-beyaz); yolu gösteren harita tek sepya ton ama konuyla ilgili.",
+   "issues": [
+    "Video yerine fotoğraf kullanılıyor; uygun klip yok.",
+    "Sepya tek tonlu; sahnenin önceki sahnesiyle turuncu-kahve üst üste gelmemeli.",
+    "Video aday 0 (JPL klip) önizlemesi Mars değil, mavi gökyüzünde bir cihaz gösteriyor; başlıkla uyuşmuyor, elenmeli."
+   ],
+   "note": "Sepya-turuncu tek tonlu, parlaklık orta; doku düşük ama yol çizgisi net."
+  },
+  {
+   "scene_id": 40,
+   "chosen": 2,
+   "focus_x": 0.62,
+   "fit_score": 7,
+   "reason": "Board override: grey Navcam breaks the orange run",
+   "issues": [
+    "Koyu kum zemin ağırlıklı; kırpmada poligonlu kaya dilimine odaklanmak gerekir.",
+    "Aynı görüntü (msl_4932) sahne 38'de kullanıldığı için bu sahnede Squid Cove seçildi."
+   ],
+   "note": "Pembe-kırmızı ve koyu kum, doku güçlü, keskin; tek ton değil. [override: real image replaces -1/duplicate]"
+  },
+  {
+   "scene_id": 41,
+   "chosen": 4,
+   "focus_x": 0.4,
+   "fit_score": 7,
+   "reason": "Belva Krateri'nin yavaş kaydırmalı 4K panoraması, Perseverance'ın geniş Mars manzarası geçiş sahnesi için uygun ve süre yeterli (62 s).",
+   "issues": [
+    "Turuncu ağırlıklı; sahne 42 ile iki turuncu üst üste gelebilir, sahne 43 araya girer.",
+    "Önizlemede sol-orta kayada odak var; kırpma buraya yakın kalmalı."
+   ],
+   "start_s": 0,
+   "note": "Turuncu-kahve ama dokulu kaya ve gökyüzü; 3840x2160, parlak ve keskin."
+  },
+  {
+   "scene_id": 42,
+   "chosen": 0,
+   "focus_x": 0.72,
+   "fit_score": 7,
+   "reason": "PIA26729 mozaiğinin poligon alanından yakın kırpma; çatlaklar net, 'kanıt' anlatımına uygun.",
+   "issues": [
+    "Aynı panoramanın parçası; sahne 44 de tam panoramayı kullanıyor, iki sahne aynı görüntü bölgesini paylaşıyor.",
+    "Turuncu-kırmızı; sahne 41 ile iki turuncu üst üste."
+   ],
+   "note": "Turuncu-kırmızı ama poligon dokusu çok belirgin, keskin."
+  },
+  {
+   "scene_id": 43,
+   "chosen": 6,
+   "focus_x": 0.5,
+   "fit_score": 6,
+   "reason": "Board override: real NASA image PIA25988 (no AI, no placeholder)",
+   "issues": [
+    "Video 3 (SVS-648) 640x480, 1280x720 sınırının altında; renkli false-color ama elendi.",
+    "Mars Express sanat çizimi (PIA04802) gerçek görüntü değil, kullanılmadı.",
+    "PIA07944 karanlık siyah zemin üzerinde küçük gri nesne; parlak değil.",
+    "Kanallardaki dağ / haritalar işe yaramıyor; AI prompt kullanılmalı."
+   ],
+   "note": "Sahne AI görseliyle yapılmalı; kalan adaylar karanlık ya da düşük çözünürlüklü. [override: real image replaces -1/duplicate]"
+  },
+  {
+   "scene_id": 44,
+   "chosen": 4,
+   "focus_x": 0.3,
+   "fit_score": 6,
+   "reason": "PIA26729 panoraması, 'tiles' anlatımı için yatay kaydırmanın doğal hedefi; diğer adaylar (Satürn halkaları, Io, Janus) konuyla ilgisiz.",
+   "issues": [
+    "Sahne 42 ile aynı panoramanın parçası kullanılıyor.",
+    "Turuncu tek ton; sahne 45 de turuncu olduğu için iki turuncu üst üste gelebilir, sahne 46 kırmızı-kahve dokulu.",
+    "Panorama kenarlarında siyah köşeler var; kırpmada kaçınılmalı."
+   ],
+   "note": "Turuncu-kahve ama dokulu ve parlak, poligon alanı net; sahne 45 ile bir sonraki tek ton sınırı yakın."
+  },
+  {
+   "scene_id": 45,
+   "chosen": 0,
+   "focus_x": 0.6,
+   "fit_score": 6,
+   "reason": "Board override: real NASA image SVS-31343 (resolution/shape fix)",
+   "issues": [
+    "Sepya-turuncu, sisli; tek ton. Sahne 44 ile iki turuncu üst üste.",
+    "Alternatif Sutton render'ı (PIA23375) 640x360 ve parlak mavi-kahve şema, daha düşük çözünürlük nedeniyle seçilmedi."
+   ],
+   "note": "Turuncu-sis tonu; doku orta, ama bright ve keskin, 1920x1080.",
+   "start_s": 38
+  },
+  {
+   "scene_id": 46,
+   "chosen": 2,
+   "focus_x": 0.5,
+   "fit_score": 7,
+   "reason": "Marias Pass'taki iki kayaç türünün birleştiği yer; parlak, renkli katmanlı kaya dokusu, 'liste ve plan' anlatımına uygun.",
+   "issues": [
+    "Kırmızı-kahve ağırlıklı ama gri ve bej katmanlar tonu kırıyor; önceki sahneyle iki turuncu sınırı."
+   ],
+   "note": "Parlak, katmanlı, dokulu, renkli; tek tonlu değil."
+  },
+  {
+   "scene_id": 47,
+   "chosen": 3,
+   "focus_x": 0.5,
+   "fit_score": 6,
+   "reason": "Board override: real NASA image mars2020_zl0_1629 (no AI, no placeholder)",
+   "issues": [
+    "SVS Hubble Mars (aday 0) önizlemesinde büyük yıl ve 'Orbiting' yazıları var, elendi.",
+    "Hubble kutup başlıklı (aday 1) baskı yazı içeriyor.",
+    "Kalın kutup kalınlığı haritası (aday 2) grafik; sıcak renkli bir Mars görüntüsü değil.",
+    "AI prompt kullanılmalı."
+   ],
+   "note": "Uygun, yazısız, parlak bir Mars mevsim görüntüsü yok. [override: real image replaces -1/duplicate]"
+  },
+  {
+   "scene_id": 48,
+   "chosen": 0,
+   "focus_x": 0.5,
+   "fit_score": 7,
+   "reason": "Mastcam-Z 360 derecelik panorama; Perseverance güverte ve parlak Jezero çevresi, 'basınç ya da kimya' anlatımı için renkli ve parlak.",
+   "issues": [
+    "Önde beyaz rover güvertesi var; ön plan parlak, kırpmada Jezero kayalıklarına da yer bırakılmalı."
+   ],
+   "note": "Turuncu-beyaz-kırmızı karışımı, keskin ve parlak; tek tonlu değil."
+  }
+ ]
+}

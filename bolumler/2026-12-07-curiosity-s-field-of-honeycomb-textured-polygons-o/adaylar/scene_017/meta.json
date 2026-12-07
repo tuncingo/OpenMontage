@@ -25,6 +25,25 @@
       "page": "https://science.nasa.gov/photojournal/curiosity-views-mud-cracks-in-the-clay-sulfate-transition-region/",
       "label": "",
       "license": "public domain (NASA)"
+    },
+    {
+      "index": 1,
+      "file": "bolumler/2026-12-07-curiosity-s-field-of-honeycomb-textured-polygons-o/adaylar/scene_017/aday_1.jpg",
+      "nasa_id": "PIA25915_figA",
+      "title": "PIA25915 fig A: Pontours mud-crack close view (Mars)",
+      "center": "NASA",
+      "date": "",
+      "description": "",
+      "links": [
+        "https://assets.science.nasa.gov/content/dam/science/psd/photojournal/pia/pia25/pia25915/figures/PIA25915_figA.jpg"
+      ],
+      "full_url": "https://assets.science.nasa.gov/content/dam/science/psd/photojournal/pia/pia25/pia25915/figures/PIA25915_figA.jpg",
+      "media": "photo",
+      "source": "science.nasa.gov (hand-added)",
+      "credit_line": "NASA/JPL-Caltech/MSSS",
+      "page": "https://science.nasa.gov/photojournal/curiosity-views-mud-cracks-in-the-clay-sulfate-transition-region/",
+      "label": null,
+      "license": "public domain (NASA)"
     }
   ]
 }

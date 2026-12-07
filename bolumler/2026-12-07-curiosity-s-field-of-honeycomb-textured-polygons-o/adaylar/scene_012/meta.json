@@ -166,6 +166,25 @@
       ],
       "media": "photo",
       "source": "nasa"
+    },
+    {
+      "index": 7,
+      "file": "bolumler/2026-12-07-curiosity-s-field-of-honeycomb-textured-polygons-o/adaylar/scene_012/aday_7.jpg",
+      "nasa_id": "PIA26754",
+      "title": "PIA26754 Perseverance trip to Broom Point",
+      "center": "NASA",
+      "date": "",
+      "description": "",
+      "links": [
+        "https://assets.science.nasa.gov/dynamicimage/assets/science/psd/photojournal/pia/pia26/pia26754/PIA26754.png"
+      ],
+      "full_url": "https://assets.science.nasa.gov/dynamicimage/assets/science/psd/photojournal/pia/pia26/pia26754/PIA26754.png",
+      "media": "photo",
+      "source": "science.nasa.gov (hand-added)",
+      "credit_line": "NASA/JPL-Caltech",
+      "page": "https://science.nasa.gov/photojournal/perseverances-trip-to-broom-point/",
+      "label": null,
+      "license": "public domain (NASA)"
     }
   ]
 }

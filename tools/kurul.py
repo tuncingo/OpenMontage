@@ -548,6 +548,21 @@ def secimleri_oku(d):
     return sec
 
 
+def kucult_dev_png(yol, esik_mb=30, en=8000):
+    """Huge PNGs (e.g. a 29240 px panorama, 300 MB) are re-saved as 8000 px JPG q92 so the repo and the renderer stay usable."""
+    if not yol.lower().endswith(".png") or os.path.getsize(yol) < esik_mb * 1024 * 1024:
+        return yol
+    from PIL import Image
+    Image.MAX_IMAGE_PIXELS = None
+    im = Image.open(yol).convert("RGB")
+    if im.width > en:
+        im = im.resize((en, round(im.height * en / im.width)), Image.LANCZOS)
+    yeni = yol[:-4] + ".jpg"
+    im.save(yeni, quality=92)
+    os.remove(yol)
+    return yeni
+
+
 def buyuk_surum(c):
     """Önce arama sonucundaki linkler, sonra /asset manifesti: ~large → ~orig(jpg/png) → ~medium."""
     sira = [c["full_url"]] if c.get("full_url") else []  # hand-added candidate (tools/kurul_ekle.py): full-size file
@@ -653,6 +668,7 @@ def cmd_indir(kod):
             hedef = os.path.join(d, "assets", f"scene_{sid:03d}{'.png' if ext == '.png' else '.jpg'}")
             try:
                 http_indir(url, hedef)
+                hedef = kucult_dev_png(hedef)
                 return sid, os.path.relpath(hedef, d)
             except Exception:
                 continue

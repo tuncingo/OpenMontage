@@ -1,0 +1,336 @@
+{
+ "overlays": [
+  {
+   "scene_id": 1,
+   "text": "A FLOOR OF TILES",
+   "position": "top",
+   "style": "headline",
+   "in_s": 0,
+   "out_s": 3.5
+  },
+  {
+   "scene_id": 3,
+   "text": "340 PHOTOS",
+   "position": "lower-third",
+   "style": "number",
+   "in_s": 5.5,
+   "out_s": 9
+  },
+  {
+   "scene_id": 4,
+   "text": "ILLUSTRATION",
+   "position": "bottom",
+   "style": "label",
+   "in_s": 0,
+   "out_s": 6
+  },
+  {
+   "scene_id": 4,
+   "text": "GOLF BALL TO TENNIS BALL",
+   "position": "top",
+   "style": "headline",
+   "in_s": 0.5,
+   "out_s": 5.5
+  },
+  {
+   "scene_id": 6,
+   "text": "MIRAFLORES: ABOUT 6 M",
+   "position": "top",
+   "style": "headline",
+   "in_s": 3,
+   "out_s": 8
+  },
+  {
+   "scene_id": 6,
+   "text": "ILLUSTRATION",
+   "position": "bottom",
+   "style": "label",
+   "in_s": 4,
+   "out_s": 9
+  },
+  {
+   "scene_id": 7,
+   "text": "MAP",
+   "position": "bottom",
+   "style": "label",
+   "in_s": 0,
+   "out_s": 6
+  },
+  {
+   "scene_id": 8,
+   "text": "CONTEXT: DISTANT VIEW, NOT THE POLYGONS",
+   "position": "bottom",
+   "style": "label",
+   "in_s": 1,
+   "out_s": 9.5
+  },
+  {
+   "scene_id": 10,
+   "text": "ILLUSTRATION",
+   "position": "bottom",
+   "style": "label",
+   "in_s": 0,
+   "out_s": 7
+  },
+  {
+   "scene_id": 11,
+   "text": "A COMPARISON FOR THE EYE",
+   "position": "bottom",
+   "style": "label",
+   "in_s": 4,
+   "out_s": 9.5
+  },
+  {
+   "scene_id": 12,
+   "text": "MANY-SIDED POLYGONAL FRACTURES",
+   "position": "center",
+   "style": "headline",
+   "in_s": 0.3,
+   "out_s": 3.8
+  },
+  {
+   "scene_id": 15,
+   "text": "GALE CRATER, MARS",
+   "position": "bottom",
+   "style": "label",
+   "in_s": 0.5,
+   "out_s": 9.5
+  },
+  {
+   "scene_id": 16,
+   "text": "GALE CRATER, MARS",
+   "position": "bottom",
+   "style": "label",
+   "in_s": 0.3,
+   "out_s": 4.7
+  },
+  {
+   "scene_id": 17,
+   "text": "GALE CRATER, MARS",
+   "position": "bottom",
+   "style": "label",
+   "in_s": 0.5,
+   "out_s": 8.5
+  },
+  {
+   "scene_id": 18,
+   "text": "SIMULATED VIEW",
+   "position": "bottom",
+   "style": "label",
+   "in_s": 0,
+   "out_s": 5
+  },
+  {
+   "scene_id": 19,
+   "text": "NOT SHOWN FOR THIS FIELD",
+   "position": "lower-third",
+   "style": "headline",
+   "in_s": 3.5,
+   "out_s": 7
+  },
+  {
+   "scene_id": 20,
+   "text": "THERMAL CONTRACTION",
+   "position": "lower-third",
+   "style": "headline",
+   "in_s": 2.5,
+   "out_s": 7
+  },
+  {
+   "scene_id": 21,
+   "text": "MARS",
+   "position": "top",
+   "style": "label",
+   "in_s": 0,
+   "out_s": 7
+  },
+  {
+   "scene_id": 21,
+   "text": "EARTH (ANALOGUE ONLY)",
+   "position": "bottom",
+   "style": "label",
+   "in_s": 0.5,
+   "out_s": 7
+  },
+  {
+   "scene_id": 22,
+   "text": "DIFFERENT TYPE: NOT THESE TILES",
+   "position": "top",
+   "style": "label",
+   "in_s": 0,
+   "out_s": 9
+  },
+  {
+   "scene_id": 22,
+   "text": "METRE-SCALE POLYGONS",
+   "position": "bottom",
+   "style": "label",
+   "in_s": 0,
+   "out_s": 9
+  },
+  {
+   "scene_id": 23,
+   "text": "DIFFERENT TYPE: NOT THESE TILES",
+   "position": "top",
+   "style": "label",
+   "in_s": 0,
+   "out_s": 8
+  },
+  {
+   "scene_id": 23,
+   "text": "METRE-SCALE POLYGONS",
+   "position": "bottom",
+   "style": "label",
+   "in_s": 0,
+   "out_s": 8
+  },
+  {
+   "scene_id": 25,
+   "text": "ILLUSTRATION",
+   "position": "bottom",
+   "style": "label",
+   "in_s": 0,
+   "out_s": 6
+  },
+  {
+   "scene_id": 25,
+   "text": "BURIAL: SQUEEZED, LOSES WATER",
+   "position": "top",
+   "style": "headline",
+   "in_s": 1.5,
+   "out_s": 6
+  },
+  {
+   "scene_id": 26,
+   "text": "CONTEXT: JEZERO, NOT POLYGONS",
+   "position": "bottom",
+   "style": "label",
+   "in_s": 0.5,
+   "out_s": 8.5
+  },
+  {
+   "scene_id": 30,
+   "text": "RIDGES VS CENTRES",
+   "position": "lower-third",
+   "style": "label",
+   "in_s": 3,
+   "out_s": 8.5
+  },
+  {
+   "scene_id": 32,
+   "text": "CONTEXT: VEINS ELSEWHERE IN GALE",
+   "position": "bottom",
+   "style": "label",
+   "in_s": 3,
+   "out_s": 8.5
+  },
+  {
+   "scene_id": 34,
+   "text": "OUR INFERENCE, NOT A FINDING",
+   "position": "lower-third",
+   "style": "headline",
+   "in_s": 0.3,
+   "out_s": 5.7
+  },
+  {
+   "scene_id": 35,
+   "text": "CONTEXT",
+   "position": "bottom",
+   "style": "label",
+   "in_s": 0.5,
+   "out_s": 9.5
+  },
+  {
+   "scene_id": 38,
+   "text": "NOTHING REPORTED FOR THIS FIELD",
+   "position": "lower-third",
+   "style": "headline",
+   "in_s": 3.5,
+   "out_s": 7.5
+  },
+  {
+   "scene_id": 39,
+   "text": "MAP",
+   "position": "bottom",
+   "style": "label",
+   "in_s": 0,
+   "out_s": 8
+  },
+  {
+   "scene_id": 42,
+   "text": "NO PEER-REVIEWED PAPER YET",
+   "position": "lower-third",
+   "style": "headline",
+   "in_s": 2.5,
+   "out_s": 7.5
+  },
+  {
+   "scene_id": 48,
+   "text": "CONTEXT",
+   "position": "bottom",
+   "style": "label",
+   "in_s": 0.3,
+   "out_s": 4.7
+  }
+ ],
+ "evidence_tracker": [
+  {
+   "scene_id": 3,
+   "count": 1,
+   "label": "Never this many"
+  },
+  {
+   "scene_id": 8,
+   "count": 2,
+   "label": "Smooth from afar"
+  },
+  {
+   "scene_id": 15,
+   "count": 3,
+   "label": "Mud cracks in Gale"
+  },
+  {
+   "scene_id": 20,
+   "count": 4,
+   "label": "NASA's suspect list"
+  },
+  {
+   "scene_id": 29,
+   "count": 5,
+   "label": "Ridges versus centres"
+  },
+  {
+   "scene_id": 39,
+   "count": 6,
+   "label": "Still open, no paper"
+  }
+ ],
+ "thumbnail": {
+  "headline": "A FLOOR OF TILES",
+  "layout": "Tek odak: PIA26729 panoramasindan en parlak, en keskin poligon zemini ufka dogru uzanir; Miraflores buttesi ortada kucuk. Baslik ust yarida buyuk beyaz buyuk harflerle, 'TILES' turuncu #FF6A00. Tek ince turkuaz ok bir karoyu gosterir. Gorsel karartilmaz; yalnizca yazinin arkasinda yerel yumusak golge. 'Largest ever', 'solved' veya yasam ima eden hicbir sey yok.",
+  "image_prompt": "Real Curiosity Mastcam style ground-level view of a vast field of small honeycomb-patterned polygonal rock tiles in orange-tan tones stretching to the horizon, a small sand-capped butte far in the middle distance, bright daylight, high contrast, crisp texture, foreground tiles in sharp focus, clear pale sky, no text, no logos, no spacecraft, no people",
+  "text_color": "#F2F5FF",
+  "accent_color": "#FF6A00"
+ },
+ "cover_concepts": [
+  {
+   "type": "number",
+   "headline": "4 SUSPECTS",
+   "canva_brief": "1280x720 landscape. Ground near-black #05070C only where the picture ends; the base is the real NASA/JPL-Caltech/MSSS Curiosity polygon panorama PIA26729 (nasa_id PIA26729), uploaded at full brightness and sharp, filling the right two thirds of the frame with the tile field running to the horizon. On the left third put a soft local dark scrim behind the text only. The headline 4 SUSPECTS sits on the left, vertically centred, in ice-white #F2F5FF Inter Medium, very large so it is readable at phone size, with the word SUSPECTS in muted amber #D9A25B. Beneath it draw four hairline teal #62C2CF dots joined by a thin line, one for each process NASA lists. Mood: calm, precise, open question, not alarming. Do not generate a look-alike of the real image. No extra text, no logos, no faces.",
+   "accuracy_note": "Dayanak: NASA'nin dort olasi sureci (kuruma, sicaklik, gomulme, mineral buzulmesi) senaryoda anlatiliyor; kazanan ilan edilmiyor."
+  },
+  {
+   "type": "mystery",
+   "headline": "WHAT CRACKED IT?",
+   "canva_brief": "1280x720 landscape. Base image: the real Curiosity Mastcam close view of the honeycomb polygons, sol 4932 (the image chosen for scene 11, see adaylar/scene_011), uploaded bright and sharp and filling the frame, partly cropped so only part of the pattern shows, a partial reveal. Place the headline WHAT CRACKED IT? in the upper left in ice-white #F2F5FF Inter Medium, large enough to read on a phone, on a small local soft dark scrim; the word CRACKED in muted amber #D9A25B. Add one hairline teal #62C2CF circle on a single tile, nothing else. Mood: curious, quiet, honest; no fake threat. Do not generate a look-alike of a real mission picture. No extra text, no logos, no faces.",
+   "accuracy_note": "Dayanak: ekip poligonlarin nasil olustugunu hala tartisiyor, kesin cevap yok [S1][S7]."
+  },
+  {
+   "type": "clean",
+   "headline": "MARTIAN HONEYCOMB",
+   "canva_brief": "1280x720 landscape, quiet look. Ground near-black #05070C with lots of dark space on the left half. The focal subject is the sharp Mastcam close-up crop of the polygon tiles from PIA26729 (the figA crop used in scene 1, nasa_id PIA26729), placed in the right half at full brightness, with a small hairline teal #62C2CF scale line beside one tile. The headline MARTIAN HONEYCOMB sits left in ice-white #F2F5FF Inter Medium, two lines, readable at phone size, with a thin muted amber #D9A25B hairline above it. Mood: restrained, scientific figure, not a poster. The honeycomb name is only a visual comparison. No extra text, no logos, no faces.",
+   "accuracy_note": "Dayanak: 'honeycomb' yalnizca gorsel benzetme; karolar yaklasik golf topu ile tenis topu genisliginde [S1][S2]."
+  }
+ ],
+ "design_notes": "Tum fotograflar tam parlaklikta; yalnizca metin kutularinin arkasinda yerel yumusak golge kullanilir, hicbir sahne karartilmaz. Ilk kare (sahne 1) acik ve keskin, baslik ilk karede tam opak. Zorunlu etiketler uygulandi: sahne 21 EARTH | MARS (dikkat: secici notu secili Earth Observatory gorselinde Mars'in ustte, Arktik'in altta oldugunu soyluyor; render oncesi yerlesim kontrol edilip etiketler gercek konuma gore yerlestirilmeli, sol-sag degilse ust-alt kullanilmali), sahne 15 ve 16 GALE CRATER, MARS, sahne 22 ve 23 'DIFFERENT TYPE: NOT THESE TILES' ile 'METRE-SCALE POLYGONS' iki ayri etiket (6 sozcuk siniri nedeniyle bolundu; birlikte istenen cumleyi verir), sahne 4, 6, 10, 25 ILLUSTRATION, sahne 8 CONTEXT: DISTANT VIEW, NOT THE POLYGONS (7 sozcuk; tek satir etiket, 6 sozcuk kurali asildigi icin gerekirse 'CONTEXT: NOT THE POLYGONS' kisaltilabilir), sahne 7 ve 39 MAP. Sahne 17 icin etiket konmadi: secici gorselin Pontours olmadigini belirtti. Sahne 18 SIMULATED VIEW (JPL simulasyonu). Sahne 30 ChemCam goruntusu siyah-beyaz/diyagram olabilir, 'RIDGES VS CENTRES' ince etiket. Kanit sayaci yalnizca evidence_update true olan sahnelerde (3, 8, 15, 20, 29, 39); son kayit ve sahne 42 etiketi 'hakemli makale yok' durustlugunu korur. Sahne 4, 6, 25 'Illustration' sahneleri gercek fotografin ustune parlak, kalin cizgili (koyu hale) kodla cizilir. Kapaklar 4 SUSPECTS, WHAT CRACKED IT?, MARTIAN HONEYCOMB; 'solved', 'largest ever' veya yasam ima eden sey yok. | Board fix: scene 21 image has Mars on top, Earth below, so labels MARS (top) and EARTH (bottom). Scene 15 is Old Soaker (Gale); scene 17 Pontours (Gale)."
+}

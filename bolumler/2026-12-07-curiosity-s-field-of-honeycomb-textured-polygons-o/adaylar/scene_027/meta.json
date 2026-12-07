@@ -46,6 +46,25 @@
       "height": 1080,
       "credit_line": "NASA's Scientific Visualization Studio",
       "page": "https://svs.gsfc.nasa.gov/5195/"
+    },
+    {
+      "index": 2,
+      "file": "bolumler/2026-12-07-curiosity-s-field-of-honeycomb-textured-polygons-o/adaylar/scene_027/aday_2.jpg",
+      "nasa_id": "PIA26726",
+      "title": "PIA26726 Perseverance panorama (APOD 27 June 2026)",
+      "center": "NASA",
+      "date": "",
+      "description": "",
+      "links": [
+        "https://assets.science.nasa.gov/dynamicimage/assets/science/cds/apod/apod/2026/june/PIA26726.jpg"
+      ],
+      "full_url": "https://assets.science.nasa.gov/dynamicimage/assets/science/cds/apod/apod/2026/june/PIA26726.jpg",
+      "media": "photo",
+      "source": "science.nasa.gov (hand-added)",
+      "credit_line": "NASA/JPL-Caltech/ASU/MSSS",
+      "page": "https://science.nasa.gov/image-article/apod-2026-june-27-mars-marathon-by-perseverance/",
+      "label": null,
+      "license": "public domain (NASA)"
     }
   ]
 }

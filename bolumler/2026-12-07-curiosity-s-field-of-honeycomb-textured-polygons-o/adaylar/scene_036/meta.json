@@ -145,6 +145,44 @@
       ],
       "media": "photo",
       "source": "nasa"
+    },
+    {
+      "index": 6,
+      "file": "bolumler/2026-12-07-curiosity-s-field-of-honeycomb-textured-polygons-o/adaylar/scene_036/aday_6.jpg",
+      "nasa_id": "PIA22210",
+      "title": "PIA22210 Wide-angle Mastcam panorama from ridge, Gale crater",
+      "center": "NASA",
+      "date": "",
+      "description": "",
+      "links": [
+        "https://assets.science.nasa.gov/dynamicimage/assets/science/psd/photojournal/pia/pia22/pia22210/PIA22210.jpg"
+      ],
+      "full_url": "https://assets.science.nasa.gov/dynamicimage/assets/science/psd/photojournal/pia/pia22/pia22210/PIA22210.jpg",
+      "media": "photo",
+      "source": "science.nasa.gov (hand-added)",
+      "credit_line": "NASA/JPL-Caltech/MSSS",
+      "page": "https://science.nasa.gov/photojournal/wide-angle-panorama-from-ridge-in-mars-gale-crater/",
+      "label": null,
+      "license": "public domain (NASA)"
+    },
+    {
+      "index": 7,
+      "file": "bolumler/2026-12-07-curiosity-s-field-of-honeycomb-textured-polygons-o/adaylar/scene_036/aday_7.jpg",
+      "nasa_id": "PIA21256_b",
+      "title": "PIA21256 Color variations on Mount Sharp (white balanced)",
+      "center": "NASA",
+      "date": "",
+      "description": "",
+      "links": [
+        "https://images-assets.nasa.gov/image/PIA21256/PIA21256~orig.jpg"
+      ],
+      "full_url": "https://images-assets.nasa.gov/image/PIA21256/PIA21256~orig.jpg",
+      "media": "photo",
+      "source": "science.nasa.gov (hand-added)",
+      "credit_line": "NASA/JPL-Caltech/MSSS",
+      "page": "https://photojournal.jpl.nasa.gov/catalog/PIA21256",
+      "label": null,
+      "license": "public domain (NASA)"
     }
   ]
 }

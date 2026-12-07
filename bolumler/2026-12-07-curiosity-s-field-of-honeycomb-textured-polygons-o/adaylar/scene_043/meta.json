@@ -125,6 +125,25 @@
       ],
       "media": "photo",
       "source": "nasa"
+    },
+    {
+      "index": 6,
+      "file": "bolumler/2026-12-07-curiosity-s-field-of-honeycomb-textured-polygons-o/adaylar/scene_043/aday_6.jpg",
+      "nasa_id": "PIA25988",
+      "title": "PIA25988 HiRISE: sedimentary fan in southeast Gale crater (orbit)",
+      "center": "NASA",
+      "date": "",
+      "description": "",
+      "links": [
+        "https://assets.science.nasa.gov/dynamicimage/assets/science/psd/photojournal/pia/pia25/pia25988/PIA25988.jpg"
+      ],
+      "full_url": "https://assets.science.nasa.gov/dynamicimage/assets/science/psd/photojournal/pia/pia25/pia25988/PIA25988.jpg",
+      "media": "photo",
+      "source": "science.nasa.gov (hand-added)",
+      "credit_line": "NASA/JPL-Caltech/University of Arizona",
+      "page": "https://science.nasa.gov/photojournal/a-sedimentary-fan-in-southeast-gale-crater/",
+      "label": null,
+      "license": "public domain (NASA)"
     }
   ]
 }

@@ -160,6 +160,25 @@
       ],
       "media": "photo",
       "source": "nasa"
+    },
+    {
+      "index": 7,
+      "file": "bolumler/2026-12-07-curiosity-s-field-of-honeycomb-textured-polygons-o/adaylar/scene_020/aday_7.jpg",
+      "nasa_id": "PIA23581",
+      "title": "PIA23581 HiRISE: polygonal patterns highlighted by frost",
+      "center": "NASA",
+      "date": "",
+      "description": "",
+      "links": [
+        "https://assets.science.nasa.gov/dynamicimage/assets/science/psd/photojournal/pia/pia23/pia23581/PIA23581.jpg"
+      ],
+      "full_url": "https://assets.science.nasa.gov/dynamicimage/assets/science/psd/photojournal/pia/pia23/pia23581/PIA23581.jpg",
+      "media": "photo",
+      "source": "science.nasa.gov (hand-added)",
+      "credit_line": "NASA/JPL-Caltech/University of Arizona",
+      "page": "https://science.nasa.gov/photojournal/polygonal-patterns-highlighted-by-frost/",
+      "label": null,
+      "license": "public domain (NASA)"
     }
   ]
 }

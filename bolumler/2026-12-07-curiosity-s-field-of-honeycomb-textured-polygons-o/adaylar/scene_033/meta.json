@@ -46,6 +46,25 @@
       "height": 1080,
       "credit_line": "NASA's Scientific Visualization Studio",
       "page": "https://svs.gsfc.nasa.gov/3896/"
+    },
+    {
+      "index": 2,
+      "file": "bolumler/2026-12-07-curiosity-s-field-of-honeycomb-textured-polygons-o/adaylar/scene_033/aday_2.jpg",
+      "nasa_id": "PIA25451",
+      "title": "PIA25451 Candor Chasma, Valles Marineris (orbiter)",
+      "center": "NASA",
+      "date": "",
+      "description": "",
+      "links": [
+        "https://assets.science.nasa.gov/dynamicimage/assets/science/psd/photojournal/pia/pia25/pia25451/PIA25451.jpg"
+      ],
+      "full_url": "https://assets.science.nasa.gov/dynamicimage/assets/science/psd/photojournal/pia/pia25/pia25451/PIA25451.jpg",
+      "media": "photo",
+      "source": "science.nasa.gov (hand-added)",
+      "credit_line": "NASA/JPL-Caltech/University of Arizona",
+      "page": "https://science.nasa.gov/photojournal/pj-candor-chasma-28/",
+      "label": null,
+      "license": "public domain (NASA)"
     }
   ]
 }

@@ -1,0 +1,160 @@
+{
+ "selections": [
+  {
+   "scene_id": 13,
+   "chosen": 1,
+   "focus_x": 0.5,
+   "fit_score": 4,
+   "reason": "Curiosity'nin Mount Sharp yolundaki kayaç alanını gösteren gerçek bir panorama; güzergah haritası ya da video adayı olmadığı için en az alakasız seçenek bu.",
+   "issues": [
+    "Video istendi ama video adayı yok; fotoğraf kullanıldı.",
+    "Güzergah haritası/animasyonu yok; aday 0 (Mars ve Ay araba karşılaştırması) konuyla ilgisiz olduğu için elendi.",
+    "Görüntü kahverengi-bej ağırlıklı, renk çeşitliliği sınırlı."
+   ],
+   "note": "Parlaklık orta; kayaç dokusu ve gri gökyüzü var, tek tonlu ama dokulu."
+  },
+  {
+   "scene_id": 14,
+   "chosen": 0,
+   "focus_x": 0.45,
+   "start_s": 140,
+   "fit_score": 6,
+   "reason": "Curiosity'nin Mount Sharp çevresindeki parlak, dokulu kaya yüzeyini gösteren 4K gerçek NASA/JPL klibi; 10 saniyelik sahneye uygun.",
+   "issues": [
+    "Kare Mount Sharp'ın tamamını göstermiyor; yakın kaya planı.",
+    "Kadrajın sol altında küçük mavi bir nokta var; render öncesi kontrol edilmeli.",
+    "Bu klip aynı zamanda sahne 18 adayı; sahne 18 farklı görüntü seçti."
+   ],
+   "note": "Parlak pembe-gri kaya ve açık mavi gökyüzü; yüksek kontrast, tek tonlu değil. Klip 172 s, sahne 10 s."
+  },
+  {
+   "scene_id": 15,
+   "chosen": 0,
+   "focus_x": 0.45,
+   "fit_score": 6,
+   "reason": "Board override: real NASA image PIA21261",
+   "issues": [
+    "Brief Dünya'dan kuru göl tabanı istiyordu; Dünya adayı yok, Mars çamur çatlağı kullanıldı.",
+    "Mozaiğin köşelerinde siyah kenar boşlukları var; kırpılmalı.",
+    "Kırmızı-kahve plaka ağırlıklı; sahne 16 pembe seçildiği için art arda tek tonlu görüntü yok."
+   ],
+   "note": "Parlak kırmızı-kahve plaka ve koyu kum; net doku. Tek tonlu ama dokulu, parlaklık yeterli. [override: real image replaces -1/duplicate]"
+  },
+  {
+   "scene_id": 16,
+   "chosen": 0,
+   "focus_x": 0.6,
+   "fit_score": 7,
+   "reason": "Gale kraterindeki gerçek çamur çatlakları (Squid Cove) Mastcam görüntüsünde net; pembe bloklar koyu kum üzerinde kontrast yaratıyor.",
+   "issues": [
+    "Sahne 5 sn; görüntü tek kare, sağdaki çatlaklı bloğa yakınlaştırma yapılmalı.",
+    "Brief 'MAHLI ya da Mastcam' diyor; bu Mastcam mozaiği, uygun."
+   ],
+   "note": "Pembe-kahve bloklar ve koyu kum: iki renk, doku güçlü, parlak."
+  },
+  {
+   "scene_id": 17,
+   "chosen": 1,
+   "fit_score": 6,
+   "reason": "Board override: real NASA image PIA25915_figA (no AI, no placeholder)",
+   "issues": [
+    "PIA25915 dosyası altıgen çatlak yerine Mars panoraması içeriyor: yanlış eşleşme, dosya kontrol edilmeli.",
+    "Aynı dosya sahne 15 ve 16 adaylarında da var; oradaki durum da aynı.",
+    "Altıgen çatlakların gerçek bir Mastcam kareleri listede yok."
+   ],
+   "note": "Görüntü parlak ama alakasız; kullanılmadı. [override: real image replaces -1/duplicate]",
+   "focus_x": 0.5
+  },
+  {
+   "scene_id": 18,
+   "chosen": 4,
+   "focus_x": 0.5,
+   "fit_score": 7,
+   "reason": "Gale kraterindeki eski gölü mavi su ile gösteren JPL simülasyonu; brief'in 'mavi-yeşil, turuncu değil' isteğine uyuyor.",
+   "issues": [
+    "Video istendi ama uygun video yok: JPL klibi (sahne 14 ile aynı) ve SVS klipleri göl göstermiyor; fotoğraf kullanıldı.",
+    "Bu bir bilgisayar simülasyonu (JPL 'Simulated View'); sahnede 'simülasyon' etiketi belirtilmeli.",
+    "Sahne 18 ile 19 arasında mavi-turuncu geçiş var; iyi bir görsel değişim."
+   ],
+   "note": "Mavi göl ve açık kahve zemin; renk çeşitli ve parlak."
+  },
+  {
+   "scene_id": 19,
+   "chosen": 4,
+   "focus_x": 0.12,
+   "fit_score": 8,
+   "reason": "Board override: real NASA image PIA26729 (resolution/shape fix)",
+   "issues": [
+    "Tam panorama (aday 4) yerine yakın kırpım seçildi; sahne 1 aynı PIA26729 tam görüntüsünü kullanıyorsa bu fark gözetildi, yine de kontrol edin.",
+    "Sol alt köşede Curiosity'nin gövde parçası var; kırpmada kesilebilir.",
+    "Turuncu-kahve zemin ağırlıklı; sahne 20 karanlık olduğu için art arda tek tonlu bir koşu oluşmuyor."
+   ],
+   "note": "Turuncu-kahve zemin ve koyu çatlak ağı; tek tonlu ama dokulu, parlak. [override: real image replaces -1/duplicate]"
+  },
+  {
+   "scene_id": 20,
+   "chosen": 7,
+   "focus_x": 0.5,
+   "fit_score": 6,
+   "reason": "Board override: real NASA image PIA23581",
+   "issues": [
+    "Video istendi ama uygun video yok: 020/0 (Ingenuity) ve Ay mevsim animasyonu (SVS-5229) konu dışı; Ay konusu da kanalda şimdilik kaçınılacak.",
+    "Görüntünün altında büyük yazı ('Mars • North Polar Cap', 'Hubble Space Telescope') var; kadrajda gizlenmeli ya da kesilmeli.",
+    "Arka plan siyah; parlaklık orta, turuncu diskler ve beyaz kutup parlak noktalar oluşturuyor."
+   ],
+   "note": "Siyah zemin üzerinde turuncu Mars diskleri ve beyaz kutup başlıkları; karanlık ama renkli, sahne 19 ve 21 ile dengeli."
+  },
+  {
+   "scene_id": 21,
+   "chosen": 4,
+   "focus_x": 0.5,
+   "fit_score": 9,
+   "reason": "Dünya'daki permafrost poligonlarını (Arktik tundra) Mars HiRISE poligonlarıyla yan yana gösteren gerçek NASA Earth Observatory görüntüsü; brief'in istediği Dünya permafrostunu karşılıyor.",
+   "issues": [
+    "Görüntü iki parçalı (üstte Mars, altta Arktik): Dünya kısmı alt yarıda, kırpmada bu korunmalı.",
+    "Sahne 7 sn, tek kare; hareket için yavaş zoom ya da pan gerekir.",
+    "Üst kısım açık kahve Mars zemini; sahne 20 ile tek tonlu koşu oluşmuyor."
+   ],
+   "note": "Üstte açık kahve Mars, altta gri-mavi göl ve yeşil-gri Arktik poligonlar: parlak, renkli, dokulu."
+  },
+  {
+   "scene_id": 22,
+   "chosen": 5,
+   "focus_x": 0.5,
+   "fit_score": 7,
+   "reason": "Pembe-kahve zemin üzerinde mavi-beyaz poligon ağı gösteren HiRISE görüntüsü; Mars'ta metre ölçekli, buz kaynaklı çatlak modelini net gösteriyor.",
+   "issues": [
+    "Deuteronilus Mensae adayı yok; genel bir HiRISE poligon görüntüsü kullanıldı.",
+    "Ölçek çubuğu yok; 'metreler' bilgisi anlatımda sözlü verilmeli.",
+    "Görüntü sahne 23'ten farklı (renkli poligon ağı), bu iki sahne birbirinden ayrışıyor."
+   ],
+   "note": "Pembe-kahve zemin, mavi-beyaz kenarlı poligonlar ve koyu kum tepecikleri: renk ve doku çeşitli, parlak."
+  },
+  {
+   "scene_id": 23,
+   "chosen": 7,
+   "focus_x": 0.5,
+   "fit_score": 6,
+   "reason": "Board override: real NASA image PIA24385",
+   "issues": [
+    "Görüntü gri-beyaz ve düşük doygunlukta; doku güçlü olduğu için cam (düz) kare değil, ama renk çeşitliliği yok.",
+    "Phoenix poligonları metre ölçeğinde; 'yüzlerce kat geniş' analojisi sözlü verilmeli.",
+    "Phoenix iniş panoramaları (aday 1, 2) daha tanıdık ama tek tonlu tan ve poligonlar belirsiz; elendi."
+   ],
+   "note": "Gri-beyaz, ince dokulu poligon zemini; düşük doygunluk ama doku güçlü, cam değil."
+  },
+  {
+   "scene_id": 24,
+   "chosen": 2,
+   "focus_x": 0.5,
+   "fit_score": 6,
+   "reason": "Mount Sharp tabanındaki katmanlı kaya (PIA16105) gerçek bir Mastcam görüntüsü; 'ıslak sünger altında kitap' anlatımındaki gömülme katmanlarını gösteriyor.",
+   "issues": [
+    "Video istendi ama iki video adayı (SVS-11592, SVS-11442) 960x540, 1280x720 altında; fotoğraf kullanıldı.",
+    "Görüntü turuncu-kahve ağırlıklı; sahne 23 gri olduğu için art arda tek tonlu koşu oluşmuyor.",
+    "Sahne 6 sn; katmanlara yakınlaştırma yapılmalı."
+   ],
+   "note": "Turuncu-pembe katmanlar, koyu bant ve açık gökyüzü: doku güçlü, tek tonlu turuncu."
+  }
+ ]
+}
