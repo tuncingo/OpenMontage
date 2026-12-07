@@ -1,0 +1,100 @@
+{
+  "scene_id": 31,
+  "media": "photo",
+  "scene_duration_s": 4.0,
+  "narration": "Close-up camera images were taken of both.",
+  "visual_brief": "MAHLI colour close-up of a Gale rock surface, sharp",
+  "purpose": "explain",
+  "nasa_query": "Curiosity MAHLI close-up",
+  "candidates": [
+    {
+      "index": 0,
+      "file": "bolumler/2026-12-07-curiosity-s-field-of-honeycomb-textured-polygons-o/adaylar/scene_031/aday_0.jpg",
+      "nasa_id": "201408050016HQ",
+      "title": "Mars Up Close",
+      "center": "HQ",
+      "date": "2014-08-05",
+      "description": "Ken Edgett, principal investigator, MAHLI Camera, Mars Exploration Program, discusses what we’ve learned from Curiosity and the other Mars rovers during a “Mars Up Close” panel discussion, Tuesday, August 5, 2014, at the National Geographic Society headquarters in Washington. Photo Credit: (NASA/Bil",
+      "links": [
+        "https://images-assets.nasa.gov/image/201408050016HQ/201408050016HQ~medium.jpg",
+        "https://images-assets.nasa.gov/image/201408050016HQ/201408050016HQ~small.jpg",
+        "https://images-assets.nasa.gov/image/201408050016HQ/201408050016HQ~thumb.jpg",
+        "https://images-assets.nasa.gov/image/201408050016HQ/201408050016HQ~large.jpg",
+        "https://images-assets.nasa.gov/image/201408050016HQ/201408050016HQ~orig.tif"
+      ],
+      "media": "photo",
+      "source": "nasa"
+    },
+    {
+      "index": 1,
+      "file": "bolumler/2026-12-07-curiosity-s-field-of-honeycomb-textured-polygons-o/adaylar/scene_031/aday_1.jpg",
+      "nasa_id": "201408050015HQ",
+      "title": "Mars Up Close",
+      "center": "HQ",
+      "date": "2014-08-05",
+      "description": "Ken Edgett, principal investigator, MAHLI Camera, Mars Exploration Program, discusses what we’ve learned from Curiosity and the other Mars rovers during a “Mars Up Close” panel discussion, Tuesday, August 5, 2014, at the National Geographic Society headquarters in Washington. Photo Credit: (NASA/Bil",
+      "links": [
+        "https://images-assets.nasa.gov/image/201408050015HQ/201408050015HQ~medium.jpg",
+        "https://images-assets.nasa.gov/image/201408050015HQ/201408050015HQ~small.jpg",
+        "https://images-assets.nasa.gov/image/201408050015HQ/201408050015HQ~thumb.jpg",
+        "https://images-assets.nasa.gov/image/201408050015HQ/201408050015HQ~large.jpg",
+        "https://images-assets.nasa.gov/image/201408050015HQ/201408050015HQ~orig.tif"
+      ],
+      "media": "photo",
+      "source": "nasa"
+    },
+    {
+      "index": 2,
+      "file": "bolumler/2026-12-07-curiosity-s-field-of-honeycomb-textured-polygons-o/adaylar/scene_031/aday_2.jpg",
+      "nasa_id": "PIA25828",
+      "title": "Curiosity Finds a Book-Like Rock",
+      "center": "JPL",
+      "date": "2023-05-08",
+      "description": "NASA's Curiosity Mars rover took this close-up view of a rock nicknamed \"Terra Firme\" that looks like the open pages of a book, on April 15, 2023, the 3,800th Martian day, or sol, of the mission, using the Mars Hand Lens Imager (MAHLI) on the end of its robotic arm. The rock is about an inch across ",
+      "links": [
+        "https://images-assets.nasa.gov/image/PIA25828/PIA25828~medium.jpg",
+        "https://images-assets.nasa.gov/image/PIA25828/PIA25828~small.jpg",
+        "https://images-assets.nasa.gov/image/PIA25828/PIA25828~thumb.jpg",
+        "https://images-assets.nasa.gov/image/PIA25828/PIA25828~orig.jpg"
+      ],
+      "media": "photo",
+      "source": "nasa"
+    },
+    {
+      "index": 3,
+      "file": "bolumler/2026-12-07-curiosity-s-field-of-honeycomb-textured-polygons-o/adaylar/scene_031/aday_3.jpg",
+      "nasa_id": "PIA26308",
+      "title": "Curiosity Views Rock Made of Sulfur at 'Snow Lake'",
+      "center": "JPL",
+      "date": "2024-07-18",
+      "description": "NASA's Curiosity Mars rover captured this close-up image of a rock nicknamed \"Snow Lake\" on June 8, 2024, the 4,209th Martian day, or sol, of the mission. The image was captured by Curiosity's Mars Hand Lens Imager (MAHLI), a camera on the end of the rover's robotic arm. Nine days before this image ",
+      "links": [
+        "https://images-assets.nasa.gov/image/PIA26308/PIA26308~medium.jpg",
+        "https://images-assets.nasa.gov/image/PIA26308/PIA26308~small.jpg",
+        "https://images-assets.nasa.gov/image/PIA26308/PIA26308~thumb.jpg",
+        "https://images-assets.nasa.gov/image/PIA26308/PIA26308~orig.jpg"
+      ],
+      "media": "photo",
+      "source": "nasa"
+    },
+    {
+      "index": 4,
+      "file": "bolumler/2026-12-07-curiosity-s-field-of-honeycomb-textured-polygons-o/adaylar/scene_031/aday_4.jpg",
+      "nasa_id": "msl_4745_mahli",
+      "title": "MAHLI close-up sol 4745: polygons in the hollow",
+      "center": "NASA",
+      "date": "",
+      "description": "MAHLI colour close-up of polygonal rock",
+      "links": [
+        "https://assets.science.nasa.gov/dynamicimage/assets/science/missions/msl/2025/curiosity-rover-updates/december/https___mars.nasa.gov_msl-raw-images_msss_04745_mhli_4745MH0001900011703035C00_DXXX.jpg"
+      ],
+      "full_url": "https://assets.science.nasa.gov/dynamicimage/assets/science/missions/msl/2025/curiosity-rover-updates/december/https___mars.nasa.gov_msl-raw-images_msss_04745_mhli_4745MH0001900011703035C00_DXXX.jpg",
+      "media": "photo",
+      "source": "science.nasa.gov (hand-added)",
+      "credit_line": "NASA/JPL-Caltech/MSSS",
+      "page": "https://science.nasa.gov/blog/curiosity-blog-sols-4743-4749-polygons-in-the-hollow/",
+      "label": "",
+      "license": "public domain (NASA)"
+    }
+  ]
+}

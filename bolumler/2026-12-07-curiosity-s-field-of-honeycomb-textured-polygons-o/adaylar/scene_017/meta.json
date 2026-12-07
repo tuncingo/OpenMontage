@@ -1,0 +1,30 @@
+{
+  "scene_id": 17,
+  "media": "photo",
+  "scene_duration_s": 9.0,
+  "narration": "A study in Nature described hexagon-shaped ones at a place called Pontours, in rock billions of years old.",
+  "visual_brief": "Pontours hexagonal cracks, close view from the 2023 release, labelled Gale",
+  "purpose": "explain",
+  "nasa_query": "Pontours hexagon cracks",
+  "candidates": [
+    {
+      "index": 0,
+      "file": "bolumler/2026-12-07-curiosity-s-field-of-honeycomb-textured-polygons-o/adaylar/scene_017/aday_0.jpg",
+      "nasa_id": "PIA25915",
+      "title": "PIA25915 Curiosity Mastcam: mud cracks at Pontours (Mars)",
+      "center": "NASA",
+      "date": "",
+      "description": "Hexagonal cracks, clay-sulfate transition",
+      "links": [
+        "https://assets.science.nasa.gov/content/dam/science/psd/photojournal/pia/pia25/pia25915/PIA25915.jpg"
+      ],
+      "full_url": "https://assets.science.nasa.gov/content/dam/science/psd/photojournal/pia/pia25/pia25915/PIA25915.jpg",
+      "media": "photo",
+      "source": "science.nasa.gov (hand-added)",
+      "credit_line": "NASA/JPL-Caltech/MSSS",
+      "page": "https://science.nasa.gov/photojournal/curiosity-views-mud-cracks-in-the-clay-sulfate-transition-region/",
+      "label": "",
+      "license": "public domain (NASA)"
+    }
+  ]
+}

@@ -550,7 +550,8 @@ def secimleri_oku(d):
 
 def buyuk_surum(c):
     """Önce arama sonucundaki linkler, sonra /asset manifesti: ~large → ~orig(jpg/png) → ~medium."""
-    sira = surumler(c.get("links", []), ("~large",))
+    sira = [c["full_url"]] if c.get("full_url") else []  # hand-added candidate (tools/kurul_ekle.py): full-size file
+    sira += surumler(c.get("links", []), ("~large",))
     try:
         j = http_json(f"{NASA}/asset/{urllib.parse.quote(c['nasa_id'])}")
         hrefs = [i["href"] for i in j.get("collection", {}).get("items", [])]

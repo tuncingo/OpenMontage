@@ -1,0 +1,69 @@
+{
+  "scene_id": 7,
+  "media": "video",
+  "scene_duration_s": 6.0,
+  "narration": "The tiles wrap around its base. But here is what makes it stranger.",
+  "visual_brief": "Colourful Mars Express style fly-over of Mars terrain, a new moving clip at the second hook",
+  "purpose": "transition",
+  "nasa_query": "Mars Express flyover Mars",
+  "candidates": [
+    {
+      "index": 0,
+      "file": "bolumler/2026-12-07-curiosity-s-field-of-honeycomb-textured-polygons-o/adaylar/scene_007/aday_0.jpg",
+      "nasa_id": "SVS-11875",
+      "title": "NASA On Air: NASA’s Curiosity Sees Blue Sunset On Mars (5/21/2015)",
+      "center": "NASA SVS",
+      "date": "2015-05-21",
+      "description": "LEAD: NASA’s Curiosity rover captured its first Mars sunset in color and indicates the sky is blue.1. This Martian sunset sequence was captured over seven minutes on April 15, 2015.2. Why is it blue?3. On Earth our sunsets are red because the molecules in the atmosphere scatter or filter out the blu",
+      "links": [
+        "https://svs.gsfc.nasa.gov/vis/a010000/a011800/a011875/WC_MarsSunset-1920-MASTER_iPad_1920x0180_print.jpg"
+      ],
+      "media": "video",
+      "source": "svs",
+      "video_url": "https://svs.gsfc.nasa.gov/vis/a010000/a011800/a011875/WC_MarsSunset-1920-MASTER_baron.mp4",
+      "duration_s": 16.0,
+      "width": 1920,
+      "height": 1080,
+      "credit_line": "NASA's Scientific Visualization Studio",
+      "page": "https://svs.gsfc.nasa.gov/11875/"
+    },
+    {
+      "index": 1,
+      "file": "bolumler/2026-12-07-curiosity-s-field-of-honeycomb-textured-polygons-o/adaylar/scene_007/aday_1.jpg",
+      "nasa_id": "SVS-11859",
+      "title": "NASA On Air: NASA Mars Rover Weather Data Bolsters Case For Salty Water (4/17/2015)",
+      "center": "NASA SVS",
+      "date": "2015-04-17",
+      "description": "LEAD: A year’s worth of weather data from Mars indicates conditions are favorable for small quantities of salty water (brine) to form at night at Gale crater.1. Mars’ soil contains perchlorate salts that can pull water vapor out of the air. On cold nights when the relative humidity is high, they pul",
+      "links": [
+        "https://svs.gsfc.nasa.gov/vis/a010000/a011800/a011859/WC-Mars-1920-MASTER_iPad_1920x0180_print.jpg"
+      ],
+      "media": "video",
+      "source": "svs",
+      "video_url": "https://svs.gsfc.nasa.gov/vis/a010000/a011800/a011859/WC-Mars-1920-MASTER_baron.mp4",
+      "duration_s": 25.0,
+      "width": 1920,
+      "height": 1080,
+      "credit_line": "NASA's Scientific Visualization Studio",
+      "page": "https://svs.gsfc.nasa.gov/11859/"
+    },
+    {
+      "index": 2,
+      "file": "bolumler/2026-12-07-curiosity-s-field-of-honeycomb-textured-polygons-o/adaylar/scene_007/aday_2.jpg",
+      "nasa_id": "PIA23179",
+      "title": "Curiosity's Proposed Path up Mount Sharp",
+      "center": "JPL",
+      "date": "2019-05-15",
+      "description": "This animation shows a proposed route for NASA's Curiosity rover, which is climbing lower Mount Sharp on Mars. The annotated version of the map labels different regions that scientists working with the rover would like to explore in coming years. A flyover video explains them in more detail. Data us",
+      "links": [
+        "https://images-assets.nasa.gov/image/PIA23179/PIA23179~medium.jpg",
+        "https://images-assets.nasa.gov/image/PIA23179/PIA23179~small.jpg",
+        "https://images-assets.nasa.gov/image/PIA23179/PIA23179~thumb.jpg",
+        "https://images-assets.nasa.gov/image/PIA23179/PIA23179~large.jpg",
+        "https://images-assets.nasa.gov/image/PIA23179/PIA23179~orig.jpg"
+      ],
+      "media": "photo",
+      "source": "nasa"
+    }
+  ]
+}

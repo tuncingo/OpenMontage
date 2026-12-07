@@ -1,0 +1,76 @@
+{
+  "scene_id": 29,
+  "media": "photo",
+  "scene_duration_s": 4.0,
+  "narration": "The team has said what it is measuring.",
+  "visual_brief": "Curiosity ChemCam instrument on the mast, real hardware photo or animation",
+  "purpose": "evidence",
+  "nasa_query": "ChemCam Curiosity mast",
+  "candidates": [
+    {
+      "index": 0,
+      "file": "bolumler/2026-12-07-curiosity-s-field-of-honeycomb-textured-polygons-o/adaylar/scene_029/aday_0.jpg",
+      "nasa_id": "PIA21251",
+      "title": "Boron in Calcium Sulfate Vein at Catabola, Mars",
+      "center": "JPL",
+      "date": "2016-12-13",
+      "description": "The highest concentration of boron measured on Mars, as of late 2016, is in this mineral vein, called \"Catabola,\" examined with the Chemistry and Camera (ChemCam) instrument on NASA's Curiosity rover on Aug, 25, 2016, during Sol 1441 of the mission. This two-part illustration shows the context of th",
+      "links": [
+        "https://images-assets.nasa.gov/image/PIA21251/PIA21251~medium.jpg",
+        "https://images-assets.nasa.gov/image/PIA21251/PIA21251~small.jpg",
+        "https://images-assets.nasa.gov/image/PIA21251/PIA21251~thumb.jpg",
+        "https://images-assets.nasa.gov/image/PIA21251/PIA21251~orig.jpg"
+      ],
+      "media": "photo",
+      "source": "nasa"
+    },
+    {
+      "index": 1,
+      "file": "bolumler/2026-12-07-curiosity-s-field-of-honeycomb-textured-polygons-o/adaylar/scene_029/aday_1.jpg",
+      "nasa_id": "PIA21252",
+      "title": "Boron, Sodium and Chlorine in Mineral Vein Diyogha, Mars",
+      "center": "JPL",
+      "date": "2016-12-13",
+      "description": "Examination of a calcium sulfate vein called \"Diyogha\" by the Chemical and Camera (ChemCam) instrument on NASA's Curiosity Mars rover found boron, sodium and chlorine. At left, an image from Curiosity's Mast Camera (Mastcam) shows the context of the pale vein in mudstone of the Murray formation on l",
+      "links": [
+        "https://images-assets.nasa.gov/image/PIA21252/PIA21252~small.jpg",
+        "https://images-assets.nasa.gov/image/PIA21252/PIA21252~thumb.jpg",
+        "https://images-assets.nasa.gov/image/PIA21252/PIA21252~orig.jpg"
+      ],
+      "media": "photo",
+      "source": "nasa"
+    },
+    {
+      "index": 2,
+      "file": "bolumler/2026-12-07-curiosity-s-field-of-honeycomb-textured-polygons-o/adaylar/scene_029/aday_2.jpg",
+      "nasa_id": "PIA20267",
+      "title": "Details on Silica-Rich Elk Target near Marias Pass",
+      "center": "JPL",
+      "date": "2015-12-17",
+      "description": "This image from the Chemistry and Camera (ChemCam) instrument on NASA's Curiosity Mars rover shows detailed texture of a rock target called \"Elk\" on Mars' Mount Sharp, revealing laminations that are present in much of the Murray Formation geological unit of lower Mount Sharp. Researchers also used C",
+      "links": [
+        "https://images-assets.nasa.gov/image/PIA20267/PIA20267~small.jpg",
+        "https://images-assets.nasa.gov/image/PIA20267/PIA20267~thumb.jpg",
+        "https://images-assets.nasa.gov/image/PIA20267/PIA20267~orig.jpg"
+      ],
+      "media": "photo",
+      "source": "nasa"
+    },
+    {
+      "index": 3,
+      "file": "bolumler/2026-12-07-curiosity-s-field-of-honeycomb-textured-polygons-o/adaylar/scene_029/aday_3.jpg",
+      "nasa_id": "PIA21133",
+      "title": "Iron-Nickel Meteorite Zapped by Mars Rover Laser",
+      "center": "JPL",
+      "date": "2016-11-02",
+      "description": "The dark, golf-ball-size object in this composite, colorized view from the Chemistry and Camera (ChemCam) instrument on NASA's Curiosity Mars rover shows a grid of shiny dots where ChemCam had fired laser pulses used for determining the chemical elements in the target's composition. The analysis con",
+      "links": [
+        "https://images-assets.nasa.gov/image/PIA21133/PIA21133~small.jpg",
+        "https://images-assets.nasa.gov/image/PIA21133/PIA21133~thumb.jpg",
+        "https://images-assets.nasa.gov/image/PIA21133/PIA21133~orig.jpg"
+      ],
+      "media": "photo",
+      "source": "nasa"
+    }
+  ]
+}

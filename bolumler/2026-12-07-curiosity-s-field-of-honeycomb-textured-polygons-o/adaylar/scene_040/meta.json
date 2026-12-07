@@ -1,0 +1,67 @@
+{
+  "scene_id": 40,
+  "media": "photo",
+  "scene_duration_s": 8.0,
+  "narration": "crisscrossed with small, evenly sized polygons, just like those found a few months earlier lower on the mountain.",
+  "visual_brief": "Curiosity image of small evenly sized polygons on new rocks, bright",
+  "purpose": "explain",
+  "nasa_query": "Curiosity small polygons rocks",
+  "candidates": [
+    {
+      "index": 0,
+      "file": "bolumler/2026-12-07-curiosity-s-field-of-honeycomb-textured-polygons-o/adaylar/scene_040/aday_0.jpg",
+      "nasa_id": "PIA21263",
+      "title": "Possible Signs of Ancient Drying in Martian Rock",
+      "center": "JPL",
+      "date": "2017-01-17",
+      "description": "A grid of small polygons on the Martian rock surface near the right edge of this view may have originated as cracks in drying mud more than 3 billion years ago. Multiple images from the Mast Camera (Mastcam) on NASA's Curiosity Mars rover were combined for this mosaic of a block called \"Squid Cove\" ",
+      "links": [
+        "https://images-assets.nasa.gov/image/PIA21263/PIA21263~medium.jpg",
+        "https://images-assets.nasa.gov/image/PIA21263/PIA21263~small.jpg",
+        "https://images-assets.nasa.gov/image/PIA21263/PIA21263~thumb.jpg",
+        "https://images-assets.nasa.gov/image/PIA21263/PIA21263~large.jpg",
+        "https://images-assets.nasa.gov/image/PIA21263/PIA21263~orig.jpg"
+      ],
+      "media": "photo",
+      "source": "nasa"
+    },
+    {
+      "index": 1,
+      "file": "bolumler/2026-12-07-curiosity-s-field-of-honeycomb-textured-polygons-o/adaylar/scene_040/aday_1.jpg",
+      "nasa_id": "msl_4932_mcam",
+      "title": "Mastcam sol 4932: polygon ridges (team blog lead image)",
+      "center": "NASA",
+      "date": "",
+      "description": "Raw Mastcam frame used on the team blog",
+      "links": [
+        "https://assets.science.nasa.gov/dynamicimage/assets/science/missions/msl/2026/curiosity-rover-updates/june/https___mars.nasa.gov_msl-raw-images_msss_04932_mcam_4932MR1095440052503252C00_DXXX.jpg"
+      ],
+      "full_url": "https://assets.science.nasa.gov/dynamicimage/assets/science/missions/msl/2026/curiosity-rover-updates/june/https___mars.nasa.gov_msl-raw-images_msss_04932_mcam_4932MR1095440052503252C00_DXXX.jpg",
+      "media": "photo",
+      "source": "science.nasa.gov (hand-added)",
+      "credit_line": "NASA/JPL-Caltech/MSSS",
+      "page": "https://science.nasa.gov/blog/curiosity-blog-sols-4934-4940-in-the-land-of-the-polygons/",
+      "label": "",
+      "license": "public domain (NASA)"
+    },
+    {
+      "index": 2,
+      "file": "bolumler/2026-12-07-curiosity-s-field-of-honeycomb-textured-polygons-o/adaylar/scene_040/aday_2.jpg",
+      "nasa_id": "msl_4861_ncam",
+      "title": "Navcam sol 4861: thousands of polygons",
+      "center": "NASA",
+      "date": "",
+      "description": "",
+      "links": [
+        "https://assets.science.nasa.gov/dynamicimage/assets/science/missions/msl/2026/curiosity-rover-updates/april/https___mars.nasa.gov_msl-raw-images_proj_msl_redops_ods_surface_sol_04861_opgs_edr_ncam_NLB_829029179EDR_F1212490NCAM00291M_.jpg"
+      ],
+      "full_url": "https://assets.science.nasa.gov/dynamicimage/assets/science/missions/msl/2026/curiosity-rover-updates/april/https___mars.nasa.gov_msl-raw-images_proj_msl_redops_ods_surface_sol_04861_opgs_edr_ncam_NLB_829029179EDR_F1212490NCAM00291M_.jpg",
+      "media": "photo",
+      "source": "science.nasa.gov (hand-added)",
+      "credit_line": "NASA/JPL-Caltech",
+      "page": "https://science.nasa.gov/blog/curiosity-blog-sols-4859-4866-one-small-crater-and-thousands-of-polygons/",
+      "label": "",
+      "license": "public domain (NASA)"
+    }
+  ]
+}

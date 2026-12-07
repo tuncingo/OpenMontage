@@ -1,0 +1,171 @@
+{
+  "scene_id": 12,
+  "media": "video",
+  "scene_duration_s": 4.0,
+  "narration": "NASA's own words are many-sided polygonal fractures.",
+  "visual_brief": "Colourful moving Mars surface clip, e.g. rover-level or flyover over layered terrain",
+  "purpose": "cutaway",
+  "nasa_query": "Mars surface rover video",
+  "candidates": [
+    {
+      "index": 0,
+      "file": "bolumler/2026-12-07-curiosity-s-field-of-honeycomb-textured-polygons-o/adaylar/scene_012/aday_0.jpg",
+      "nasa_id": "JPL-20210222-M2020f-0001-Perseverance Rover’s Descent and Touchdown on Mars",
+      "title": "Perseverance Rover’s Descent and Touchdown on Mars: Onboard Camera Views",
+      "center": "JPL",
+      "date": "2021-02-22",
+      "description": "NASA's Mars 2020 Perseverance mission captured thrilling footage of its rover landing in Mars' Jezero Crater on Feb. 18, 2021. The real footage in this video was captured by several cameras that are part of the rover's entry, descent, and landing suite. The views include a camera looking down from t",
+      "links": [
+        "https://images-assets.nasa.gov/video/JPL-20210222-M2020f-0001-Perseverance Rover’s Descent and Touchdown on Mars/JPL-20210222-M2020f-0001-Perseverance Rover’s Descent and Touchdown on Mars~large.jpg",
+        "https://images-assets.nasa.gov/video/JPL-20210222-M2020f-0001-Perseverance Rover’s Descent and Touchdown on Mars/JPL-20210222-M2020f-0001-Perseverance Rover’s Descent and Touchdown on Mars~medium.jpg",
+        "https://images-assets.nasa.gov/video/JPL-20210222-M2020f-0001-Perseverance Rover’s Descent and Touchdown on Mars/JPL-20210222-M2020f-0001-Perseverance Rover’s Descent and Touchdown on Mars~small.jpg",
+        "https://images-assets.nasa.gov/video/JPL-20210222-M2020f-0001-Perseverance Rover’s Descent and Touchdown on Mars/JPL-20210222-M2020f-0001-Perseverance Rover’s Descent and Touchdown on Mars~thumb.jpg"
+      ],
+      "media": "video",
+      "source": "nasa-video",
+      "mp4": [
+        "http://images-assets.nasa.gov/video/JPL-20210222-M2020f-0001-Perseverance Rover’s Descent and Touchdown on Mars/JPL-20210222-M2020f-0001-Perseverance Rover’s Descent and Touchdown on Mars~large.mp4",
+        "http://images-assets.nasa.gov/video/JPL-20210222-M2020f-0001-Perseverance Rover’s Descent and Touchdown on Mars/JPL-20210222-M2020f-0001-Perseverance Rover’s Descent and Touchdown on Mars~medium.mp4",
+        "http://images-assets.nasa.gov/video/JPL-20210222-M2020f-0001-Perseverance Rover’s Descent and Touchdown on Mars/JPL-20210222-M2020f-0001-Perseverance Rover’s Descent and Touchdown on Mars~mobile.mp4",
+        "http://images-assets.nasa.gov/video/JPL-20210222-M2020f-0001-Perseverance Rover’s Descent and Touchdown on Mars/JPL-20210222-M2020f-0001-Perseverance Rover’s Descent and Touchdown on Mars~small.mp4",
+        "http://images-assets.nasa.gov/video/JPL-20210222-M2020f-0001-Perseverance Rover’s Descent and Touchdown on Mars/JPL-20210222-M2020f-0001-Perseverance Rover’s Descent and Touchdown on Mars~preview.mp4",
+        "http://images-assets.nasa.gov/video/JPL-20210222-M2020f-0001-Perseverance Rover’s Descent and Touchdown on Mars/JPL-20210222-M2020f-0001-Perseverance Rover’s Descent and Touchdown on Mars~orig.mp4"
+      ],
+      "duration_s": 205.1,
+      "width": 3840,
+      "height": 2160
+    },
+    {
+      "index": 1,
+      "file": "bolumler/2026-12-07-curiosity-s-field-of-honeycomb-textured-polygons-o/adaylar/scene_012/aday_1.jpg",
+      "nasa_id": "JPL-20210222-M2020f-0003a-M2020_Audio_A_002",
+      "title": "NASA’s Perseverance Rover Microphone Captures Sounds from Mars - A",
+      "center": "JPL",
+      "date": "2021-02-22",
+      "description": "This set of sounds from the surface of Mars were recorded by the microphone on the side of NASA’s Perseverance Rover on February 20, 2021. In the first set, sounds from the rover itself dominate. In the second set, the sound was filtered to make sounds from Mars more audible. You can hear a little w",
+      "links": [
+        "https://images-assets.nasa.gov/video/JPL-20210222-M2020f-0003a-M2020_Audio_A_002/JPL-20210222-M2020f-0003a-M2020_Audio_A_002~large.jpg",
+        "https://images-assets.nasa.gov/video/JPL-20210222-M2020f-0003a-M2020_Audio_A_002/JPL-20210222-M2020f-0003a-M2020_Audio_A_002~medium.jpg",
+        "https://images-assets.nasa.gov/video/JPL-20210222-M2020f-0003a-M2020_Audio_A_002/JPL-20210222-M2020f-0003a-M2020_Audio_A_002~small.jpg",
+        "https://images-assets.nasa.gov/video/JPL-20210222-M2020f-0003a-M2020_Audio_A_002/JPL-20210222-M2020f-0003a-M2020_Audio_A_002~thumb.jpg"
+      ],
+      "media": "video",
+      "source": "nasa-video",
+      "mp4": [
+        "http://images-assets.nasa.gov/video/JPL-20210222-M2020f-0003a-M2020_Audio_A_002/JPL-20210222-M2020f-0003a-M2020_Audio_A_002~large.mp4",
+        "http://images-assets.nasa.gov/video/JPL-20210222-M2020f-0003a-M2020_Audio_A_002/JPL-20210222-M2020f-0003a-M2020_Audio_A_002~medium.mp4",
+        "http://images-assets.nasa.gov/video/JPL-20210222-M2020f-0003a-M2020_Audio_A_002/JPL-20210222-M2020f-0003a-M2020_Audio_A_002~mobile.mp4",
+        "http://images-assets.nasa.gov/video/JPL-20210222-M2020f-0003a-M2020_Audio_A_002/JPL-20210222-M2020f-0003a-M2020_Audio_A_002~small.mp4",
+        "http://images-assets.nasa.gov/video/JPL-20210222-M2020f-0003a-M2020_Audio_A_002/JPL-20210222-M2020f-0003a-M2020_Audio_A_002~preview.mp4",
+        "http://images-assets.nasa.gov/video/JPL-20210222-M2020f-0003a-M2020_Audio_A_002/JPL-20210222-M2020f-0003a-M2020_Audio_A_002~orig.mp4"
+      ],
+      "duration_s": 21.1,
+      "width": 1920,
+      "height": 1080
+    },
+    {
+      "index": 2,
+      "file": "bolumler/2026-12-07-curiosity-s-field-of-honeycomb-textured-polygons-o/adaylar/scene_012/aday_2.jpg",
+      "nasa_id": "JPL-20210222-M2020f-0003b-M2020_Audio_B_002",
+      "title": "NASA’s Perseverance Rover Microphone Captures Sounds from Mars - B",
+      "center": "JPL",
+      "date": "2021-02-22",
+      "description": "This set of sounds from the surface of Mars were recorded by the microphone on the side of NASA’s Perseverance Rover on February 20, 2021. In the first set, sounds from the rover itself dominate. In the second set, the sound was filtered to make sounds from Mars more audible. You can hear a little w",
+      "links": [
+        "https://images-assets.nasa.gov/video/JPL-20210222-M2020f-0003b-M2020_Audio_B_002/JPL-20210222-M2020f-0003b-M2020_Audio_B_002~large.jpg",
+        "https://images-assets.nasa.gov/video/JPL-20210222-M2020f-0003b-M2020_Audio_B_002/JPL-20210222-M2020f-0003b-M2020_Audio_B_002~medium.jpg",
+        "https://images-assets.nasa.gov/video/JPL-20210222-M2020f-0003b-M2020_Audio_B_002/JPL-20210222-M2020f-0003b-M2020_Audio_B_002~small.jpg",
+        "https://images-assets.nasa.gov/video/JPL-20210222-M2020f-0003b-M2020_Audio_B_002/JPL-20210222-M2020f-0003b-M2020_Audio_B_002~thumb.jpg"
+      ],
+      "media": "video",
+      "source": "nasa-video",
+      "mp4": [
+        "http://images-assets.nasa.gov/video/JPL-20210222-M2020f-0003b-M2020_Audio_B_002/JPL-20210222-M2020f-0003b-M2020_Audio_B_002~large.mp4",
+        "http://images-assets.nasa.gov/video/JPL-20210222-M2020f-0003b-M2020_Audio_B_002/JPL-20210222-M2020f-0003b-M2020_Audio_B_002~medium.mp4",
+        "http://images-assets.nasa.gov/video/JPL-20210222-M2020f-0003b-M2020_Audio_B_002/JPL-20210222-M2020f-0003b-M2020_Audio_B_002~mobile.mp4",
+        "http://images-assets.nasa.gov/video/JPL-20210222-M2020f-0003b-M2020_Audio_B_002/JPL-20210222-M2020f-0003b-M2020_Audio_B_002~small.mp4",
+        "http://images-assets.nasa.gov/video/JPL-20210222-M2020f-0003b-M2020_Audio_B_002/JPL-20210222-M2020f-0003b-M2020_Audio_B_002~preview.mp4",
+        "http://images-assets.nasa.gov/video/JPL-20210222-M2020f-0003b-M2020_Audio_B_002/JPL-20210222-M2020f-0003b-M2020_Audio_B_002~orig.mp4"
+      ],
+      "duration_s": 21.1,
+      "width": 1920,
+      "height": 1080
+    },
+    {
+      "index": 3,
+      "file": "bolumler/2026-12-07-curiosity-s-field-of-honeycomb-textured-polygons-o/adaylar/scene_012/aday_3.jpg",
+      "nasa_id": "SVS-31250",
+      "title": "Perseverance Rover's Descent and Touchdown on Mars",
+      "center": "NASA SVS",
+      "date": "2023-10-04",
+      "description": "Views of Mission Control and on Mars during Perseverance's descent || schulte-2023-egu-slide2_0015_print.jpg (1024x576) [130.5 KB] || schulte-2023-egu-slide2_0015_searchweb.png (180x320) [89.8 KB] || schulte-2023-egu-slide2_0015_thm.png (80x40) [7.2 KB] || Perseverance-landing-1080p.webm (1920x1080)",
+      "links": [
+        "https://svs.gsfc.nasa.gov/vis/a030000/a031200/a031250/schulte-2023-egu-slide2_0015_print.jpg"
+      ],
+      "media": "video",
+      "source": "svs",
+      "video_url": "https://svs.gsfc.nasa.gov/vis/a030000/a031200/a031250/Perseverance-landing-2160p.mp4",
+      "duration_s": 205.0,
+      "width": 3840,
+      "height": 2160,
+      "credit_line": "NASA's Scientific Visualization Studio",
+      "page": "https://svs.gsfc.nasa.gov/31250/"
+    },
+    {
+      "index": 4,
+      "file": "bolumler/2026-12-07-curiosity-s-field-of-honeycomb-textured-polygons-o/adaylar/scene_012/aday_4.jpg",
+      "nasa_id": "SVS-14219",
+      "title": "NASA's Mars Mission Shields Up for Tests",
+      "center": "NASA SVS",
+      "date": "2022-10-12",
+      "description": "Mars Sample Return is a multi-mission campaign designed to retrieve scientifically selected samples of rock and sediment that the Perseverance rover is collecting on the surface of Mars. Bringing those samples to Earth would allow scientist to study them using the most advance laboratory instruments",
+      "links": [
+        "https://svs.gsfc.nasa.gov/vis/a010000/a014200/a014219/14219_thumbnail.jpg"
+      ],
+      "media": "video",
+      "source": "svs",
+      "video_url": "https://svs.gsfc.nasa.gov/vis/a010000/a014200/a014219/14219_WhiteSandsTesting.mp4",
+      "duration_s": 250.5,
+      "width": 3840,
+      "height": 2160,
+      "credit_line": "NASA's Scientific Visualization Studio",
+      "page": "https://svs.gsfc.nasa.gov/14219/"
+    },
+    {
+      "index": 5,
+      "file": "bolumler/2026-12-07-curiosity-s-field-of-honeycomb-textured-polygons-o/adaylar/scene_012/aday_5.jpg",
+      "nasa_id": "NHQ202102180105",
+      "title": "NASA Mars Perseverance Live at One Times Square",
+      "center": "HQ",
+      "date": "2021-02-18",
+      "description": "A NASA Mars Rover Landing banner is seen on the One Times Square video board as NASA's Perseverance rover begins its descent towards the surface of Mars, Thursday, Feb. 18, 2021 in New York City. A key objective for Perseverance’s mission on Mars is astrobiology, including the search for signs of an",
+      "links": [
+        "https://images-assets.nasa.gov/image/NHQ202102180105/NHQ202102180105~medium.jpg",
+        "https://images-assets.nasa.gov/image/NHQ202102180105/NHQ202102180105~small.jpg",
+        "https://images-assets.nasa.gov/image/NHQ202102180105/NHQ202102180105~thumb.jpg",
+        "https://images-assets.nasa.gov/image/NHQ202102180105/NHQ202102180105~large.jpg",
+        "https://images-assets.nasa.gov/image/NHQ202102180105/NHQ202102180105~orig.jpg"
+      ],
+      "media": "photo",
+      "source": "nasa"
+    },
+    {
+      "index": 6,
+      "file": "bolumler/2026-12-07-curiosity-s-field-of-honeycomb-textured-polygons-o/adaylar/scene_012/aday_6.jpg",
+      "nasa_id": "NHQ202102180106",
+      "title": "NASA Mars Perseverance Live at One Times Square",
+      "center": "HQ",
+      "date": "2021-02-18",
+      "description": "A NASA Mars Rover Landing banner is seen on the One Times Square video board as NASA's Perseverance rover begins its descent towards the surface of Mars, Thursday, Feb. 18, 2021 in New York City. A key objective for Perseverance’s mission on Mars is astrobiology, including the search for signs of an",
+      "links": [
+        "https://images-assets.nasa.gov/image/NHQ202102180106/NHQ202102180106~medium.jpg",
+        "https://images-assets.nasa.gov/image/NHQ202102180106/NHQ202102180106~small.jpg",
+        "https://images-assets.nasa.gov/image/NHQ202102180106/NHQ202102180106~thumb.jpg",
+        "https://images-assets.nasa.gov/image/NHQ202102180106/NHQ202102180106~large.jpg",
+        "https://images-assets.nasa.gov/image/NHQ202102180106/NHQ202102180106~orig.jpg"
+      ],
+      "media": "photo",
+      "source": "nasa"
+    }
+  ]
+}

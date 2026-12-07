@@ -1,0 +1,65 @@
+{
+  "scene_id": 47,
+  "media": "video",
+  "scene_duration_s": 6.0,
+  "narration": "Maybe wet mud dried out. Maybe the ground cooled and warmed, again and again.",
+  "visual_brief": "Moving clip: Mars seasons, ice caps or sun cycle, colourful",
+  "purpose": "cutaway",
+  "nasa_query": "Mars polar ice cap",
+  "candidates": [
+    {
+      "index": 0,
+      "file": "bolumler/2026-12-07-curiosity-s-field-of-honeycomb-textured-polygons-o/adaylar/scene_047/aday_0.jpg",
+      "nasa_id": "SVS-31044",
+      "title": "Hubble Observations of the Red Planet",
+      "center": "NASA SVS",
+      "date": "2019-06-17",
+      "description": "Over the decades of its mission, the Hubble Space Telescope has observed our closest planetary neighbor, Mars, documenting its seasons, terrain, and storms. Hubble’s work complements that of spacecraft and lander missions to the Red Planet, making Mars the most observed world other than Earth. || ST",
+      "links": [
+        "https://svs.gsfc.nasa.gov/vis/a030000/a031000/a031044/STScI-H-MARS_hyperwall_print.jpg"
+      ],
+      "media": "video",
+      "source": "svs",
+      "video_url": "https://svs.gsfc.nasa.gov/vis/a030000/a031000/a031044/STScI-H-MARS_hyperwall-3840x2160.mp4",
+      "duration_s": 106.7,
+      "width": 3840,
+      "height": 2160,
+      "credit_line": "NASA's Scientific Visualization Studio",
+      "page": "https://svs.gsfc.nasa.gov/31044/"
+    },
+    {
+      "index": 1,
+      "file": "bolumler/2026-12-07-curiosity-s-field-of-honeycomb-textured-polygons-o/adaylar/scene_047/aday_1.jpg",
+      "nasa_id": "PIA01247",
+      "title": "Seasonal Changes in Mars North Polar Ice Cap",
+      "center": "JPL",
+      "date": "1998-05-02",
+      "description": "Seasonal Changes in Mars North Polar Ice Cap",
+      "links": [
+        "https://images-assets.nasa.gov/image/PIA01247/PIA01247~medium.jpg",
+        "https://images-assets.nasa.gov/image/PIA01247/PIA01247~small.jpg",
+        "https://images-assets.nasa.gov/image/PIA01247/PIA01247~thumb.jpg",
+        "https://images-assets.nasa.gov/image/PIA01247/PIA01247~large.jpg",
+        "https://images-assets.nasa.gov/image/PIA01247/PIA01247~orig.jpg"
+      ],
+      "media": "photo",
+      "source": "nasa"
+    },
+    {
+      "index": 2,
+      "file": "bolumler/2026-12-07-curiosity-s-field-of-honeycomb-textured-polygons-o/adaylar/scene_047/aday_2.jpg",
+      "nasa_id": "PIA10651",
+      "title": "How Thick is the North Polar Ice Cap on Mars?",
+      "center": "JPL",
+      "date": "2008-05-15",
+      "description": "How Thick is the North Polar Ice Cap on Mars?",
+      "links": [
+        "https://images-assets.nasa.gov/image/PIA10651/PIA10651~small.jpg",
+        "https://images-assets.nasa.gov/image/PIA10651/PIA10651~thumb.jpg",
+        "https://images-assets.nasa.gov/image/PIA10651/PIA10651~orig.jpg"
+      ],
+      "media": "photo",
+      "source": "nasa"
+    }
+  ]
+}

@@ -1,0 +1,80 @@
+{
+  "scene_id": 28,
+  "media": "photo",
+  "scene_duration_s": 5.0,
+  "narration": "Now the real question. How do you tell them apart?",
+  "visual_brief": "Curiosity self-portrait selfie with Mount Sharp, bright and sharp",
+  "purpose": "transition",
+  "nasa_query": "Curiosity self portrait",
+  "candidates": [
+    {
+      "index": 0,
+      "file": "bolumler/2026-12-07-curiosity-s-field-of-honeycomb-textured-polygons-o/adaylar/scene_028/aday_0.jpg",
+      "nasa_id": "PIA20602",
+      "title": "Curiosity Self-Portrait at Okoruso Drill Hole",
+      "center": "JPL",
+      "date": "2016-06-13",
+      "description": "This self-portrait of NASA's Curiosity Mars rover shows the vehicle at a drilled sample site called \"Okoruso,\" on the \"Naukluft Plateau\" of lower Mount Sharp. The scene combines multiple images taken with the rover's Mars Hand Lens Imager (MAHLI) on May 11, 2016, during the 1,338th Martian day, or s",
+      "links": [
+        "https://images-assets.nasa.gov/image/PIA20602/PIA20602~medium.jpg",
+        "https://images-assets.nasa.gov/image/PIA20602/PIA20602~small.jpg",
+        "https://images-assets.nasa.gov/image/PIA20602/PIA20602~thumb.jpg",
+        "https://images-assets.nasa.gov/image/PIA20602/PIA20602~large.jpg",
+        "https://images-assets.nasa.gov/image/PIA20602/PIA20602~orig.jpg"
+      ],
+      "media": "photo",
+      "source": "nasa"
+    },
+    {
+      "index": 1,
+      "file": "bolumler/2026-12-07-curiosity-s-field-of-honeycomb-textured-polygons-o/adaylar/scene_028/aday_1.jpg",
+      "nasa_id": "PIA16458",
+      "title": "Self-Portrait of Curiosity Stunt Double",
+      "center": "JPL",
+      "date": "2012-12-11",
+      "description": "Camera and robotic-arm maneuvers for taking a self-portrait of the NASA Curiosity rover on Mars were checked first, at NASA Jet Propulsion Laboratory in Pasadena, Calif., using the main test rover for the Curiosity.",
+      "links": [
+        "https://images-assets.nasa.gov/image/PIA16458/PIA16458~medium.jpg",
+        "https://images-assets.nasa.gov/image/PIA16458/PIA16458~small.jpg",
+        "https://images-assets.nasa.gov/image/PIA16458/PIA16458~thumb.jpg",
+        "https://images-assets.nasa.gov/image/PIA16458/PIA16458~large.jpg",
+        "https://images-assets.nasa.gov/image/PIA16458/PIA16458~orig.jpg"
+      ],
+      "media": "photo",
+      "source": "nasa"
+    },
+    {
+      "index": 2,
+      "file": "bolumler/2026-12-07-curiosity-s-field-of-honeycomb-textured-polygons-o/adaylar/scene_028/aday_2.jpg",
+      "nasa_id": "PIA20603",
+      "title": "Curiosity Self-Portrait at Okoruso Drill Hole",
+      "center": "JPL",
+      "date": "2016-06-13",
+      "description": "This self-portrait of NASA Curiosity Mars rover shows the vehicle at a drilled sample site called Okoruso, on the Naukluft Plateau of lower Mount Sharp.",
+      "links": [
+        "https://images-assets.nasa.gov/image/PIA20603/PIA20603~medium.jpg",
+        "https://images-assets.nasa.gov/image/PIA20603/PIA20603~small.jpg",
+        "https://images-assets.nasa.gov/image/PIA20603/PIA20603~thumb.jpg",
+        "https://images-assets.nasa.gov/image/PIA20603/PIA20603~large.jpg",
+        "https://images-assets.nasa.gov/image/PIA20603/PIA20603~orig.jpg"
+      ],
+      "media": "photo",
+      "source": "nasa"
+    },
+    {
+      "index": 3,
+      "file": "bolumler/2026-12-07-curiosity-s-field-of-honeycomb-textured-polygons-o/adaylar/scene_028/aday_3.jpg",
+      "nasa_id": "PIA16238",
+      "title": "Preliminary Self-Portrait of Curiosity by Rover Arm Camera",
+      "center": "JPL",
+      "date": "2012-11-01",
+      "description": "NASA Curiosity rover used the Mars Hand Lens Imager MAHLI to capture the set of thumbnail images stitched together to create this full-color self-portrait.",
+      "links": [
+        "https://images-assets.nasa.gov/image/PIA16238/PIA16238~thumb.jpg",
+        "https://images-assets.nasa.gov/image/PIA16238/PIA16238~orig.jpg"
+      ],
+      "media": "photo",
+      "source": "nasa"
+    }
+  ]
+}

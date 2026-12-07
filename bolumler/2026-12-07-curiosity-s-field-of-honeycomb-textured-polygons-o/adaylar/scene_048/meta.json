@@ -1,0 +1,82 @@
+{
+  "scene_id": 48,
+  "media": "photo",
+  "scene_duration_s": 5.0,
+  "narration": "Maybe it was pressure, or chemistry. Maybe it was several at once.",
+  "visual_brief": "Perseverance Mastcam-Z Jezero panorama, bright, colourful",
+  "purpose": "cutaway",
+  "nasa_query": "Perseverance Jezero panorama",
+  "candidates": [
+    {
+      "index": 0,
+      "file": "bolumler/2026-12-07-curiosity-s-field-of-honeycomb-textured-polygons-o/adaylar/scene_048/aday_0.jpg",
+      "nasa_id": "PIA24264",
+      "title": "Mastcam-Z's First 360-Degree Panorama",
+      "center": "JPL",
+      "date": "2021-02-24",
+      "description": "This is the first 360-degree panorama taken by Mastcam-Z, a zoomable pair of cameras aboard NASA's Perseverance Mars rover. The panorama was stitched together on Earth from 142 individual images taken on Sol 3, the third Martian day of the mission (Feb. 21, 2021). Annotated versions of this panorama",
+      "links": [
+        "https://images-assets.nasa.gov/image/PIA24264/PIA24264~medium.jpg",
+        "https://images-assets.nasa.gov/image/PIA24264/PIA24264~small.jpg",
+        "https://images-assets.nasa.gov/image/PIA24264/PIA24264~thumb.jpg",
+        "https://images-assets.nasa.gov/image/PIA24264/PIA24264~large.jpg",
+        "https://images-assets.nasa.gov/image/PIA24264/PIA24264~orig.jpg"
+      ],
+      "media": "photo",
+      "source": "nasa"
+    },
+    {
+      "index": 1,
+      "file": "bolumler/2026-12-07-curiosity-s-field-of-honeycomb-textured-polygons-o/adaylar/scene_048/aday_1.jpg",
+      "nasa_id": "PIA25212",
+      "title": "Jezero Crater's Delta Is Getting Closer",
+      "center": "JPL",
+      "date": "2022-04-19",
+      "description": "NASA's Perseverance Mars rover looks out at the expanse of Jezero Crater's river delta on April 11, 2022, the 406th Martian day, or sol, of the mission. This panorama is made up of 64 individual images from the rover's Mastcam-Z camera system and stitched together after the files were sent back from",
+      "links": [
+        "https://images-assets.nasa.gov/image/PIA25212/PIA25212~medium.jpg",
+        "https://images-assets.nasa.gov/image/PIA25212/PIA25212~small.jpg",
+        "https://images-assets.nasa.gov/image/PIA25212/PIA25212~thumb.jpg",
+        "https://images-assets.nasa.gov/image/PIA25212/PIA25212~large.jpg",
+        "https://images-assets.nasa.gov/image/PIA25212/PIA25212~orig.jpg"
+      ],
+      "media": "photo",
+      "source": "nasa"
+    },
+    {
+      "index": 2,
+      "file": "bolumler/2026-12-07-curiosity-s-field-of-honeycomb-textured-polygons-o/adaylar/scene_048/aday_2.jpg",
+      "nasa_id": "PIA24921",
+      "title": "Detailed Panorama of Mars' Jezero Crater Delta",
+      "center": "JPL",
+      "date": "2022-09-14",
+      "description": "Intriguing Martian rocks surround NASA's Perseverance rover in this panorama showing an ancient river delta, made from images captured by the Mastcam-Z camera system. This 2.5-billion-pixel mosaic, which combines 1,118 individual frames, is the most detailed landscape panorama ever returned from Mar",
+      "links": [
+        "https://images-assets.nasa.gov/image/PIA24921/PIA24921~medium.jpg",
+        "https://images-assets.nasa.gov/image/PIA24921/PIA24921~small.jpg",
+        "https://images-assets.nasa.gov/image/PIA24921/PIA24921~thumb.jpg",
+        "https://images-assets.nasa.gov/image/PIA24921/PIA24921~large.jpg",
+        "https://images-assets.nasa.gov/image/PIA24921/PIA24921~orig.jpg"
+      ],
+      "media": "photo",
+      "source": "nasa"
+    },
+    {
+      "index": 3,
+      "file": "bolumler/2026-12-07-curiosity-s-field-of-honeycomb-textured-polygons-o/adaylar/scene_048/aday_3.jpg",
+      "nasa_id": "PIA26473",
+      "title": "Perseverance Views 'Pico Turquino Hills'",
+      "center": "JPL",
+      "date": "2024-12-12",
+      "description": "NASA's Perseverance Mars Rover used its Mastcam-Z camera system to capture this panorama of a location nicknamed \"Pico Turquino Hills\" on Oct. 22, 2024, the 1,306th Martian day, or sol, of the mission. This area is located on the rim of Jezero Crater. Perseverance landed on the crater's floor on Feb",
+      "links": [
+        "https://images-assets.nasa.gov/image/PIA26473/PIA26473~medium.jpg",
+        "https://images-assets.nasa.gov/image/PIA26473/PIA26473~small.jpg",
+        "https://images-assets.nasa.gov/image/PIA26473/PIA26473~thumb.jpg",
+        "https://images-assets.nasa.gov/image/PIA26473/PIA26473~orig.jpg"
+      ],
+      "media": "photo",
+      "source": "nasa"
+    }
+  ]
+}

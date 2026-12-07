@@ -1,0 +1,43 @@
+{
+  "scene_id": 13,
+  "media": "video",
+  "scene_duration_s": 8.0,
+  "narration": "By April, a team blog was already reporting thousands of these polygons on rocks along the route.",
+  "visual_brief": "Curiosity traverse map or animation over Gale crater / Mount Sharp showing the route",
+  "purpose": "explain",
+  "nasa_query": "Curiosity traverse Mount Sharp",
+  "candidates": [
+    {
+      "index": 0,
+      "file": "bolumler/2026-12-07-curiosity-s-field-of-honeycomb-textured-polygons-o/adaylar/scene_013/aday_0.jpg",
+      "nasa_id": "PIA23041",
+      "title": "A Mars Buggy and a Moon Buggy",
+      "center": "JPL",
+      "date": "2019-01-31",
+      "description": "Side-by-side images depict NASA's Curiosity rover (left) and a moon buggy driven during the Apollo 16 mission. Moon buggies were used during the Apollo missions to carry astronauts, lunar samples and equipment. During the Apollo 17 mission, that equipment included the Traverse Gravimeter Experiment ",
+      "links": [
+        "https://images-assets.nasa.gov/image/PIA23041/PIA23041~small.jpg",
+        "https://images-assets.nasa.gov/image/PIA23041/PIA23041~thumb.jpg",
+        "https://images-assets.nasa.gov/image/PIA23041/PIA23041~orig.jpg"
+      ],
+      "media": "photo",
+      "source": "nasa"
+    },
+    {
+      "index": 1,
+      "file": "bolumler/2026-12-07-curiosity-s-field-of-honeycomb-textured-polygons-o/adaylar/scene_013/aday_1.jpg",
+      "nasa_id": "PIA21256",
+      "title": "Color Variations on Mount Sharp, Mars White Balanced",
+      "center": "JPL",
+      "date": "2016-12-13",
+      "description": "The foreground of this scene from the Mast Camera (Mastcam) on NASA's Curiosity Mars rover shows purple-hued rocks near the rover's late-2016 location on lower Mount Sharp. The scene's middle distance includes higher layers that are future destinations for the mission. Variations in color of the roc",
+      "links": [
+        "https://images-assets.nasa.gov/image/PIA21256/PIA21256~small.jpg",
+        "https://images-assets.nasa.gov/image/PIA21256/PIA21256~thumb.jpg",
+        "https://images-assets.nasa.gov/image/PIA21256/PIA21256~orig.jpg"
+      ],
+      "media": "photo",
+      "source": "nasa"
+    }
+  ]
+}

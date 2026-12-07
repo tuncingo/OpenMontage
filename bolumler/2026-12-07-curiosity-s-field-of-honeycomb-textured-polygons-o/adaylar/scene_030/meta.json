@@ -1,0 +1,45 @@
+{
+  "scene_id": 30,
+  "media": "video",
+  "scene_duration_s": 9.0,
+  "narration": "Curiosity's chemistry instruments have been aimed at the raised ridges and at the centres of the polygons, to see whether they differ.",
+  "visual_brief": "ChemCam laser shot on a rock, RMI close-up or laser animation, then ridges versus centres",
+  "purpose": "explain",
+  "nasa_query": "Curiosity ChemCam laser",
+  "candidates": [
+    {
+      "index": 0,
+      "file": "bolumler/2026-12-07-curiosity-s-field-of-honeycomb-textured-polygons-o/adaylar/scene_030/aday_0.jpg",
+      "nasa_id": "PIA16072",
+      "title": "Curiosity First Rock Star",
+      "center": "JPL",
+      "date": "2012-08-17",
+      "description": "This mosaic image shows the first target NASA Curiosity rover aims to zap ChemCam instrument. ChemCam will be firing a laser at this rock, provisionally named N165, and analyzing the glowing, ionized gas, called plasma, that the laser excites.",
+      "links": [
+        "https://images-assets.nasa.gov/image/PIA16072/PIA16072~medium.jpg",
+        "https://images-assets.nasa.gov/image/PIA16072/PIA16072~small.jpg",
+        "https://images-assets.nasa.gov/image/PIA16072/PIA16072~thumb.jpg",
+        "https://images-assets.nasa.gov/image/PIA16072/PIA16072~large.jpg",
+        "https://images-assets.nasa.gov/image/PIA16072/PIA16072~orig.jpg"
+      ],
+      "media": "photo",
+      "source": "nasa"
+    },
+    {
+      "index": 1,
+      "file": "bolumler/2026-12-07-curiosity-s-field-of-honeycomb-textured-polygons-o/adaylar/scene_030/aday_1.jpg",
+      "nasa_id": "PIA15103",
+      "title": "Schematic of Laser-Induced Breakdown Spectroscopy",
+      "center": "JPL",
+      "date": "2011-11-28",
+      "description": "This image illustrates the principals of a technique called laser-induced breakdown spectroscopy, which the Chemistry and Camera ChemCam instrument onboard NASA rover, Curiosity, will use on Mars.",
+      "links": [
+        "https://images-assets.nasa.gov/image/PIA15103/PIA15103~small.jpg",
+        "https://images-assets.nasa.gov/image/PIA15103/PIA15103~thumb.jpg",
+        "https://images-assets.nasa.gov/image/PIA15103/PIA15103~orig.jpg"
+      ],
+      "media": "photo",
+      "source": "nasa"
+    }
+  ]
+}

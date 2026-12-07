@@ -1,0 +1,51 @@
+{
+  "scene_id": 33,
+  "media": "video",
+  "scene_duration_s": 6.0,
+  "narration": "That alone would not prove drying. But it would narrow the field.",
+  "visual_brief": "Colourful Mars canyon flyover (Valles Marineris), moving",
+  "purpose": "cutaway",
+  "nasa_query": "Valles Marineris flyover",
+  "candidates": [
+    {
+      "index": 0,
+      "file": "bolumler/2026-12-07-curiosity-s-field-of-honeycomb-textured-polygons-o/adaylar/scene_033/aday_0.jpg",
+      "nasa_id": "SVS-12181",
+      "title": "Mars Gravity Map",
+      "center": "NASA SVS",
+      "date": "2016-03-22",
+      "description": "Scientists have used small fluctuations in the orbits of three NASA spacecraft to map the gravity field of Mars. || c-1024.jpg (1024x576) [238.0 KB] || c-1280.jpg (1280x720) [324.9 KB] || c-1920.jpg (1920x1080) [504.9 KB] || c-1024_print.jpg (1024x576) [251.2 KB] || c-1024_searchweb.png (320x180) [9",
+      "links": [
+        "https://svs.gsfc.nasa.gov/vis/a010000/a012100/a012181/c-1024_print.jpg"
+      ],
+      "media": "video",
+      "source": "svs",
+      "video_url": "https://svs.gsfc.nasa.gov/vis/a010000/a012100/a012181/4436-1920viz4-MASTER_VX-335932_high.mp4",
+      "duration_s": 73.8,
+      "width": 960,
+      "height": 540,
+      "credit_line": "NASA's Scientific Visualization Studio",
+      "page": "https://svs.gsfc.nasa.gov/12181/"
+    },
+    {
+      "index": 1,
+      "file": "bolumler/2026-12-07-curiosity-s-field-of-honeycomb-textured-polygons-o/adaylar/scene_033/aday_1.jpg",
+      "nasa_id": "SVS-3896",
+      "title": "Mars Roll",
+      "center": "NASA SVS",
+      "date": "2011-12-28",
+      "description": "A redux of entry #2455 using MGS/MOLA data for the Martian topography and MGS/MOC for the Martian surface color. The animation rolls Mars to show major features of the Martian topography. Major features depicted include: Olympus Mons, Valles Marineris, Hellas Basin, and the Martian North and South P",
+      "links": [
+        "https://svs.gsfc.nasa.gov/vis/a000000/a003800/a003896/mars.0000.jpg"
+      ],
+      "media": "video",
+      "source": "svs",
+      "video_url": "https://svs.gsfc.nasa.gov/vis/a000000/a003800/a003896/mars_lite_1080p.mp4",
+      "duration_s": 40.0,
+      "width": 1920,
+      "height": 1080,
+      "credit_line": "NASA's Scientific Visualization Studio",
+      "page": "https://svs.gsfc.nasa.gov/3896/"
+    }
+  ]
+}

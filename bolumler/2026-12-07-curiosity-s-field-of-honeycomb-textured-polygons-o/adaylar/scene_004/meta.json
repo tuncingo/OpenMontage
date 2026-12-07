@@ -1,0 +1,28 @@
+{
+  "scene_id": 4,
+  "media": "photo",
+  "scene_duration_s": 6.0,
+  "narration": "Each tile is about the width of a golf ball to a tennis ball.",
+  "visual_brief": "Bright, colourful scale graphic (golf ball and tennis ball against a tile) on a bright ground, labelled Illustration; graphics scene, real Mastcam tile crop as backdrop",
+  "purpose": "explain",
+  "nasa_query": "Curiosity MAHLI rock closeup",
+  "candidates": [
+    {
+      "index": 0,
+      "file": "bolumler/2026-12-07-curiosity-s-field-of-honeycomb-textured-polygons-o/adaylar/scene_004/aday_0.jpg",
+      "nasa_id": "hubble-finds-a-little-gem_20185002499_o",
+      "title": "Little gem",
+      "center": "GSFC",
+      "date": "2015-08-03",
+      "description": "This colourful bubble is a planetary nebula called NGC 6818, also known as the Little Gem Nebula. It is located in the constellation of Sagittarius (The Archer), roughly 6000 light-years away from us. The rich glow of the cloud is just over half a light-year across — humongous compared to its tiny c",
+      "links": [
+        "https://images-assets.nasa.gov/image/hubble-finds-a-little-gem_20185002499_o/hubble-finds-a-little-gem_20185002499_o~medium.jpg",
+        "https://images-assets.nasa.gov/image/hubble-finds-a-little-gem_20185002499_o/hubble-finds-a-little-gem_20185002499_o~small.jpg",
+        "https://images-assets.nasa.gov/image/hubble-finds-a-little-gem_20185002499_o/hubble-finds-a-little-gem_20185002499_o~thumb.jpg",
+        "https://images-assets.nasa.gov/image/hubble-finds-a-little-gem_20185002499_o/hubble-finds-a-little-gem_20185002499_o~orig.jpg"
+      ],
+      "media": "photo",
+      "source": "nasa"
+    }
+  ]
+}

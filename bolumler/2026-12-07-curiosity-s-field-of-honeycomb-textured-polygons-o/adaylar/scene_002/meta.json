@@ -1,0 +1,69 @@
+{
+  "scene_id": 2,
+  "media": "video",
+  "scene_duration_s": 5.0,
+  "narration": "On Mars. And nobody can yet say how it got there.",
+  "visual_brief": "Colourful rotating Mars globe or Gale crater flyover animation, new clip after the hook",
+  "purpose": "cutaway",
+  "nasa_query": "Mars rotating globe",
+  "candidates": [
+    {
+      "index": 0,
+      "file": "bolumler/2026-12-07-curiosity-s-field-of-honeycomb-textured-polygons-o/adaylar/scene_002/aday_0.jpg",
+      "nasa_id": "SVS-31343",
+      "title": "Curiosity Mars rover panoramas",
+      "center": "NASA SVS",
+      "date": "2025-05-01",
+      "description": "Animated zoom and pans of two Curiosity Mars rover panoramas from February 7, 2025 and March 9, 2025.",
+      "links": [
+        "https://svs.gsfc.nasa.gov/vis/a030000/a031300/a031343/mars_PIA26551_zoom_and_pan_1920x1080.jpg"
+      ],
+      "media": "video",
+      "source": "svs",
+      "video_url": "https://svs.gsfc.nasa.gov/vis/a030000/a031300/a031343/mars_PIA26551_zoom_and_pan_1080p30.mp4",
+      "duration_s": 60.0,
+      "width": 1920,
+      "height": 1080,
+      "credit_line": "NASA's Scientific Visualization Studio",
+      "page": "https://svs.gsfc.nasa.gov/31343/"
+    },
+    {
+      "index": 1,
+      "file": "bolumler/2026-12-07-curiosity-s-field-of-honeycomb-textured-polygons-o/adaylar/scene_002/aday_1.jpg",
+      "nasa_id": "SVS-11148",
+      "title": "Road Trip",
+      "center": "NASA SVS",
+      "date": "2012-12-25",
+      "description": "The Curiosity rover's main destination is Mount Sharp and its intriguing rock layers. But before heading there, the rover took a road trip east to check out Glenelg, an area where three types of Martian terrain come together. Along the way, Curiosity made several stops, especially at Rocknest, where",
+      "links": [
+        "https://svs.gsfc.nasa.gov/vis/a010000/a011100/a011148/self-portrait_576.jpg"
+      ],
+      "media": "video",
+      "source": "svs",
+      "video_url": "https://svs.gsfc.nasa.gov/vis/a010000/a011100/a011148/Curiosity_Landing_540-MASTER_high.mp4",
+      "duration_s": 184.8,
+      "width": 960,
+      "height": 540,
+      "credit_line": "NASA's Scientific Visualization Studio",
+      "page": "https://svs.gsfc.nasa.gov/11148/"
+    },
+    {
+      "index": 2,
+      "file": "bolumler/2026-12-07-curiosity-s-field-of-honeycomb-textured-polygons-o/adaylar/scene_002/aday_2.jpg",
+      "nasa_id": "KSC-20220820-PH-RNB01_0036",
+      "title": "JPSS-2 Spacecraft Uncrating and Lift to Vertical",
+      "center": "KSC",
+      "date": "2022-08-20",
+      "description": "NASA and the National Oceanic and Atmospheric Administration's Joint Polar Satellite System-2 (JPSS-2) satellite is rotated to a vertical position after it was removed from its shipping container inside the airlock of the Astrotech processing facility on Aug. 20, 2022, at Vandenberg Space Force Base",
+      "links": [
+        "https://images-assets.nasa.gov/image/KSC-20220820-PH-RNB01_0036/KSC-20220820-PH-RNB01_0036~medium.jpg",
+        "https://images-assets.nasa.gov/image/KSC-20220820-PH-RNB01_0036/KSC-20220820-PH-RNB01_0036~small.jpg",
+        "https://images-assets.nasa.gov/image/KSC-20220820-PH-RNB01_0036/KSC-20220820-PH-RNB01_0036~thumb.jpg",
+        "https://images-assets.nasa.gov/image/KSC-20220820-PH-RNB01_0036/KSC-20220820-PH-RNB01_0036~large.jpg",
+        "https://images-assets.nasa.gov/image/KSC-20220820-PH-RNB01_0036/KSC-20220820-PH-RNB01_0036~orig.jpg"
+      ],
+      "media": "photo",
+      "source": "nasa"
+    }
+  ]
+}

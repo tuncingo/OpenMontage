@@ -1,0 +1,150 @@
+{
+  "scene_id": 23,
+  "media": "photo",
+  "scene_duration_s": 8.0,
+  "narration": "Those are tens to hundreds of times wider than these tiles, so that is an analogy only.",
+  "visual_brief": "Phoenix lander view of polygonal ground at the Martian arctic, or another HiRISE polygon scene, different from scene 22",
+  "purpose": "explain",
+  "nasa_query": "Phoenix lander polygons",
+  "candidates": [
+    {
+      "index": 0,
+      "file": "bolumler/2026-12-07-curiosity-s-field-of-honeycomb-textured-polygons-o/adaylar/scene_023/aday_0.jpg",
+      "nasa_id": "PIA10792",
+      "title": "Animation of Panorama of Phoenix Landing Area Looking Southeast",
+      "center": "JPL",
+      "date": "2008-06-13",
+      "description": "This panorama looks to the southeast and shows rocks casting shadows, polygons on the surface and as the image looks to the horizon, NASA Phoenix Mars Lander backshell gleams in the distance.",
+      "links": [
+        "https://images-assets.nasa.gov/image/PIA10792/PIA10792~thumb.jpg",
+        "https://images-assets.nasa.gov/image/PIA10792/PIA10792~orig.jpg"
+      ],
+      "media": "photo",
+      "source": "nasa"
+    },
+    {
+      "index": 1,
+      "file": "bolumler/2026-12-07-curiosity-s-field-of-honeycomb-textured-polygons-o/adaylar/scene_023/aday_1.jpg",
+      "nasa_id": "PIA10713",
+      "title": "Color view to Northwest of Phoenix",
+      "center": "JPL",
+      "date": "2008-05-28",
+      "description": "This approximate color view was obtained on sol 2 by the Surface Stereo Imager SSI on board NASA Mars Phoenix lander. The view is toward the northwest, showing polygonal terrain near the lander and out to the horizon.",
+      "links": [
+        "https://images-assets.nasa.gov/image/PIA10713/PIA10713~medium.jpg",
+        "https://images-assets.nasa.gov/image/PIA10713/PIA10713~small.jpg",
+        "https://images-assets.nasa.gov/image/PIA10713/PIA10713~thumb.jpg",
+        "https://images-assets.nasa.gov/image/PIA10713/PIA10713~large.jpg",
+        "https://images-assets.nasa.gov/image/PIA10713/PIA10713~orig.jpg"
+      ],
+      "media": "photo",
+      "source": "nasa"
+    },
+    {
+      "index": 2,
+      "file": "bolumler/2026-12-07-curiosity-s-field-of-honeycomb-textured-polygons-o/adaylar/scene_023/aday_2.jpg",
+      "nasa_id": "PIA11007",
+      "title": "Full-Circle Color Panorama of Phoenix Landing Site on Northern Mars",
+      "center": "JPL",
+      "date": "2008-08-04",
+      "description": "The full-circle panorama in approximately true color taken by NASA Phoenix Mars Lander shows the polygonal patterning of ground at the landing area, similar to patterns in permafrost areas on Earth.",
+      "links": [
+        "https://images-assets.nasa.gov/image/PIA11007/PIA11007~thumb.jpg",
+        "https://images-assets.nasa.gov/image/PIA11007/PIA11007~orig.jpg"
+      ],
+      "media": "photo",
+      "source": "nasa"
+    },
+    {
+      "index": 3,
+      "file": "bolumler/2026-12-07-curiosity-s-field-of-honeycomb-textured-polygons-o/adaylar/scene_023/aday_3.jpg",
+      "nasa_id": "PIA09702",
+      "title": "Terrain Type for Phoenix Landing",
+      "center": "JPL",
+      "date": "2007-07-09",
+      "description": "This view shows the texture of the ground in the area that was favored as a landing site for NASA Phoenix Mars Lander mission. The pattern resembles permafrost terrain on Earth, where cycles of thawing and freezing cause cracking into polygon shapes.",
+      "links": [
+        "https://images-assets.nasa.gov/image/PIA09702/PIA09702~thumb.jpg",
+        "https://images-assets.nasa.gov/image/PIA09702/PIA09702~orig.jpg"
+      ],
+      "media": "photo",
+      "source": "nasa"
+    },
+    {
+      "index": 4,
+      "file": "bolumler/2026-12-07-curiosity-s-field-of-honeycomb-textured-polygons-o/adaylar/scene_023/aday_4.jpg",
+      "nasa_id": "PIA26044",
+      "title": "PIA26044 HiRISE: ice-exposing crater surrounded by polygon terrain (metre-scale)",
+      "center": "NASA",
+      "date": "",
+      "description": "",
+      "links": [
+        "https://assets.science.nasa.gov/dynamicimage/assets/science/psd/photojournal/pia/pia26/pia26044/PIA26044.jpg"
+      ],
+      "full_url": "https://assets.science.nasa.gov/dynamicimage/assets/science/psd/photojournal/pia/pia26/pia26044/PIA26044.jpg",
+      "media": "photo",
+      "source": "science.nasa.gov (hand-added)",
+      "credit_line": "NASA/JPL-Caltech/University of Arizona",
+      "page": "https://science.nasa.gov/photojournal/ice-exposing-impact-crater-surrounded-by-polygon-terrain/",
+      "label": "",
+      "license": "public domain (NASA)"
+    },
+    {
+      "index": 5,
+      "file": "bolumler/2026-12-07-curiosity-s-field-of-honeycomb-textured-polygons-o/adaylar/scene_023/aday_5.jpg",
+      "nasa_id": "PIA25357",
+      "title": "PIA25357 HiRISE: spring fans and polygons",
+      "center": "NASA",
+      "date": "",
+      "description": "",
+      "links": [
+        "https://assets.science.nasa.gov/content/dam/science/psd/photojournal/pia/pia25/pia25357/PIA25357.jpg"
+      ],
+      "full_url": "https://assets.science.nasa.gov/content/dam/science/psd/photojournal/pia/pia25/pia25357/PIA25357.jpg",
+      "media": "photo",
+      "source": "science.nasa.gov (hand-added)",
+      "credit_line": "NASA/JPL-Caltech/University of Arizona",
+      "page": "https://science.nasa.gov/photojournal/spring-fans-and-polygons/",
+      "label": "",
+      "license": "public domain (NASA)"
+    },
+    {
+      "index": 6,
+      "file": "bolumler/2026-12-07-curiosity-s-field-of-honeycomb-textured-polygons-o/adaylar/scene_023/aday_6.jpg",
+      "nasa_id": "PIA23581",
+      "title": "PIA23581 HiRISE: polygonal patterns highlighted by frost",
+      "center": "NASA",
+      "date": "",
+      "description": "",
+      "links": [
+        "https://assets.science.nasa.gov/content/dam/science/psd/photojournal/pia/pia23/pia23581/PIA23581.jpg"
+      ],
+      "full_url": "https://assets.science.nasa.gov/content/dam/science/psd/photojournal/pia/pia23/pia23581/PIA23581.jpg",
+      "media": "photo",
+      "source": "science.nasa.gov (hand-added)",
+      "credit_line": "NASA/JPL-Caltech/University of Arizona",
+      "page": "https://science.nasa.gov/photojournal/polygonal-patterns-highlighted-by-frost/",
+      "label": "",
+      "license": "public domain (NASA)"
+    },
+    {
+      "index": 7,
+      "file": "bolumler/2026-12-07-curiosity-s-field-of-honeycomb-textured-polygons-o/adaylar/scene_023/aday_7.jpg",
+      "nasa_id": "PIA24385",
+      "title": "PIA24385 On Frozen Ground (Mars)",
+      "center": "NASA",
+      "date": "",
+      "description": "",
+      "links": [
+        "https://assets.science.nasa.gov/content/dam/science/psd/photojournal/pia/pia24/pia24385/PIA24385.jpg"
+      ],
+      "full_url": "https://assets.science.nasa.gov/content/dam/science/psd/photojournal/pia/pia24/pia24385/PIA24385.jpg",
+      "media": "photo",
+      "source": "science.nasa.gov (hand-added)",
+      "credit_line": "NASA/JPL-Caltech/University of Arizona",
+      "page": "https://science.nasa.gov/photojournal/on-frozen-ground/",
+      "label": "",
+      "license": "public domain (NASA)"
+    }
+  ]
+}

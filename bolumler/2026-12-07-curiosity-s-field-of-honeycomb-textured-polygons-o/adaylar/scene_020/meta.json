@@ -1,0 +1,165 @@
+{
+  "scene_id": 20,
+  "media": "video",
+  "scene_duration_s": 7.0,
+  "narration": "The second suspect is temperature cycling. This is a different mechanism, called thermal contraction.",
+  "visual_brief": "Mars seasons or day and night animation showing the sun cycle over a planet, colourful",
+  "purpose": "evidence",
+  "nasa_query": "Mars day night cycle",
+  "candidates": [
+    {
+      "index": 0,
+      "file": "bolumler/2026-12-07-curiosity-s-field-of-honeycomb-textured-polygons-o/adaylar/scene_020/aday_0.jpg",
+      "nasa_id": "JPL-20211115-MARSf-0001-Hows the Weather on Mars",
+      "title": "How’s the Weather on Mars? (NASA Mars Report) (November 15, 2021)",
+      "center": "JPL",
+      "date": "2021-11-15",
+      "description": "Seasons change even on Mars and NASA's fleet of explorers are helping scientists learn more about the effects on the Red Planet. NASA's Perseverance and Curiosity rovers provide daily weather reports by measuring conditions such as humidity, temperature, and wind speed on the surface. Orbiters inclu",
+      "links": [
+        "https://images-assets.nasa.gov/video/JPL-20211115-MARSf-0001-Hows the Weather on Mars/JPL-20211115-MARSf-0001-Hows the Weather on Mars~large.jpg",
+        "https://images-assets.nasa.gov/video/JPL-20211115-MARSf-0001-Hows the Weather on Mars/JPL-20211115-MARSf-0001-Hows the Weather on Mars~medium.jpg",
+        "https://images-assets.nasa.gov/video/JPL-20211115-MARSf-0001-Hows the Weather on Mars/JPL-20211115-MARSf-0001-Hows the Weather on Mars~small.jpg",
+        "https://images-assets.nasa.gov/video/JPL-20211115-MARSf-0001-Hows the Weather on Mars/JPL-20211115-MARSf-0001-Hows the Weather on Mars~thumb.jpg"
+      ],
+      "media": "video",
+      "source": "nasa-video",
+      "mp4": [
+        "http://images-assets.nasa.gov/video/JPL-20211115-MARSf-0001-Hows the Weather on Mars/JPL-20211115-MARSf-0001-Hows the Weather on Mars~large.mp4",
+        "http://images-assets.nasa.gov/video/JPL-20211115-MARSf-0001-Hows the Weather on Mars/JPL-20211115-MARSf-0001-Hows the Weather on Mars~medium.mp4",
+        "http://images-assets.nasa.gov/video/JPL-20211115-MARSf-0001-Hows the Weather on Mars/JPL-20211115-MARSf-0001-Hows the Weather on Mars~mobile.mp4",
+        "http://images-assets.nasa.gov/video/JPL-20211115-MARSf-0001-Hows the Weather on Mars/JPL-20211115-MARSf-0001-Hows the Weather on Mars~small.mp4",
+        "http://images-assets.nasa.gov/video/JPL-20211115-MARSf-0001-Hows the Weather on Mars/JPL-20211115-MARSf-0001-Hows the Weather on Mars~preview.mp4",
+        "http://images-assets.nasa.gov/video/JPL-20211115-MARSf-0001-Hows the Weather on Mars/JPL-20211115-MARSf-0001-Hows the Weather on Mars~orig.mp4"
+      ],
+      "duration_s": 155.4,
+      "width": 3840,
+      "height": 2160
+    },
+    {
+      "index": 1,
+      "file": "bolumler/2026-12-07-curiosity-s-field-of-honeycomb-textured-polygons-o/adaylar/scene_020/aday_1.jpg",
+      "nasa_id": "JPL-20220901-WHATSUf-0001-Whats_Up_September_2022",
+      "title": "What's Up: September 2022 Skywatching Tips from NASA",
+      "center": "JPL",
+      "date": "2022-09-01",
+      "description": "What are some skywatching highlights in September 2022? Mars is on the move this month, forming a \"red triangle\" with bright red stars Aldebaran and Betelgeuse. Saturn and Jupiter fly with the Moon on the 9th, and then the Moon slides over closer Jupiter in the morning sky on the 11th. At the end of",
+      "links": [
+        "https://images-assets.nasa.gov/video/JPL-20220901-WHATSUf-0001-Whats_Up_September_2022/JPL-20220901-WHATSUf-0001-Whats_Up_September_2022~large.jpg",
+        "https://images-assets.nasa.gov/video/JPL-20220901-WHATSUf-0001-Whats_Up_September_2022/JPL-20220901-WHATSUf-0001-Whats_Up_September_2022~medium.jpg",
+        "https://images-assets.nasa.gov/video/JPL-20220901-WHATSUf-0001-Whats_Up_September_2022/JPL-20220901-WHATSUf-0001-Whats_Up_September_2022~small.jpg",
+        "https://images-assets.nasa.gov/video/JPL-20220901-WHATSUf-0001-Whats_Up_September_2022/JPL-20220901-WHATSUf-0001-Whats_Up_September_2022~thumb.jpg"
+      ],
+      "media": "video",
+      "source": "nasa-video",
+      "mp4": [
+        "http://images-assets.nasa.gov/video/JPL-20220901-WHATSUf-0001-Whats_Up_September_2022/JPL-20220901-WHATSUf-0001-Whats_Up_September_2022~large.mp4",
+        "http://images-assets.nasa.gov/video/JPL-20220901-WHATSUf-0001-Whats_Up_September_2022/JPL-20220901-WHATSUf-0001-Whats_Up_September_2022~medium.mp4",
+        "http://images-assets.nasa.gov/video/JPL-20220901-WHATSUf-0001-Whats_Up_September_2022/JPL-20220901-WHATSUf-0001-Whats_Up_September_2022~mobile.mp4",
+        "http://images-assets.nasa.gov/video/JPL-20220901-WHATSUf-0001-Whats_Up_September_2022/JPL-20220901-WHATSUf-0001-Whats_Up_September_2022~small.mp4",
+        "http://images-assets.nasa.gov/video/JPL-20220901-WHATSUf-0001-Whats_Up_September_2022/JPL-20220901-WHATSUf-0001-Whats_Up_September_2022~preview.mp4",
+        "http://images-assets.nasa.gov/video/JPL-20220901-WHATSUf-0001-Whats_Up_September_2022/JPL-20220901-WHATSUf-0001-Whats_Up_September_2022~orig.mp4"
+      ],
+      "duration_s": 197.2,
+      "width": 1920,
+      "height": 1080
+    },
+    {
+      "index": 2,
+      "file": "bolumler/2026-12-07-curiosity-s-field-of-honeycomb-textured-polygons-o/adaylar/scene_020/aday_2.jpg",
+      "nasa_id": "ksc_091704_odyssey",
+      "title": "KSC-04-S-00315",
+      "center": "KSC",
+      "date": "2004-09-17",
+      "description": "In reward for a job well done, the Mars Odyssey spacecraft's mission is extended by an additional two years. Launched in April of 2001, Odyssey's original mission was to map portions of Mars and analyze the planet's chemical composition. Odyssey is also NASA's first spacecraft ever sent to Mars in p",
+      "links": [
+        "https://images-assets.nasa.gov/video/ksc_091704_odyssey/ksc_091704_odyssey~small.jpg",
+        "https://images-assets.nasa.gov/video/ksc_091704_odyssey/ksc_091704_odyssey~thumb.jpg"
+      ],
+      "media": "video",
+      "source": "nasa-video",
+      "mp4": [
+        "http://images-assets.nasa.gov/video/ksc_091704_odyssey/ksc_091704_odyssey~mobile.mp4",
+        "http://images-assets.nasa.gov/video/ksc_091704_odyssey/ksc_091704_odyssey~preview.mp4",
+        "http://images-assets.nasa.gov/video/ksc_091704_odyssey/ksc_091704_odyssey~orig.mp4"
+      ],
+      "duration_s": 95.9,
+      "width": 320,
+      "height": 212
+    },
+    {
+      "index": 3,
+      "file": "bolumler/2026-12-07-curiosity-s-field-of-honeycomb-textured-polygons-o/adaylar/scene_020/aday_3.jpg",
+      "nasa_id": "SVS-5229",
+      "title": "Moon Essentials: Seasons",
+      "center": "NASA SVS",
+      "date": "2024-02-23",
+      "description": "An animation of the Moon's seasons. The left half of the frame shows the 1.5° tilt of the Moon's axis (light blue) relative to the Sun. The right half shows the seasonal change in lighting at the Moon's South Pole. || comp.0001_print.jpg (1024x576) [86.4 KB] || comp.0001_searchweb.png (320x180) [57.",
+      "links": [
+        "https://svs.gsfc.nasa.gov/vis/a000000/a005200/a005229/comp.0001_print.jpg"
+      ],
+      "media": "video",
+      "source": "svs",
+      "video_url": "https://svs.gsfc.nasa.gov/vis/a000000/a005200/a005229/seasons_1080p30.mp4",
+      "duration_s": 30.0,
+      "width": 1920,
+      "height": 1080,
+      "credit_line": "NASA's Scientific Visualization Studio",
+      "page": "https://svs.gsfc.nasa.gov/5229/"
+    },
+    {
+      "index": 4,
+      "file": "bolumler/2026-12-07-curiosity-s-field-of-honeycomb-textured-polygons-o/adaylar/scene_020/aday_4.jpg",
+      "nasa_id": "SVS-13870",
+      "title": "See the Sun like never before! Science of the Sun Shines Bright With New Stamps Showcasing Stunning Images From NASA’s Spacecraft Live Shots",
+      "center": "NASA SVS",
+      "date": "2021-06-10",
+      "description": "Find out more about the Sun on social media @NASASun and online at www.nasa.gov/sunearrthQuick link to associated B-R0LLQuick link to canned interview with DR. ALEX YOUNGQuick link to canned interview in Spanish with YAIRESKA COLLADO-VEGA || sdo_banner.jpg (1480x594) [580.7 KB] || sdo_banner_print.j",
+      "links": [
+        "https://svs.gsfc.nasa.gov/vis/a010000/a013800/a013870/sdo_banner.jpg"
+      ],
+      "media": "video",
+      "source": "svs",
+      "video_url": "https://svs.gsfc.nasa.gov/vis/a010000/a013800/a013870/CAlexYoungcannedinterviewFINAL1.mp4",
+      "duration_s": 499.7,
+      "width": 3840,
+      "height": 2160,
+      "credit_line": "NASA's Scientific Visualization Studio",
+      "page": "https://svs.gsfc.nasa.gov/13870/"
+    },
+    {
+      "index": 5,
+      "file": "bolumler/2026-12-07-curiosity-s-field-of-honeycomb-textured-polygons-o/adaylar/scene_020/aday_5.jpg",
+      "nasa_id": "PIA04596",
+      "title": "Seasonal Frost Changes on Mars",
+      "center": "JPL",
+      "date": "2003-06-30",
+      "description": "Seasonal Frost Changes on Mars",
+      "links": [
+        "https://images-assets.nasa.gov/image/PIA04596/PIA04596~medium.jpg",
+        "https://images-assets.nasa.gov/image/PIA04596/PIA04596~small.jpg",
+        "https://images-assets.nasa.gov/image/PIA04596/PIA04596~thumb.jpg",
+        "https://images-assets.nasa.gov/image/PIA04596/PIA04596~orig.jpg"
+      ],
+      "media": "photo",
+      "source": "nasa"
+    },
+    {
+      "index": 6,
+      "file": "bolumler/2026-12-07-curiosity-s-field-of-honeycomb-textured-polygons-o/adaylar/scene_020/aday_6.jpg",
+      "nasa_id": "PIA01247",
+      "title": "Seasonal Changes in Mars North Polar Ice Cap",
+      "center": "JPL",
+      "date": "1998-05-02",
+      "description": "Seasonal Changes in Mars North Polar Ice Cap",
+      "links": [
+        "https://images-assets.nasa.gov/image/PIA01247/PIA01247~medium.jpg",
+        "https://images-assets.nasa.gov/image/PIA01247/PIA01247~small.jpg",
+        "https://images-assets.nasa.gov/image/PIA01247/PIA01247~thumb.jpg",
+        "https://images-assets.nasa.gov/image/PIA01247/PIA01247~large.jpg",
+        "https://images-assets.nasa.gov/image/PIA01247/PIA01247~orig.jpg"
+      ],
+      "media": "photo",
+      "source": "nasa"
+    }
+  ]
+}

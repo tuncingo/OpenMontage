@@ -1,0 +1,83 @@
+{
+  "scene_id": 24,
+  "media": "video",
+  "scene_duration_s": 6.0,
+  "narration": "The third is burial. Picture a wet sponge under a heavy book.",
+  "visual_brief": "Layered Mount Sharp strata, colourful animation or real layered-rock footage",
+  "purpose": "cutaway",
+  "nasa_query": "Mount Sharp layers",
+  "candidates": [
+    {
+      "index": 0,
+      "file": "bolumler/2026-12-07-curiosity-s-field-of-honeycomb-textured-polygons-o/adaylar/scene_024/aday_0.jpg",
+      "nasa_id": "SVS-11592",
+      "title": "Rough Roads",
+      "center": "NASA SVS",
+      "date": "2014-08-05",
+      "description": "NASA’s Curiosity rover has been roaming across Mars for more than two years. But all the driving has put some harsh wear on its aluminum wheels. Sharp rocks encountered on the Martian surface appear to have formed significant holes and tears in the tread. Using an engineering model of the rover’s ch",
+      "links": [
+        "https://svs.gsfc.nasa.gov/vis/a010000/a011500/a011592/c-1024_print.jpg"
+      ],
+      "media": "video",
+      "source": "svs",
+      "video_url": "https://svs.gsfc.nasa.gov/vis/a010000/a011500/a011592/CuriosityUpdate-540-MASTER_high.mp4",
+      "duration_s": 126.0,
+      "width": 960,
+      "height": 540,
+      "credit_line": "NASA's Scientific Visualization Studio",
+      "page": "https://svs.gsfc.nasa.gov/11592/"
+    },
+    {
+      "index": 1,
+      "file": "bolumler/2026-12-07-curiosity-s-field-of-honeycomb-textured-polygons-o/adaylar/scene_024/aday_1.jpg",
+      "nasa_id": "SVS-11442",
+      "title": "Navigating Mars",
+      "center": "NASA SVS",
+      "date": "2014-01-16",
+      "description": "Getting around Mars isn’t easy. But since Curiosity landed on the planet on August 5, 2012, the six-wheeled rover has driven more than two miles over some rocky terrain. Its tracks are now pointing southwest toward the entrance to a mountain called Mount Sharp. The mountain rises 18,000 feet above t",
+      "links": [
+        "https://svs.gsfc.nasa.gov/vis/a010000/a011400/a011442/sx.jpg"
+      ],
+      "media": "video",
+      "source": "svs",
+      "video_url": "https://svs.gsfc.nasa.gov/vis/a010000/a011400/a011442/CuriosityPath-540-MASTER_high.mp4",
+      "duration_s": 128.3,
+      "width": 960,
+      "height": 540,
+      "credit_line": "NASA's Scientific Visualization Studio",
+      "page": "https://svs.gsfc.nasa.gov/11442/"
+    },
+    {
+      "index": 2,
+      "file": "bolumler/2026-12-07-curiosity-s-field-of-honeycomb-textured-polygons-o/adaylar/scene_024/aday_2.jpg",
+      "nasa_id": "PIA16105",
+      "title": "Layers at the Base of Mount Sharp",
+      "center": "JPL",
+      "date": "2012-08-27",
+      "description": "A chapter of the layered geological history of Mars is laid bare in this postcard from NASA Curiosity rover. The image shows the base of Mount Sharp, the rover eventual science destination.",
+      "links": [
+        "https://images-assets.nasa.gov/image/PIA16105/PIA16105~small.jpg",
+        "https://images-assets.nasa.gov/image/PIA16105/PIA16105~thumb.jpg",
+        "https://images-assets.nasa.gov/image/PIA16105/PIA16105~orig.jpg"
+      ],
+      "media": "photo",
+      "source": "nasa"
+    },
+    {
+      "index": 3,
+      "file": "bolumler/2026-12-07-curiosity-s-field-of-honeycomb-textured-polygons-o/adaylar/scene_024/aday_3.jpg",
+      "nasa_id": "PIA19083",
+      "title": "Mount Sharp Buttes and Layers From Near Darwin",
+      "center": "JPL",
+      "date": "2014-12-11",
+      "description": "This view from the Mastcam on NASA Curiosity Mars rover shows dramatic buttes and layers on the lower flank of Mount Sharp. It was taken on Sept. 7, 2013, from near the waypoint called Darwin on the route toward an entry point to the mountain.",
+      "links": [
+        "https://images-assets.nasa.gov/image/PIA19083/PIA19083~small.jpg",
+        "https://images-assets.nasa.gov/image/PIA19083/PIA19083~thumb.jpg",
+        "https://images-assets.nasa.gov/image/PIA19083/PIA19083~orig.jpg"
+      ],
+      "media": "photo",
+      "source": "nasa"
+    }
+  ]
+}

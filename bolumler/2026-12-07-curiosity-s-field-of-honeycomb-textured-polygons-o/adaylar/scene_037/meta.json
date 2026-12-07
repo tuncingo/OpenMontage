@@ -1,0 +1,45 @@
+{
+  "scene_id": 37,
+  "media": "photo",
+  "scene_duration_s": 7.0,
+  "narration": "In November, the team said it expects to learn the composition of those cements.",
+  "visual_brief": "Curiosity SAM or CheMin instrument or drill hole photo, bright",
+  "purpose": "explain",
+  "nasa_query": "Curiosity CheMin SAM instrument",
+  "candidates": [
+    {
+      "index": 0,
+      "file": "bolumler/2026-12-07-curiosity-s-field-of-honeycomb-textured-polygons-o/adaylar/scene_037/aday_0.jpg",
+      "nasa_id": "PIA16570",
+      "title": "Windblown Sand from the Rocknest Drift",
+      "center": "JPL",
+      "date": "2012-12-03",
+      "description": "NASA Mars rover Curiosity acquired close-up views of sands in the Rocknest wind drift to document the nature of the material that the rover scooped, sieved and delivered to the CheMin and SAM instruments in October and November 2012.",
+      "links": [
+        "https://images-assets.nasa.gov/image/PIA16570/PIA16570~small.jpg",
+        "https://images-assets.nasa.gov/image/PIA16570/PIA16570~thumb.jpg",
+        "https://images-assets.nasa.gov/image/PIA16570/PIA16570~orig.jpg"
+      ],
+      "media": "photo",
+      "source": "nasa"
+    },
+    {
+      "index": 1,
+      "file": "bolumler/2026-12-07-curiosity-s-field-of-honeycomb-textured-polygons-o/adaylar/scene_037/aday_1.jpg",
+      "nasa_id": "PIA26403",
+      "title": "Curiosity's 42 Drill Holes",
+      "center": "JPL",
+      "date": "2024-08-27",
+      "description": "NASA's Curiosity Mars rover has collected 42 powderized rock samples with the drill on the end of its robotic arm. This grid shows all 42 holes made by the drill when collecting the samples, from \"John Klein\" (drilled on Feb. 9, 2013, the 182nd Martian day, or sol, of the mission) in the upper left,",
+      "links": [
+        "https://images-assets.nasa.gov/image/PIA26403/PIA26403~medium.jpg",
+        "https://images-assets.nasa.gov/image/PIA26403/PIA26403~small.jpg",
+        "https://images-assets.nasa.gov/image/PIA26403/PIA26403~thumb.jpg",
+        "https://images-assets.nasa.gov/image/PIA26403/PIA26403~large.jpg",
+        "https://images-assets.nasa.gov/image/PIA26403/PIA26403~orig.jpg"
+      ],
+      "media": "photo",
+      "source": "nasa"
+    }
+  ]
+}

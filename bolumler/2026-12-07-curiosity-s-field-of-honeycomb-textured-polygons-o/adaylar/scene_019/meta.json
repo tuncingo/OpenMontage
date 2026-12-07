@@ -1,0 +1,121 @@
+{
+  "scene_id": 19,
+  "media": "photo",
+  "scene_duration_s": 7.0,
+  "narration": "So drying really happened at Gale. But nobody has shown it made this field.",
+  "visual_brief": "Return to the PIA26729 polygon field, a different crop from scene 1",
+  "purpose": "explain",
+  "nasa_query": "Curiosity Mars polygons field",
+  "candidates": [
+    {
+      "index": 0,
+      "file": "bolumler/2026-12-07-curiosity-s-field-of-honeycomb-textured-polygons-o/adaylar/scene_019/aday_0.jpg",
+      "nasa_id": "PIA25860",
+      "title": "Illustration of the Capture, Containment, and Return System for Mars Sample Return",
+      "center": "JPL",
+      "date": "2023-04-20",
+      "description": "This illustration shows the proposed Capture, Containment, and Return System, a NASA payload on the European Space Agency's Earth Return Orbiter. As part of the Mars Sample Return Campaign, samples collected by NASA's Mars Perseverance Rover would be launched into Mars orbit within sealed tubes insi",
+      "links": [
+        "https://images-assets.nasa.gov/image/PIA25860/PIA25860~medium.jpg",
+        "https://images-assets.nasa.gov/image/PIA25860/PIA25860~small.jpg",
+        "https://images-assets.nasa.gov/image/PIA25860/PIA25860~thumb.jpg",
+        "https://images-assets.nasa.gov/image/PIA25860/PIA25860~large.jpg",
+        "https://images-assets.nasa.gov/image/PIA25860/PIA25860~orig.jpg"
+      ],
+      "media": "photo",
+      "source": "nasa"
+    },
+    {
+      "index": 1,
+      "file": "bolumler/2026-12-07-curiosity-s-field-of-honeycomb-textured-polygons-o/adaylar/scene_019/aday_1.jpg",
+      "nasa_id": "PIA25894",
+      "title": " Artist's concept of the Capture, Containment, and Return System",
+      "center": "JPL",
+      "date": "2023-04-06",
+      "description": "This artist's concept shows the proposed Capture, Containment, and Return System, a NASA payload on the European Space Agency's Earth Return Orbiter. The payload is tasked with capturing the Orbiting Sample container, orienting it, sterilizing its exterior, and transferring it into a clean zone for ",
+      "links": [
+        "https://images-assets.nasa.gov/image/PIA25894/PIA25894~medium.jpg",
+        "https://images-assets.nasa.gov/image/PIA25894/PIA25894~small.jpg",
+        "https://images-assets.nasa.gov/image/PIA25894/PIA25894~thumb.jpg",
+        "https://images-assets.nasa.gov/image/PIA25894/PIA25894~large.jpg",
+        "https://images-assets.nasa.gov/image/PIA25894/PIA25894~orig.jpg"
+      ],
+      "media": "photo",
+      "source": "nasa"
+    },
+    {
+      "index": 2,
+      "file": "bolumler/2026-12-07-curiosity-s-field-of-honeycomb-textured-polygons-o/adaylar/scene_019/aday_2.jpg",
+      "nasa_id": "PIA25892",
+      "title": "Earth Return Orbiter Infographic",
+      "center": "JPL",
+      "date": "2023-04-06",
+      "description": " The European Space Agency's (ESA) Earth Return Orbiter (ERO) would be the biggest spacecraft to ever orbit Mars. The spacecraft would also be the first interplanetary spacecraft to rendezvous and capture hardware launched from another planet and return it to the Earth's surface, making a full round",
+      "links": [
+        "https://images-assets.nasa.gov/image/PIA25892/PIA25892~medium.jpg",
+        "https://images-assets.nasa.gov/image/PIA25892/PIA25892~small.jpg",
+        "https://images-assets.nasa.gov/image/PIA25892/PIA25892~thumb.jpg",
+        "https://images-assets.nasa.gov/image/PIA25892/PIA25892~large.jpg",
+        "https://images-assets.nasa.gov/image/PIA25892/PIA25892~orig.jpg"
+      ],
+      "media": "photo",
+      "source": "nasa"
+    },
+    {
+      "index": 3,
+      "file": "bolumler/2026-12-07-curiosity-s-field-of-honeycomb-textured-polygons-o/adaylar/scene_019/aday_3.jpg",
+      "nasa_id": "PIA25891",
+      "title": "Artist's concept of the Earth Return Orbiter over Mars",
+      "center": "JPL",
+      "date": "2023-04-06",
+      "description": "The Earth Return Orbiter (ERO) is one of the flight missions making up the Mars Sample Return campaign to bring martian rock and atmospheric samples back to Earth. This European Space Agency (ESA) orbiter would be the first interplanetary spacecraft to capture samples in orbit and make a return trip",
+      "links": [
+        "https://images-assets.nasa.gov/image/PIA25891/PIA25891~medium.jpg",
+        "https://images-assets.nasa.gov/image/PIA25891/PIA25891~small.jpg",
+        "https://images-assets.nasa.gov/image/PIA25891/PIA25891~thumb.jpg",
+        "https://images-assets.nasa.gov/image/PIA25891/PIA25891~large.jpg",
+        "https://images-assets.nasa.gov/image/PIA25891/PIA25891~orig.jpg"
+      ],
+      "media": "photo",
+      "source": "nasa"
+    },
+    {
+      "index": 4,
+      "file": "bolumler/2026-12-07-curiosity-s-field-of-honeycomb-textured-polygons-o/adaylar/scene_019/aday_4.jpg",
+      "nasa_id": "PIA26729",
+      "title": "PIA26729 Curiosity Mastcam panorama of the polygon field (sols 4930-4931)",
+      "center": "NASA",
+      "date": "",
+      "description": "340 Mastcam frames, polygon field, Valle Grande area",
+      "links": [
+        "https://assets.science.nasa.gov/content/dam/science/psd/photojournal/pia/pia26/pia26729/PIA26729.png"
+      ],
+      "full_url": "https://assets.science.nasa.gov/content/dam/science/psd/photojournal/pia/pia26/pia26729/PIA26729.png",
+      "media": "photo",
+      "source": "science.nasa.gov (hand-added)",
+      "credit_line": "NASA/JPL-Caltech/MSSS",
+      "page": "https://science.nasa.gov/photojournal/nasas-curiosity-discovers-a-field-of-martian-polygons/",
+      "label": "",
+      "license": "public domain (NASA)"
+    },
+    {
+      "index": 5,
+      "file": "bolumler/2026-12-07-curiosity-s-field-of-honeycomb-textured-polygons-o/adaylar/scene_019/aday_5.jpg",
+      "nasa_id": "PIA26729_figA",
+      "title": "PIA26729 figure A: close crop of polygons",
+      "center": "NASA",
+      "date": "",
+      "description": "Crop of the polygon panorama",
+      "links": [
+        "https://assets.science.nasa.gov/content/dam/science/psd/photojournal/pia/pia26/pia26729/figures/PIA26729_figA.png"
+      ],
+      "full_url": "https://assets.science.nasa.gov/content/dam/science/psd/photojournal/pia/pia26/pia26729/figures/PIA26729_figA.png",
+      "media": "photo",
+      "source": "science.nasa.gov (hand-added)",
+      "credit_line": "NASA/JPL-Caltech/MSSS",
+      "page": "https://science.nasa.gov/photojournal/nasas-curiosity-discovers-a-field-of-martian-polygons/",
+      "label": "",
+      "license": "public domain (NASA)"
+    }
+  ]
+}

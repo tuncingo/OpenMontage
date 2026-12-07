@@ -1,0 +1,150 @@
+{
+  "scene_id": 36,
+  "media": "video",
+  "scene_duration_s": 7.0,
+  "narration": "If so, the honeycomb might tell us how cracks were preserved, not how they first formed.",
+  "visual_brief": "Video sweep or pull-out of Curiosity panorama of Mount Sharp slope",
+  "purpose": "explain",
+  "nasa_query": "Curiosity panorama Mount Sharp",
+  "candidates": [
+    {
+      "index": 0,
+      "file": "bolumler/2026-12-07-curiosity-s-field-of-honeycomb-textured-polygons-o/adaylar/scene_036/aday_0.jpg",
+      "nasa_id": "JPL-20200303-MSLf-0001-Curiosity Rover Snaps Billion Pixel Panorama",
+      "title": "NASA’s Curiosity Mars Rover’s 1.8 Billion-Pixel Panorama",
+      "center": "JPL",
+      "date": "2020-03-03",
+      "description": "NASA Curiosity Project Scientist Ashwin Vasavada guides this tour of the rover's view of the Martian surface. This panorama showcases \"Glen Torridon,\" a region on the side of Mount Sharp that Curiosity is exploring. The panorama was taken between Nov. 24 and Dec. 1, 2019, when the Curiosity team was",
+      "links": [
+        "https://images-assets.nasa.gov/video/JPL-20200303-MSLf-0001-Curiosity Rover Snaps Billion Pixel Panorama/JPL-20200303-MSLf-0001-Curiosity Rover Snaps Billion Pixel Panorama~large.jpg",
+        "https://images-assets.nasa.gov/video/JPL-20200303-MSLf-0001-Curiosity Rover Snaps Billion Pixel Panorama/JPL-20200303-MSLf-0001-Curiosity Rover Snaps Billion Pixel Panorama~medium.jpg",
+        "https://images-assets.nasa.gov/video/JPL-20200303-MSLf-0001-Curiosity Rover Snaps Billion Pixel Panorama/JPL-20200303-MSLf-0001-Curiosity Rover Snaps Billion Pixel Panorama~small.jpg",
+        "https://images-assets.nasa.gov/video/JPL-20200303-MSLf-0001-Curiosity Rover Snaps Billion Pixel Panorama/JPL-20200303-MSLf-0001-Curiosity Rover Snaps Billion Pixel Panorama~thumb.jpg"
+      ],
+      "media": "video",
+      "source": "nasa-video",
+      "mp4": [
+        "http://images-assets.nasa.gov/video/JPL-20200303-MSLf-0001-Curiosity Rover Snaps Billion Pixel Panorama/JPL-20200303-MSLf-0001-Curiosity Rover Snaps Billion Pixel Panorama~large.mp4",
+        "http://images-assets.nasa.gov/video/JPL-20200303-MSLf-0001-Curiosity Rover Snaps Billion Pixel Panorama/JPL-20200303-MSLf-0001-Curiosity Rover Snaps Billion Pixel Panorama~medium.mp4",
+        "http://images-assets.nasa.gov/video/JPL-20200303-MSLf-0001-Curiosity Rover Snaps Billion Pixel Panorama/JPL-20200303-MSLf-0001-Curiosity Rover Snaps Billion Pixel Panorama~mobile.mp4",
+        "http://images-assets.nasa.gov/video/JPL-20200303-MSLf-0001-Curiosity Rover Snaps Billion Pixel Panorama/JPL-20200303-MSLf-0001-Curiosity Rover Snaps Billion Pixel Panorama~small.mp4",
+        "http://images-assets.nasa.gov/video/JPL-20200303-MSLf-0001-Curiosity Rover Snaps Billion Pixel Panorama/JPL-20200303-MSLf-0001-Curiosity Rover Snaps Billion Pixel Panorama~preview.mp4",
+        "http://images-assets.nasa.gov/video/JPL-20200303-MSLf-0001-Curiosity Rover Snaps Billion Pixel Panorama/JPL-20200303-MSLf-0001-Curiosity Rover Snaps Billion Pixel Panorama~orig.mp4"
+      ],
+      "duration_s": 189.3,
+      "width": 3840,
+      "height": 2160
+    },
+    {
+      "index": 1,
+      "file": "bolumler/2026-12-07-curiosity-s-field-of-honeycomb-textured-polygons-o/adaylar/scene_036/aday_1.jpg",
+      "nasa_id": "JPL-20210816-MSLf-0001-2160",
+      "title": "NASA’s Curiosity Mars Rover Finds A Changing Landscape",
+      "center": "JPL",
+      "date": "2021-08-16",
+      "description": "NASA’s Curiosity rover explores Mount Sharp, a 5-mile-tall (8-kilometer-tall) mountain within the basin of Gale Crater on Mars. Curiosity’s Deputy Project Scientist, Abigail Fraeman of NASA’s Jet Propulsion Laboratory in Southern California, gives viewers a descriptive tour of Curiosity's location. ",
+      "links": [
+        "https://images-assets.nasa.gov/video/JPL-20210816-MSLf-0001-2160/JPL-20210816-MSLf-0001-2160~large.jpg",
+        "https://images-assets.nasa.gov/video/JPL-20210816-MSLf-0001-2160/JPL-20210816-MSLf-0001-2160~medium.jpg",
+        "https://images-assets.nasa.gov/video/JPL-20210816-MSLf-0001-2160/JPL-20210816-MSLf-0001-2160~small.jpg",
+        "https://images-assets.nasa.gov/video/JPL-20210816-MSLf-0001-2160/JPL-20210816-MSLf-0001-2160~thumb.jpg"
+      ],
+      "media": "video",
+      "source": "nasa-video",
+      "mp4": [
+        "http://images-assets.nasa.gov/video/JPL-20210816-MSLf-0001-2160/JPL-20210816-MSLf-0001-2160~large.mp4",
+        "http://images-assets.nasa.gov/video/JPL-20210816-MSLf-0001-2160/JPL-20210816-MSLf-0001-2160~medium.mp4",
+        "http://images-assets.nasa.gov/video/JPL-20210816-MSLf-0001-2160/JPL-20210816-MSLf-0001-2160~mobile.mp4",
+        "http://images-assets.nasa.gov/video/JPL-20210816-MSLf-0001-2160/JPL-20210816-MSLf-0001-2160~small.mp4",
+        "http://images-assets.nasa.gov/video/JPL-20210816-MSLf-0001-2160/JPL-20210816-MSLf-0001-2160~preview.mp4",
+        "http://images-assets.nasa.gov/video/JPL-20210816-MSLf-0001-2160/JPL-20210816-MSLf-0001-2160~orig.mp4"
+      ],
+      "duration_s": 172.5,
+      "width": 3840,
+      "height": 2160
+    },
+    {
+      "index": 2,
+      "file": "bolumler/2026-12-07-curiosity-s-field-of-honeycomb-textured-polygons-o/adaylar/scene_036/aday_2.jpg",
+      "nasa_id": "JPL-20240329-MSLf-0001-Curiosity_Reaches_Gediz_Vallis_Channel_360_8k",
+      "title": "NASA’s Curiosity Rover Reaches Gediz Vallis Channel (360 View)",
+      "center": "JPL",
+      "date": "2024-03-29",
+      "description": "Drag your mouse or move your phone to look around within this 360-degree panorama provided by NASA’s Curiosity Mars rover. This view was captured at Gediz Vallis channel, a feature that formed billions of years ago during one of the last wet periods seen on this part of the Red Planet. Curiosity cap",
+      "links": [
+        "https://images-assets.nasa.gov/video/JPL-20240329-MSLf-0001-Curiosity_Reaches_Gediz_Vallis_Channel_360_8k/JPL-20240329-MSLf-0001-Curiosity_Reaches_Gediz_Vallis_Channel_360_8k~large.jpg",
+        "https://images-assets.nasa.gov/video/JPL-20240329-MSLf-0001-Curiosity_Reaches_Gediz_Vallis_Channel_360_8k/JPL-20240329-MSLf-0001-Curiosity_Reaches_Gediz_Vallis_Channel_360_8k~medium.jpg",
+        "https://images-assets.nasa.gov/video/JPL-20240329-MSLf-0001-Curiosity_Reaches_Gediz_Vallis_Channel_360_8k/JPL-20240329-MSLf-0001-Curiosity_Reaches_Gediz_Vallis_Channel_360_8k~small.jpg",
+        "https://images-assets.nasa.gov/video/JPL-20240329-MSLf-0001-Curiosity_Reaches_Gediz_Vallis_Channel_360_8k/JPL-20240329-MSLf-0001-Curiosity_Reaches_Gediz_Vallis_Channel_360_8k~thumb.jpg"
+      ],
+      "media": "video",
+      "source": "nasa-video",
+      "mp4": [
+        "http://images-assets.nasa.gov/video/JPL-20240329-MSLf-0001-Curiosity_Reaches_Gediz_Vallis_Channel_360_8k/JPL-20240329-MSLf-0001-Curiosity_Reaches_Gediz_Vallis_Channel_360_8k~large.mp4",
+        "http://images-assets.nasa.gov/video/JPL-20240329-MSLf-0001-Curiosity_Reaches_Gediz_Vallis_Channel_360_8k/JPL-20240329-MSLf-0001-Curiosity_Reaches_Gediz_Vallis_Channel_360_8k~medium.mp4",
+        "http://images-assets.nasa.gov/video/JPL-20240329-MSLf-0001-Curiosity_Reaches_Gediz_Vallis_Channel_360_8k/JPL-20240329-MSLf-0001-Curiosity_Reaches_Gediz_Vallis_Channel_360_8k~mobile.mp4",
+        "http://images-assets.nasa.gov/video/JPL-20240329-MSLf-0001-Curiosity_Reaches_Gediz_Vallis_Channel_360_8k/JPL-20240329-MSLf-0001-Curiosity_Reaches_Gediz_Vallis_Channel_360_8k~small.mp4",
+        "http://images-assets.nasa.gov/video/JPL-20240329-MSLf-0001-Curiosity_Reaches_Gediz_Vallis_Channel_360_8k/JPL-20240329-MSLf-0001-Curiosity_Reaches_Gediz_Vallis_Channel_360_8k~preview.mp4",
+        "http://images-assets.nasa.gov/video/JPL-20240329-MSLf-0001-Curiosity_Reaches_Gediz_Vallis_Channel_360_8k/JPL-20240329-MSLf-0001-Curiosity_Reaches_Gediz_Vallis_Channel_360_8k~orig.mp4",
+        "http://images-assets.nasa.gov/video/JPL-20240329-MSLf-0001-Curiosity_Reaches_Gediz_Vallis_Channel_360_8k/JPL-20240329-MSLf-0001-Curiosity_Reaches_Gediz_Vallis_Channel_360_8k~orig.mp4"
+      ],
+      "duration_s": 90.0,
+      "width": 7680,
+      "height": 4320
+    },
+    {
+      "index": 3,
+      "file": "bolumler/2026-12-07-curiosity-s-field-of-honeycomb-textured-polygons-o/adaylar/scene_036/aday_3.jpg",
+      "nasa_id": "SVS-31343",
+      "title": "Curiosity Mars rover panoramas",
+      "center": "NASA SVS",
+      "date": "2025-05-01",
+      "description": "Animated zoom and pans of two Curiosity Mars rover panoramas from February 7, 2025 and March 9, 2025.",
+      "links": [
+        "https://svs.gsfc.nasa.gov/vis/a030000/a031300/a031343/mars_PIA26551_zoom_and_pan_1920x1080.jpg"
+      ],
+      "media": "video",
+      "source": "svs",
+      "video_url": "https://svs.gsfc.nasa.gov/vis/a030000/a031300/a031343/mars_PIA26551_zoom_and_pan_1080p30.mp4",
+      "duration_s": 60.0,
+      "width": 1920,
+      "height": 1080,
+      "credit_line": "NASA's Scientific Visualization Studio",
+      "page": "https://svs.gsfc.nasa.gov/31343/"
+    },
+    {
+      "index": 4,
+      "file": "bolumler/2026-12-07-curiosity-s-field-of-honeycomb-textured-polygons-o/adaylar/scene_036/aday_4.jpg",
+      "nasa_id": "PIA16101",
+      "title": "Landing Site Panorama, with the Heights of Mount Sharp",
+      "center": "JPL",
+      "date": "2012-08-27",
+      "description": "This color panorama shows a 360-degree view of the landing site of NASA Curiosity rover, including the highest part of Mount Sharp visible to the rover.",
+      "links": [
+        "https://images-assets.nasa.gov/image/PIA16101/PIA16101~medium.jpg",
+        "https://images-assets.nasa.gov/image/PIA16101/PIA16101~small.jpg",
+        "https://images-assets.nasa.gov/image/PIA16101/PIA16101~thumb.jpg",
+        "https://images-assets.nasa.gov/image/PIA16101/PIA16101~large.jpg",
+        "https://images-assets.nasa.gov/image/PIA16101/PIA16101~orig.jpg"
+      ],
+      "media": "photo",
+      "source": "nasa"
+    },
+    {
+      "index": 5,
+      "file": "bolumler/2026-12-07-curiosity-s-field-of-honeycomb-textured-polygons-o/adaylar/scene_036/aday_5.jpg",
+      "nasa_id": "PIA16032",
+      "title": "Mount Sharp on the Horizon",
+      "center": "JPL",
+      "date": "2012-08-09",
+      "description": "This is a portion of the first color 360-degree panorama from NASA Curiosity showing the rover a mountain at the center of Gale Crater called Mount Sharp, can be seen in the distance, to the left, beginning to rise up.",
+      "links": [
+        "https://images-assets.nasa.gov/image/PIA16032/PIA16032~small.jpg",
+        "https://images-assets.nasa.gov/image/PIA16032/PIA16032~thumb.jpg",
+        "https://images-assets.nasa.gov/image/PIA16032/PIA16032~orig.jpg"
+      ],
+      "media": "photo",
+      "source": "nasa"
+    }
+  ]
+}

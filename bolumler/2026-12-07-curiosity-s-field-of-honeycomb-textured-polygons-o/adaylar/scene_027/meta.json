@@ -1,0 +1,51 @@
+{
+  "scene_id": 27,
+  "media": "video",
+  "scene_duration_s": 6.0,
+  "narration": "Four suspects, one crime scene. The team has not picked a winner.",
+  "visual_brief": "Colourful Mars from orbit, global rotation or high-res Mars Express colour flyover",
+  "purpose": "cutaway",
+  "nasa_query": "Mars Express colour Mars",
+  "candidates": [
+    {
+      "index": 0,
+      "file": "bolumler/2026-12-07-curiosity-s-field-of-honeycomb-textured-polygons-o/adaylar/scene_027/aday_0.jpg",
+      "nasa_id": "SVS-5199",
+      "title": "Moon Essentials: Libration in Latitude",
+      "center": "NASA SVS",
+      "date": "2024-06-24",
+      "description": "A 2-frame GIF showing the extremes of lunar libration in latitude. || liblat.gif (1080x1080) [1.1 MB] ||",
+      "links": [
+        "https://svs.gsfc.nasa.gov/vis/a000000/a005100/a005199/liblat.0001_print.jpg"
+      ],
+      "media": "video",
+      "source": "svs",
+      "video_url": "https://svs.gsfc.nasa.gov/vis/a000000/a005100/a005199/libration_latitude_1080p30.mp4",
+      "duration_s": 90.0,
+      "width": 1920,
+      "height": 1080,
+      "credit_line": "NASA's Scientific Visualization Studio",
+      "page": "https://svs.gsfc.nasa.gov/5199/"
+    },
+    {
+      "index": 1,
+      "file": "bolumler/2026-12-07-curiosity-s-field-of-honeycomb-textured-polygons-o/adaylar/scene_027/aday_1.jpg",
+      "nasa_id": "SVS-5195",
+      "title": "Moon Essentials: Libration in Longitude",
+      "center": "NASA SVS",
+      "date": "2024-06-24",
+      "description": "A 2-frame GIF showing the extremes of lunar libration in longitude. || liblon.gif (1080x1080) [1.1 MB] || ",
+      "links": [
+        "https://svs.gsfc.nasa.gov/vis/a000000/a005100/a005195/liblon.0150_print.jpg"
+      ],
+      "media": "video",
+      "source": "svs",
+      "video_url": "https://svs.gsfc.nasa.gov/vis/a000000/a005100/a005195/libration_longitude_1080p30.mp4",
+      "duration_s": 90.0,
+      "width": 1920,
+      "height": 1080,
+      "credit_line": "NASA's Scientific Visualization Studio",
+      "page": "https://svs.gsfc.nasa.gov/5195/"
+    }
+  ]
+}

@@ -1,0 +1,171 @@
+{
+  "scene_id": 41,
+  "media": "video",
+  "scene_duration_s": 4.0,
+  "narration": "The team is still discussing how they formed.",
+  "visual_brief": "Perseverance or Curiosity colourful Mars landscape wide, moving",
+  "purpose": "transition",
+  "nasa_query": "Perseverance rover Mars video",
+  "candidates": [
+    {
+      "index": 0,
+      "file": "bolumler/2026-12-07-curiosity-s-field-of-honeycomb-textured-polygons-o/adaylar/scene_041/aday_0.jpg",
+      "nasa_id": "JPL-20210222-M2020f-0002-NASA’S Perseverance Rover’s First 360 View of Mars",
+      "title": "NASA’S Perseverance Rover’s First 360 View of Mars",
+      "center": "JPL",
+      "date": "2021-02-22",
+      "description": "This video shows the first 360-degree view of the landing site of NASA’s Perseverance rover on Mars, as captured by the rover’s color Navigation Cameras, or Navcams. The Navcams are on the remote sensing mast (or “head”) of the rover. Perseverance possesses the most cameras of any Mars rover to date",
+      "links": [
+        "https://images-assets.nasa.gov/video/JPL-20210222-M2020f-0002-NASA’S Perseverance Rover’s First 360 View of Mars/JPL-20210222-M2020f-0002-NASA’S Perseverance Rover’s First 360 View of Mars~large.jpg",
+        "https://images-assets.nasa.gov/video/JPL-20210222-M2020f-0002-NASA’S Perseverance Rover’s First 360 View of Mars/JPL-20210222-M2020f-0002-NASA’S Perseverance Rover’s First 360 View of Mars~medium.jpg",
+        "https://images-assets.nasa.gov/video/JPL-20210222-M2020f-0002-NASA’S Perseverance Rover’s First 360 View of Mars/JPL-20210222-M2020f-0002-NASA’S Perseverance Rover’s First 360 View of Mars~small.jpg",
+        "https://images-assets.nasa.gov/video/JPL-20210222-M2020f-0002-NASA’S Perseverance Rover’s First 360 View of Mars/JPL-20210222-M2020f-0002-NASA’S Perseverance Rover’s First 360 View of Mars~thumb.jpg"
+      ],
+      "media": "video",
+      "source": "nasa-video",
+      "mp4": [
+        "http://images-assets.nasa.gov/video/JPL-20210222-M2020f-0002-NASA’S Perseverance Rover’s First 360 View of Mars/JPL-20210222-M2020f-0002-NASA’S Perseverance Rover’s First 360 View of Mars~large.mp4",
+        "http://images-assets.nasa.gov/video/JPL-20210222-M2020f-0002-NASA’S Perseverance Rover’s First 360 View of Mars/JPL-20210222-M2020f-0002-NASA’S Perseverance Rover’s First 360 View of Mars~medium.mp4",
+        "http://images-assets.nasa.gov/video/JPL-20210222-M2020f-0002-NASA’S Perseverance Rover’s First 360 View of Mars/JPL-20210222-M2020f-0002-NASA’S Perseverance Rover’s First 360 View of Mars~mobile.mp4",
+        "http://images-assets.nasa.gov/video/JPL-20210222-M2020f-0002-NASA’S Perseverance Rover’s First 360 View of Mars/JPL-20210222-M2020f-0002-NASA’S Perseverance Rover’s First 360 View of Mars~small.mp4",
+        "http://images-assets.nasa.gov/video/JPL-20210222-M2020f-0002-NASA’S Perseverance Rover’s First 360 View of Mars/JPL-20210222-M2020f-0002-NASA’S Perseverance Rover’s First 360 View of Mars~preview.mp4",
+        "http://images-assets.nasa.gov/video/JPL-20210222-M2020f-0002-NASA’S Perseverance Rover’s First 360 View of Mars/JPL-20210222-M2020f-0002-NASA’S Perseverance Rover’s First 360 View of Mars~orig.mp4"
+      ],
+      "duration_s": 30.2,
+      "width": 1920,
+      "height": 1080
+    },
+    {
+      "index": 1,
+      "file": "bolumler/2026-12-07-curiosity-s-field-of-honeycomb-textured-polygons-o/adaylar/scene_041/aday_1.jpg",
+      "nasa_id": "JPL-20210222-M2020f-0001-Perseverance Rover’s Descent and Touchdown on Mars",
+      "title": "Perseverance Rover’s Descent and Touchdown on Mars: Onboard Camera Views",
+      "center": "JPL",
+      "date": "2021-02-22",
+      "description": "NASA's Mars 2020 Perseverance mission captured thrilling footage of its rover landing in Mars' Jezero Crater on Feb. 18, 2021. The real footage in this video was captured by several cameras that are part of the rover's entry, descent, and landing suite. The views include a camera looking down from t",
+      "links": [
+        "https://images-assets.nasa.gov/video/JPL-20210222-M2020f-0001-Perseverance Rover’s Descent and Touchdown on Mars/JPL-20210222-M2020f-0001-Perseverance Rover’s Descent and Touchdown on Mars~large.jpg",
+        "https://images-assets.nasa.gov/video/JPL-20210222-M2020f-0001-Perseverance Rover’s Descent and Touchdown on Mars/JPL-20210222-M2020f-0001-Perseverance Rover’s Descent and Touchdown on Mars~medium.jpg",
+        "https://images-assets.nasa.gov/video/JPL-20210222-M2020f-0001-Perseverance Rover’s Descent and Touchdown on Mars/JPL-20210222-M2020f-0001-Perseverance Rover’s Descent and Touchdown on Mars~small.jpg",
+        "https://images-assets.nasa.gov/video/JPL-20210222-M2020f-0001-Perseverance Rover’s Descent and Touchdown on Mars/JPL-20210222-M2020f-0001-Perseverance Rover’s Descent and Touchdown on Mars~thumb.jpg"
+      ],
+      "media": "video",
+      "source": "nasa-video",
+      "mp4": [
+        "http://images-assets.nasa.gov/video/JPL-20210222-M2020f-0001-Perseverance Rover’s Descent and Touchdown on Mars/JPL-20210222-M2020f-0001-Perseverance Rover’s Descent and Touchdown on Mars~large.mp4",
+        "http://images-assets.nasa.gov/video/JPL-20210222-M2020f-0001-Perseverance Rover’s Descent and Touchdown on Mars/JPL-20210222-M2020f-0001-Perseverance Rover’s Descent and Touchdown on Mars~medium.mp4",
+        "http://images-assets.nasa.gov/video/JPL-20210222-M2020f-0001-Perseverance Rover’s Descent and Touchdown on Mars/JPL-20210222-M2020f-0001-Perseverance Rover’s Descent and Touchdown on Mars~mobile.mp4",
+        "http://images-assets.nasa.gov/video/JPL-20210222-M2020f-0001-Perseverance Rover’s Descent and Touchdown on Mars/JPL-20210222-M2020f-0001-Perseverance Rover’s Descent and Touchdown on Mars~small.mp4",
+        "http://images-assets.nasa.gov/video/JPL-20210222-M2020f-0001-Perseverance Rover’s Descent and Touchdown on Mars/JPL-20210222-M2020f-0001-Perseverance Rover’s Descent and Touchdown on Mars~preview.mp4",
+        "http://images-assets.nasa.gov/video/JPL-20210222-M2020f-0001-Perseverance Rover’s Descent and Touchdown on Mars/JPL-20210222-M2020f-0001-Perseverance Rover’s Descent and Touchdown on Mars~orig.mp4"
+      ],
+      "duration_s": 205.1,
+      "width": 3840,
+      "height": 2160
+    },
+    {
+      "index": 2,
+      "file": "bolumler/2026-12-07-curiosity-s-field-of-honeycomb-textured-polygons-o/adaylar/scene_041/aday_2.jpg",
+      "nasa_id": "JPL-20210625-M2020f-0001-Taking a Selfie on Mars UHD",
+      "title": "How NASA’s Perseverance Rover Takes a Selfie",
+      "center": "JPL",
+      "date": "2021-06-25",
+      "description": "NASA’s Perseverance rover captured a historic group selfie with the Ingenuity Mars Helicopter on April 6, 2021. But how was the selfie taken? Vandi Verma, Perseverance’s chief engineer for robotic operations at NASA’s Jet Propulsion Laboratory in Southern California breaks down the process in this v",
+      "links": [
+        "https://images-assets.nasa.gov/video/JPL-20210625-M2020f-0001-Taking a Selfie on Mars UHD/JPL-20210625-M2020f-0001-Taking a Selfie on Mars UHD~large.jpg",
+        "https://images-assets.nasa.gov/video/JPL-20210625-M2020f-0001-Taking a Selfie on Mars UHD/JPL-20210625-M2020f-0001-Taking a Selfie on Mars UHD~medium.jpg",
+        "https://images-assets.nasa.gov/video/JPL-20210625-M2020f-0001-Taking a Selfie on Mars UHD/JPL-20210625-M2020f-0001-Taking a Selfie on Mars UHD~small.jpg",
+        "https://images-assets.nasa.gov/video/JPL-20210625-M2020f-0001-Taking a Selfie on Mars UHD/JPL-20210625-M2020f-0001-Taking a Selfie on Mars UHD~thumb.jpg"
+      ],
+      "media": "video",
+      "source": "nasa-video",
+      "mp4": [
+        "http://images-assets.nasa.gov/video/JPL-20210625-M2020f-0001-Taking a Selfie on Mars UHD/JPL-20210625-M2020f-0001-Taking a Selfie on Mars UHD~large.mp4",
+        "http://images-assets.nasa.gov/video/JPL-20210625-M2020f-0001-Taking a Selfie on Mars UHD/JPL-20210625-M2020f-0001-Taking a Selfie on Mars UHD~medium.mp4",
+        "http://images-assets.nasa.gov/video/JPL-20210625-M2020f-0001-Taking a Selfie on Mars UHD/JPL-20210625-M2020f-0001-Taking a Selfie on Mars UHD~mobile.mp4",
+        "http://images-assets.nasa.gov/video/JPL-20210625-M2020f-0001-Taking a Selfie on Mars UHD/JPL-20210625-M2020f-0001-Taking a Selfie on Mars UHD~small.mp4",
+        "http://images-assets.nasa.gov/video/JPL-20210625-M2020f-0001-Taking a Selfie on Mars UHD/JPL-20210625-M2020f-0001-Taking a Selfie on Mars UHD~preview.mp4",
+        "http://images-assets.nasa.gov/video/JPL-20210625-M2020f-0001-Taking a Selfie on Mars UHD/JPL-20210625-M2020f-0001-Taking a Selfie on Mars UHD~orig.mp4"
+      ],
+      "duration_s": 132.6,
+      "width": 3840,
+      "height": 2160
+    },
+    {
+      "index": 3,
+      "file": "bolumler/2026-12-07-curiosity-s-field-of-honeycomb-textured-polygons-o/adaylar/scene_041/aday_3.jpg",
+      "nasa_id": "SVS-31250",
+      "title": "Perseverance Rover's Descent and Touchdown on Mars",
+      "center": "NASA SVS",
+      "date": "2023-10-04",
+      "description": "Views of Mission Control and on Mars during Perseverance's descent || schulte-2023-egu-slide2_0015_print.jpg (1024x576) [130.5 KB] || schulte-2023-egu-slide2_0015_searchweb.png (180x320) [89.8 KB] || schulte-2023-egu-slide2_0015_thm.png (80x40) [7.2 KB] || Perseverance-landing-1080p.webm (1920x1080)",
+      "links": [
+        "https://svs.gsfc.nasa.gov/vis/a030000/a031200/a031250/schulte-2023-egu-slide2_0015_print.jpg"
+      ],
+      "media": "video",
+      "source": "svs",
+      "video_url": "https://svs.gsfc.nasa.gov/vis/a030000/a031200/a031250/Perseverance-landing-2160p.mp4",
+      "duration_s": 205.0,
+      "width": 3840,
+      "height": 2160,
+      "credit_line": "NASA's Scientific Visualization Studio",
+      "page": "https://svs.gsfc.nasa.gov/31250/"
+    },
+    {
+      "index": 4,
+      "file": "bolumler/2026-12-07-curiosity-s-field-of-honeycomb-textured-polygons-o/adaylar/scene_041/aday_4.jpg",
+      "nasa_id": "SVS-31227",
+      "title": "Perseverance at Belva Crater",
+      "center": "NASA SVS",
+      "date": "2023-05-23",
+      "description": "A slow pan across a panoramic mosaic from Perseverance Mars rover. || perseverance_belva_crater_print.jpg (1024x576) [285.9 KB] || perseverance_belva_crater_searchweb.png (320x180) [104.1 KB] || perseverance_belva_crater_thm.png (80x40) [14.6 KB] || perseverance_belva_crater_1080p30.mp4 (1920x1080) ",
+      "links": [
+        "https://svs.gsfc.nasa.gov/vis/a030000/a031200/a031227/perseverance_belva_crater_print.jpg"
+      ],
+      "media": "video",
+      "source": "svs",
+      "video_url": "https://svs.gsfc.nasa.gov/vis/a030000/a031200/a031227/perseverance_belva_crater_2160p30.mp4",
+      "duration_s": 62.0,
+      "width": 3840,
+      "height": 2160,
+      "credit_line": "NASA's Scientific Visualization Studio",
+      "page": "https://svs.gsfc.nasa.gov/31227/"
+    },
+    {
+      "index": 5,
+      "file": "bolumler/2026-12-07-curiosity-s-field-of-honeycomb-textured-polygons-o/adaylar/scene_041/aday_5.jpg",
+      "nasa_id": "PIA25273",
+      "title": "Students Honored in NASA You've Got Perseverance Event",
+      "center": "JPL",
+      "date": "2022-04-12",
+      "description": "An April 5, 2022, virtual video event is seen on a monitor in the Mars Perseverance rover control room at NASA's Jet Propulsion Laboratory in Southern California. Team members interacted with students who have overcome academic obstacles, and the students received personalized messages from the rove",
+      "links": [
+        "https://images-assets.nasa.gov/image/PIA25273/PIA25273~medium.jpg",
+        "https://images-assets.nasa.gov/image/PIA25273/PIA25273~small.jpg",
+        "https://images-assets.nasa.gov/image/PIA25273/PIA25273~thumb.jpg",
+        "https://images-assets.nasa.gov/image/PIA25273/PIA25273~large.jpg",
+        "https://images-assets.nasa.gov/image/PIA25273/PIA25273~orig.jpg"
+      ],
+      "media": "photo",
+      "source": "nasa"
+    },
+    {
+      "index": 6,
+      "file": "bolumler/2026-12-07-curiosity-s-field-of-honeycomb-textured-polygons-o/adaylar/scene_041/aday_6.jpg",
+      "nasa_id": "PIA25215",
+      "title": "AutoNav Drives Perseverance Forward",
+      "center": "JPL",
+      "date": "2022-04-19",
+      "description": "This video shows NASA's Perseverance Mars rover using its auto-navigation, or AutoNav, technology to guide it during its drive to the delta. The video combines imagery taken on April 9, 2022, the 404th Martian day, or sol, of the mission, when Perseverance drove 841.7 feet (256.55 meters), with imag",
+      "links": [
+        "https://images-assets.nasa.gov/image/PIA25215/PIA25215~medium.jpg",
+        "https://images-assets.nasa.gov/image/PIA25215/PIA25215~small.jpg",
+        "https://images-assets.nasa.gov/image/PIA25215/PIA25215~thumb.jpg",
+        "https://images-assets.nasa.gov/image/PIA25215/PIA25215~large.jpg",
+        "https://images-assets.nasa.gov/image/PIA25215/PIA25215~orig.jpg"
+      ],
+      "media": "photo",
+      "source": "nasa"
+    }
+  ]
+}

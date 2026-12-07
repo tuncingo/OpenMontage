@@ -1,0 +1,121 @@
+{
+  "scene_id": 21,
+  "media": "photo",
+  "scene_duration_s": 7.0,
+  "narration": "Ground that turns cold, warms, and turns cold again can crack as it shrinks.",
+  "visual_brief": "Real photo of permafrost ice-wedge polygons in the Arctic from above (NASA Earth Observatory or public-domain), sharp, varied colour",
+  "purpose": "explain",
+  "nasa_query": "permafrost polygons Arctic",
+  "candidates": [
+    {
+      "index": 0,
+      "file": "bolumler/2026-12-07-curiosity-s-field-of-honeycomb-textured-polygons-o/adaylar/scene_021/aday_0.jpg",
+      "nasa_id": "NHQ201907090003",
+      "title": "Portrait - Astronaut Candidate Jasmin Moghbeli",
+      "center": "HQ",
+      "date": "2019-07-09",
+      "description": "NASA astronaut candidate Jasmin Moghbeli poses for a portrait in the Systems Engineering Simulator, a real-time, crew-in-the-loop engineering simulator for the space station and advanced spaceflight programs, Tuesday, July 9, 2019 at NASA's Johnson Space Center in Houston, Texas. Photo Credit: (NASA",
+      "links": [
+        "https://images-assets.nasa.gov/image/NHQ201907090003/NHQ201907090003~medium.jpg",
+        "https://images-assets.nasa.gov/image/NHQ201907090003/NHQ201907090003~small.jpg",
+        "https://images-assets.nasa.gov/image/NHQ201907090003/NHQ201907090003~thumb.jpg",
+        "https://images-assets.nasa.gov/image/NHQ201907090003/NHQ201907090003~large.jpg",
+        "https://images-assets.nasa.gov/image/NHQ201907090003/NHQ201907090003~orig.tif"
+      ],
+      "media": "photo",
+      "source": "nasa"
+    },
+    {
+      "index": 1,
+      "file": "bolumler/2026-12-07-curiosity-s-field-of-honeycomb-textured-polygons-o/adaylar/scene_021/aday_1.jpg",
+      "nasa_id": "KSC-2014-3135",
+      "title": "KSC-2014-3135",
+      "center": "KSC",
+      "date": "2014-07-03",
+      "description": "CAPE CANAVERAL, Fla. – Samples of Earth rocks and real meteorites are featured in an interactive display at the new Great Balls of Fire exhibit at NASA’s Kennedy Space Center Visitor Complex in Florida. The grand opening featured remarks by former NASA astronaut Tom Jones, and Therrin Protze, chief ",
+      "links": [
+        "https://images-assets.nasa.gov/image/KSC-2014-3135/KSC-2014-3135~medium.jpg",
+        "https://images-assets.nasa.gov/image/KSC-2014-3135/KSC-2014-3135~small.jpg",
+        "https://images-assets.nasa.gov/image/KSC-2014-3135/KSC-2014-3135~thumb.jpg",
+        "https://images-assets.nasa.gov/image/KSC-2014-3135/KSC-2014-3135~large.jpg",
+        "https://images-assets.nasa.gov/image/KSC-2014-3135/KSC-2014-3135~orig.jpg"
+      ],
+      "media": "photo",
+      "source": "nasa"
+    },
+    {
+      "index": 2,
+      "file": "bolumler/2026-12-07-curiosity-s-field-of-honeycomb-textured-polygons-o/adaylar/scene_021/aday_2.jpg",
+      "nasa_id": "KSC-2014-3134",
+      "title": "KSC-2014-3134",
+      "center": "KSC",
+      "date": "2014-07-03",
+      "description": "CAPE CANAVERAL, Fla. – A real asteroid is on display at the new Great Balls of Fire exhibit at NASA’s Kennedy Space Center Visitor Complex in Florida. The grand opening of the new attraction featured remarks by former NASA astronaut Tom Jones, and Therrin Protze, chief operating officer at Delaware ",
+      "links": [
+        "https://images-assets.nasa.gov/image/KSC-2014-3134/KSC-2014-3134~medium.jpg",
+        "https://images-assets.nasa.gov/image/KSC-2014-3134/KSC-2014-3134~small.jpg",
+        "https://images-assets.nasa.gov/image/KSC-2014-3134/KSC-2014-3134~thumb.jpg",
+        "https://images-assets.nasa.gov/image/KSC-2014-3134/KSC-2014-3134~large.jpg",
+        "https://images-assets.nasa.gov/image/KSC-2014-3134/KSC-2014-3134~orig.jpg"
+      ],
+      "media": "photo",
+      "source": "nasa"
+    },
+    {
+      "index": 3,
+      "file": "bolumler/2026-12-07-curiosity-s-field-of-honeycomb-textured-polygons-o/adaylar/scene_021/aday_3.jpg",
+      "nasa_id": "KSC-2015-1358",
+      "title": "KSC-2015-1358",
+      "center": "KSC",
+      "date": "2015-02-11",
+      "description": "NOAA’s Deep Space Climate Observatory spacecraft, or DSCOVR, is boosted into space aboard the SpaceX Falcon 9 rocket. Liftoff from Space Launch Complex 40 at Cape Canaveral Air Force Station in Florida occurred at 6:03 p.m. EST. DSCOVR is a partnership between NOAA, NASA and the U.S. Air Force, and ",
+      "links": [
+        "https://images-assets.nasa.gov/image/KSC-2015-1358/KSC-2015-1358~medium.jpg",
+        "https://images-assets.nasa.gov/image/KSC-2015-1358/KSC-2015-1358~small.jpg",
+        "https://images-assets.nasa.gov/image/KSC-2015-1358/KSC-2015-1358~thumb.jpg",
+        "https://images-assets.nasa.gov/image/KSC-2015-1358/KSC-2015-1358~large.jpg",
+        "https://images-assets.nasa.gov/image/KSC-2015-1358/KSC-2015-1358~orig.jpg"
+      ],
+      "media": "photo",
+      "source": "nasa"
+    },
+    {
+      "index": 4,
+      "file": "bolumler/2026-12-07-curiosity-s-field-of-honeycomb-textured-polygons-o/adaylar/scene_021/aday_4.jpg",
+      "nasa_id": "eo_8786",
+      "title": "Permafrost polygons: Earth (Earth Observatory) beside Mars",
+      "center": "NASA",
+      "date": "",
+      "description": "Earth tundra polygons compared with HiRISE Mars polygons",
+      "links": [
+        "https://assets.science.nasa.gov/content/dam/science/esd/eo/images/imagerecords/8000/8786/permafrost_earth_mars.jpg"
+      ],
+      "full_url": "https://assets.science.nasa.gov/content/dam/science/esd/eo/images/imagerecords/8000/8786/permafrost_earth_mars.jpg",
+      "media": "photo",
+      "source": "science.nasa.gov (hand-added)",
+      "credit_line": "NASA Earth Observatory / NASA/JPL/University of Arizona",
+      "page": "https://science.nasa.gov/earth/earth-observatory/permafrost-on-mars-and-earth-8786/",
+      "label": "Earth",
+      "license": "public domain (NASA)"
+    },
+    {
+      "index": 5,
+      "file": "bolumler/2026-12-07-curiosity-s-field-of-honeycomb-textured-polygons-o/adaylar/scene_021/aday_5.jpg",
+      "nasa_id": "PIA24385",
+      "title": "PIA24385 On Frozen Ground (Mars)",
+      "center": "NASA",
+      "date": "",
+      "description": "",
+      "links": [
+        "https://assets.science.nasa.gov/content/dam/science/psd/photojournal/pia/pia24/pia24385/PIA24385.jpg"
+      ],
+      "full_url": "https://assets.science.nasa.gov/content/dam/science/psd/photojournal/pia/pia24/pia24385/PIA24385.jpg",
+      "media": "photo",
+      "source": "science.nasa.gov (hand-added)",
+      "credit_line": "NASA/JPL-Caltech/University of Arizona",
+      "page": "https://science.nasa.gov/photojournal/on-frozen-ground/",
+      "label": "",
+      "license": "public domain (NASA)"
+    }
+  ]
+}

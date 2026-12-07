@@ -1,0 +1,49 @@
+{
+  "scene_id": 1,
+  "media": "photo",
+  "scene_duration_s": 9.0,
+  "narration": "Picture a floor of tiles, each one the width of a tennis ball, running all the way to the horizon.",
+  "visual_brief": "Brightest, sharpest Mastcam crop of the PIA26729 polygon field (sol 4930-4931), tiles running to the horizon, full brightness, frame 0 bright",
+  "purpose": "hook",
+  "nasa_query": "PIA26729 Curiosity polygons",
+  "candidates": [
+    {
+      "index": 0,
+      "file": "bolumler/2026-12-07-curiosity-s-field-of-honeycomb-textured-polygons-o/adaylar/scene_001/aday_0.jpg",
+      "nasa_id": "PIA26729",
+      "title": "PIA26729 Curiosity Mastcam panorama of the polygon field (sols 4930-4931)",
+      "center": "NASA",
+      "date": "",
+      "description": "340 Mastcam frames, polygon field, Valle Grande area",
+      "links": [
+        "https://assets.science.nasa.gov/content/dam/science/psd/photojournal/pia/pia26/pia26729/PIA26729.png"
+      ],
+      "full_url": "https://assets.science.nasa.gov/content/dam/science/psd/photojournal/pia/pia26/pia26729/PIA26729.png",
+      "media": "photo",
+      "source": "science.nasa.gov (hand-added)",
+      "credit_line": "NASA/JPL-Caltech/MSSS",
+      "page": "https://science.nasa.gov/photojournal/nasas-curiosity-discovers-a-field-of-martian-polygons/",
+      "label": "",
+      "license": "public domain (NASA)"
+    },
+    {
+      "index": 1,
+      "file": "bolumler/2026-12-07-curiosity-s-field-of-honeycomb-textured-polygons-o/adaylar/scene_001/aday_1.jpg",
+      "nasa_id": "PIA26729_figA",
+      "title": "PIA26729 figure A: close crop of polygons",
+      "center": "NASA",
+      "date": "",
+      "description": "Crop of the polygon panorama",
+      "links": [
+        "https://assets.science.nasa.gov/content/dam/science/psd/photojournal/pia/pia26/pia26729/figures/PIA26729_figA.png"
+      ],
+      "full_url": "https://assets.science.nasa.gov/content/dam/science/psd/photojournal/pia/pia26/pia26729/figures/PIA26729_figA.png",
+      "media": "photo",
+      "source": "science.nasa.gov (hand-added)",
+      "credit_line": "NASA/JPL-Caltech/MSSS",
+      "page": "https://science.nasa.gov/photojournal/nasas-curiosity-discovers-a-field-of-martian-polygons/",
+      "label": "",
+      "license": "public domain (NASA)"
+    }
+  ]
+}

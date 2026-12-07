@@ -1,0 +1,30 @@
+{
+  "scene_id": 3,
+  "media": "photo",
+  "scene_duration_s": 10.0,
+  "narration": "NASA's Curiosity rover imaged it in a three hundred and sixty degree panorama in June, stitched from three hundred and forty photos.",
+  "visual_brief": "PIA26729 wide panorama of the polygon field, slow pan across the full width",
+  "purpose": "evidence",
+  "nasa_query": "Curiosity polygons panorama",
+  "candidates": [
+    {
+      "index": 0,
+      "file": "bolumler/2026-12-07-curiosity-s-field-of-honeycomb-textured-polygons-o/adaylar/scene_003/aday_0.jpg",
+      "nasa_id": "PIA26729",
+      "title": "PIA26729 Curiosity Mastcam panorama of the polygon field (sols 4930-4931)",
+      "center": "NASA",
+      "date": "",
+      "description": "340 Mastcam frames, polygon field, Valle Grande area",
+      "links": [
+        "https://assets.science.nasa.gov/content/dam/science/psd/photojournal/pia/pia26/pia26729/PIA26729.png"
+      ],
+      "full_url": "https://assets.science.nasa.gov/content/dam/science/psd/photojournal/pia/pia26/pia26729/PIA26729.png",
+      "media": "photo",
+      "source": "science.nasa.gov (hand-added)",
+      "credit_line": "NASA/JPL-Caltech/MSSS",
+      "page": "https://science.nasa.gov/photojournal/nasas-curiosity-discovers-a-field-of-martian-polygons/",
+      "label": "",
+      "license": "public domain (NASA)"
+    }
+  ]
+}
