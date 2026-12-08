@@ -66,10 +66,11 @@
    "credit": "Video: NASA's Goddard Space Flight Center",
    "page": "https://svs.gsfc.nasa.gov/14846/",
    "licence": "SVS sayfası kredisi: NASA's Goddard Space Flight Center; NASA kamu malı (kullanım koşulu açık). Animasyon/görselleştirme.",
-   "label": null,
+   "label": "ILLUSTRATION (NASA ANIMATION)",
    "mars": true,
    "n": 5,
-   "label_note": "sahne etiketi (ILLUSTRATION) zaten kapsıyor"
+   "label_note": "sahne etiketi (ILLUSTRATION) zaten kapsıyor",
+   "label_px": 40
   },
   {
    "scene": 19,
@@ -122,10 +123,11 @@
    "credit": "Video: NASA, STScI, Caltech/IPAC, AstroViz Project of NASA's Universe of Learning",
    "page": "https://svs.gsfc.nasa.gov/31348/",
    "licence": "SVS sayfası kredisi: NASA, STScI, Caltech/IPAC, AstroViz Project of NASA's Universe of Learning; NASA kamu malı (kullanım koşulu açık). 3D görselleştirme.",
-   "label": null,
+   "label": "WEBB DATA VISUALISATION, NOT MARS",
    "mars": false,
    "n": 8,
-   "label_note": "sahne etiketi (ILLUSTRATION) zaten kapsıyor"
+   "label_note": "sahne etiketi (ILLUSTRATION) zaten kapsıyor",
+   "label_px": 40
   },
   {
    "scene": 28,

@@ -5,6 +5,7 @@
            crop [x,y,w,h] | null, motion zoom_in|zoom_out|pan_left|pan_right, credit, licence, label | null, mars bool}]
 
   python3 tools/kurul_arakare.py <kod> hazirla   download the NASA/SVS sources into kaynak/arakare/ and cut/crop them into assets/arakare/
+  python3 tools/kurul_arakare.py <kod> dogrula  verify every source file against its URL (size); uygula runs it first and aborts on mismatch
   python3 tools/kurul_arakare.py <kod> tablo     print the approval table (time, type, source id, spoken sentence, licence note)
   python3 tools/kurul_arakare.py <kod> uygula    add `inserts` to projects/<kod>/render_props.json (+ copy the files to the public dir)
   python3 tools/kurul_arakare.py <kod> kredi     append the interstitial credits to bolumler/<kod>/credits.txt and KAYNAKLAR.md
@@ -87,6 +88,27 @@ def hazirla(kod):
         print(f"{it['n']:2d} sahne {it['scene']:2d} {it['id']:10s} → {os.path.relpath(out, ROOT)}")
 
 
+def dogrula(kod):
+    """Source identity check before any render: every file in kaynak/arakare must be exactly the file its URL serves
+    (size = Content-Length of the URL) and the cut in assets/arakare must be newer than that source. A stale cache stops the render."""
+    bad = []
+    for it in _items(kod):
+        ham, out = _ham(kod, it), _out(kod, it)
+        if not os.path.exists(ham):
+            bad.append(f"#{it['n']} {it['id']}: ham dosya yok"); continue
+        if not os.path.exists(out) or os.path.getmtime(out) < os.path.getmtime(ham) - 1:
+            bad.append(f"#{it['n']} {it['id']}: kesilmiş dosya kaynaktan eski/yok (hazirla çalıştır)")
+        r = subprocess.run(["curl", "-sIL", "-m", "60", "-A", "Mozilla/5.0", it["url"]], capture_output=True, text=True)
+        cl = [int(l.split()[1]) for l in r.stdout.lower().splitlines() if l.startswith("content-length:") and l.split()[1].isdigit()]
+        if not cl:
+            bad.append(f"#{it['n']} {it['id']}: URL doğrulanamadı (ağ?) {it['url']}")
+        elif cl[-1] != os.path.getsize(ham):
+            bad.append(f"#{it['n']} {it['id']}: BAYAT/YANLIŞ KAYNAK — dosya {os.path.getsize(ham)} B, URL {cl[-1]} B ({it['url']})")
+    if bad:
+        sys.exit("ARA GÖRÜNTÜ KAYNAK DOĞRULAMA BAŞARISIZ — render durdu:\n  " + "\n  ".join(bad))
+    print(f"KAYNAK DOĞRULAMA: {len(_items(kod))} ara görüntü kaynağı URL ile eşleşti")
+
+
 def uygula(kod, props=None, pub=None, save=True):
     """Attach `inserts` to the scenes of the render props and copy the prepared files into the public dir."""
     pp = os.path.join(ROOT, "projects", kod, "render_props.json")
@@ -94,6 +116,7 @@ def uygula(kod, props=None, pub=None, save=True):
         props = json.load(open(pp, encoding="utf-8"))
     if pub is None:
         pub = os.path.join(ROOT, "projects", kod, "assets", "public")
+    dogrula(kod)
     os.makedirs(os.path.join(pub, "arakare"), exist_ok=True)
     by = {int(s["id"]): s for s in props["scenes"]}
     for s in props["scenes"]:
@@ -123,12 +146,36 @@ def uygula(kod, props=None, pub=None, save=True):
 _RECROPS = [(1.7, 0.30, 0.42), (1.6, 0.72, 0.58), (1.85, 0.52, 0.34), (1.65, 0.25, 0.66), (1.75, 0.78, 0.40)]
 
 
+# hand-picked, clearly different crops (t0, t1, zoom, cx, cy) for scenes where the generic cycle looked too alike
+_RECROP_OVERRIDE = {
+    16: [(2.4, 4.7, 2.3, 0.22, 0.30), (4.7, 7.0, 2.3, 0.80, 0.78)],
+    57: [(3.2, 6.2, 1.9, 0.74, 0.45), (6.2, 9.4, 1.5, 0.25, 0.62)],
+    58: [(2.6, 4.8, 2.4, 0.20, 0.72), (4.8, 7.0, 2.4, 0.82, 0.28)],
+}
+
+
+def _override(s, parts):
+    d = float(s["duration_s"])
+    for k, (a, b, z, cx, cy) in enumerate(parts):
+        b = min(b, d)
+        ins = {"t0": a, "t1": b, "same": True, "crop": {"z": z, "cx": cx, "cy": cy}, "motion": "pan_left" if k % 2 else "pan_right",
+               "credit": "", "label": None, "label_px": None}
+        if s.get("video"):
+            ins.update({"kind": "video", "src": s["video"]["src"], "start_s": round(a, 3)})
+        else:
+            ins.update({"kind": "image", "src": s["src"]})
+        s["inserts"] = (s.get("inserts") or []) + [ins]
+
+
 def _recrops(props, max_hold=4.0):
     """No picture stays unchanged for more than ~4 s: every stretch of a still scene that is longer than 4.2 s (outside the
     cosmic interstitials) is cut into parts of at most ~3.8 s; the first part keeps the full frame, the following parts cross-fade
     to a different, tighter crop of the same picture with its own slow drift. No new picture, no new credit."""
     import math
     for s in props["scenes"]:
+        if int(s["id"]) in _RECROP_OVERRIDE and not s.get("dim"):
+            _override(s, _RECROP_OVERRIDE[int(s["id"])])
+            continue
         if s.get("video") or s.get("procedural") or s.get("graphic") or not s.get("src") or s.get("dim"):
             continue
         d = float(s["duration_s"])
@@ -192,4 +239,4 @@ def kredi(kod):
 
 if __name__ == "__main__":
     kod, cmd = sys.argv[1], sys.argv[2]
-    {"hazirla": hazirla, "tablo": tablo, "uygula": uygula, "kredi": kredi}[cmd](kod)
+    {"hazirla": hazirla, "dogrula": dogrula, "tablo": tablo, "uygula": uygula, "kredi": kredi}[cmd](kod)

@@ -1892,7 +1892,17 @@
       "video": null,
       "schematic": null,
       "ai_prompt": null,
-      "overlays": [],
+      "overlays": [
+        {
+          "scene_id": 61,
+          "text": "MARS ORBIT VIEW, ELSEWHERE ON MARS (ENHANCED COLOUR)",
+          "position": "bottom",
+          "style": "label",
+          "in_s": 0.3,
+          "out_s": 3.3,
+          "size_px": 34
+        }
+      ],
       "evidence_tracker": null
     },
     {

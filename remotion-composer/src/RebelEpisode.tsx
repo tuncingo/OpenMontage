@@ -61,6 +61,7 @@ export interface EpisodeInsert {
   kind: "video" | "image";
   src: string;
   /** Source clip length in seconds (video). */
+  start_s?: number | null;
   clip_s?: number;
   /** Stills: zoom_in | zoom_out | pan_left | pan_right (always a visible slow move). */
   motion?: string;
@@ -152,7 +153,7 @@ const cameraFor = (motion: string, t: number, id: number) => {
 
 const InsertLayer: React.FC<{ ins: EpisodeInsert }> = ({ ins }) => {
   const frame = useCurrentFrame();
-  const { durationInFrames } = useVideoConfig();
+  const { durationInFrames, fps } = useVideoConfig();
   const fade = Math.min(ins.same ? 10 : 9, Math.floor(durationInFrames / 4));
   const o = interpolate(frame, [0, fade, durationInFrames - fade, durationInFrames], [0, 1, 1, 0], {
     extrapolateLeft: "clamp",
@@ -173,7 +174,11 @@ const InsertLayer: React.FC<{ ins: EpisodeInsert }> = ({ ins }) => {
     return (
       <AbsoluteFill style={{ opacity: o, backgroundColor: NAVY, overflow: "hidden" }}>
         <AbsoluteFill style={{ transformOrigin: `${c.cx * 100}% ${c.cy * 100}%`, transform: `translateX(${drift}%) scale(${c.z * (1 + 0.06 * t)})` }}>
-          <Img src={staticFile(ins.src)} style={{ width: "100%", height: "100%", objectFit: "cover" }} />
+          {ins.kind === "video" ? (
+            <OffthreadVideo src={staticFile(ins.src)} muted startFrom={Math.round((ins.start_s ?? 0) * fps)} style={{ width: "100%", height: "100%", objectFit: "cover" }} />
+          ) : (
+            <Img src={staticFile(ins.src)} style={{ width: "100%", height: "100%", objectFit: "cover" }} />
+          )}
         </AbsoluteFill>
       </AbsoluteFill>
     );
@@ -367,14 +372,34 @@ export const RebelEpisode: React.FC<EpisodeProps> = ({ fps, scenes, narration })
         return (
           <React.Fragment key={`o${s.id}`}>
             {s.overlays.map((o, k) => {
-              const a = from + Math.round(o.in_s * fps);
-              const b = from + Math.min(own, Math.round(o.out_s * fps));
-              if (b - a < 6) return null;
-              return (
-                <Sequence key={k} from={a} durationInFrames={b - a} layout="none">
-                  <OverlayItem o={o} />
-                </Sequence>
-              );
+              const a0 = Math.round(o.in_s * fps);
+              const b0 = Math.min(own, Math.round(o.out_s * fps));
+              // The scene's own label never rides over an interstitial: hide it for the insert's duration.
+              const isLabel = o.style === "label" || (o.size_px !== undefined && o.size_px < 64);
+              let spans: [number, number][] = [[a0, b0]];
+              if (isLabel) {
+                for (const ins of (s.inserts ?? []).filter((i) => !i.same)) {
+                  const ia = Math.round(ins.t0 * fps);
+                  const ib = Math.round(ins.t1 * fps);
+                  const nx: [number, number][] = [];
+                  for (const [x, y] of spans) {
+                    if (ib <= x || ia >= y) nx.push([x, y]);
+                    else {
+                      if (ia - x > 0) nx.push([x, ia]);
+                      if (y - ib > 0) nx.push([ib, y]);
+                    }
+                  }
+                  spans = nx;
+                }
+              }
+              return spans.map(([x, y], j) => {
+                if (y - x < 6) return null;
+                return (
+                  <Sequence key={`${k}_${j}`} from={from + x} durationInFrames={y - x} layout="none">
+                    <OverlayItem o={o} />
+                  </Sequence>
+                );
+              });
             })}
             {creditSpans(s, fps).map(([a, b], k) => (
               <Sequence key={`c${k}`} from={from + a} durationInFrames={b - a} layout="none">
