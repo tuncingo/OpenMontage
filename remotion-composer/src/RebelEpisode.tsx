@@ -65,8 +65,12 @@ export interface EpisodeInsert {
   /** Stills: zoom_in | zoom_out | pan_left | pan_right (always a visible slow move). */
   motion?: string;
   /** Visible label, e.g. "ILLUSTRATION (NASA ANIMATION)". */
-  label?: string;
+  label?: string | null;
+  label_px?: number | null;
   credit: string;
+  /** Another crop of the scene's own picture (no new picture, scene credit stays): zoom z around (cx, cy). */
+  same?: boolean;
+  crop?: { z: number; cx: number; cy: number } | null;
 }
 
 export interface EpisodeTracker {
@@ -149,13 +153,14 @@ const cameraFor = (motion: string, t: number, id: number) => {
 const InsertLayer: React.FC<{ ins: EpisodeInsert }> = ({ ins }) => {
   const frame = useCurrentFrame();
   const { durationInFrames } = useVideoConfig();
-  const fade = Math.min(9, Math.floor(durationInFrames / 4));
+  const fade = Math.min(ins.same ? 10 : 9, Math.floor(durationInFrames / 4));
   const o = interpolate(frame, [0, fade, durationInFrames - fade, durationInFrames], [0, 1, 1, 0], {
     extrapolateLeft: "clamp",
     extrapolateRight: "clamp",
   });
   const t = interpolate(frame, [0, Math.max(1, durationInFrames - 1)], [0, 1], { extrapolateLeft: "clamp", extrapolateRight: "clamp" });
   const m = ins.motion ?? "zoom_in";
+  const c = ins.crop;
   let scale = 1.0;
   let tx = 0;
   if (ins.kind === "video") scale = 1.0 + 0.05 * t;
@@ -163,6 +168,16 @@ const InsertLayer: React.FC<{ ins: EpisodeInsert }> = ({ ins }) => {
   else if (m === "pan_left") { scale = 1.2; tx = (0.5 - t) * 7; }
   else if (m === "pan_right") { scale = 1.2; tx = (t - 0.5) * 7; }
   else scale = 1.02 + 0.2 * t;
+  if (c) {
+    const drift = (m === "pan_left" ? -1 : 1) * (t - 0.5) * 6;
+    return (
+      <AbsoluteFill style={{ opacity: o, backgroundColor: NAVY, overflow: "hidden" }}>
+        <AbsoluteFill style={{ transformOrigin: `${c.cx * 100}% ${c.cy * 100}%`, transform: `translateX(${drift}%) scale(${c.z * (1 + 0.06 * t)})` }}>
+          <Img src={staticFile(ins.src)} style={{ width: "100%", height: "100%", objectFit: "cover" }} />
+        </AbsoluteFill>
+      </AbsoluteFill>
+    );
+  }
   return (
     <AbsoluteFill style={{ opacity: o, backgroundColor: NAVY, overflow: "hidden" }}>
       <AbsoluteFill style={{ transform: `translateX(${tx}%) scale(${scale})` }}>
@@ -322,7 +337,7 @@ const creditSpans = (s: EpisodeScene, fps: number): [number, number][] => {
   if (!s.credit) return [];
   const own = Math.max(1, Math.round(s.duration_s * fps));
   let spans: [number, number][] = [[Math.round(0.3 * fps), own - Math.round(0.2 * fps)]];
-  for (const ins of s.inserts ?? []) {
+  for (const ins of (s.inserts ?? []).filter((i) => !i.same)) {
     const a = Math.round(ins.t0 * fps);
     const b = Math.round(ins.t1 * fps);
     const next: [number, number][] = [];
@@ -366,7 +381,7 @@ export const RebelEpisode: React.FC<EpisodeProps> = ({ fps, scenes, narration })
                 <Credit text={s.credit as string} />
               </Sequence>
             ))}
-            {(s.inserts ?? []).map((ins, k) => {
+            {(s.inserts ?? []).filter((i) => !i.same).map((ins, k) => {
               const a = from + Math.round(ins.t0 * fps);
               const b = from + Math.min(own, Math.round(ins.t1 * fps));
               if (b - a < 12) return null;
@@ -377,7 +392,7 @@ export const RebelEpisode: React.FC<EpisodeProps> = ({ fps, scenes, narration })
                   </Sequence>
                   {ins.label ? (
                     <Sequence from={a + 4} durationInFrames={b - a - 8} layout="none">
-                      <LowerThird text={ins.label} fontPx={44} />
+                      <LowerThird text={ins.label} fontPx={ins.label_px ?? 44} />
                     </Sequence>
                   ) : null}
                 </React.Fragment>

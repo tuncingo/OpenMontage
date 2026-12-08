@@ -107,15 +107,55 @@ def uygula(kod, props=None, pub=None, save=True):
             sys.exit(f"yok: {src} (önce: kurul_arakare.py {kod} hazirla)")
         name = os.path.basename(src)
         shutil.copy(src, os.path.join(pub, "arakare", name))
-        d = {"t0": it["t0"], "t1": it["t1"], "kind": it["type"], "src": f"arakare/{name}", "credit": it["credit"], "label": it.get("label")}
+        d = {"t0": it["t0"], "t1": it["t1"], "kind": it["type"], "src": f"arakare/{name}", "credit": it["credit"], "label": it.get("label"), "label_px": it.get("label_px")}
         if it["type"] == "image":
             d["motion"] = it.get("motion", "zoom_in")
         s.setdefault("inserts", None)
         s["inserts"] = (s["inserts"] or []) + [d]
+    _recrops(props)
     if save:
         json.dump(props, open(pp, "w", encoding="utf-8"), ensure_ascii=False, indent=1)
         print(f"ARA GÖRÜNTÜ: {len(_items(kod))} parça → {pp}")
     return props
+
+
+# different crops (zoom z, centre cx/cy as fractions) of the scene's OWN picture, cycled per scene
+_RECROPS = [(1.7, 0.30, 0.42), (1.6, 0.72, 0.58), (1.85, 0.52, 0.34), (1.65, 0.25, 0.66), (1.75, 0.78, 0.40)]
+
+
+def _recrops(props, max_hold=4.0):
+    """No picture stays unchanged for more than ~4 s: every stretch of a still scene that is longer than 4.2 s (outside the
+    cosmic interstitials) is cut into parts of at most ~3.8 s; the first part keeps the full frame, the following parts cross-fade
+    to a different, tighter crop of the same picture with its own slow drift. No new picture, no new credit."""
+    import math
+    for s in props["scenes"]:
+        if s.get("video") or s.get("procedural") or s.get("graphic") or not s.get("src") or s.get("dim"):
+            continue
+        d = float(s["duration_s"])
+        busy = sorted((i["t0"], i["t1"]) for i in (s.get("inserts") or []))
+        free, t = [], 0.0
+        for a, b in busy:
+            if a > t:
+                free.append((t, a))
+            t = max(t, b)
+        if t < d:
+            free.append((t, d))
+        k = 0
+        for a, b in free:
+            L = b - a
+            if L <= 4.2 or (a == 0.0 and L <= 4.5 and False):
+                continue
+            n = math.ceil(L / 3.8)
+            seg = L / n
+            for j in range(1, n):
+                z, cx, cy = _RECROPS[(k + int(s["id"])) % len(_RECROPS)]
+                k += 1
+                if (s.get("w") or 9999) < 1400:
+                    z = min(z, 1.35)
+                s["inserts"] = (s.get("inserts") or []) + [{
+                    "t0": round(a + j * seg, 3), "t1": round(b if j == n - 1 else a + (j + 1) * seg, 3), "kind": "image",
+                    "src": s["src"], "same": True, "crop": {"z": z, "cx": cx, "cy": cy},
+                    "motion": "pan_left" if (k % 2) else "pan_right", "credit": "", "label": None, "label_px": None}]
 
 
 def _narr(kod):

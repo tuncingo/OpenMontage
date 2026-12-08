@@ -408,6 +408,9 @@ def main() -> None:
 
     props = {"fps": FPS, "totalSeconds": round(total, 3), "scenes": scenes_out,
              "narration": audio_rel, "music": music_info, "sourceStartS": round(source_start, 3)}
+    if not a.suffix and os.path.exists(os.path.join(ep, "arakare.json")):
+        import kurul_arakare  # cosmic interstitials + no-frame-over-4-s recrops (visual only: narration and duration unchanged)
+        props = kurul_arakare.uygula(a.kod, props, pub, save=False)
     out = os.path.join(pr, f"render_props{a.suffix}.json")
     json.dump(props, open(out, "w", encoding="utf-8"), ensure_ascii=False, indent=1)
     stretched = [x["scene"]["id"] for x in timeline if x["dur"] > float(x["scene"]["duration_s"]) + 0.01]

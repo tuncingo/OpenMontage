@@ -79,3 +79,23 @@ Tüm görseller gerçek NASA/JPL/ESA arşiv görselleridir (yapay zeka görseli 
 - Sahne 41/42: ChemCam RMI gerçek enstrüman görüntüleri (PIA26637/PIA26638); poligon kayaları değil, fotoğraf gerçek, etiket sadece RIDGES/CENTRES anlatım eşlemesi (sahne 41/42 görüntüleri başka hedefleri gösterir). Not: bu eşleme Tunç'un onayına açık.
 - Perseverance/Jezero görselleri (sahne 47, 49, 54) ekranda CONTEXT: JEZERO (PERSEVERANCE) ile işaretlidir.
 - Aynı kimlikli görseller (en çok 2 kez): hex B&W msl_4932 (1 açılış, 65 kapanış); PIA26729 (2, 4, farklı kırpma); SVS-31343 (3, 57); msl_4745 (14, 58); PIA16105 (20, 59); PIA25915 (25, 26); PIA21256 (28, 53).
+
+INTERSTITIALS (cosmic cut-ins, NASA / SVS / STScI):
+- Video: NASA/JPL-Caltech (SVS) — SVS-30338 (https://svs.gsfc.nasa.gov/30338/)
+- Video: NASA/Goddard/SVS/MAVEN/CU Boulder/University of Michigan — SVS-4755 (https://svs.gsfc.nasa.gov/4755/) [ILLUSTRATION (DATA VISUALISATION)]
+- Image: NASA/JPL-Caltech/Univ. of Arizona (MRO HiRISE, enhanced colour) — SVS-30696 (https://svs.gsfc.nasa.gov/30696/) [MARS ORBIT VIEW, ELSEWHERE ON MARS (ENHANCED COLOUR)]
+- Video: NASA's Goddard Space Flight Center — SVS-14846 (https://svs.gsfc.nasa.gov/14846/)
+- Image: NASA/JPL-Caltech/Univ. of Arizona (MRO HiRISE, enhanced colour) — SVS-30696 (https://svs.gsfc.nasa.gov/30696/) [MARS ORBIT VIEW, ELSEWHERE ON MARS (ENHANCED COLOUR)]
+- Video: NASA, ESA, and G. Bacon, J. DePasquale, F. Summers, Z. Levay (STScI) — SVS-31019 (https://svs.gsfc.nasa.gov/31019/) [ILLUSTRATION (NASA ANIMATION)]
+- Video: NASA, STScI, Caltech/IPAC, AstroViz Project of NASA's Universe of Learning — SVS-31348 (https://svs.gsfc.nasa.gov/31348/)
+- Video: NASA GSFC/MAVEN/University of Colorado — SVS-12392 (https://svs.gsfc.nasa.gov/12392/) [MARS, ULTRAVIOLET VIEW (MAVEN)]
+- Video: NASA (International Space Station camera), via NASA GSFC — SVS-14608 (https://svs.gsfc.nasa.gov/14608/)
+- Video: NASA's Goddard Space Flight Center / STScI (Hubble) — SVS-12021 (https://svs.gsfc.nasa.gov/12021/)
+- Image: NASA/JPL-Caltech (Spitzer) — SVS-14866 (https://svs.gsfc.nasa.gov/14866/)
+- Video: NASA (International Space Station camera), via NASA GSFC — SVS-14608 (https://svs.gsfc.nasa.gov/14608/)
+- Image: NASA, ESA, and the Hubble 20th Anniversary Team (STScI) — SVS-30940 (https://svs.gsfc.nasa.gov/30940/)
+- Image: NASA/JPL-Caltech/Univ. of Arizona (MRO HiRISE, enhanced colour) — SVS-30696 (https://svs.gsfc.nasa.gov/30696/) [MARS ORBIT VIEW, ELSEWHERE ON MARS (ENHANCED COLOUR)]
+- Video: NASA/GSFC Scientific Visualization Studio (Mars Global Surveyor data) — SVS-3896 (https://svs.gsfc.nasa.gov/3896/) [ILLUSTRATION (DATA VISUALISATION)]
+- Image: NASA, ESA, and STScI — SVS-30943 (https://svs.gsfc.nasa.gov/30943/)
+- Image: NASA, ESA, CSA, and STScI (Webb) — SVS-31186 (https://svs.gsfc.nasa.gov/31186/)
+- Image: NASA, ESA, and the Hubble SM4 ERO Team (STScI) — SVS-30945 (https://svs.gsfc.nasa.gov/30945/)

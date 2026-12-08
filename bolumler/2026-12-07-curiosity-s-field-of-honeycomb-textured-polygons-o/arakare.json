@@ -1,5 +1,5 @@
 {
- "note": "Cosmic interstitials: in-scene inserts (times relative to scene start). Built by tools/kurul_arakare.py",
+ "note": "Cosmic interstitials: in-scene inserts (times relative to scene start). #2 removed after review (Curiosity panorama sentence). Built by tools/kurul_arakare.py",
  "items": [
   {
    "scene": 2,
@@ -19,54 +19,40 @@
    "zoom": 1.9
   },
   {
-   "scene": 4,
-   "t0": 3.0,
-   "t1": 6.6,
-   "kind": "c",
-   "type": "video",
-   "id": "SVS-14690",
-   "url": "https://svs.gsfc.nasa.gov/vis/a010000/a014600/a014690/14690_MAVEN_10th_Anniversary_1080.mp4",
-   "start_s": 31.5,
-   "credit": "Video: NASA's Goddard Space Flight Center",
-   "page": "https://svs.gsfc.nasa.gov/14690/",
-   "licence": "SVS sayfası kredisi: NASA's Goddard Space Flight Center; NASA kamu malı (kullanım koşulu açık). Animasyon/görselleştirme.",
-   "label": "ILLUSTRATION (NASA ANIMATION)",
-   "mars": true,
-   "n": 2
-  },
-  {
    "scene": 9,
    "t0": 3.0,
    "t1": 6.1,
-   "kind": "b",
-   "type": "image",
-   "id": "SVS-14866",
-   "url": "https://svs.gsfc.nasa.gov/vis/a010000/a014800/a014866/M81andM82_Wallpaper_desktop.png",
-   "credit": "Image: NASA/JPL-Caltech/UCLA (WISE)",
-   "page": "https://svs.gsfc.nasa.gov/14866/",
-   "licence": "SVS sayfası kredisi: NASA/JPL-Caltech/UCLA (WISE); NASA kamu malı (kullanım koşulu açık).",
-   "label": null,
-   "mars": false,
+   "kind": "a",
+   "type": "video",
+   "id": "SVS-4755",
+   "url": "https://svs.gsfc.nasa.gov/vis/a000000/a004700/a004755/maven_upper_winds_tharsis_1080p60.mp4",
+   "credit": "Video: NASA/Goddard/SVS/MAVEN/CU Boulder/University of Michigan",
+   "page": "https://svs.gsfc.nasa.gov/4755/",
+   "licence": "SVS sayfası kredisi: NASA/Goddard/SVS/MAVEN/CU Boulder/University of Michigan; NASA kamu malı (kullanım koşulu açık). Veri görselleştirmesi (MAVEN üst atmosfer rüzgârları, Mars küresi).",
+   "label": "ILLUSTRATION (DATA VISUALISATION)",
+   "mars": true,
    "n": 3,
-   "crop": null,
-   "motion": "zoom_in"
+   "start_s": 3.0,
+   "zoom": 1.5,
+   "label_px": 36
   },
   {
    "scene": 11,
    "t0": 3.0,
    "t1": 6.0,
-   "kind": "b",
+   "kind": "a",
    "type": "image",
-   "id": "SVS-14866",
-   "url": "https://svs.gsfc.nasa.gov/vis/a010000/a014800/a014866/Arp142_Wallpaper_desktop.png",
-   "crop": null,
-   "motion": "pan_right",
-   "credit": "Image: NASA-ESA/STScI/AURA/JPL-Caltech",
-   "page": "https://svs.gsfc.nasa.gov/14866/",
-   "licence": "SVS sayfası kredisi: NASA-ESA/STScI/AURA/JPL-Caltech; NASA kamu malı (kullanım koşulu açık).",
-   "label": null,
-   "mars": false,
-   "n": 4
+   "id": "SVS-30696",
+   "url": "https://svs.gsfc.nasa.gov/vis/a030000/a030600/a030696/mars_seasonal_water_hale_crater_perspective.tif",
+   "crop": "AUTO",
+   "motion": "zoom_in",
+   "credit": "Image: NASA/JPL-Caltech/Univ. of Arizona (MRO HiRISE, enhanced colour)",
+   "page": "https://svs.gsfc.nasa.gov/30696/",
+   "licence": "SVS sayfası kredisi: NASA/JPL-Caltech/Univ. of Arizona; NASA kamu malı (kullanım koşulu açık). Hale krateri (Argyre bölgesi), Gale değil.",
+   "label": "MARS ORBIT VIEW, ELSEWHERE ON MARS (ENHANCED COLOUR)",
+   "mars": true,
+   "n": 4,
+   "label_px": 34
   },
   {
    "scene": 15,
@@ -102,10 +88,11 @@
    "motion": "zoom_in",
    "credit": "Image: NASA/JPL-Caltech/Univ. of Arizona (MRO HiRISE, enhanced colour)",
    "page": "https://svs.gsfc.nasa.gov/30696/",
-   "licence": "SVS sayfası kredisi: NASA/JPL-Caltech/Univ. of Arizona (MRO HiRISE, enhanced colour); NASA kamu malı (kullanım koşulu açık).",
-   "label": "MARS ORBIT VIEW (ENHANCED COLOUR)",
+   "licence": "SVS sayfası kredisi: NASA/JPL-Caltech/Univ. of Arizona (MRO HiRISE, enhanced colour); NASA kamu malı (kullanım koşulu açık). Hale krateri (Argyre bölgesi), Gale değil.",
+   "label": "MARS ORBIT VIEW, ELSEWHERE ON MARS (ENHANCED COLOUR)",
    "mars": true,
-   "n": 6
+   "n": 6,
+   "label_px": 34
   },
   {
    "scene": 21,
@@ -261,10 +248,11 @@
    "motion": "pan_left",
    "credit": "Image: NASA/JPL-Caltech/Univ. of Arizona (MRO HiRISE, enhanced colour)",
    "page": "https://svs.gsfc.nasa.gov/30696/",
-   "licence": "SVS sayfası kredisi: NASA/JPL-Caltech/Univ. of Arizona (MRO HiRISE, enhanced colour); NASA kamu malı (kullanım koşulu açık).",
-   "label": "MARS ORBIT VIEW (ENHANCED COLOUR)",
+   "licence": "SVS sayfası kredisi: NASA/JPL-Caltech/Univ. of Arizona (MRO HiRISE, enhanced colour); NASA kamu malı (kullanım koşulu açık). Hale krateri (Argyre bölgesi), Gale değil.",
+   "label": "MARS ORBIT VIEW, ELSEWHERE ON MARS (ENHANCED COLOUR)",
    "mars": true,
-   "n": 15
+   "n": 15,
+   "label_px": 34
   },
   {
    "scene": 53,
@@ -307,8 +295,8 @@
   },
   {
    "scene": 61,
-   "t0": 3.4,
-   "t1": 6.4,
+   "t0": 3.3,
+   "t1": 6.3,
    "kind": "b",
    "type": "image",
    "id": "SVS-31186",
