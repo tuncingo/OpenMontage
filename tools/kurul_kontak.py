@@ -60,5 +60,33 @@ def main(kod, step=3, cols=6, per=36):
     print("düşük luma (<45):", low)
 
 
+def video_kontak(kod, step=3, cols=6, per=36):
+    """Post-render contact sheets from bolumler/<kod>/final.mp4 -> kontak_render/kontak_N.jpg (a frame every `step` s, real luma)."""
+    d = os.path.join("bolumler", kod)
+    v = os.path.join(d, "final.mp4")
+    out = os.path.join(d, "kontak_render")
+    os.makedirs(out, exist_ok=True)
+    raw = subprocess.run(["ffmpeg", "-v", "error", "-i", v, "-vf", f"fps=1/{step},scale=384:216", "-f", "rawvideo", "-pix_fmt", "rgb24", "-"],
+                         capture_output=True, check=True).stdout
+    n = 384 * 216 * 3
+    fr = [Image.frombytes("RGB", (384, 216), raw[i:i + n]) for i in range(0, len(raw) - n + 1, n)]
+    for pi in range(0, len(fr), per):
+        chunk = fr[pi:pi + per]
+        rows = (len(chunk) + cols - 1) // cols
+        sheet = Image.new("RGB", (cols * 384, rows * 236), (255, 255, 255))
+        dr = ImageDraw.Draw(sheet)
+        for i, im in enumerate(chunk):
+            tt = (pi + i) * step
+            g = list(im.convert("L").resize((64, 36)).tobytes())
+            x, y = (i % cols) * 384, (i // cols) * 236
+            sheet.paste(im, (x, y))
+            dr.text((x + 4, y + 218), f"{tt // 60}:{tt % 60:02d}  luma {sum(g) / len(g):.0f}", fill=(0, 0, 0))
+        sheet.save(os.path.join(out, f"kontak_{pi // per + 1}.jpg"), quality=85)
+    print(f"RENDER KONTAK: {len(fr)} kare -> {out}")
+
+
 if __name__ == "__main__":
-    main(sys.argv[1])
+    if len(sys.argv) > 2 and sys.argv[2] == "--video":
+        video_kontak(sys.argv[1])
+    else:
+        main(sys.argv[1])
