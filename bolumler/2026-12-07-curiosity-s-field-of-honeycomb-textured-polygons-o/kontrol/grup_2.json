@@ -1,15 +1,12 @@
-{"batch_score": 6, "range": "02:30-04:55",
+{"batch_score": 7, "range": "02:30-04:55",
  "problems": [
- {"time": "03:00", "type": "teknik", "detail": "Karede iki ayri goruntu yan yana (solda dikey kirpilmis kaya, sagda sikistirilmis SVS videosu), etiket yok; bolunmus/bozuk kompozisyon gibi gorunuyor, gecis hatasi olabilir.", "fix": "Tek goruntu tam kadraj kullan ya da bolunmus ekrani etiketli ve duzgun oranli yap."},
- {"time": "03:15", "type": "artefakt", "detail": "NASA videosunda gomulu 'Voice of: Ashwin Vasavada / Mars Science Laboratory Project Scientist' yazisi var; kanal yazisi degil.", "fix": "Bu klibi ele ya da yazinin cikmadigi bolumunu kes/kirp."},
- {"time": "03:20", "type": "teknik", "detail": "Panorama klibinde sag altta buyuk siyah bos alan (mozaik eksigi).", "fix": "Siyah alani disarida birakacak sekilde kirp/zoom yap ya da baska kare sec."},
- {"time": "03:30", "type": "okunabilirlik", "detail": "Goruntuye gomulu kirmizi daire ve bor grafigi kucuk rakamlarla telefonda okunmaz, kanalin gorsel dilinden farkli.", "fix": "Gomulu grafikli kareyi kirp ya da grafiksiz versiyonu kullan."},
- {"time": "03:35", "type": "okunabilirlik", "detail": "Alt etiket 'CHEMCAM, OTHER GALE T' ortada kesilmis, metin tamamlanmamis gorunuyor.", "fix": "Etiketin tam metni gorunene kadar giris animasyonunu/sahne suresini duzelt."},
- {"time": "03:45", "type": "okunabilirlik", "detail": "Goruntuye gomulu '9.2 mm' ve 'Rel. %Boron' yazilari kucuk; kirmizi daire/cubuk grafigi kalabalik.", "fix": "Gomulu grafiksiz kare sec ya da yakin plan kirp."},
- {"time": "04:00", "type": "okunabilirlik", "detail": "Iki etiket ust uste yigilmis ('OUR INFERENCE, NOT A FINDING' + 'CONTEXT: JEZERO'), kalabalik.", "fix": "Etiketleri zamanda ayir ya da tek etiket kullan."},
- {"time": "04:15", "type": "tempo", "detail": "Ayni kaya goruntusu 04:15 ve 04:20'de neredeyse ayni, ~10 sn ayni sahne duruyor.", "fix": "Ikinci beat icin farkli goruntu ya da belirgin hareket kullan."},
- {"time": "04:30", "type": "tekrar", "detail": "Orbit dune goruntusu iki ardisik karede ayni; sadece etiket degisiyor.", "fix": "Ikinci beat icin farkli goruntu ya da belirgin hareket ekle."},
- {"time": "04:40", "type": "tekrar", "detail": "03:55'teki matkap tozu goruntusu ayni haliyle ikinci kez kullanilmis (EVIDENCE 6 ile).", "fix": "Farkli bir Curiosity matkap/kaya goruntusu sec."},
- {"time": "04:45", "type": "tempo", "detail": "Gale Crater kaya goruntusu 04:45 ve 04:50'de ayni, ~10 sn sabit.", "fix": "Ikinci karede farkli goruntu veya belirgin pan/zoom kullan."}
+  {"time": "03:20", "type": "okunabilirlik", "detail": "Gorselin icine gomulu kucuk rakamlar ve cubuk grafik (1-10 boron olcumleri) telefonda okunmuyor; ekranda aciklayici etiket yok.", "fix": "Kareyi kirp/yakinlastir ya da sade bir etiket ekle (ornegin 'ChemCam olcum noktalari')."},
+  {"time": "03:45", "type": "okunabilirlik", "detail": "Gorselin kendi metinleri ('Rel. %Boron', '9.2 mm') cok kucuk. 03:45 ve 03:50 ayni damar bolgesinin gorselleri art arda.", "fix": "Metinli bolumu disarida birakacak sekilde kirp."},
+  {"time": "04:40", "type": "tekrar", "detail": "04:40'taki matkap deligi/toz yigini gorseli 03:55'teki ile ayni (EVIDENCE 6 izleyicisiyle).", "fix": "04:40 icin farkli bir gercek NASA karesi kullan."},
+  {"time": "04:15", "type": "tempo", "detail": "04:15 ve 04:20 kareleri neredeyse ayni (tabakali kaya manzarasi), 5+ sn degismeyen goruntu.", "fix": "Sahneyi kisalt veya ortasina baska bir gorsel ekle; Ken Burns hareketini belirginlestir."},
+  {"time": "04:30", "type": "tekrar", "detail": "Kum tepesi gorseli 04:30 ve 04:35'te ayni, 5+ sn sabit; 04:35 etiketi iki satira tasmis ve ince fontla acik zeminde zor okunuyor.", "fix": "Etiketi tek satira kisalt, daha koyu zemin kullan, ortaya ikinci bir kare ekle."},
+  {"time": "04:45", "type": "tekrar", "detail": "04:45 ve 04:50 'Gale Crater, Mars' kareleri neredeyse ayni; ayni kaya gorseli ve etiket 5+ sn sabit.", "fix": "Farkli bir Gale karesi kullan veya sahneyi kisalt."},
+  {"time": "03:25", "type": "teknik", "detail": "Etiket 'CHEMCAM, OTHER GALE T' yazilma animasyonunun ortasinda yakalanmis (muhtemelen animasyon).", "fix": "Etiketin animasyon sonunda tam okundugunu dogrula."},
+  {"time": "03:35", "type": "artefakt", "detail": "Curiosity mozaiginde siyah bos kenar dilimleri ve govdede ters/yarim 'CURIOSITY' yazisi gorunuyor.", "fix": "Siyah kenarlari gizleyecek sekilde yakinlastir."}
  ],
- "notes": "Tum goruntuler gercek NASA gorselleri ve konuyla uyumlu; etiketler beklendigi gibi, okunakli ve guvenli kenar icinde. Ana sorunlar: gomulu yazili/grafikli NASA klipleri, siyah mozaik alani, bolunmus ekran karesi, tekrar eden goruntuler ve duran sahneler."}
+ "notes": "Genel olarak gercek NASA gorselleri, konuya uygun, parlak ve dokulu; karanlik/bos kare yok. 02:30 ustte MARS altta EARTH iki kisimli kompozisyon bilincli, etiketler dogru. 03:00 karesi kaydirma (slide) gecisi ortasinda, bolunmus ekran degil. Ana sorunlar: ikinci yarida tekrar eden ve uzun suren sabit gorseller ve ChemCam grafiginin kucuk metinleri."}
