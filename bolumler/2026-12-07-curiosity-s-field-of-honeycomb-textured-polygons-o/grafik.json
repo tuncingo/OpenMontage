@@ -177,14 +177,6 @@
    "out_s": 7.5
   },
   {
-   "scene_id": 54,
-   "text": "CONTEXT: JEZERO (PERSEVERANCE)",
-   "position": "bottom",
-   "style": "label",
-   "in_s": 0.3,
-   "out_s": 7.5
-  },
-  {
    "scene_id": 56,
    "text": "NO PEER-REVIEWED PAPER YET",
    "position": "lower-third",
@@ -255,6 +247,14 @@
    "style": "label",
    "in_s": 0.3,
    "out_s": 3.4
+  },
+  {
+   "scene_id": 54,
+   "text": "GALE CRATER, MARS",
+   "position": "bottom",
+   "style": "label",
+   "in_s": 0.3,
+   "out_s": 7.5
   }
  ],
  "evidence_tracker": [

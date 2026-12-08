@@ -141,6 +141,22 @@
       "page": "https://photojournal.jpl.nasa.gov/catalog/PIA21256",
       "label": null,
       "license": "public domain (NASA)"
+    },
+    {
+      "index": 7,
+      "file": "bolumler/2026-12-07-curiosity-s-field-of-honeycomb-textured-polygons-o/adaylar/scene_053/aday_7.jpg",
+      "nasa_id": "PIA22326",
+      "title": "Curiosity Successfully Drills \"Duluth\"",
+      "center": "JPL",
+      "date": "2018-05-23",
+      "description": "A close-up image of a 2-inch-deep hole produced using a new drilling technique for NASA's Curiosity rover. The hole is about 0.6 inches (1.6 centimeters) in diameter. This image was taken by Curiosity's Mast Camera (Mastcam) on Sol 2057. It has been white balanced and contrast-enhanced. Curiosity dr",
+      "links": [
+        "https://images-assets.nasa.gov/image/PIA22326/PIA22326~small.jpg",
+        "https://images-assets.nasa.gov/image/PIA22326/PIA22326~thumb.jpg",
+        "https://images-assets.nasa.gov/image/PIA22326/PIA22326~orig.jpg"
+      ],
+      "media": "photo",
+      "source": "nasa"
     }
   ]
 }

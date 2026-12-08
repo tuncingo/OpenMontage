@@ -114,6 +114,24 @@
       "page": "https://science.nasa.gov/photojournal/curiosity-studies-nodules-on-boxwork-formations/",
       "label": null,
       "license": "public domain (NASA)"
+    },
+    {
+      "index": 6,
+      "file": "bolumler/2026-12-07-curiosity-s-field-of-honeycomb-textured-polygons-o/adaylar/scene_043/aday_6.jpg",
+      "nasa_id": "PIA20169",
+      "title": "Rover Track in Sand Sheet Near Martian Sand Dune",
+      "center": "JPL",
+      "date": "2015-12-10",
+      "description": "The rippled surface of the first Martian sand dune ever studied up close fills this view of \"High Dune\" from the Mast Camera (Mastcam) on NASA's Curiosity rover. This site is part of the \"Bagnold Dunes\" field along the northwestern flank of Mount Sharp. The dunes are active, migrating up to about on",
+      "links": [
+        "https://images-assets.nasa.gov/image/PIA20169/PIA20169~medium.jpg",
+        "https://images-assets.nasa.gov/image/PIA20169/PIA20169~small.jpg",
+        "https://images-assets.nasa.gov/image/PIA20169/PIA20169~thumb.jpg",
+        "https://images-assets.nasa.gov/image/PIA20169/PIA20169~large.jpg",
+        "https://images-assets.nasa.gov/image/PIA20169/PIA20169~orig.jpg"
+      ],
+      "media": "photo",
+      "source": "nasa"
     }
   ]
 }

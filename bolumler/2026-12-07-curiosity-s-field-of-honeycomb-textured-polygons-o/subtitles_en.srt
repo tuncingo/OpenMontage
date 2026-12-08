@@ -1,0 +1,406 @@
+1
+00:00:00,000 --> 00:00:04,472
+Picture a floor of tiles, each one the
+width of a tennis ball,
+
+2
+00:00:05,800 --> 00:00:07,923
+running all the way to the horizon.
+
+3
+00:00:09,000 --> 00:00:09,961
+On Mars.
+
+4
+00:00:10,331 --> 00:00:12,999
+And nobody can yet say how it got there.
+
+5
+00:00:14,000 --> 00:00:19,826
+NASA's Curiosity rover imaged it in a
+three hundred and sixty degree panorama in
+
+6
+00:00:19,846 --> 00:00:20,191
+June,
+
+7
+00:00:20,600 --> 00:00:23,543
+stitched from three hundred and forty
+photos.
+
+8
+00:00:24,000 --> 00:00:28,076
+Each tile is about the width of a golf
+ball to a tennis ball.
+
+9
+00:00:30,000 --> 00:00:33,521
+Curiosity has seen small clusters like
+this before.
+
+10
+00:00:34,300 --> 00:00:37,992
+But NASA says it has never seen this many
+in one place.
+
+11
+00:00:39,000 --> 00:00:44,249
+Nearby stands a sand-capped butte called
+Miraflores, about six metres tall.
+
+12
+00:00:45,100 --> 00:00:47,491
+That is roughly a two-storey house.
+
+13
+00:00:48,000 --> 00:00:50,519
+The tiles wrap around its base.
+
+14
+00:00:50,889 --> 00:00:53,087
+But here is what makes it stranger.
+
+15
+00:00:54,000 --> 00:00:57,521
+The team expected this patch to be smooth,
+plain rock.
+
+16
+00:00:59,000 --> 00:01:02,159
+That is how it looked in every image from
+a distance.
+
+17
+00:01:04,000 --> 00:01:08,283
+Only up close did the cracks, veins and
+thin layers appear,
+
+18
+00:01:09,000 --> 00:01:14,789
+all too small to see in orbital or mast
+camera images, as one team member wrote.
+
+19
+00:01:16,000 --> 00:01:20,908
+Another team member said it looked like
+the top of a giant Martian honeycomb.
+
+20
+00:01:23,000 --> 00:01:25,327
+That is a comparison for the eye.
+
+21
+00:01:26,000 --> 00:01:29,905
+NASA's own words are many-sided polygonal
+fractures.
+
+22
+00:01:30,625 --> 00:01:35,621
+By April, a team blog was already
+reporting thousands of these polygons on
+
+23
+00:01:35,641 --> 00:01:37,112
+rocks along the route.
+
+24
+00:01:38,625 --> 00:01:41,592
+So what could crack a whole hillside into
+tiles?
+
+25
+00:01:42,625 --> 00:01:44,674
+NASA lists several suspects.
+
+26
+00:01:45,044 --> 00:01:47,371
+And they are not all the same kind of
+crack.
+
+27
+00:01:48,625 --> 00:01:50,824
+The first suspect is drying.
+
+28
+00:01:51,194 --> 00:01:53,670
+This is the wet and dry kind.
+
+29
+00:01:54,040 --> 00:01:57,796
+Mud shrinks as it dries, and it splits
+into polygons.
+
+30
+00:01:58,694 --> 00:02:03,197
+Curiosity has already found real mud
+cracks in Gale crater.
+
+31
+00:02:03,694 --> 00:02:09,074
+A study in Nature described hexagon-shaped
+ones at a place called Pontours,
+
+32
+00:02:10,094 --> 00:02:12,418
+in rock billions of years old.
+
+33
+00:02:12,788 --> 00:02:16,864
+The authors read them as repeated wet and
+dry spells.
+
+34
+00:02:17,788 --> 00:02:20,264
+So drying really happened at Gale.
+
+35
+00:02:20,634 --> 00:02:22,982
+But nobody has shown it made this field.
+
+36
+00:02:24,788 --> 00:02:27,840
+The second suspect is temperature cycling.
+
+37
+00:02:28,210 --> 00:02:31,774
+This is a different mechanism, called
+thermal contraction.
+
+38
+00:02:32,144 --> 00:02:37,521
+Ground that turns cold, warms, and turns
+cold again can crack as it shrinks.
+
+39
+00:02:39,144 --> 00:02:43,088
+On Mars, orbital images show polygons
+metres across,
+
+40
+00:02:43,144 --> 00:02:47,501
+and many studies tie them to ice-rich
+ground cracking in the cold.
+
+41
+00:02:48,144 --> 00:02:53,810
+Those are tens to hundreds of times wider
+than these tiles, so that is an analogy
+
+42
+00:02:53,830 --> 00:02:54,161
+only.
+
+43
+00:02:56,144 --> 00:02:57,767
+The third is burial.
+
+44
+00:02:58,137 --> 00:03:00,847
+Picture a wet sponge under a heavy book.
+
+45
+00:03:02,144 --> 00:03:06,967
+Sediment under thick layers is squeezed,
+loses water, and can crack.
+
+46
+00:03:08,144 --> 00:03:13,052
+The fourth is shrinkage of sediment or
+minerals as they lose water.
+
+47
+00:03:14,144 --> 00:03:16,044
+And it could be some mix of them.
+
+48
+00:03:17,144 --> 00:03:19,449
+Four suspects, one crime scene.
+
+49
+00:03:19,819 --> 00:03:21,911
+The team has not picked a winner.
+
+50
+00:03:23,144 --> 00:03:24,703
+Now the real question.
+
+51
+00:03:25,073 --> 00:03:26,845
+How do you tell them apart?
+
+52
+00:03:28,144 --> 00:03:30,791
+The team has said what it is measuring.
+
+53
+00:03:32,144 --> 00:03:36,550
+Curiosity's chemistry instruments have
+been aimed at the raised ridges
+
+54
+00:03:36,844 --> 00:03:40,547
+and at the centres of the polygons, to see
+whether they differ.
+
+55
+00:03:41,144 --> 00:03:44,260
+Close-up camera images were taken of both.
+
+56
+00:03:45,144 --> 00:03:50,092
+Why would that help? At Pontours, the
+ridges were enriched in salts,
+
+57
+00:03:50,244 --> 00:03:53,649
+which pointed to cracks filled by mineral-
+rich water.
+
+58
+00:03:54,144 --> 00:03:56,236
+That alone would not prove drying.
+
+59
+00:03:56,606 --> 00:03:58,271
+But it would narrow the field.
+
+60
+00:04:00,144 --> 00:04:04,817
+Here is one possibility, and it is our own
+inference, not a finding.
+
+61
+00:04:06,144 --> 00:04:09,004
+The team's blog calls these ridges
+cements.
+
+62
+00:04:09,374 --> 00:04:14,759
+So they could be mineral that filled old
+cracks, and then outlasted the softer rock
+
+63
+00:04:14,779 --> 00:04:15,541
+around them.
+
+64
+00:04:16,274 --> 00:04:21,452
+If so, the honeycomb might tell us how
+cracks were preserved, not how they first
+
+65
+00:04:21,472 --> 00:04:21,907
+formed.
+
+66
+00:04:23,274 --> 00:04:28,374
+In November, the team said it expects to
+learn the composition of those cements.
+
+67
+00:04:30,274 --> 00:04:33,923
+How the cracks meet is another clue
+geologists study.
+
+68
+00:04:34,293 --> 00:04:37,153
+But nothing has been reported on it for
+this field.
+
+69
+00:04:38,274 --> 00:04:43,831
+So where does the story stand? In mid
+November, the team posted that Curiosity
+
+70
+00:04:43,851 --> 00:04:45,333
+had reached new rocks
+
+71
+00:04:46,274 --> 00:04:51,405
+crisscrossed with small, evenly sized
+polygons, just like those found a few
+
+72
+00:04:51,425 --> 00:04:53,946
+months earlier lower on the mountain.
+
+73
+00:04:54,316 --> 00:04:57,304
+The team is still discussing how they
+formed.
+
+74
+00:04:58,316 --> 00:05:04,538
+I could find no paper on this field yet,
+only NASA releases, image captions and the
+
+75
+00:05:04,558 --> 00:05:05,741
+team's own blog.
+
+76
+00:05:06,316 --> 00:05:10,413
+Five months after that panorama, I found
+no announced answer.
+
+77
+00:05:10,783 --> 00:05:13,174
+That is real data from the rover.
+
+78
+00:05:13,544 --> 00:05:15,017
+It is also early.
+
+79
+00:05:15,737 --> 00:05:21,560
+So here is what we do know. A field of
+tiles, each the size of a ball you could
+
+80
+00:05:21,580 --> 00:05:21,930
+hold,
+
+81
+00:05:22,737 --> 00:05:25,472
+spreads across the slope of Mount Sharp.
+
+82
+00:05:26,737 --> 00:05:31,922
+And there is a list of explanations, a
+plan to test them, and no verdict yet.
+
+83
+00:05:32,737 --> 00:05:34,722
+Maybe wet mud dried out.
+
+84
+00:05:35,092 --> 00:05:38,720
+Maybe the ground cooled and warmed, again
+and again.
+
+85
+00:05:39,091 --> 00:05:41,524
+Maybe it was pressure, or chemistry.
+
+86
+00:05:41,894 --> 00:05:43,880
+Maybe it was several at once.
+
+87
+00:05:44,599 --> 00:05:47,118
+Subscribe if you want to follow this one.
+
+88
+00:05:48,599 --> 00:05:50,456
+And tell us in the comments.
+
+89
+00:05:50,827 --> 00:05:55,257
+If a single measurement could settle it,
+which one would you want the rover to
+
+90
+00:05:55,277 --> 00:05:55,577
+take?

@@ -506,9 +506,9 @@
       "image": {
         "file": "assets/scene_017.jpg",
         "source": "nasa",
-        "nasa_id": "PIA20169",
-        "title": "Rover Track in Sand Sheet Near Martian Sand Dune",
-        "credit": "NASA/JPL — PIA20169",
+        "nasa_id": "PIA26308",
+        "title": "Curiosity Views Rock Made of Sulfur at 'Snow Lake'",
+        "credit": "NASA/JPL — PIA26308",
         "fit_score": 7,
         "reason": "Revizyon ataması (atama.json)",
         "focus_x": 0.5
@@ -1340,9 +1340,9 @@
       "image": {
         "file": "assets/scene_043.jpg",
         "source": "nasa",
-        "nasa_id": "PIA26308",
-        "title": "Curiosity Views Rock Made of Sulfur at 'Snow Lake'",
-        "credit": "NASA/JPL — PIA26308",
+        "nasa_id": "PIA20169",
+        "title": "Rover Track in Sand Sheet Near Martian Sand Dune",
+        "credit": "NASA/JPL — PIA20169",
         "fit_score": 7,
         "reason": "Revizyon ataması (atama.json)",
         "focus_x": 0.5
@@ -1651,9 +1651,9 @@
       "image": {
         "file": "assets/scene_053.jpg",
         "source": "nasa",
-        "nasa_id": "PIA21256_b",
-        "title": "PIA21256 Color variations on Mount Sharp (white balanced)",
-        "credit": "NASA/JPL-Caltech/MSSS — PIA21256_b",
+        "nasa_id": "PIA22326",
+        "title": "Curiosity Successfully Drills \"Duluth\"",
+        "credit": "NASA/JPL — PIA22326",
         "fit_score": 7,
         "reason": "Revizyon ataması (atama.json)",
         "focus_x": 0.5
@@ -1680,9 +1680,9 @@
       "image": {
         "file": "assets/scene_054.jpg",
         "source": "nasa",
-        "nasa_id": "PIA26378",
-        "title": "PIA26378 Perseverance mid-climb view of Jezero crater",
-        "credit": "NASA/JPL-Caltech/ASU/MSSS — PIA26378",
+        "nasa_id": "PIA21263",
+        "title": "Possible Signs of Ancient Drying in Martian Rock",
+        "credit": "NASA/JPL — PIA21263",
         "fit_score": 7,
         "reason": "Revizyon ataması (atama.json)",
         "focus_x": 0.5
@@ -1693,7 +1693,7 @@
       "overlays": [
         {
           "scene_id": 54,
-          "text": "CONTEXT: JEZERO (PERSEVERANCE)",
+          "text": "GALE CRATER, MARS",
           "position": "bottom",
           "style": "label",
           "in_s": 0.3,
@@ -1929,9 +1929,9 @@
       "image": {
         "file": "assets/scene_063.jpg",
         "source": "nasa",
-        "nasa_id": "PIA26781",
-        "title": "PIA26781 Curiosity looks back after reaching an elevation milestone",
-        "credit": "NASA/JPL-Caltech/MSSS — PIA26781",
+        "nasa_id": "PIA18609",
+        "title": "First Sampling Hole in Mount Sharp",
+        "credit": "NASA/JPL — PIA18609",
         "fit_score": 7,
         "reason": "Revizyon ataması (atama.json)",
         "focus_x": 0.5
@@ -1954,9 +1954,9 @@
       "image": {
         "file": "assets/scene_064.jpg",
         "source": "nasa",
-        "nasa_id": "PIA19400",
-        "title": "Sunset in Mars Gale Crater",
-        "credit": "NASA/JPL — PIA19400",
+        "nasa_id": "PIA21043",
+        "title": "Farewell to Murray Buttes Image 3",
+        "credit": "NASA/JPL — PIA21043",
         "fit_score": 7,
         "reason": "Revizyon ataması (atama.json)",
         "focus_x": 0.5

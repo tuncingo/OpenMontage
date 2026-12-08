@@ -100,6 +100,22 @@
       "page": "https://science.nasa.gov/photojournal/nasas-curiosity-looks-back-after-reaching-elevation-milestone/",
       "label": null,
       "license": "public domain (NASA)"
+    },
+    {
+      "index": 5,
+      "file": "bolumler/2026-12-07-curiosity-s-field-of-honeycomb-textured-polygons-o/adaylar/scene_063/aday_5.jpg",
+      "nasa_id": "PIA18609",
+      "title": "First Sampling Hole in Mount Sharp",
+      "center": "JPL",
+      "date": "2014-09-25",
+      "description": "This image from the Mars Hand Lens Imager MAHLI camera on NASA Curiosity Mars rover shows the first sample-collection hole drilled in Mount Sharp, the layered mountain that is the science destination of the rover extended mission.",
+      "links": [
+        "https://images-assets.nasa.gov/image/PIA18609/PIA18609~small.jpg",
+        "https://images-assets.nasa.gov/image/PIA18609/PIA18609~thumb.jpg",
+        "https://images-assets.nasa.gov/image/PIA18609/PIA18609~orig.jpg"
+      ],
+      "media": "photo",
+      "source": "nasa"
     }
   ]
 }

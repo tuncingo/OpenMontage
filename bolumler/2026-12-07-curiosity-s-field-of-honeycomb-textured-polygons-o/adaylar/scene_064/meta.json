@@ -197,6 +197,22 @@
       ],
       "media": "photo",
       "source": "nasa"
+    },
+    {
+      "index": 9,
+      "file": "bolumler/2026-12-07-curiosity-s-field-of-honeycomb-textured-polygons-o/adaylar/scene_064/aday_9.jpg",
+      "nasa_id": "PIA21043",
+      "title": "Farewell to Murray Buttes Image 3",
+      "center": "JPL",
+      "date": "2016-09-09",
+      "description": "This view from the Mast Camera (Mastcam) in NASA's Curiosity Mars rover shows finely layered rocks within the \"Murray Buttes\" region on lower Mount Sharp. The buttes and mesas rising above the surface in this area are eroded remnants of ancient sandstone that originated when winds deposited sand aft",
+      "links": [
+        "https://images-assets.nasa.gov/image/PIA21043/PIA21043~small.jpg",
+        "https://images-assets.nasa.gov/image/PIA21043/PIA21043~thumb.jpg",
+        "https://images-assets.nasa.gov/image/PIA21043/PIA21043~orig.jpg"
+      ],
+      "media": "photo",
+      "source": "nasa"
     }
   ]
 }
