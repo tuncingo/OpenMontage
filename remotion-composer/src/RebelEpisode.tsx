@@ -55,6 +55,20 @@ export interface EpisodeOverlay {
   caption?: string;
 }
 
+export interface EpisodeInsert {
+  t0: number;
+  t1: number;
+  kind: "video" | "image";
+  src: string;
+  /** Source clip length in seconds (video). */
+  clip_s?: number;
+  /** Stills: zoom_in | zoom_out | pan_left | pan_right (always a visible slow move). */
+  motion?: string;
+  /** Visible label, e.g. "ILLUSTRATION (NASA ANIMATION)". */
+  label?: string;
+  credit: string;
+}
+
 export interface EpisodeTracker {
   count: number;
   label: string;
@@ -79,6 +93,8 @@ export interface EpisodeScene {
   /** Vertical Shorts: darkened full-screen photo/clip behind schematic and code-drawn scenes. */
   /** Shorts only: the scene's picture changes every few seconds (t0/t1 in seconds from the scene start) while the narration runs on. */
   beats?: { t0: number; t1: number; src?: string | null; video?: { src: string; clip_s: number } | null; w?: number | null; h?: number | null; focus_x?: number }[] | null;
+  /** Cosmic interstitials: a full-frame NASA clip/still replaces the picture between t0 and t1 (seconds from scene start); narration runs on. */
+  inserts?: EpisodeInsert[] | null;
   backdrop?: { src: string | null; video?: { src: string; clip_s: number } | null; w?: number | null; h?: number | null; focus_x?: number } | null;
   /** "contain": show the photo whole, centred on the dark ground (e.g. a planet disc). Default "cover". */
   fit?: "cover" | "contain";
@@ -128,6 +144,36 @@ const cameraFor = (motion: string, t: number, id: number) => {
     rot = dir * (t - 0.5) * 2.6;
   }
   return { scale, x, y, rot };
+};
+
+const InsertLayer: React.FC<{ ins: EpisodeInsert }> = ({ ins }) => {
+  const frame = useCurrentFrame();
+  const { durationInFrames } = useVideoConfig();
+  const fade = Math.min(9, Math.floor(durationInFrames / 4));
+  const o = interpolate(frame, [0, fade, durationInFrames - fade, durationInFrames], [0, 1, 1, 0], {
+    extrapolateLeft: "clamp",
+    extrapolateRight: "clamp",
+  });
+  const t = interpolate(frame, [0, Math.max(1, durationInFrames - 1)], [0, 1], { extrapolateLeft: "clamp", extrapolateRight: "clamp" });
+  const m = ins.motion ?? "zoom_in";
+  let scale = 1.0;
+  let tx = 0;
+  if (ins.kind === "video") scale = 1.0 + 0.05 * t;
+  else if (m === "zoom_out") scale = 1.24 - 0.2 * t;
+  else if (m === "pan_left") { scale = 1.2; tx = (0.5 - t) * 7; }
+  else if (m === "pan_right") { scale = 1.2; tx = (t - 0.5) * 7; }
+  else scale = 1.02 + 0.2 * t;
+  return (
+    <AbsoluteFill style={{ opacity: o, backgroundColor: NAVY, overflow: "hidden" }}>
+      <AbsoluteFill style={{ transform: `translateX(${tx}%) scale(${scale})` }}>
+        {ins.kind === "video" ? (
+          <OffthreadVideo src={staticFile(ins.src)} muted style={{ width: "100%", height: "100%", objectFit: "cover" }} />
+        ) : (
+          <Img src={staticFile(ins.src)} style={{ width: "100%", height: "100%", objectFit: "cover" }} />
+        )}
+      </AbsoluteFill>
+    </AbsoluteFill>
+  );
 };
 
 const SceneVisual: React.FC<{ scene: EpisodeScene; durationInFrames: number }> = ({ scene, durationInFrames }) => {
@@ -208,6 +254,15 @@ const SceneVisual: React.FC<{ scene: EpisodeScene; durationInFrames: number }> =
           </AbsoluteFill>
         </>
       ) : null}
+      {(scene.inserts ?? []).map((ins, k) => {
+        const a = Math.round(ins.t0 * vfps);
+        const b = Math.round(ins.t1 * vfps);
+        return b - a > 6 ? (
+          <Sequence key={`ins${k}`} from={a} durationInFrames={b - a} layout="none">
+            <InsertLayer ins={ins} />
+          </Sequence>
+        ) : null;
+      })}
       {scene.dim ? <AbsoluteFill style={{ backgroundColor: `rgba(5,7,12,${scene.dim})` }} /> : null}
       {scene.graphic && scene.graphic.kind === "thermal_inset" ? <SchematicOverlay spec={scene.graphic as SchematicSpec} /> : null}
       <StarDust seed={scene.id} count={cosmic ? 120 : 50} opacity={cosmic ? 0.9 : 0.5} />
@@ -217,6 +272,9 @@ const SceneVisual: React.FC<{ scene: EpisodeScene; durationInFrames: number }> =
 
 /** One overlay, animated by its own Sequence (frame 0 = when it appears). */
 const OverlayItem: React.FC<{ o: EpisodeOverlay }> = ({ o }) => {
+  if (o.style === "label" && (o.position === "lower-third" || o.position === "bottom") && o.size_px !== undefined) {
+    return <LowerThird text={o.text} fontPx={o.size_px} />;
+  }
   if (o.size_px !== undefined && o.size_px < 64) {
     return <CornerLabel text={o.text} sizePx={o.size_px} />;
   }
@@ -259,6 +317,27 @@ export const EpisodeVisuals: React.FC<{ fps: number; scenes: EpisodeScene[] }> =
   return <TransitionSeries>{items}</TransitionSeries>;
 };
 
+/** Frame ranges (relative to the scene start) where the scene's own credit is visible: not over an interstitial. */
+const creditSpans = (s: EpisodeScene, fps: number): [number, number][] => {
+  if (!s.credit) return [];
+  const own = Math.max(1, Math.round(s.duration_s * fps));
+  let spans: [number, number][] = [[Math.round(0.3 * fps), own - Math.round(0.2 * fps)]];
+  for (const ins of s.inserts ?? []) {
+    const a = Math.round(ins.t0 * fps);
+    const b = Math.round(ins.t1 * fps);
+    const next: [number, number][] = [];
+    for (const [x, y] of spans) {
+      if (b <= x || a >= y) next.push([x, y]);
+      else {
+        if (a - x > 0) next.push([x, a]);
+        if (y - b > 0) next.push([b, y]);
+      }
+    }
+    spans = next;
+  }
+  return spans.filter(([x, y]) => y - x >= 20);
+};
+
 export const RebelEpisode: React.FC<EpisodeProps> = ({ fps, scenes, narration }) => {
   loadInterFamily();
 
@@ -282,11 +361,28 @@ export const RebelEpisode: React.FC<EpisodeProps> = ({ fps, scenes, narration })
                 </Sequence>
               );
             })}
-            {s.credit ? (
-              <Sequence from={from + Math.round(0.4 * fps)} durationInFrames={Math.max(12, own - Math.round(0.6 * fps))} layout="none">
-                <Credit text={s.credit} />
+            {creditSpans(s, fps).map(([a, b], k) => (
+              <Sequence key={`c${k}`} from={from + a} durationInFrames={b - a} layout="none">
+                <Credit text={s.credit as string} />
               </Sequence>
-            ) : null}
+            ))}
+            {(s.inserts ?? []).map((ins, k) => {
+              const a = from + Math.round(ins.t0 * fps);
+              const b = from + Math.min(own, Math.round(ins.t1 * fps));
+              if (b - a < 12) return null;
+              return (
+                <React.Fragment key={`i${k}`}>
+                  <Sequence from={a + 4} durationInFrames={b - a - 8} layout="none">
+                    <Credit text={ins.credit} />
+                  </Sequence>
+                  {ins.label ? (
+                    <Sequence from={a + 4} durationInFrames={b - a - 8} layout="none">
+                      <LowerThird text={ins.label} fontPx={44} />
+                    </Sequence>
+                  ) : null}
+                </React.Fragment>
+              );
+            })}
             {s.evidence_tracker ? (
               <Sequence
                 from={from + 6}

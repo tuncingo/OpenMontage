@@ -132,6 +132,25 @@
       ],
       "media": "photo",
       "source": "nasa"
+    },
+    {
+      "index": 7,
+      "file": "bolumler/2026-12-07-curiosity-s-field-of-honeycomb-textured-polygons-o/adaylar/scene_043/aday_7.jpg",
+      "nasa_id": "PIA17361",
+      "title": "PIA17361 Close-up of ridge in rock outcrop at Curiosity's Waypoint (Mastcam)",
+      "center": "NASA",
+      "date": "",
+      "description": "Real Mastcam close-up of a raised ridge in an outcrop, Gale crater",
+      "links": [
+        "https://assets.science.nasa.gov/content/dam/science/psd/photojournal/pia/pia17/pia17361/PIA17361.jpg"
+      ],
+      "full_url": "https://assets.science.nasa.gov/content/dam/science/psd/photojournal/pia/pia17/pia17361/PIA17361.jpg",
+      "media": "photo",
+      "source": "science.nasa.gov (hand-added)",
+      "credit_line": "NASA/JPL-Caltech/MSSS",
+      "page": "https://science.nasa.gov/photojournal/close-up-of-ridge-in-rock-outcrop-at-curiositys-waypoint-1/",
+      "label": "",
+      "license": "public domain (NASA)"
     }
   ]
 }

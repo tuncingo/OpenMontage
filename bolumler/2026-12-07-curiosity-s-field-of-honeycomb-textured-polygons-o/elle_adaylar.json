@@ -711,5 +711,31 @@
   "label": "",
   "nasa_id": "PIA22486",
   "license": "public domain (NASA)"
+ },
+ {
+  "scenes": [
+   43
+  ],
+  "url": "https://assets.science.nasa.gov/content/dam/science/psd/photojournal/pia/pia17/pia17361/PIA17361.jpg",
+  "title": "PIA17361 Close-up of ridge in rock outcrop at Curiosity's Waypoint (Mastcam)",
+  "credit_line": "NASA/JPL-Caltech/MSSS",
+  "page": "https://science.nasa.gov/photojournal/close-up-of-ridge-in-rock-outcrop-at-curiositys-waypoint-1/",
+  "description": "Real Mastcam close-up of a raised ridge in an outcrop, Gale crater",
+  "label": "",
+  "nasa_id": "PIA17361",
+  "license": "public domain (NASA)"
+ },
+ {
+  "scenes": [
+   53
+  ],
+  "url": "https://assets.science.nasa.gov/content/dam/science/psd/photojournal/pia/pia19/pia19803/PIA19803.jpg",
+  "title": "PIA19803 Curiosity rover's view of alluring Martian geology ahead (Mastcam)",
+  "credit_line": "NASA/JPL-Caltech/MSSS",
+  "page": "https://science.nasa.gov/photojournal/curiosity-rovers-view-of-alluring-martian-geology-ahead/",
+  "description": "Real Mastcam panorama of terrain on the way up Mount Sharp, Gale crater",
+  "label": "",
+  "nasa_id": "PIA19803",
+  "license": "public domain (NASA)"
  }
 ]

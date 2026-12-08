@@ -383,12 +383,12 @@
   },
   {
    "scene_id": 43,
-   "chosen": 6,
+   "chosen": 7,
    "focus_x": 0.5,
    "fit_score": 7,
    "reason": "Revizyon ataması (atama.json)",
    "issues": [],
-   "note": "PIA20169"
+   "note": "PIA17361"
   },
   {
    "scene_id": 44,
@@ -473,12 +473,12 @@
   },
   {
    "scene_id": 53,
-   "chosen": 7,
+   "chosen": 8,
    "focus_x": 0.5,
    "fit_score": 7,
    "reason": "Revizyon ataması (atama.json)",
    "issues": [],
-   "note": "PIA22326"
+   "note": "PIA19803"
   },
   {
    "scene_id": 54,

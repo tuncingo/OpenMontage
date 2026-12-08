@@ -228,7 +228,7 @@ export const KineticHeadline: React.FC<{
 // ---------------------------------------------------------------------------
 // Lower third: a teal bar draws upward, the text slides out of it, reverses on exit.
 // ---------------------------------------------------------------------------
-export const LowerThird: React.FC<{ text: string; bottom?: number }> = ({ text, bottom = SAFE_Y + 40 }) => {
+export const LowerThird: React.FC<{ text: string; bottom?: number; fontPx?: number }> = ({ text, bottom = SAFE_Y + 40, fontPx = 60 }) => {
   const { frame, fps, exit } = useEnterExit();
   const bar = spring({ frame, fps, config: { damping: 18, stiffness: 150 } });
   const txt = spring({ frame: frame - 6, fps, config: { damping: 18, stiffness: 120, mass: 0.8 } });
@@ -247,7 +247,7 @@ export const LowerThird: React.FC<{ text: string; bottom?: number }> = ({ text, 
           style={{
             fontFamily: "Inter, sans-serif",
             fontWeight: 500,
-            fontSize: 60,
+            fontSize: fontPx,
             lineHeight: 1.1,
             letterSpacing: 2,
             color: WHITE,
@@ -299,8 +299,10 @@ export const CornerLabel: React.FC<{ text: string; sizePx: number }> = ({ text, 
 // ---------------------------------------------------------------------------
 export const Credit: React.FC<{ text: string }> = ({ text }) => {
   const { frame, durationInFrames } = useEnterExit();
-  const f = Math.max(1, Math.min(14, Math.floor(durationInFrames / 2) - 1));
-  const o = interpolate(frame, [0, f, durationInFrames - f, durationInFrames], [0, 1, 1, 0], {
+  // fully opaque for the whole middle: short fade in (6 f) and a short fade out (8 f) only
+  const fi = Math.min(6, Math.floor(durationInFrames / 3));
+  const fo = Math.min(8, Math.floor(durationInFrames / 3));
+  const o = interpolate(frame, [0, fi, durationInFrames - fo, durationInFrames], [0, 1, 1, 0], {
     extrapolateLeft: "clamp",
     extrapolateRight: "clamp",
   });
@@ -308,21 +310,26 @@ export const Credit: React.FC<{ text: string }> = ({ text }) => {
     <div
       style={{
         position: "absolute",
-        right: 64,
-        bottom: 42,
-        opacity: o * 0.9,
-        fontFamily: "Inter, sans-serif",
-        fontWeight: 400,
-        fontSize: 21,
-        letterSpacing: 1,
-        color: "#E6EAF5",
-        background: "rgba(5,7,12,0.84)",
-        padding: "4px 12px",
-        borderRadius: 4,
-        textShadow: SOFT_SHADOW,
+        right: 0,
+        bottom: 0,
+        opacity: o,
+        padding: "16px 64px 34px 120px",
+        background: "linear-gradient(90deg, rgba(5,7,12,0), rgba(5,7,12,0.78) 28%)",
       }}
     >
-      {text}
+      <div
+        style={{
+          fontFamily: "Inter, sans-serif",
+          fontWeight: 500,
+          fontSize: 24,
+          letterSpacing: 1,
+          color: "#FFFFFF",
+          textShadow: SOFT_SHADOW,
+          whiteSpace: "nowrap",
+        }}
+      >
+        {text}
+      </div>
     </div>
   );
 };

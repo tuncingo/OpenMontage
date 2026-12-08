@@ -157,6 +157,25 @@
       ],
       "media": "photo",
       "source": "nasa"
+    },
+    {
+      "index": 8,
+      "file": "bolumler/2026-12-07-curiosity-s-field-of-honeycomb-textured-polygons-o/adaylar/scene_053/aday_8.jpg",
+      "nasa_id": "PIA19803",
+      "title": "PIA19803 Curiosity rover's view of alluring Martian geology ahead (Mastcam)",
+      "center": "NASA",
+      "date": "",
+      "description": "Real Mastcam panorama of terrain on the way up Mount Sharp, Gale crater",
+      "links": [
+        "https://assets.science.nasa.gov/content/dam/science/psd/photojournal/pia/pia19/pia19803/PIA19803.jpg"
+      ],
+      "full_url": "https://assets.science.nasa.gov/content/dam/science/psd/photojournal/pia/pia19/pia19803/PIA19803.jpg",
+      "media": "photo",
+      "source": "science.nasa.gov (hand-added)",
+      "credit_line": "NASA/JPL-Caltech/MSSS",
+      "page": "https://science.nasa.gov/photojournal/curiosity-rovers-view-of-alluring-martian-geology-ahead/",
+      "label": "",
+      "license": "public domain (NASA)"
     }
   ]
 }

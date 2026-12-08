@@ -43,8 +43,8 @@
   {
    "scene_id": 18,
    "text": "MANY-SIDED POLYGONAL FRACTURES",
-   "position": "center",
-   "style": "headline",
+   "position": "bottom",
+   "style": "label",
    "in_s": 0.3,
    "out_s": 3.8
   },
