@@ -145,6 +145,44 @@
       ],
       "media": "photo",
       "source": "nasa"
+    },
+    {
+      "index": 8,
+      "file": "bolumler/2026-12-07-curiosity-s-field-of-honeycomb-textured-polygons-o/adaylar/scene_037/aday_8.jpg",
+      "nasa_id": "PIA21851",
+      "title": "PIA21851 Looking up at layers of Vera Rubin Ridge, sol 1790",
+      "center": "NASA",
+      "date": "",
+      "description": "Mastcam view of Vera Rubin Ridge",
+      "links": [
+        "https://assets.science.nasa.gov/content/dam/science/psd/photojournal/pia/pia21/pia21851/PIA21851.jpg"
+      ],
+      "full_url": "https://assets.science.nasa.gov/content/dam/science/psd/photojournal/pia/pia21/pia21851/PIA21851.jpg",
+      "media": "photo",
+      "source": "science.nasa.gov (hand-added)",
+      "credit_line": "NASA/JPL-Caltech/MSSS",
+      "page": "https://science.nasa.gov/photojournal/looking-up-at-layers-of-vera-rubin-ridge-on-sol-1790/",
+      "label": "",
+      "license": "public domain (NASA)"
+    },
+    {
+      "index": 9,
+      "file": "bolumler/2026-12-07-curiosity-s-field-of-honeycomb-textured-polygons-o/adaylar/scene_037/aday_9.jpg",
+      "nasa_id": "PIA20738",
+      "title": "PIA20738 MRO view of Curiosity on the Naukluft Plateau (orbit)",
+      "center": "NASA",
+      "date": "",
+      "description": "MRO HiRISE orbital view, Naukluft Plateau",
+      "links": [
+        "https://assets.science.nasa.gov/content/dam/science/psd/photojournal/pia/pia20/pia20738/PIA20738.jpg"
+      ],
+      "full_url": "https://assets.science.nasa.gov/content/dam/science/psd/photojournal/pia/pia20/pia20738/PIA20738.jpg",
+      "media": "photo",
+      "source": "science.nasa.gov (hand-added)",
+      "credit_line": "NASA/JPL-Caltech/Univ. of Arizona",
+      "page": "https://science.nasa.gov/photojournal/curiosity-on-the-naukluft-plateau/",
+      "label": "",
+      "license": "public domain (NASA)"
     }
   ]
 }

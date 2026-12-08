@@ -185,6 +185,44 @@
       "height": 540,
       "credit_line": "NASA's Scientific Visualization Studio",
       "page": "https://svs.gsfc.nasa.gov/11592/"
+    },
+    {
+      "index": 8,
+      "file": "bolumler/2026-12-07-curiosity-s-field-of-honeycomb-textured-polygons-o/adaylar/scene_021/aday_8.jpg",
+      "nasa_id": "PIA20844",
+      "title": "PIA20844 Curiosity self-portrait at Murray Buttes",
+      "center": "NASA",
+      "date": "",
+      "description": "Self-portrait, Murray Buttes",
+      "links": [
+        "https://assets.science.nasa.gov/content/dam/science/psd/photojournal/pia/pia20/pia20844/PIA20844.jpg"
+      ],
+      "full_url": "https://assets.science.nasa.gov/content/dam/science/psd/photojournal/pia/pia20/pia20844/PIA20844.jpg",
+      "media": "photo",
+      "source": "science.nasa.gov (hand-added)",
+      "credit_line": "NASA/JPL-Caltech/MSSS",
+      "page": "https://science.nasa.gov/photojournal/curiosity-self-portrait-at-murray-buttes/",
+      "label": "",
+      "license": "public domain (NASA)"
+    },
+    {
+      "index": 9,
+      "file": "bolumler/2026-12-07-curiosity-s-field-of-honeycomb-textured-polygons-o/adaylar/scene_021/aday_9.jpg",
+      "nasa_id": "PIA22486",
+      "title": "PIA22486 Curiosity's dusty selfie",
+      "center": "NASA",
+      "date": "",
+      "description": "Self-portrait",
+      "links": [
+        "https://assets.science.nasa.gov/content/dam/science/psd/photojournal/pia/pia22/pia22486/PIA22486.jpg"
+      ],
+      "full_url": "https://assets.science.nasa.gov/content/dam/science/psd/photojournal/pia/pia22/pia22486/PIA22486.jpg",
+      "media": "photo",
+      "source": "science.nasa.gov (hand-added)",
+      "credit_line": "NASA/JPL-Caltech/MSSS",
+      "page": "https://science.nasa.gov/photojournal/curiositys-dusty-selfie/",
+      "label": "",
+      "license": "public domain (NASA)"
     }
   ]
 }

@@ -78,6 +78,44 @@
       "page": "https://science.nasa.gov/photojournal/curiosity-surveys-the-boxwork-region/",
       "label": null,
       "license": "public domain (NASA)"
+    },
+    {
+      "index": 4,
+      "file": "bolumler/2026-12-07-curiosity-s-field-of-honeycomb-textured-polygons-o/adaylar/scene_013/aday_4.jpg",
+      "nasa_id": "PIA20738",
+      "title": "PIA20738 MRO view of Curiosity on the Naukluft Plateau (orbit)",
+      "center": "NASA",
+      "date": "",
+      "description": "MRO HiRISE orbital view, Naukluft Plateau",
+      "links": [
+        "https://assets.science.nasa.gov/content/dam/science/psd/photojournal/pia/pia20/pia20738/PIA20738.jpg"
+      ],
+      "full_url": "https://assets.science.nasa.gov/content/dam/science/psd/photojournal/pia/pia20/pia20738/PIA20738.jpg",
+      "media": "photo",
+      "source": "science.nasa.gov (hand-added)",
+      "credit_line": "NASA/JPL-Caltech/Univ. of Arizona",
+      "page": "https://science.nasa.gov/photojournal/curiosity-on-the-naukluft-plateau/",
+      "label": "",
+      "license": "public domain (NASA)"
+    },
+    {
+      "index": 5,
+      "file": "bolumler/2026-12-07-curiosity-s-field-of-honeycomb-textured-polygons-o/adaylar/scene_013/aday_5.jpg",
+      "nasa_id": "PIA20844",
+      "title": "PIA20844 Curiosity self-portrait at Murray Buttes",
+      "center": "NASA",
+      "date": "",
+      "description": "Self-portrait, Murray Buttes",
+      "links": [
+        "https://assets.science.nasa.gov/content/dam/science/psd/photojournal/pia/pia20/pia20844/PIA20844.jpg"
+      ],
+      "full_url": "https://assets.science.nasa.gov/content/dam/science/psd/photojournal/pia/pia20/pia20844/PIA20844.jpg",
+      "media": "photo",
+      "source": "science.nasa.gov (hand-added)",
+      "credit_line": "NASA/JPL-Caltech/MSSS",
+      "page": "https://science.nasa.gov/photojournal/curiosity-self-portrait-at-murray-buttes/",
+      "label": "",
+      "license": "public domain (NASA)"
     }
   ]
 }

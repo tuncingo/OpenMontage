@@ -157,9 +157,9 @@
       "image": {
         "file": "assets/scene_005.jpg",
         "source": "nasa",
-        "nasa_id": "PIA16032",
-        "title": "Mount Sharp on the Horizon",
-        "credit": "NASA/JPL — PIA16032",
+        "nasa_id": "PIA20755",
+        "title": "PIA20755 Two sizes of ripples on Namib Dune (Mastcam)",
+        "credit": "NASA/JPL-Caltech/MSSS — PIA20755",
         "fit_score": 7,
         "reason": "Revizyon ataması (atama.json)",
         "focus_x": 0.5
@@ -173,6 +173,14 @@
           "text": "340 PHOTOS",
           "position": "lower-third",
           "style": "number",
+          "in_s": 0.3,
+          "out_s": 3.4
+        },
+        {
+          "scene_id": 5,
+          "text": "CONTEXT: GALE, NAMIB DUNE",
+          "position": "bottom",
+          "style": "label",
           "in_s": 0.3,
           "out_s": 3.4
         }
@@ -335,9 +343,9 @@
       "image": {
         "file": "assets/scene_011.jpg",
         "source": "nasa",
-        "nasa_id": "PIA26210",
-        "title": "PIA26210 Curiosity takes a last look at sulfur stones",
-        "credit": "NASA/JPL-Caltech/MSSS — PIA26210",
+        "nasa_id": "PIA26551",
+        "title": "PIA26551 Curiosity looks downslope from the sulfate unit",
+        "credit": "NASA/JPL-Caltech/MSSS — PIA26551",
         "fit_score": 7,
         "reason": "Revizyon ataması (atama.json)",
         "focus_x": 0.5
@@ -389,9 +397,9 @@
       "image": {
         "file": "assets/scene_013.jpg",
         "source": "nasa",
-        "nasa_id": "PIA26693",
-        "title": "PIA26693 Curiosity surveys the boxwork region",
-        "credit": "NASA/JPL-Caltech/MSSS — PIA26693",
+        "nasa_id": "PIA20844",
+        "title": "PIA20844 Curiosity self-portrait at Murray Buttes",
+        "credit": "NASA/JPL-Caltech/MSSS — PIA20844",
         "fit_score": 7,
         "reason": "Revizyon ataması (atama.json)",
         "focus_x": 0.5
@@ -612,24 +620,18 @@
       "purpose": "cutaway",
       "motion": "slow flyover then tilt up",
       "transition": "crossfade",
-      "media": "video",
-      "image": null,
-      "video": {
-        "file": "assets/scene_021.mp4",
-        "source": "svs",
-        "nasa_id": "SVS-11592",
-        "title": "Rough Roads",
-        "credit": "NASA's Scientific Visualization Studio — SVS-11592",
+      "media": "photo",
+      "image": {
+        "file": "assets/scene_021.jpg",
+        "source": "nasa",
+        "nasa_id": "PIA22486",
+        "title": "PIA22486 Curiosity's dusty selfie",
+        "credit": "NASA/JPL-Caltech/MSSS — PIA22486",
         "fit_score": 7,
         "reason": "Revizyon ataması (atama.json)",
-        "media": "video",
-        "clip_s": 11.1,
-        "width": 960,
-        "height": 540,
-        "start_s": 10.0,
-        "source_clip_s": 126.0,
         "focus_x": 0.5
       },
+      "video": null,
       "schematic": null,
       "ai_prompt": null,
       "overlays": [],
@@ -884,11 +886,11 @@
       "overlays": [
         {
           "scene_id": 29,
-          "text": "THERMAL CONTRACTION",
-          "position": "lower-third",
-          "style": "headline",
-          "in_s": 2.5,
-          "out_s": 7
+          "text": "DRILL SAMPLES, GALE",
+          "position": "bottom",
+          "style": "label",
+          "in_s": 0.5,
+          "out_s": 6.5
         }
       ],
       "evidence_tracker": {
@@ -1151,9 +1153,9 @@
       "image": {
         "file": "assets/scene_037.jpg",
         "source": "nasa",
-        "nasa_id": "PIA26516",
-        "title": "MARDI Peeks Under Curiosity",
-        "credit": "NASA/JPL — PIA26516",
+        "nasa_id": "PIA20738",
+        "title": "PIA20738 MRO view of Curiosity on the Naukluft Plateau (orbit)",
+        "credit": "NASA/JPL-Caltech/Univ. of Arizona — PIA20738",
         "fit_score": 7,
         "reason": "Revizyon ataması (atama.json)",
         "focus_x": 0.5
@@ -1161,7 +1163,16 @@
       "video": null,
       "schematic": null,
       "ai_prompt": null,
-      "overlays": [],
+      "overlays": [
+        {
+          "scene_id": 37,
+          "text": "CONTEXT: ORBIT VIEW, ELSEWHERE IN GALE",
+          "position": "bottom",
+          "style": "label",
+          "in_s": 0.3,
+          "out_s": 3
+        }
+      ],
       "evidence_tracker": null
     },
     {
@@ -1274,8 +1285,8 @@
       "overlays": [
         {
           "scene_id": 41,
-          "text": "RIDGES",
-          "position": "lower-third",
+          "text": "CHEMCAM, OTHER GALE TARGETS",
+          "position": "bottom",
           "style": "label",
           "in_s": 0.3,
           "out_s": 4.5
@@ -1308,8 +1319,8 @@
       "overlays": [
         {
           "scene_id": 42,
-          "text": "CENTRES",
-          "position": "lower-third",
+          "text": "CHEMCAM, OTHER GALE TARGETS",
+          "position": "bottom",
           "style": "label",
           "in_s": 0.3,
           "out_s": 4.3
@@ -1490,7 +1501,16 @@
       "video": null,
       "schematic": null,
       "ai_prompt": null,
-      "overlays": [],
+      "overlays": [
+        {
+          "scene_id": 48,
+          "text": "ROVER HARDWARE (EARTH)",
+          "position": "bottom",
+          "style": "label",
+          "in_s": 0.2,
+          "out_s": 3
+        }
+      ],
       "evidence_tracker": null
     },
     {

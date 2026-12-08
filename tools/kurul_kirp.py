@@ -2,6 +2,7 @@
 """Post-process assets/ after `kurul.py indir`, driven by bolumler/<kod>/kirpmalar.json:
   crops:      {"scene": [x,y,w,h]}   explicit 16:9 window of `source` written over assets/scene_NNN.jpg
   auto:       [scene, ...]           largest 16:9 window of the scene's own asset that contains no black mosaic border
+  trim:       {"scene": [l,t,r,b]}  fractions cut off the scene's asset (e.g. small data text)
   composites: {"scene": {"top": cand_id, "bottom": cand_id}}  two real photos stacked (each 1920x540) from the scene's candidates
 Run order: indir -> kurul_kirp -> paketle. Usage: python3 tools/kurul_kirp.py <kod>"""
 import json, os, sys
@@ -60,7 +61,10 @@ if cfg.get("crops"):
         name = cfg["source"]
         if isinstance(v, dict):
             name, v = v["src"], v["box"]
-        s2 = src if name == cfg["source"] else Image.open(os.path.join(d, name)).convert("RGB")
+        if name == "@asset":
+            s2 = Image.open(asset(sid)).convert("RGB")
+        else:
+            s2 = src if name == cfg["source"] else Image.open(os.path.join(d, name)).convert("RGB")
         x, y, w, h = v
         yaz(sid, s2.crop((x, y, x + w, y + h)))
         print(f"KIRPMA: sahne {sid} ← {name} [{x},{y},{w},{h}]")
@@ -77,6 +81,11 @@ for sid in cfg.get("auto", []):
     x, y, w, h = b
     yaz(sid, im.crop((x, y, x + w, y + h)))
     print(f"OTOMATİK KIRPMA: sahne {sid} {im.size} → [{x},{y},{w},{h}]" + ("  UYARI: dar (<1280 px)" if w < 1280 else ""))
+for sid, (l, tp, r, b) in cfg.get("trim", {}).items():  # fractional trims (left, top, right, bottom) of the scene's own asset, e.g. baked-in data text
+    im = Image.open(asset(sid)).convert("RGB")
+    W, H = im.size
+    yaz(sid, im.crop((int(l * W), int(tp * H), int(W - r * W), int(H - b * H))))
+    print(f"TRIM: sahne {sid} [{l},{tp},{r},{b}]")
 for sid, c in cfg.get("composites", {}).items():
     meta = json.load(open(os.path.join(d, "adaylar", f"scene_{int(sid):03d}", "meta.json"), encoding="utf-8"))
     ims = []

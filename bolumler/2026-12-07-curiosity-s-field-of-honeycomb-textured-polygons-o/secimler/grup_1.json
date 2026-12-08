@@ -39,12 +39,12 @@
   },
   {
    "scene_id": 5,
-   "chosen": 2,
+   "chosen": 3,
    "focus_x": 0.5,
    "fit_score": 7,
    "reason": "Revizyon ataması (atama.json)",
    "issues": [],
-   "note": "PIA16032"
+   "note": "PIA20755"
   },
   {
    "scene_id": 6,
@@ -94,12 +94,12 @@
   },
   {
    "scene_id": 11,
-   "chosen": 4,
+   "chosen": 5,
    "focus_x": 0.5,
    "fit_score": 7,
    "reason": "Revizyon ataması (atama.json)",
    "issues": [],
-   "note": "PIA26210"
+   "note": "PIA26551"
   },
   {
    "scene_id": 12,
@@ -112,12 +112,12 @@
   },
   {
    "scene_id": 13,
-   "chosen": 3,
+   "chosen": 5,
    "focus_x": 0.5,
    "fit_score": 7,
    "reason": "Revizyon ataması (atama.json)",
    "issues": [],
-   "note": "PIA26693"
+   "note": "PIA20844"
   },
   {
    "scene_id": 14,
@@ -184,13 +184,12 @@
   },
   {
    "scene_id": 21,
-   "chosen": 7,
+   "chosen": 9,
    "focus_x": 0.5,
    "fit_score": 7,
    "reason": "Revizyon ataması (atama.json)",
    "issues": [],
-   "note": "SVS-11592",
-   "start_s": 10
+   "note": "PIA22486"
   },
   {
    "scene_id": 22,
@@ -330,12 +329,12 @@
   },
   {
    "scene_id": 37,
-   "chosen": 7,
+   "chosen": 9,
    "focus_x": 0.5,
    "fit_score": 7,
    "reason": "Revizyon ataması (atama.json)",
    "issues": [],
-   "note": "PIA26516"
+   "note": "PIA20738"
   },
   {
    "scene_id": 38,

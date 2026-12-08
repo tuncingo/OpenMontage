@@ -635,5 +635,81 @@
   "label": "Earth",
   "nasa_id": "eo_147960",
   "license": "public domain (NASA)"
+ },
+ {
+  "scenes": [
+   5
+  ],
+  "url": "https://assets.science.nasa.gov/content/dam/science/psd/photojournal/pia/pia20/pia20755/PIA20755.jpg",
+  "title": "PIA20755 Two sizes of ripples on Namib Dune (Mastcam)",
+  "credit_line": "NASA/JPL-Caltech/MSSS",
+  "page": "https://science.nasa.gov/photojournal/two-sizes-of-ripples-on-surface-of-martian-sand-dune/",
+  "description": "Namib Dune ripples, Bagnold Dune Field, Gale",
+  "label": "",
+  "nasa_id": "PIA20755",
+  "license": "public domain (NASA)"
+ },
+ {
+  "scenes": [
+   11
+  ],
+  "url": "https://assets.science.nasa.gov/content/dam/science/psd/photojournal/pia/pia26/pia26551/PIA26551.jpg",
+  "title": "PIA26551 Curiosity looks downslope from the sulfate unit",
+  "credit_line": "NASA/JPL-Caltech/MSSS",
+  "page": "https://science.nasa.gov/photojournal/curiosity-looks-downslope-from-the-sulfate-unit/",
+  "description": "Floor of Gale Crater from Mount Sharp, 7 Feb 2025",
+  "label": "",
+  "nasa_id": "PIA26551",
+  "license": "public domain (NASA)"
+ },
+ {
+  "scenes": [
+   37
+  ],
+  "url": "https://assets.science.nasa.gov/content/dam/science/psd/photojournal/pia/pia20/pia20738/PIA20738.jpg",
+  "title": "PIA20738 MRO view of Curiosity on the Naukluft Plateau (orbit)",
+  "credit_line": "NASA/JPL-Caltech/Univ. of Arizona",
+  "page": "https://science.nasa.gov/photojournal/curiosity-on-the-naukluft-plateau/",
+  "description": "MRO HiRISE orbital view, Naukluft Plateau",
+  "label": "",
+  "nasa_id": "PIA20738",
+  "license": "public domain (NASA)"
+ },
+ {
+  "scenes": [],
+  "url": "https://assets.science.nasa.gov/content/dam/science/psd/photojournal/pia/pia21/pia21851/PIA21851.jpg",
+  "title": "PIA21851 Looking up at layers of Vera Rubin Ridge, sol 1790",
+  "credit_line": "NASA/JPL-Caltech/MSSS",
+  "page": "https://science.nasa.gov/photojournal/looking-up-at-layers-of-vera-rubin-ridge-on-sol-1790/",
+  "description": "Mastcam view of Vera Rubin Ridge",
+  "label": "",
+  "nasa_id": "PIA21851",
+  "license": "public domain (NASA)"
+ },
+ {
+  "scenes": [
+   13
+  ],
+  "url": "https://assets.science.nasa.gov/content/dam/science/psd/photojournal/pia/pia20/pia20844/PIA20844.jpg",
+  "title": "PIA20844 Curiosity self-portrait at Murray Buttes",
+  "credit_line": "NASA/JPL-Caltech/MSSS",
+  "page": "https://science.nasa.gov/photojournal/curiosity-self-portrait-at-murray-buttes/",
+  "description": "Self-portrait, Murray Buttes",
+  "label": "",
+  "nasa_id": "PIA20844",
+  "license": "public domain (NASA)"
+ },
+ {
+  "scenes": [
+   21
+  ],
+  "url": "https://assets.science.nasa.gov/content/dam/science/psd/photojournal/pia/pia22/pia22486/PIA22486.jpg",
+  "title": "PIA22486 Curiosity's dusty selfie",
+  "credit_line": "NASA/JPL-Caltech/MSSS",
+  "page": "https://science.nasa.gov/photojournal/curiositys-dusty-selfie/",
+  "description": "Self-portrait",
+  "label": "",
+  "nasa_id": "PIA22486",
+  "license": "public domain (NASA)"
  }
 ]

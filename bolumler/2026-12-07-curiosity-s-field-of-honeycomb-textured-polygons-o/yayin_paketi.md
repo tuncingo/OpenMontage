@@ -45,13 +45,11 @@ Images: NASA/JPL-Caltech/MSSS. Music: Sir Cubworth - The Long Voyage to Outer Sp
 
 Image & video credits:
 NASA's Scientific Visualization Studio — SVS-11442
-NASA's Scientific Visualization Studio — SVS-11592
 NASA's Scientific Visualization Studio — SVS-31343
 NASA/JPL — JPL-20200303-MSLf-0001-Curiosity Rover Snaps Billion Pixel Panorama
 NASA/JPL — JPL-20210816-MSLf-0001-2160
 NASA/JPL — PIA07242
 NASA/JPL — PIA15106
-NASA/JPL — PIA16032
 NASA/JPL — PIA16099
 NASA/JPL — PIA16105
 NASA/JPL — PIA17068
@@ -78,21 +76,22 @@ NASA/JPL — PIA25828
 NASA/JPL — PIA25917
 NASA/JPL — PIA26308
 NASA/JPL — PIA26403
-NASA/JPL — PIA26516
 NASA/JPL — PIA26517
 NASA/JPL-Caltech — msl_4928_ncam
 NASA/JPL-Caltech/ASU — mars2020_zl0_1629
 NASA/JPL-Caltech/ASU/MSSS — PIA26378
 NASA/JPL-Caltech/LANL — PIA26637
 NASA/JPL-Caltech/LANL — PIA26638
+NASA/JPL-Caltech/MSSS — PIA20755
+NASA/JPL-Caltech/MSSS — PIA20844
 NASA/JPL-Caltech/MSSS — PIA21256_b
+NASA/JPL-Caltech/MSSS — PIA22486
 NASA/JPL-Caltech/MSSS — PIA23139
 NASA/JPL-Caltech/MSSS — PIA25915
 NASA/JPL-Caltech/MSSS — PIA25915_figA
-NASA/JPL-Caltech/MSSS — PIA26210
 NASA/JPL-Caltech/MSSS — PIA26410
 NASA/JPL-Caltech/MSSS — PIA26477
-NASA/JPL-Caltech/MSSS — PIA26693
+NASA/JPL-Caltech/MSSS — PIA26551
 NASA/JPL-Caltech/MSSS — PIA26696
 NASA/JPL-Caltech/MSSS — PIA26729
 NASA/JPL-Caltech/MSSS — PIA26730
@@ -100,6 +99,7 @@ NASA/JPL-Caltech/MSSS — PIA26781
 NASA/JPL-Caltech/MSSS — msl_4745_mahli
 NASA/JPL-Caltech/MSSS — msl_4827_mahli
 NASA/JPL-Caltech/MSSS — msl_4932_mcam_b
+NASA/JPL-Caltech/Univ. of Arizona — PIA20738
 NASA/JPL-Caltech/University of Arizona — PIA23581
 NASA/JPL-Caltech/University of Arizona — PIA24385
 NASA/JPL-Caltech/University of Arizona — PIA25357

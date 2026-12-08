@@ -89,14 +89,6 @@
    "out_s": 5
   },
   {
-   "scene_id": 29,
-   "text": "THERMAL CONTRACTION",
-   "position": "lower-third",
-   "style": "headline",
-   "in_s": 2.5,
-   "out_s": 7
-  },
-  {
    "scene_id": 30,
    "text": "MARS",
    "position": "top",
@@ -151,22 +143,6 @@
    "style": "headline",
    "in_s": 1.5,
    "out_s": 6
-  },
-  {
-   "scene_id": 41,
-   "text": "RIDGES",
-   "position": "lower-third",
-   "style": "label",
-   "in_s": 0.3,
-   "out_s": 4.5
-  },
-  {
-   "scene_id": 42,
-   "text": "CENTRES",
-   "position": "lower-third",
-   "style": "label",
-   "in_s": 0.3,
-   "out_s": 4.3
   },
   {
    "scene_id": 44,
@@ -227,6 +203,54 @@
   {
    "scene_id": 52,
    "text": "CONTEXT: ORBIT VIEW, MARS",
+   "position": "bottom",
+   "style": "label",
+   "in_s": 0.3,
+   "out_s": 3.4
+  },
+  {
+   "scene_id": 29,
+   "text": "DRILL SAMPLES, GALE",
+   "position": "bottom",
+   "style": "label",
+   "in_s": 0.5,
+   "out_s": 6.5
+  },
+  {
+   "scene_id": 41,
+   "text": "CHEMCAM, OTHER GALE TARGETS",
+   "position": "bottom",
+   "style": "label",
+   "in_s": 0.3,
+   "out_s": 4.5
+  },
+  {
+   "scene_id": 42,
+   "text": "CHEMCAM, OTHER GALE TARGETS",
+   "position": "bottom",
+   "style": "label",
+   "in_s": 0.3,
+   "out_s": 4.3
+  },
+  {
+   "scene_id": 48,
+   "text": "ROVER HARDWARE (EARTH)",
+   "position": "bottom",
+   "style": "label",
+   "in_s": 0.2,
+   "out_s": 3
+  },
+  {
+   "scene_id": 37,
+   "text": "CONTEXT: ORBIT VIEW, ELSEWHERE IN GALE",
+   "position": "bottom",
+   "style": "label",
+   "in_s": 0.3,
+   "out_s": 3
+  },
+  {
+   "scene_id": 5,
+   "text": "CONTEXT: GALE, NAMIB DUNE",
    "position": "bottom",
    "style": "label",
    "in_s": 0.3,

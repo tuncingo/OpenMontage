@@ -112,6 +112,25 @@
       "page": "https://science.nasa.gov/photojournal/curiosity-takes-a-last-look-at-sulfur-stones/",
       "label": null,
       "license": "public domain (NASA)"
+    },
+    {
+      "index": 5,
+      "file": "bolumler/2026-12-07-curiosity-s-field-of-honeycomb-textured-polygons-o/adaylar/scene_011/aday_5.jpg",
+      "nasa_id": "PIA26551",
+      "title": "PIA26551 Curiosity looks downslope from the sulfate unit",
+      "center": "NASA",
+      "date": "",
+      "description": "Floor of Gale Crater from Mount Sharp, 7 Feb 2025",
+      "links": [
+        "https://assets.science.nasa.gov/content/dam/science/psd/photojournal/pia/pia26/pia26551/PIA26551.jpg"
+      ],
+      "full_url": "https://assets.science.nasa.gov/content/dam/science/psd/photojournal/pia/pia26/pia26551/PIA26551.jpg",
+      "media": "photo",
+      "source": "science.nasa.gov (hand-added)",
+      "credit_line": "NASA/JPL-Caltech/MSSS",
+      "page": "https://science.nasa.gov/photojournal/curiosity-looks-downslope-from-the-sulfate-unit/",
+      "label": "",
+      "license": "public domain (NASA)"
     }
   ]
 }

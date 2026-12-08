@@ -57,6 +57,25 @@
       ],
       "media": "photo",
       "source": "nasa"
+    },
+    {
+      "index": 3,
+      "file": "bolumler/2026-12-07-curiosity-s-field-of-honeycomb-textured-polygons-o/adaylar/scene_005/aday_3.jpg",
+      "nasa_id": "PIA20755",
+      "title": "PIA20755 Two sizes of ripples on Namib Dune (Mastcam)",
+      "center": "NASA",
+      "date": "",
+      "description": "Namib Dune ripples, Bagnold Dune Field, Gale",
+      "links": [
+        "https://assets.science.nasa.gov/content/dam/science/psd/photojournal/pia/pia20/pia20755/PIA20755.jpg"
+      ],
+      "full_url": "https://assets.science.nasa.gov/content/dam/science/psd/photojournal/pia/pia20/pia20755/PIA20755.jpg",
+      "media": "photo",
+      "source": "science.nasa.gov (hand-added)",
+      "credit_line": "NASA/JPL-Caltech/MSSS",
+      "page": "https://science.nasa.gov/photojournal/two-sizes-of-ripples-on-surface-of-martian-sand-dune/",
+      "label": "",
+      "license": "public domain (NASA)"
     }
   ]
 }
