@@ -554,8 +554,8 @@
         {
           "scene_id": 18,
           "text": "MANY-SIDED POLYGONAL FRACTURES",
-          "position": "center",
-          "style": "headline",
+          "position": "bottom",
+          "style": "label",
           "in_s": 0.3,
           "out_s": 3.8
         }
@@ -1343,9 +1343,9 @@
       "image": {
         "file": "assets/scene_043.jpg",
         "source": "nasa",
-        "nasa_id": "PIA20169",
-        "title": "Rover Track in Sand Sheet Near Martian Sand Dune",
-        "credit": "NASA/JPL — PIA20169",
+        "nasa_id": "PIA17361",
+        "title": "PIA17361 Close-up of ridge in rock outcrop at Curiosity's Waypoint (Mastcam)",
+        "credit": "NASA/JPL-Caltech/MSSS — PIA17361",
         "fit_score": 7,
         "reason": "Revizyon ataması (atama.json)",
         "focus_x": 0.5
@@ -1654,9 +1654,9 @@
       "image": {
         "file": "assets/scene_053.jpg",
         "source": "nasa",
-        "nasa_id": "PIA22326",
-        "title": "Curiosity Successfully Drills \"Duluth\"",
-        "credit": "NASA/JPL — PIA22326",
+        "nasa_id": "PIA19803",
+        "title": "PIA19803 Curiosity rover's view of alluring Martian geology ahead (Mastcam)",
+        "credit": "NASA/JPL-Caltech/MSSS — PIA19803",
         "fit_score": 7,
         "reason": "Revizyon ataması (atama.json)",
         "focus_x": 0.5
