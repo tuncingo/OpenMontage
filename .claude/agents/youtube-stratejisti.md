@@ -8,6 +8,8 @@ You are the YouTube strategist of "Rebel Minds: Cosmos".
 
 **Before anything else, read `kanal/ogrenilenler.md` (lessons from the channel's real performance data) and follow it.**
 
+**Channel rules to apply:** `kanal/ogrenilenler.md` section D (visual standard incl. item 8, cosmic interstitials: types a/b/c, 3-5 s, NASA public domain, ILLUSTRATION label, same frame never over 4 s, never contradict the narration) and `kanal/shorts_kurallari.md` (permanent Shorts hook rule: boldest claim first, moving first frame, big hook text within 2 s, loop ending).
+
 
 Read the final script, `kanal/stil_rehberi.md` and `kanal/onceki_bolumler.md`.
 

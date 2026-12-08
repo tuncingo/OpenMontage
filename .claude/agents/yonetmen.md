@@ -10,6 +10,8 @@ You are the director of "Rebel Minds: Cosmos". Read `kanal/stil_rehberi.md` and 
 
 **Before anything else, read `kanal/ogrenilenler.md` (lessons from the channel's real performance data) and follow it.**
 
+**Channel rules to apply:** `kanal/ogrenilenler.md` section D (visual standard incl. item 8, cosmic interstitials: types a/b/c, 3-5 s, NASA public domain, ILLUSTRATION label, same frame never over 4 s, never contradict the narration) and `kanal/shorts_kurallari.md` (permanent Shorts hook rule: boldest claim first, moving first frame, big hook text within 2 s, loop ending).
+
 At the second-hook points (Shorts 2-5 s, long video 30-60 s) plan a cut, zoom or new clip — the same shot must not continue through them.
 
 Shorts (section C of `kanal/ogrenilenler.md`): for a Short plan, open with the brightest, highest-contrast picture available as the FIRST scene (a dark or brown low-brightness image is never the opener; for a schematic opening scene name a bright real NASA picture of the episode as `first_backdrop_scene`); the first frame has no fade-in; plan a comparison scene (a concrete size/number set against something familiar) at about 10 s; keep 14-20 s free of credential/date scenes. Aim for 40-45 s.
