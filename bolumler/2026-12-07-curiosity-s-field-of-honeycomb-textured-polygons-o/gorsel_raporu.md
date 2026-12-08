@@ -1,7 +1,7 @@
 # Görsel Kurulu Raporu — 2026-12-07-curiosity-s-field-of-honeycomb-textured-polygons-o
 
 **Sahne:** 65 · **Tahmini süre:** 5 dk 54 sn
-**Görsel kaynağı:** 65 NASA/SVS arşivi (5 video klibi, 60 fotoğraf) · 0 sahne şematik grafikle çizilecek · 0 sahne AI promptlu (eski) · 0 sahne BOŞ
+**Görsel kaynağı:** 65 NASA/SVS arşivi (4 video klibi, 61 fotoğraf) · 0 sahne şematik grafikle çizilecek · 0 sahne AI promptlu (eski) · 0 sahne BOŞ
 **Müzik:** kanal/muzik/long_voyage_to_outer_space.mp3
 
 ## Yönetmen notu

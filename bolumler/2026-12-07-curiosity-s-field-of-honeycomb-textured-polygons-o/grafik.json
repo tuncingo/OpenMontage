@@ -11,8 +11,8 @@
   {
    "scene_id": 5,
    "text": "340 PHOTOS",
-   "position": "lower-third",
-   "style": "number",
+   "position": "top",
+   "style": "headline",
    "in_s": 0.3,
    "out_s": 3.4
   },
@@ -242,7 +242,7 @@
   },
   {
    "scene_id": 5,
-   "text": "CONTEXT: GALE, NAMIB DUNE",
+   "text": "CONTEXT: GALE, BOXWORK PANORAMA",
    "position": "bottom",
    "style": "label",
    "in_s": 0.3,
@@ -255,6 +255,14 @@
    "style": "label",
    "in_s": 0.3,
    "out_s": 7.5
+  },
+  {
+   "scene_id": 40,
+   "text": "CONTEXT: ELSEWHERE IN GALE (CHEMCAM)",
+   "position": "bottom",
+   "style": "label",
+   "in_s": 0,
+   "out_s": 6
   }
  ],
  "evidence_tracker": [

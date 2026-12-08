@@ -157,9 +157,9 @@
       "image": {
         "file": "assets/scene_005.jpg",
         "source": "nasa",
-        "nasa_id": "PIA20755",
-        "title": "PIA20755 Two sizes of ripples on Namib Dune (Mastcam)",
-        "credit": "NASA/JPL-Caltech/MSSS — PIA20755",
+        "nasa_id": "PIA26693",
+        "title": "PIA26693 Curiosity surveys the boxwork region",
+        "credit": "NASA/JPL-Caltech/MSSS — PIA26693",
         "fit_score": 7,
         "reason": "Revizyon ataması (atama.json)",
         "focus_x": 0.5
@@ -171,14 +171,14 @@
         {
           "scene_id": 5,
           "text": "340 PHOTOS",
-          "position": "lower-third",
-          "style": "number",
+          "position": "top",
+          "style": "headline",
           "in_s": 0.3,
           "out_s": 3.4
         },
         {
           "scene_id": 5,
-          "text": "CONTEXT: GALE, NAMIB DUNE",
+          "text": "CONTEXT: GALE, BOXWORK PANORAMA",
           "position": "bottom",
           "style": "label",
           "in_s": 0.3,
@@ -1183,24 +1183,18 @@
       "purpose": "cutaway",
       "motion": "rotation with slow zoom",
       "transition": "crossfade",
-      "media": "video",
-      "image": null,
-      "video": {
-        "file": "assets/scene_038.mp4",
+      "media": "photo",
+      "image": {
+        "file": "assets/scene_038.jpg",
         "source": "nasa",
-        "nasa_id": "JPL-20200303-MSLf-0001-Curiosity Rover Snaps Billion Pixel Panorama",
-        "title": "NASA’s Curiosity Mars Rover’s 1.8 Billion-Pixel Panorama",
-        "credit": "NASA/JPL — JPL-20200303-MSLf-0001-Curiosity Rover Snaps Billion Pixel Panorama",
+        "nasa_id": "PIA26551",
+        "title": "PIA26551 Curiosity looks downslope from the sulfate unit",
+        "credit": "NASA/JPL-Caltech/MSSS — PIA26551",
         "fit_score": 7,
         "reason": "Revizyon ataması (atama.json)",
-        "media": "video",
-        "clip_s": 11.1,
-        "width": 1920,
-        "height": 1080,
-        "start_s": 8.0,
-        "source_clip_s": 189.3,
         "focus_x": 0.5
       },
+      "video": null,
       "schematic": null,
       "ai_prompt": null,
       "overlays": [],
@@ -1253,7 +1247,16 @@
       "video": null,
       "schematic": null,
       "ai_prompt": null,
-      "overlays": [],
+      "overlays": [
+        {
+          "scene_id": 40,
+          "text": "CONTEXT: ELSEWHERE IN GALE (CHEMCAM)",
+          "position": "bottom",
+          "style": "label",
+          "in_s": 0,
+          "out_s": 6
+        }
+      ],
       "evidence_tracker": {
         "scene_id": 40,
         "count": 5,

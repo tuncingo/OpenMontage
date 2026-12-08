@@ -39,12 +39,12 @@
   },
   {
    "scene_id": 5,
-   "chosen": 3,
+   "chosen": 4,
    "focus_x": 0.5,
    "fit_score": 7,
    "reason": "Revizyon ataması (atama.json)",
    "issues": [],
-   "note": "PIA20755"
+   "note": "PIA26693"
   },
   {
    "scene_id": 6,
@@ -338,13 +338,12 @@
   },
   {
    "scene_id": 38,
-   "chosen": 4,
+   "chosen": 5,
    "focus_x": 0.5,
    "fit_score": 7,
    "reason": "Revizyon ataması (atama.json)",
    "issues": [],
-   "note": "JPL-20200303-MSLf-0001-Curiosity Rover Snaps Billion Pixel Panorama",
-   "start_s": 8
+   "note": "PIA26551"
   },
   {
    "scene_id": 39,

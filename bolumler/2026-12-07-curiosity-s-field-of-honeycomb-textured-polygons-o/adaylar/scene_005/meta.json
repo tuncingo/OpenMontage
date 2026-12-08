@@ -76,6 +76,25 @@
       "page": "https://science.nasa.gov/photojournal/two-sizes-of-ripples-on-surface-of-martian-sand-dune/",
       "label": "",
       "license": "public domain (NASA)"
+    },
+    {
+      "index": 4,
+      "file": "bolumler/2026-12-07-curiosity-s-field-of-honeycomb-textured-polygons-o/adaylar/scene_005/aday_4.jpg",
+      "nasa_id": "PIA26693",
+      "title": "PIA26693 Curiosity surveys the boxwork region",
+      "center": "NASA",
+      "date": "",
+      "description": "",
+      "links": [
+        "https://assets.science.nasa.gov/content/dam/science/psd/photojournal/pia/pia26/pia26693/PIA26693.png"
+      ],
+      "full_url": "https://assets.science.nasa.gov/content/dam/science/psd/photojournal/pia/pia26/pia26693/PIA26693.png",
+      "media": "photo",
+      "source": "science.nasa.gov (hand-added)",
+      "credit_line": "NASA/JPL-Caltech/MSSS",
+      "page": "https://science.nasa.gov/photojournal/curiosity-surveys-the-boxwork-region/",
+      "label": null,
+      "license": "public domain (NASA)"
     }
   ]
 }
