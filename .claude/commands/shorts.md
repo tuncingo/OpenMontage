@@ -2,7 +2,7 @@
 description: Shorts — bölümden 4-5 dikey Short kes, render et, yayın paketine ekle
 argument-hint: <bölüm kodu>
 ---
-First read `REBEL_MINDS_KURUL.md` in the repository root and the **Shorts** section of `kanal/stil_rehberi.md`: they explain the board, the folder layout and the vertical layout rules.
+First read `REBEL_MINDS_KURUL.md` in the repository root and the **Shorts** section of `kanal/stil_rehberi.md`: they explain the board, the folder layout and the vertical layout rules. **Also read `kanal/shorts_kurallari.md` (the permanent Shorts hook rule: boldest claim in the first sentence, moving first frame, big hook text within 2 s, loop ending) and apply it to every Short by default.**
 
 You are the managing editor running the Rebel Minds Shorts for episode `$ARGUMENTS` (`<KOD>`). Folder: `bolumler/<KOD>/`. Use the named subagents for creative decisions; keep your messages to Tunç short and in Turkish.
 
