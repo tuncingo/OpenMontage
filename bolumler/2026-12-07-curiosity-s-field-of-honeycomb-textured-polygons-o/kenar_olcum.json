@@ -1,0 +1,86 @@
+[
+ {
+  "scene": 3,
+  "file": "scene_003.mp4",
+  "frames_in": 285,
+  "frames_out": 285,
+  "size": [
+   1920,
+   1080
+  ],
+  "black_edge_px_union_before": 102396,
+  "window": [
+   98,
+   50,
+   1742,
+   980
+  ],
+  "zoom": 1.102,
+  "black_void_px_in_window_all_frames": 0,
+  "natural_dark_specks_touching_new_edge_px": 535804,
+  "threshold_luma": 2
+ },
+ {
+  "scene": 7,
+  "file": "scene_007.mp4",
+  "frames_in": 251,
+  "frames_out": 251,
+  "size": [
+   1920,
+   1080
+  ],
+  "black_edge_px_union_before": 59960,
+  "window": [
+   69,
+   75,
+   1782,
+   1002
+  ],
+  "zoom": 1.077,
+  "black_void_px_in_window_all_frames": 0,
+  "natural_dark_specks_touching_new_edge_px": 9184,
+  "threshold_luma": 2
+ },
+ {
+  "scene": 34,
+  "file": "scene_034.mp4",
+  "frames_in": 333,
+  "frames_out": 333,
+  "size": [
+   960,
+   540
+  ],
+  "black_edge_px_union_before": 1209,
+  "window": [
+   3,
+   27,
+   864,
+   486
+  ],
+  "zoom": 1.111,
+  "black_void_px_in_window_all_frames": 0,
+  "natural_dark_specks_touching_new_edge_px": 23469,
+  "threshold_luma": 2
+ },
+ {
+  "scene": 57,
+  "file": "scene_057.mp4",
+  "frames_in": 429,
+  "frames_out": 429,
+  "size": [
+   1920,
+   1080
+  ],
+  "black_edge_px_union_before": 10572,
+  "window": [
+   49,
+   55,
+   1722,
+   968
+  ],
+  "zoom": 1.115,
+  "black_void_px_in_window_all_frames": 0,
+  "natural_dark_specks_touching_new_edge_px": 159590,
+  "threshold_luma": 2
+ }
+]

@@ -57,6 +57,8 @@ GRAPHIC_CREDITS = {
 }
 CREDIT_APPEND = {18: "enhanced color \u00b7 Pluto: NASA New Horizons, pluto.jhuapl.edu"}
 # Photos whose source has black no-data borders: crop to a 16:9 window fully inside the content.
+KENAR_VIDEO = {3, 7, 34, 57}  # panorama videos with ragged black edges -> kurul_kenar.kirp_video
+KENAR_OLCUM: list = []
 CROP_BLACK: set[int] = set()  # (scene 18 used a Pluto mosaic strip before; it now uses a full-disc image)
 # Photos shown whole, centred on the dark ground, instead of cropped to fill the frame.
 FIT_CONTAIN = {18}
@@ -351,7 +353,14 @@ def main() -> None:
         if not full_gfx and v and v.get("file"):
             f = os.path.join(ep, v["file"].split(" (")[0])
             dst = os.path.join(pub, "video", f"scene_{sid:03d}.mp4")
-            shutil.copy(f, dst)
+            if sid in KENAR_VIDEO:  # ragged black panorama edges: crop/zoom to a black-free 16:9 window (tools/kurul_kenar.py)
+                import kurul_kenar
+                _o = kurul_kenar.kirp_video(f, dst)
+                KENAR_OLCUM.append({"scene": sid, **_o})
+                print(f"KENAR: sahne {sid} zoom x{_o['zoom']} siyah kenar px: önce {_o['black_edge_px_union_before']} → sonra {_o['black_void_px_in_window_all_frames']}")
+                assert _o["black_void_px_in_window_all_frames"] == 0 and _o["frames_in"] == _o["frames_out"], f"sahne {sid}: kenarda siyah piksel kaldı"
+            else:
+                shutil.copy(f, dst)
             clip = v.get("clip_s") or kurul_audio.sure_olc(f)
             video = {"src": f"video/scene_{sid:03d}.mp4", "clip_s": round(float(clip), 3)}
             size = media_size(dst)
@@ -413,6 +422,8 @@ def main() -> None:
         props = kurul_arakare.uygula(a.kod, props, pub, save=False)
     out = os.path.join(pr, f"render_props{a.suffix}.json")
     json.dump(props, open(out, "w", encoding="utf-8"), ensure_ascii=False, indent=1)
+    if KENAR_OLCUM:
+        json.dump(KENAR_OLCUM, open(os.path.join(ep, "kenar_olcum.json"), "w", encoding="utf-8"), ensure_ascii=False, indent=1)
     stretched = [x["scene"]["id"] for x in timeline if x["dur"] > float(x["scene"]["duration_s"]) + 0.01]
     print(f"PROPS: {out}")
     print(f"SÜRE: {total:.1f} sn (planlanan {sum(float(s['duration_s']) for s in scenes_in):.1f} sn, "
