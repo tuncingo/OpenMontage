@@ -161,6 +161,14 @@ def rapora_yaz(yol: str, bolum: str) -> None:
         f.write(metin.rstrip("\n") + "\n\n" + bolum)
 
 
+ZORUNLU_ILK_KOD = "2026-12-12"  # episodes with this code or later must carry `tur` fields (rule E)
+
+
+def tur_zorunlu(kod: str) -> bool:
+    """True when the episode code starts with a date >= 2026-12-12 (older episodes may lack `tur`)."""
+    return bool(re.match(r"\d{4}-\d{2}-\d{2}", kod or "")) and kod[:10] >= ZORUNLU_ILK_KOD
+
+
 def calistir(klasor: str, kod: str, ayar: dict) -> int:
     plan = json.load(open(os.path.join(klasor, "sahne_plani.json"), encoding="utf-8"))
     ga = os.path.join(klasor, "gercek_arama.md")
@@ -168,6 +176,11 @@ def calistir(klasor: str, kod: str, ayar: dict) -> int:
     pp = os.path.join(klasor, "production.json")
     uretim = json.load(open(pp, encoding="utf-8")) if os.path.exists(pp) else None
     satirlar, hatalar, uyarilar, atlandi = denetle(plan, ayar, gercek, uretim)
+    if atlandi and tur_zorunlu(kod):
+        msg = f"planda `tur` alanı yok; {ZORUNLU_ILK_KOD} ve sonrası bölümlerde zorunlu (bölüm E)"
+        print("EKSİK:", msg)
+        rapora_yaz(os.path.join(klasor, "kurul_raporu.md"), rapor_bolumu([msg], [], False))
+        return 1
     if atlandi:
         print("ATLANDI: planda `tur` alanı yok (bölüm E öncesi plan); Yönetmen yeni planlarda her sahneye tür atar")
         rapora_yaz(os.path.join(klasor, "kurul_raporu.md"), rapor_bolumu([], [], True))

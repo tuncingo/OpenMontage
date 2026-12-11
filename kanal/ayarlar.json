@@ -47,7 +47,7 @@
   "long_max_glass_share": 0.1,
   "method_onetone_max_share": 0.5,
   "method_onetone_max_run_s": 30,
-  "method_min_mean_luma": 90,
+  "method_min_mean_luma": 80,
   "method_min_first_frame_luma": 100,
   "method_thresholds_validated": false,
   "method_ai_max_share": 0.25,

@@ -136,3 +136,22 @@ def test_luma_yontem_uyarilari_bloklamaz():
     st2 = dict(st, tek_ton_en_uzun=20)  # 40 sn
     assert any("en uzun tek ton dizisi 40" in x for x in luma.yontem_uyarilari(120.0, st2))
     assert luma.yontem_uyarilari(120.0, {"kare_sayisi": 10, "tek_ton_sn": 1, "tek_ton_en_uzun": 1, "adim_s": 2, "luma_ort": 120.0}) == []
+
+
+def _tursuz_klasor(tmp_path):
+    import json
+    plan = {"scenes": [{"id": 1, "text": "x"}]}
+    (tmp_path / "sahne_plani.json").write_text(json.dumps(plan), encoding="utf-8")
+    return str(tmp_path)
+
+
+def test_tursuz_plan_yeni_bolumde_hata(tmp_path):
+    kl = _tursuz_klasor(tmp_path)
+    assert den.calistir(kl, "2026-12-12-yeni-konu", AYAR) == 1
+    assert den.calistir(kl, "2027-01-03-baska", AYAR) == 1
+
+
+def test_tursuz_plan_eski_bolumde_atlanir(tmp_path):
+    kl = _tursuz_klasor(tmp_path)
+    assert den.calistir(kl, "2026-12-07-eski", AYAR) == 0
+    assert den.calistir(kl, "2026-12-01-venus", AYAR) == 0

@@ -24,6 +24,7 @@ The channel's look is quiet and precise: a near-black ground, hairline line grap
 - Anything drawn rather than photographed that stands in for a real mission carries a small "Illustration" label.
 
 ## Cosmic cutaways
+(Rule source: `kanal/ogrenilenler.md` D) item 8, "Cosmic interstitials".)
 Şematik çizgi grafikler yalnızca veri, rakam ve karşılaştırma için. Genel cümlelerde renkli, hareketli kozmik ara planlar (nebula, yıldız kümesi, gezegen) kullanılmaya devam eder; bunlar ilgisiz sayılmaz.
 (English: line schematics are only for data, numbers and comparisons. General sentences keep using colourful, moving cosmic backgrounds — nebulae, star clusters, planets — and a reviewer must not count them as irrelevant.)
 - Cutaways are real NASA/ESA/ESO images with slow Ken Burns, parallax and the drifting star/dust layer; credit them in the source line.
