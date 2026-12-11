@@ -155,3 +155,31 @@ def test_tursuz_plan_eski_bolumde_atlanir(tmp_path):
     kl = _tursuz_klasor(tmp_path)
     assert den.calistir(kl, "2026-12-07-eski", AYAR) == 0
     assert den.calistir(kl, "2026-12-01-venus", AYAR) == 0
+
+
+def _kisa(n=1):
+    def g(i, tur, d, asset, etiket="REAL PHOTO", **kw):
+        x = {"id": i, "scene": 1, "t0": 0, "t1": d, "duration_s": d, "tur": tur, "kaynak": "NASA/JPL PIA26729", "lisans": "NASA kamu malı",
+             "etiket": etiket, "gorsel_olay": ["zoom"], "asset": asset}
+        x.update(kw)
+        return x
+    gp = [g(1, "capa", 2.5, "a.mp4", "REAL FOOTAGE"), g(2, "gercek_veri", 2.5, "b.jpg"), g(3, "misyon", 4.0, "c.jpg"), g(4, "gercek_veri", 4.0, "d.jpg")]
+    link = "https://www.youtube.com/watch?v=AFxgS--TBPo"
+    return {"shorts": [{"n": n, "hook": {"text": "A FLOOR OF TILES"}, "first_sentence": "On Mars.", "description": link, "pinned_comment": link,
+                         "loop_closing": "x", "gorsel_plan": gp}]}
+
+
+def test_shorts_plani_gecerli():
+    _, h, _ = den.denetle_shorts(_kisa(), AYAR)
+    assert h == []
+
+
+def test_shorts_plani_hatalari():
+    sp = _kisa()
+    sp["shorts"][0]["gorsel_plan"][0]["asset"] = "a.jpg"            # ilk adım klip değil
+    sp["shorts"][0]["gorsel_plan"][3]["tur"] = "misyon"             # art arda aynı tür
+    sp["shorts"][0]["gorsel_plan"][2]["duration_s"] = 7             # 5.5 sn üstü
+    sp["shorts"][0]["description"] = "yok"                          # bağlantı yok
+    _, h, _ = den.denetle_shorts(sp, AYAR)
+    s = " ".join(h)
+    assert "hareketli gerçek klip" in s and "art arda aynı tür" in s and "7 sn" in s and "bağlantısı yok" in s

@@ -175,3 +175,20 @@ Images: NASA/JPL-Caltech/MSSS. Music: Sir Cubworth - The Long Voyage to Outer Sp
 - **Tam metin doğrulanamadı:** Stein 2018 (Geology) ve Rapin 2023 (Nature) tam metinleri açılamadı (Nature girişe yönlendiriyor; OSTI/Caltech/ResearchSquare erişilemedi). İddialar yalnızca özet/NASA bülteni düzeyinde; yayından önce tam metinle kontrol edilmeli. Ayrıntı: `research.md` "Tam metin kontrolü".
 - Açık minörler: [S1] atfı yalnızca sıcaklık döngüsünü destekliyor; "çimento / eski çatlağın hayaleti" anlatıcı çıkarımı; "onlarca-yüzlerce kat" kendi hesabımız; Mars Express "uzaktan pürüzsüz" görüntüsü doğrulanmadı.
 - `tools/audio/kokoro_tts.py` değişikliği (narration_* ayarlarını geri alıyordu) `git checkout` ile atıldı; commit'e girmedi.
+
+## Shorts planı ve görsel denetimi (E)
+
+| Short | İlk cümle / başlık | İlk 2 sn kanca | Sahneler | En güçlü iddia | Kapanış/döngü | Süre |
+|---|---|---|---|---|---|---|
+| 1 | On Mars. And nobody can yet say how it got there. / On Mars, Nobody Can Yet Say How This Tile Floor Got There | A FLOOR OF TILES ON MARS — 0-2.5 sn: hareketli GERÇEK Curiosity klibi (etiketli); 2-3 sn içinde gerçek karo fotoğrafına kesilir (REAL PHOTO). Büyük yazı: A FLOOR OF TILES ON MARS | 3-11 | NASA says Curiosity has never seen this many such tiles in one place (JPL release, 29 Jul 2026 [S1]); each is about golf-ball to tennis-ball width [S1][S2]. | Son cümle 'But here is what makes it stranger.' → başa 'On Mars. And nobody can yet say how it got there.' (merak kapanmadan döner). | ~45.0 sn |
+| 2 | The team expected this patch to be smooth, plain rock. / The Team Expected This Patch of Mars to Be Smooth, Plain Rock | THEY EXPECTED SMOOTH ROCK — 0-2.5 sn: hareketli GERÇEK Curiosity klibi (etiketli); 2-3 sn içinde gerçek karo fotoğrafına kesilir (REAL PHOTO). Büyük yazı: THEY EXPECTED SMOOTH ROCK | 12-19 | From a distance the patch looked smooth; up close the cracks, veins and layers appeared, too small to see in orbital or mast camera images (team blog [S4][S5]). | Son cümle '...thousands of these polygons on rocks along the route.' → başa 'The team expected this patch to be smooth, plain rock.' (tezat döngüsü). | ~44.0 sn |
+| 3 | So what could crack a whole hillside into tiles? / So What Could Crack a Whole Martian Hillside Into Tiles? | WHAT CRACKED THIS HILLSIDE? — 0-2.5 sn: hareketli GERÇEK Curiosity klibi (etiketli); 2-3 sn içinde gerçek karo fotoğrafına kesilir (REAL PHOTO). Büyük yazı: WHAT CRACKED THIS HILLSIDE? | 20-28 | Drying really happened at Gale (Nature 2023, Pontours [S8][S9]), but nobody has shown it made this field [S1]. | Son cümle 'But nobody has shown it made this field.' → başa 'So what could crack a whole hillside into tiles?' (soru geri döner). | ~46.0 sn |
+| 4 | Four suspects, one crime scene. / Four Suspects, One Crime Scene: Mars's Honeycomb Floor | FOUR SUSPECTS, ONE CRIME SCENE — 0-2.5 sn: hareketli GERÇEK Curiosity klibi (etiketli); 2-3 sn içinde gerçek karo fotoğrafına kesilir (REAL PHOTO). Büyük yazı: FOUR SUSPECTS, ONE CRIME SCENE | 38-46 | Four suspects (drying, temperature cycling, burial, shrinkage) and the team has not picked a winner [S1][S7]. | Son cümle 'But it would narrow the field.' → başa 'Four suspects, one crime scene.' | ~43.0 sn |
+| 5 | The team is still discussing how they formed. / The Team Is Still Discussing How These Mars Tiles Formed | STILL DISCUSSING HOW THEY FORMED — 0-2.5 sn: hareketli GERÇEK Curiosity klibi (etiketli); 2-3 sn içinde gerçek karo fotoğrafına kesilir (REAL PHOTO). Büyük yazı: STILL DISCUSSING HOW THEY FORMED | 55-62 | Still open: the team is discussing how the tiles formed; no paper found, no announced answer (blog, Nov 2026 [S7]; author's search). | Son cümle 'Maybe it was several at once.' → başa 'The team is still discussing how they formed.' | ~48.0 sn |
+
+Sahne/adım tabloları: `shorts_gorsel_plan_tablosu.md`.
+
+Eksik yok; Shorts planı onaylanabilir.
+
+Uyarılar:
+- ⚠️ Short 1: ilk cümle 11 kelime (kural: 8-10)

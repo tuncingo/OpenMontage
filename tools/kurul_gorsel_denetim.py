@@ -194,3 +194,96 @@ def calistir(klasor: str, kod: str, ayar: dict) -> int:
         print("UYARI:", u)
     print(f"GÖRSEL PLAN: {len(satirlar)} sahne — {'ONAY VERİLMEZ' if hatalar else 'onaylanabilir'} → bolumler/{kod}/gorsel_plan_tablosu.md")
     return 1 if hatalar else 0
+
+
+# ------------------------------------------------------------------ Shorts planı (bölüm E + C-h + kanca formülü)
+UZUN_VIDEO_LINK = "youtube.com/watch?v="
+
+
+def denetle_shorts(sp: dict, ayar: dict):
+    """shorts_plani.json -> (tablolar, hatalar, uyarilar). Her Short'un `gorsel_plan` adımları bölüm E denetiminden geçer;
+    ek olarak: adım süreleri (C-h: 3-5 sn; kısa cümle sahnelerinde en az 2.5 sn; açılışın ilk iki adımı 2-3 sn olabilir), ilk adım gerçek hareketli klip, 3 sn içinde REAL PHOTO,
+    kanca <= 6 kelime, açıklama + sabit yorumda uzun video bağlantısı, AI görsel yok."""
+    hatalar, uyarilar, tablolar = [], [], {}
+    for sh in sp.get("shorts", []):
+        n = sh.get("n")
+        gp = sh.get("gorsel_plan") or []
+        if not gp:
+            hatalar.append(f"Short {n}: gorsel_plan yok")
+            continue
+        plan = {"scenes": [{**g, "id": g["id"], "duration_s": g["duration_s"]} for g in gp]}
+        satirlar, h, u, atlandi = denetle(plan, ayar, None)
+        hatalar += [f"Short {n}: {x}" for x in h]
+        uyarilar += [f"Short {n}: {x}" for x in u]
+        tablolar[n] = satirlar
+        mx = float(ayar.get("short_beat_max_s", 5.5))
+        for i, g in enumerate(gp):
+            d = float(g["duration_s"])
+            mn = 2.0 if i < 2 else 2.5  # anlatı süresi kısa olan sahnelerde (2.5-2.9 sn) tek görsel kalır
+            if d > mx:
+                hatalar.append(f"Short {n}: adım {g['id']} {d:g} sn > {mx:g} sn (C-h: görsel 3-5 sn'de değişir)")
+            elif d < mn:
+                hatalar.append(f"Short {n}: adım {g['id']} {d:g} sn < {mn:g} sn")
+            if g.get("ai_gorsel"):
+                hatalar.append(f"Short {n}: adım {g['id']} AI görsel; bu plan yapay görsel içermez")
+        ilk, ikinci = gp[0], gp[1] if len(gp) > 1 else {}
+        if ilk.get("tur") not in ("capa", "misyon", "gercek_veri") or not str(ilk.get("asset", "")).lower().endswith(".mp4"):
+            hatalar.append(f"Short {n}: ilk adım hareketli gerçek klip (.mp4, tür capa/misyon/gercek_veri) olmalı (kanca formülü)")
+        if float(ilk["duration_s"]) > 3.0:
+            hatalar.append(f"Short {n}: ilk adım {ilk['duration_s']:g} sn; ikinci adım 3 sn içinde başlamalı")
+        if ikinci.get("tur") != "gercek_veri" or "REAL PHOTO" not in str(ikinci.get("etiket", "")):
+            hatalar.append(f"Short {n}: ikinci adım 'REAL PHOTO' etiketli gerçek fotoğraf olmalı (kanca formülü: ~2-3 sn içinde karo fotoğrafı)")
+        hook = (sh.get("hook") or {}).get("text", "")
+        if len(hook.split()) > 6:
+            hatalar.append(f"Short {n}: kanca yazısı {len(hook.split())} kelime (en çok 6)")
+        if len(str(sh.get("first_sentence", "")).split()) > 10:
+            uyarilar.append(f"Short {n}: ilk cümle {len(sh['first_sentence'].split())} kelime (kural: 8-10)")
+        for alan in ("description", "pinned_comment"):
+            if UZUN_VIDEO_LINK not in str(sh.get(alan, "")):
+                hatalar.append(f"Short {n}: {alan} içinde uzun video bağlantısı yok")
+        if not sh.get("loop_closing"):
+            uyarilar.append(f"Short {n}: kapanış/döngü notu yok (kanal/shorts_kurallari.md kural 6)")
+    return tablolar, hatalar, uyarilar
+
+
+def shorts_tablo_md(kod: str, sp: dict, tablolar, hatalar, uyarilar) -> str:
+    md = [f"# Shorts görsel planı — {kod}", "", "Bölüm E denetimi + C-h + kanca formülü. Render yok.", ""]
+    for sh in sp.get("shorts", []):
+        n = sh["n"]
+        md += [f"## Short {n} — {sh['title']}", "",
+               f"- Sahneler: {sh['scenes']} · tahmini süre: {sh.get('estimated_s')} sn",
+               f"- İlk cümle: \"{sh.get('first_sentence')}\"", f"- Kanca yazısı: **{sh['hook']['text']}** ({sh['hook'].get('sub', '')})",
+               f"- İlk 2 sn: {sh.get('hook_first_2s')}", f"- En güçlü iddia: {sh.get('strongest_claim')}", f"- Kapanış/döngü: {sh.get('loop_closing')}", "",
+               "| # | Sahne | Zaman | Tür | Kaynak | Lisans | Etiket |", "|---|---|---|---|---|---|---|"]
+        for g in sh.get("gorsel_plan", []):
+            md.append(f"| {g['id']} | {g['scene']} | {g['t0']:g}-{g['t1']:g} | {g['tur']} | {g['kaynak']} | {g['lisans']} | {g['etiket']} |")
+        md.append("")
+    md += [f"**Sonuç:** {'ONAY VERİLMEZ — eksikler var' if hatalar else 'onaylanabilir'}", ""]
+    md += [f"- ❌ {h}" for h in hatalar] + [f"- ⚠️ {u}" for u in uyarilar]
+    return "\n".join(md) + "\n"
+
+
+def calistir_shorts(klasor: str, kod: str, ayar: dict) -> int:
+    sp = json.load(open(os.path.join(klasor, "shorts_plani.json"), encoding="utf-8"))
+    tablolar, hatalar, uyarilar = denetle_shorts(sp, ayar)
+    with open(os.path.join(klasor, "shorts_gorsel_plan_tablosu.md"), "w", encoding="utf-8") as f:
+        f.write(shorts_tablo_md(kod, sp, tablolar, hatalar, uyarilar))
+    b = ["## Shorts planı ve görsel denetimi (E)", ""]
+    b += ["| Short | İlk cümle / başlık | İlk 2 sn kanca | Sahneler | En güçlü iddia | Kapanış/döngü | Süre |", "|---|---|---|---|---|---|---|"]
+    for sh in sp.get("shorts", []):
+        b.append(f"| {sh['n']} | {sh['first_sentence']} / {sh['title']} | {sh['hook']['text']} — {sh.get('hook_first_2s','')} | {sh['scenes']} | {sh.get('strongest_claim','')} | {sh.get('loop_closing','')} | ~{sh.get('estimated_s')} sn |")
+    b += ["", "Sahne/adım tabloları: `shorts_gorsel_plan_tablosu.md`.", ""]
+    b += (["**ONAY VERİLMEZ.** Eksikler:"] + [f"- ❌ {h}" for h in hatalar]) if hatalar else ["Eksik yok; Shorts planı onaylanabilir."]
+    if uyarilar:
+        b += ["", "Uyarılar:"] + [f"- ⚠️ {u}" for u in uyarilar]
+    yol = os.path.join(klasor, "kurul_raporu.md")
+    metin = open(yol, encoding="utf-8").read() if os.path.exists(yol) else "# Kurul raporu\n\n"
+    metin = re.sub(r"\n## Shorts planı ve görsel denetimi \(E\)\n.*?(?=\n## |\Z)", "\n", metin, flags=re.S)
+    with open(yol, "w", encoding="utf-8") as f:
+        f.write(metin.rstrip("\n") + "\n\n" + "\n".join(b) + "\n")
+    for h in hatalar:
+        print("EKSİK:", h)
+    for u in uyarilar:
+        print("UYARI:", u)
+    print(f"SHORTS GÖRSEL PLAN: {len(sp.get('shorts', []))} Short — {'ONAY VERİLMEZ' if hatalar else 'onaylanabilir'} → bolumler/{kod}/shorts_gorsel_plan_tablosu.md")
+    return 1 if hatalar else 0

@@ -157,7 +157,203 @@ _Bilimsel doğruluk notu:_ Dayanak: 'honeycomb' yalnizca gorsel benzetme; karola
 
 ## 2. Shorts
 
+### Short 1
+Dosya: `bolumler/2026-12-07-curiosity-s-field-of-honeycomb-textured-polygons-o/shorts/short_1.mp4` · sahneler 3-11 · bölümde yaklaşık 00:09–00:54
+
+Kanca (ilk 2 sn): **A FLOOR OF TILES ON MARS**
+
+_Neden bu kesim:_ Sahne 3-11 (45 sn): ilk cümle (10 kelime) gizemi hemen açar; sahne 3'ün kendi gerçek panorama klibi ilk karede, 2.5 sn'de REAL PHOTO karo fotoğrafı. Karo/tenis topu ölçeği 15. sn'de (C-b ~10 sn hedefinin biraz gerisinde; ekran kancası 'A FLOOR OF TILES' ölçeği baştan veriyor). Alternatif: sahne 1'den başlamak ölçeği ilk saniyeye koyar ama ilk cümle 19 kelime olur.
+
+**Başlık:**
+```
+On Mars, Nobody Can Yet Say How This Tile Floor Got There
+```
+**Açıklama (kredilerle):**
+```
+Curiosity imaged a field of polygon-patterned rock tiles, each about the width of a golf ball to a tennis ball, in a 360-degree panorama stitched from 340 photos. NASA says it has never seen this many in one place. The cause is still open.
+The opening footage is a real Curiosity panorama from elsewhere in Gale crater, not the tile field; the tile photos are labelled REAL PHOTO.
+Full episode: Mars Has a Floor of Tiles. The Cause Is Still Open
+https://www.youtube.com/watch?v=AFxgS--TBPo
+#Shorts
+
+Credits: NASA's Scientific Visualization Studio; NASA/JPL-Caltech/MSSS; NASA/JPL
+Music: Sir Cubworth - The Long Voyage to Outer Space (YouTube Audio Library)
+```
+**Sabitlenmiş yorum:**
+```
+Each tile is about the width of a golf ball to a tennis ball, and NASA says Curiosity has never seen this many in one place. If you could ask the rover for one measurement, which would you pick?
+Full episode: https://www.youtube.com/watch?v=AFxgS--TBPo
+```
+**Etiketler:**
+```
+Mars, Curiosity rover, Gale crater, Mount Sharp, polygons, honeycomb, NASA
+```
+**Dikey kapak (1080×1920) başlığı:**
+```
+TILES
+```
+**Canva görsel tarifi:**
+```
+Create a 1080x1920 portrait cover, ACTION style: one dramatic, moving-looking scene (motion blur, speed streaks, strong perspective) with ONE glowing italic keyword. Base: real NASA image(s) PIA26729 (upload from the NASA image library; keep it bright and sharp, undarkened). Scene: Bright, ground-level, low-angle view of the tile field running to the horizon with extreme perspective and speed streaks toward the vanishing point (dramatic motion), from NASA PIA26729. Headline: the single word 'TILES' in bold italic capitals, glowing orange #FF6A00 with soft outer glow, large across the upper-middle band, readable at phone size. No other text, no logos, no faces. Keep key content out of the bottom 600 px and the right 180 px (app UI).
+```
+
+### Short 2
+Dosya: `bolumler/2026-12-07-curiosity-s-field-of-honeycomb-textured-polygons-o/shorts/short_2.mp4` · sahneler 12-19 · bölümde yaklaşık 00:54–01:38
+
+Kanca (ilk 2 sn): **THEY EXPECTED SMOOTH ROCK**
+
+_Neden bu kesim:_ Sahne 12-19 (44 sn): beklenti-gerçek tezadı; 2.5 sn'de gerçek karo fotoğrafı (REAL PHOTO) ekranda iken ses 'pürüzsüz' der, sahne 13'te 'uzaktan öyle görünüyordu' kartı. Her alıntı ekip blogundan/NASA'dan.
+
+**Başlık:**
+```
+The Team Expected This Patch of Mars to Be Smooth, Plain Rock
+```
+**Açıklama (kredilerle):**
+```
+From a distance, every image of this patch of Gale crater looked like smooth, plain rock. Only up close did the cracks, veins and thin layers appear. One team member said it looked like the top of a giant Martian honeycomb; NASA's own words are many-sided polygonal fractures.
+Opening footage: real Curiosity footage (2021), not the tile field.
+Full episode: Mars Has a Floor of Tiles. The Cause Is Still Open
+https://www.youtube.com/watch?v=AFxgS--TBPo
+#Shorts
+
+Credits: NASA/JPL-Caltech; NASA/JPL-Caltech/MSSS; NASA/JPL
+Music: Sir Cubworth - The Long Voyage to Outer Space (YouTube Audio Library)
+```
+**Sabitlenmiş yorum:**
+```
+The team expected smooth rock and got thousands of polygons. What have you seen look smooth from far away and turn out totally different up close?
+Full episode: https://www.youtube.com/watch?v=AFxgS--TBPo
+```
+**Etiketler:**
+```
+Mars, Curiosity rover, Gale crater, polygons, geology, NASA
+```
+**Dikey kapak (1080×1920) başlığı:**
+```
+SMOOTH?
+```
+**Canva görsel tarifi:**
+```
+Create a 1080x1920 portrait cover, ACTION style: one dramatic, moving-looking scene (motion blur, speed streaks, strong perspective) with ONE glowing italic keyword. Base: real NASA image(s) msl_4928_ncam / msl_4932_mcam_b (upload from the NASA image library; keep it bright and sharp, undarkened). Scene: Split-second 'smash cut' composition: left a flat, featureless smooth-looking Navcam ground (msl_4928_ncam), right the tile close-up cracking outwards (msl_4932_mcam_b) with a jagged light-burst crack line between them. Headline: the single word 'SMOOTH?' in bold italic capitals, glowing orange #FF6A00 with soft outer glow, large across the upper-middle band, readable at phone size. No other text, no logos, no faces. Keep key content out of the bottom 600 px and the right 180 px (app UI).
+```
+
+### Short 3
+Dosya: `bolumler/2026-12-07-curiosity-s-field-of-honeycomb-textured-polygons-o/shorts/short_3.mp4` · sahneler 20-28 · bölümde yaklaşık 01:38–02:24
+
+Kanca (ilk 2 sn): **WHAT CRACKED THIS HILLSIDE?**
+
+_Neden bu kesim:_ Sahne 20-28 (46 sn; hedefin 1 sn üstü, UYARI düzeyi): soru kancası, ilk şüpheli kuruma; Pontours 2023 Nature ve 'kimse bu alanı yaptığını göstermedi'. Farklı-tip uyarıları eski Gale bulguları etiketinde.
+
+**Başlık:**
+```
+So What Could Crack a Whole Martian Hillside Into Tiles?
+```
+**Açıklama (kredilerle):**
+```
+NASA lists several suspects for the tiles. The first is drying: mud shrinks as it dries and splits into polygons, and Curiosity has already found real mud cracks in Gale crater, including hexagon-shaped ones at Pontours in rock billions of years old. But nobody has shown that drying made this field.
+Earlier Gale finds are labelled as such.
+Full episode: Mars Has a Floor of Tiles. The Cause Is Still Open
+https://www.youtube.com/watch?v=AFxgS--TBPo
+#Shorts
+
+Credits: NASA/JPL; NASA/JPL-Caltech/MSSS
+Music: Sir Cubworth - The Long Voyage to Outer Space (YouTube Audio Library)
+```
+**Sabitlenmiş yorum:**
+```
+Mud cracks are proven at Gale (Pontours), but nobody has shown they made this field. What evidence would convince you either way?
+Full episode: https://www.youtube.com/watch?v=AFxgS--TBPo
+```
+**Etiketler:**
+```
+Mars, mud cracks, Pontours, Gale crater, Curiosity rover, Nature, NASA
+```
+**Dikey kapak (1080×1920) başlığı:**
+```
+CRACKED
+```
+**Canva görsel tarifi:**
+```
+Create a 1080x1920 portrait cover, ACTION style: one dramatic, moving-looking scene (motion blur, speed streaks, strong perspective) with ONE glowing italic keyword. Base: real NASA image(s) msl_4932_mcam_b (upload from the NASA image library; keep it bright and sharp, undarkened). Scene: Close macro of the tile ridges (msl_4932_mcam_b or PIA25915 fig A) with a bright lightning-like crack line lit from behind, motion-blur zoom toward the crack. Headline: the single word 'CRACKED' in bold italic capitals, glowing orange #FF6A00 with soft outer glow, large across the upper-middle band, readable at phone size. No other text, no logos, no faces. Keep key content out of the bottom 600 px and the right 180 px (app UI).
+```
+
+### Short 4
+Dosya: `bolumler/2026-12-07-curiosity-s-field-of-honeycomb-textured-polygons-o/shorts/short_4.mp4` · sahneler 38-46 · bölümde yaklaşık 03:16–03:59
+
+Kanca (ilk 2 sn): **FOUR SUSPECTS, ONE CRIME SCENE**
+
+_Neden bu kesim:_ Sahne 38-46 (43 sn): 5 kelimelik ilk cümle; 4 şüpheli kartı ekranda adlandırılır (anlatıda sahneler 29-37'deki tek tek açıklamalar yok, kart bu boşluğu kapatır). Zincir: kim seçti → ne ölçülüyor → neden işe yarar.
+
+**Başlık:**
+```
+Four Suspects, One Crime Scene: Mars's Honeycomb Floor
+```
+**Açıklama (kredilerle):**
+```
+NASA lists drying, temperature cycling, burial and shrinkage as possible causes of the tiles, and the team has not picked a winner. To tell them apart, Curiosity's chemistry instruments were aimed at the raised ridges and at the polygon centres. At Pontours, ridges rich in salts pointed to cracks filled by mineral-rich water.
+Full episode: Mars Has a Floor of Tiles. The Cause Is Still Open
+https://www.youtube.com/watch?v=AFxgS--TBPo
+#Shorts
+
+Credits: NASA/JPL-Caltech/MSSS; NASA/JPL; NASA/JPL-Caltech/LANL
+Music: Sir Cubworth - The Long Voyage to Outer Space (YouTube Audio Library)
+```
+**Sabitlenmiş yorum:**
+```
+Four suspects, no winner yet. Which one would you bet on: drying, temperature cycling, burial or shrinkage?
+Full episode: https://www.youtube.com/watch?v=AFxgS--TBPo
+```
+**Etiketler:**
+```
+Mars, Curiosity rover, polygons, thermal contraction, mud cracks, NASA
+```
+**Dikey kapak (1080×1920) başlığı:**
+```
+SUSPECTS
+```
+**Canva görsel tarifi:**
+```
+Create a 1080x1920 portrait cover, ACTION style: one dramatic, moving-looking scene (motion blur, speed streaks, strong perspective) with ONE glowing italic keyword. Base: real NASA image(s) PIA26729 / PIA25915 / msl_4745_mahli (upload from the NASA image library; keep it bright and sharp, undarkened). Scene: Four bright cut-out tile close-ups arranged like a police line-up (4 slices of Mars photos, each with a thin cyan outline), centred on one bold crack; no faces, no people. Headline: the single word 'SUSPECTS' in bold italic capitals, glowing orange #FF6A00 with soft outer glow, large across the upper-middle band, readable at phone size. No other text, no logos, no faces. Keep key content out of the bottom 600 px and the right 180 px (app UI).
+```
+
+### Short 5
+Dosya: `bolumler/2026-12-07-curiosity-s-field-of-honeycomb-textured-polygons-o/shorts/short_5.mp4` · sahneler 55-62 · bölümde yaklaşık 04:53–05:41
+
+Kanca (ilk 2 sn): **STILL DISCUSSING HOW THEY FORMED**
+
+_Neden bu kesim:_ Sahne 55-62 (48 sn; hedefin 3 sn üstü, major eşiğinin altı): dürüst 'henüz cevap yok' Short'u; son beş cümle bölümün özeti. İlk cümle 8 kelime.
+
+**Başlık:**
+```
+The Team Is Still Discussing How These Mars Tiles Formed
+```
+**Açıklama (kredilerle):**
+```
+Months after the panorama, there is still no announced answer: no paper on this field yet, only NASA releases, image captions and the team's own blog. What we do know: a field of tiles, each the size of a ball you could hold, spreads across the slope of Mount Sharp, with a list of explanations and a plan to test them.
+Full episode: Mars Has a Floor of Tiles. The Cause Is Still Open
+https://www.youtube.com/watch?v=AFxgS--TBPo
+#Shorts
+
+Credits: NASA/JPL; NASA/JPL-Caltech/MSSS; NASA's Scientific Visualization Studio
+Music: Sir Cubworth - The Long Voyage to Outer Space (YouTube Audio Library)
+```
+**Sabitlenmiş yorum:**
+```
+No paper, no verdict yet. Mud, temperature, pressure, chemistry or several at once. What would you want the rover to take next?
+Full episode: https://www.youtube.com/watch?v=AFxgS--TBPo
+```
+**Etiketler:**
+```
+Mars, Curiosity rover, Mount Sharp, unsolved, NASA, geology
+```
+**Dikey kapak (1080×1920) başlığı:**
+```
+VERDICT?
+```
+**Canva görsel tarifi:**
+```
+Create a 1080x1920 portrait cover, ACTION style: one dramatic, moving-looking scene (motion blur, speed streaks, strong perspective) with ONE glowing italic keyword. Base: real NASA image(s) PIA26729 / PIA26551 (upload from the NASA image library; keep it bright and sharp, undarkened). Scene: Wide Mars horizon at golden light, the tile field in sharp focus with a single large glowing question-mark-shaped crack highlight; panoramic energy. Headline: the single word 'VERDICT?' in bold italic capitals, glowing orange #FF6A00 with soft outer glow, large across the upper-middle band, readable at phone size. No other text, no logos, no faces. Keep key content out of the bottom 600 px and the right 180 px (app UI).
+```
+
 ## Eksikler ve uyarılar
-
-- ⚠️ EKSİK: shorts_plani.json yok (/shorts çalıştırılmadı)
-
+- ℹ️ Shorts: yalnızca PLAN; render, ses sahneleri ve hook klipleri (SVS 31343 yeni pencereler + kurul_kenar) hazır olunca.

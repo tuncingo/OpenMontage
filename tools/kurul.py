@@ -9,7 +9,7 @@ Kurul üyeleri (Claude Code alt ajanları) yaratıcı işi yapar; bu araç da te
   python3 tools/kurul.py rapor <kod>              kurul_raporu.md üretir
   python3 tools/kurul.py adaylar <kod>            her sahne için ücretsiz NASA aday görsellerini/videolarını (+ SVS animasyonları) indirir
   python3 tools/kurul.py plan-kontrol <kod>       Yönetmen'in sahne planını doğrular (photo/video dağılımı dahil)
-  python3 tools/kurul.py gorsel-denetim <kod>     görsel planı bölüm E'ye göre denetler (tür, lisans, çapa, AI, mekanizma); onay öncesi plan tablosu üretir
+  python3 tools/kurul.py gorsel-denetim <kod> [--shorts]     görsel planı bölüm E'ye göre denetler (tür, lisans, çapa, AI, mekanizma); onay öncesi plan tablosu üretir
   python3 tools/kurul.py gruplar <kod>            görsel seçici için sahne gruplarını listeler
   python3 tools/kurul.py indir <kod>              seçilen fotoğrafların büyük sürümünü, videoların ise kesilmiş klibini assets/ içine indirir
   python3 tools/kurul.py paketle <kod>            production.json + gorsel_raporu.md + credits.txt
@@ -522,10 +522,12 @@ def cmd_plan_kontrol(kod):
               "genel cümlelerde ve kozmik ara planlarda video tercih edilir.")
 
 
-def cmd_gorsel_denetim(kod):
+def cmd_gorsel_denetim(kod, *ek):
     """Bölüm E (kanal/ogrenilenler.md) görsel plan denetimi: onaydan ÖNCE plan tablosu + eksik listesi; eksik varsa çıkış kodu 1."""
     import kurul_gorsel_denetim
     d = bolum(kod)
+    if "--shorts" in ek:  # Shorts planı (shorts_plani.json gorsel_plan) — bölüm E + C-h + kanca formülü
+        sys.exit(kurul_gorsel_denetim.calistir_shorts(d, kod, ayarlar()))
     sys.exit(kurul_gorsel_denetim.calistir(d, kod, ayarlar()))
 
 
