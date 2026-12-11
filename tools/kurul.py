@@ -9,6 +9,7 @@ Kurul üyeleri (Claude Code alt ajanları) yaratıcı işi yapar; bu araç da te
   python3 tools/kurul.py rapor <kod>              kurul_raporu.md üretir
   python3 tools/kurul.py adaylar <kod>            her sahne için ücretsiz NASA aday görsellerini/videolarını (+ SVS animasyonları) indirir
   python3 tools/kurul.py plan-kontrol <kod>       Yönetmen'in sahne planını doğrular (photo/video dağılımı dahil)
+  python3 tools/kurul.py gorsel-denetim <kod>     görsel planı bölüm E'ye göre denetler (tür, lisans, çapa, AI, mekanizma); onay öncesi plan tablosu üretir
   python3 tools/kurul.py gruplar <kod>            görsel seçici için sahne gruplarını listeler
   python3 tools/kurul.py indir <kod>              seçilen fotoğrafların büyük sürümünü, videoların ise kesilmiş klibini assets/ içine indirir
   python3 tools/kurul.py paketle <kod>            production.json + gorsel_raporu.md + credits.txt
@@ -521,6 +522,13 @@ def cmd_plan_kontrol(kod):
               "genel cümlelerde ve kozmik ara planlarda video tercih edilir.")
 
 
+def cmd_gorsel_denetim(kod):
+    """Bölüm E (kanal/ogrenilenler.md) görsel plan denetimi: onaydan ÖNCE plan tablosu + eksik listesi; eksik varsa çıkış kodu 1."""
+    import kurul_gorsel_denetim
+    d = bolum(kod)
+    sys.exit(kurul_gorsel_denetim.calistir(d, kod, ayarlar()))
+
+
 def cmd_gruplar(kod):
     d = bolum(kod)
     a = ayarlar()
@@ -834,7 +842,7 @@ def cmd_son_rapor(kod):
     ort = round(sum(puan) / len(puan), 1) if puan else None
     sorun = [p for n in notlar for p in n.get("problems", [])]
     sorun.sort(key=lambda p: p.get("time", ""))
-    agir = any(p.get("type") in ("okunabilirlik", "artefakt", "teknik") for p in sorun)
+    agir = any(p.get("type") in ("okunabilirlik", "artefakt", "teknik", "etiket", "kredi", "yapay") for p in sorun)
     if not sorun:
         karar = "✅ Yayına hazır"
     elif ort is not None and ort >= 7.5 and not agir:
@@ -852,6 +860,10 @@ def cmd_son_rapor(kod):
     md += [f"- **{p.get('time')}** [{p.get('type')}] {p.get('detail')}\n  - Çözüm: {p.get('fix')}" for p in sorun] or ["Sorun bulunmadı."]
     md += ["", "## Bölüm bölüm notlar"]
     md += [f"- {n.get('range', '')} ({n.get('batch_score')}/10): {n.get('notes', '')}" for n in notlar]
+    luma_txt = os.path.join(d, "kontrol", "luma.txt")  # python3 tools/kurul_luma.py final.mp4 > kontrol/luma.txt (bölüm D/E)
+    if os.path.exists(luma_txt):
+        md += ["", "## Yöntem denetimi (E): parlaklık, doku ve renk dengesi", "", "```", open(luma_txt, encoding="utf-8").read().strip(), "```",
+               "", "YÖNTEM-UYARISI satırları (E-h) bloklamaz; eşikleri henüz izleyici verisiyle doğrulanmadı."]
     yaz(os.path.join(d, "son_kontrol_raporu.md"), "\n".join(md) + "\n")
     print(f"SON KONTROL: {karar} — {ort}/10, {len(sorun)} sorun → bolumler/{kod}/son_kontrol_raporu.md")
 
@@ -1125,7 +1137,7 @@ def cmd_yayin(kod):
 
 
 KOMUTLAR = {"yeni": cmd_yeni, "karar": cmd_karar, "rapor": cmd_rapor, "adaylar": cmd_adaylar,
-            "gruplar": cmd_gruplar, "plan-kontrol": cmd_plan_kontrol, "indir": cmd_indir, "paketle": cmd_paketle, "kareler": cmd_kareler,
+            "gruplar": cmd_gruplar, "gorsel-denetim": cmd_gorsel_denetim, "plan-kontrol": cmd_plan_kontrol, "indir": cmd_indir, "paketle": cmd_paketle, "kareler": cmd_kareler,
             "son-rapor": cmd_son_rapor, "muzik": cmd_muzik, "shorts-kontrol": cmd_shorts_kontrol, "yayin": cmd_yayin}
 
 if __name__ == "__main__":

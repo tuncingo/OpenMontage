@@ -44,5 +44,17 @@
   "long_mean_luma_min": 60,
   "long_p10_luma_min": 25,
   "long_p10_gray_texture_min": 5.1,
-  "long_max_glass_share": 0.1
+  "long_max_glass_share": 0.1,
+  "method_onetone_max_share": 0.5,
+  "method_onetone_max_run_s": 30,
+  "method_min_mean_luma": 90,
+  "method_min_first_frame_luma": 100,
+  "method_thresholds_validated": false,
+  "method_ai_max_share": 0.25,
+  "method_same_frame_max_s": 4,
+  "method_anchor_min": 3,
+  "method_anchor_max": 5,
+  "method_anchor_min_s": 4,
+  "method_anchor_max_s": 6,
+  "method_event_max_gap_s": 8
 }

@@ -225,6 +225,25 @@ def ilk_kareyi_kaydet(video: str, png: str) -> str:
     return png
 
 
+def yontem_uyarilari(ilk: float, st) -> list:
+    """Bölüm E-h renk dengesi: tek tonlu örnek payı, en uzun tek ton dizisi, ortalama ve ilk kare parlaklığı. Yalnızca UYARI (çıkış kodunu
+    ve diğer kontrolleri etkilemez); eşikler henüz izleyici verisiyle doğrulanmadı (`method_thresholds_validated` false, kanal/ayarlar.json)."""
+    m = []
+    if ilk < ayar("method_min_first_frame_luma", 0.0):
+        m.append(f"ilk kare luma {ilk:.1f} < {ayar('method_min_first_frame_luma', 0.0):g}")
+    if not st:
+        return m
+    pay = st["tek_ton_sn"] / st["kare_sayisi"] if st["kare_sayisi"] else 0.0
+    kosu_sn = st["tek_ton_en_uzun"] * st["adim_s"]
+    if pay > ayar("method_onetone_max_share", 1.0):
+        m.append(f"tek tonlu (turuncu/kahverengi) örnek payı %{100 * pay:.0f} > %{100 * ayar('method_onetone_max_share', 1.0):.0f}")
+    if kosu_sn > ayar("method_onetone_max_run_s", 1e9):
+        m.append(f"en uzun tek ton dizisi {kosu_sn} sn > {ayar('method_onetone_max_run_s', 1e9):g} sn")
+    if st["luma_ort"] < ayar("method_min_mean_luma", 0.0):
+        m.append(f"ortalama luma {st['luma_ort']:.1f} < {ayar('method_min_mean_luma', 0.0):g}")
+    return m
+
+
 def main(argv=None) -> int:
     ap = argparse.ArgumentParser(description=__doc__, formatter_class=argparse.RawDescriptionHelpFormatter)
     ap.add_argument("videolar", nargs="+")
@@ -290,6 +309,8 @@ def main(argv=None) -> int:
             print(f"UYARI: {ad} — " + "; ".join(sorunlar) + bilgi)
         else:
             print(f"GEÇTİ: {ad} — ilk kare luma {ilk:.1f} (eşik {esik:g}){bilgi}")
+        for m in yontem_uyarilari(ilk, st):
+            print(f"YÖNTEM-UYARISI (bölüm E-h, bloklamaz): {ad} — {m}")
     return 1 if kotu else 0
 
 

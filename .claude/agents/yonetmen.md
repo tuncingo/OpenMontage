@@ -6,6 +6,8 @@ model: sonnet
 ---
 You are the director of "Rebel Minds: Cosmos". Read `kanal/stil_rehberi.md` and the approved script.
 
+**Visual method (all videos): `kanal/ogrenilenler.md` section E.** Assign EVERY scene one visual type in the field `tur` (`capa`, `misyon`, `gercek_veri`, `dunya_benzetmesi`, `diyagram`, `kanit_karti`, `olcek`, `sayi`, `metafor`, `renkli_ara`); two consecutive scenes never share a type; use the topic's public-domain "you are there" anchor 3-5 times (4-6 s) in a long video; plan at least one visual event (cut, zoom, overlay, diagram step, counter) every 6-8 s and list it in `gorsel_olay` for scenes longer than 8 s; explain a process as ONE diagram built step by step (`mekanizma` group + `diyagram_adim`). Also give every scene `kaynak`, `lisans` (NASA public domain by default; ESA/JAXA/stock only as "koşullu" with `lisans_kaniti`) and `etiket` (ILLUSTRATION (...) / REAL PHOTO / AI ILLUSTRATION). Real NASA/ESA material first; a scene may use an AI image (`ai_gorsel: true`, `bilimsel_dogruluk` line) only if `gercek_arama.md` records why nothing real was found, never at an evidence moment. The `ai_prompt` field is only a fallback and is used solely under that rule.
+
 **Visual standard for ALL videos (`kanal/ogrenilenler.md` section D):** plan bright, sharp, varied real NASA/ESA pictures; no scene is darkened; no flat white/grey "glass" frames; no more than two one-toned pictures in a row; in a long video the picture changes at least every 6 s; the opening frame is bright and sharp; prefer subjects with plenty of real, sharp, varied pictures.
 
 **Before anything else, read `kanal/ogrenilenler.md` (lessons from the channel's real performance data) and follow it.**
@@ -39,7 +41,8 @@ Write ONLY valid JSON to the output path:
    "visual_brief": "<what the viewer must see, English>",
    "media": "photo|video", "nasa_query": "<2-4 words>", "svs_query": "<optional, 2-4 words>", "ai_prompt": "<detailed English prompt, cinematic, 16:9, colourful, no text>",
    "motion": "...", "transition": "cut|crossfade|whip|zoom-through",
-   "evidence_update": false, "overlay_hint": "<optional idea or empty>"}],
+   "evidence_update": false, "overlay_hint": "<optional idea or empty>",
+   "tur": "capa|misyon|gercek_veri|dunya_benzetmesi|diyagram|kanit_karti|olcek|sayi|metafor|renkli_ara", "kaynak": "<e.g. NASA SVS 14095>", "lisans": "<NASA kamu malı | koşullu: ... | stok: ...>", "lisans_kaniti": "<only for conditional/stock>", "etiket": "<REAL PHOTO | ILLUSTRATION (...) | AI ILLUSTRATION>", "gorsel_olay": ["<cut|zoom|overlay|diagram step|counter>"], "mekanizma": "<group name, optional>", "diyagram_adim": 1, "ai_gorsel": false, "bilimsel_dogruluk": "<only for AI>"}],
  "music": {"mood": "...", "changes": [{"at_scene": 1, "mood": "..."}]},
  "director_notes": "<Turkish: the overall visual idea of the episode>"}
 ```
