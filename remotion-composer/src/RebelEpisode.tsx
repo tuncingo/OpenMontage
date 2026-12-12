@@ -97,7 +97,7 @@ export interface EpisodeScene {
   focus_x?: number;
   /** Vertical Shorts: darkened full-screen photo/clip behind schematic and code-drawn scenes. */
   /** Shorts only: the scene's picture changes every few seconds (t0/t1 in seconds from the scene start) while the narration runs on. */
-  beats?: { t0: number; t1: number; src?: string | null; video?: { src: string; clip_s: number } | null; w?: number | null; h?: number | null; focus_x?: number }[] | null;
+  beats?: { t0: number; t1: number; src?: string | null; video?: { src: string; clip_s: number } | null; w?: number | null; h?: number | null; focus_x?: number; label?: string | null; card?: { kicker?: string; title: string; lines?: string[]; foot?: string; hero?: string } | null }[] | null;
   /** Cosmic interstitials: a full-frame NASA clip/still replaces the picture between t0 and t1 (seconds from scene start); narration runs on. */
   inserts?: EpisodeInsert[] | null;
   backdrop?: { src: string | null; video?: { src: string; clip_s: number } | null; w?: number | null; h?: number | null; focus_x?: number } | null;

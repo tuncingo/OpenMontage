@@ -183,3 +183,18 @@ def test_shorts_plani_hatalari():
     _, h, _ = den.denetle_shorts(sp, AYAR)
     s = " ".join(h)
     assert "hareketli gerçek klip" in s and "art arda aynı tür" in s and "7 sn" in s and "bağlantısı yok" in s
+
+
+def test_shorts_min_adim_suresi_anlatiya_bagli():
+    sp = _kisa()
+    gp = sp["shorts"][0]["gorsel_plan"]
+    gp[2]["duration_s"] = 2.6                                   # anlatısı uzun bir sahnede 2.6 sn: hata
+    gp[2]["sahne_anlati_s"] = 5.0
+    _, h, _ = den.denetle_shorts(sp, AYAR)
+    assert any("2.6 sn < 3 sn" in x for x in h)
+    gp[2]["sahne_anlati_s"] = 2.4                               # anlatısı <= 3 sn olan sahne: 2.5 sn yeter
+    _, h, _ = den.denetle_shorts(sp, AYAR)
+    assert not any("adım 3" in x for x in h)
+    gp[1]["duration_s"] = 3.4                                   # kancadan sonraki gerçek fotoğraf en çok 3 sn
+    _, h, _ = den.denetle_shorts(sp, AYAR)
+    assert any("2.5-3 sn" in x for x in h)

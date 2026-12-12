@@ -172,6 +172,7 @@ def main() -> None:
     ap.add_argument("--no-backdrop", action="store_true", help="no darkened photo/clip behind schematic scenes")
     ap.add_argument("--first-backdrop", type=int, default=None,
                     help="scene id whose picture is the backdrop of the FIRST scene of this cut (a bright opening frame for Shorts)")
+    ap.add_argument("--production", default=None, help="alternative production.json (Shorts with their own opening line; scenes in the order of that file)")
     ap.add_argument("--no-music", action="store_true", help="narration only")
     ap.add_argument("--music-fade-in", type=float, default=None, help="seconds (default: kanal/ayarlar.json)")
     ap.add_argument("--music-fade-out", type=float, default=None, help="seconds (default: kanal/ayarlar.json)")
@@ -186,7 +187,7 @@ def main() -> None:
     os.makedirs(os.path.join(pub, "audio"), exist_ok=True)
     os.makedirs(os.path.join(pub, "video"), exist_ok=True)
 
-    prod = json.load(open(os.path.join(ep, "production.json"), encoding="utf-8"))
+    prod = json.load(open(a.production or os.path.join(ep, "production.json"), encoding="utf-8"))
     scenes_in = prod["scenes"]
     # per-episode code-drawn diagrams for scenes without an archive visual: {scene_id: {layout, label, ...}}
     dp = os.path.join(ep, "diyagramlar.json")

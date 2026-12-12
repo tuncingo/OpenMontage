@@ -158,11 +158,11 @@ _Bilimsel doğruluk notu:_ Dayanak: 'honeycomb' yalnizca gorsel benzetme; karola
 ## 2. Shorts
 
 ### Short 1
-Dosya: `bolumler/2026-12-07-curiosity-s-field-of-honeycomb-textured-polygons-o/shorts/short_1.mp4` · sahneler 3-11 · bölümde yaklaşık 00:09–00:54
+Dosya: `bolumler/2026-12-07-curiosity-s-field-of-honeycomb-textured-polygons-o/shorts/short_1.mp4` (yerel; teslim dalı `teslim/shorts-08`) · sahneler 3-11 (sahne 7 çıkarıldı) · yeni açılış cümlesi (Kokoro, sahne 101): "Picture a floor of tiles running to the horizon." · süre ≈ 44.4 sn · ilk cümle: "Picture a floor of tiles running to the horizon."
 
-Kanca (ilk 2 sn): **A FLOOR OF TILES ON MARS**
+Kanca (ilk 2 sn): **A FLOOR OF TILES ON MARS** — NOT YET EXPLAINED
 
-_Neden bu kesim:_ Sahne 3-11 (45 sn): ilk cümle (10 kelime) gizemi hemen açar; sahne 3'ün kendi gerçek panorama klibi ilk karede, 2.5 sn'de REAL PHOTO karo fotoğrafı. Karo/tenis topu ölçeği 15. sn'de (C-b ~10 sn hedefinin biraz gerisinde; ekran kancası 'A FLOOR OF TILES' ölçeği baştan veriyor). Alternatif: sahne 1'den başlamak ölçeği ilk saniyeye koyar ama ilk cümle 19 kelime olur.
+_Neden bu kesim:_ Scenes 3-6, 8-11 (scene 7 cut for length) + new Kokoro opening line (9 words; same voice/speed/settings). First frame: moving real Gale clip, label REAL FOOTAGE · GALE CRATER (NOT THE TILE FIELD), hook text A FLOOR OF TILES ON MARS; 2.5 s later the real tile photo (PIA26729). Fallback if the line failed: start at scene 1 (19 words).
 
 **Başlık:**
 ```
@@ -198,9 +198,9 @@ Create a 1080x1920 portrait cover, ACTION style: one dramatic, moving-looking sc
 ```
 
 ### Short 2
-Dosya: `bolumler/2026-12-07-curiosity-s-field-of-honeycomb-textured-polygons-o/shorts/short_2.mp4` · sahneler 12-19 · bölümde yaklaşık 00:54–01:38
+Dosya: `bolumler/2026-12-07-curiosity-s-field-of-honeycomb-textured-polygons-o/shorts/short_2.mp4` (yerel; teslim dalı `teslim/shorts-08`) · sahneler 12-19 · süre ≈ 44.6 sn · ilk cümle: "The team expected this patch to be smooth, plain rock."
 
-Kanca (ilk 2 sn): **THEY EXPECTED SMOOTH ROCK**
+Kanca (ilk 2 sn): **THEY EXPECTED SMOOTH ROCK** — THEN THEY LOOKED CLOSER
 
 _Neden bu kesim:_ Sahne 12-19 (44 sn): beklenti-gerçek tezadı; 2.5 sn'de gerçek karo fotoğrafı (REAL PHOTO) ekranda iken ses 'pürüzsüz' der, sahne 13'te 'uzaktan öyle görünüyordu' kartı. Her alıntı ekip blogundan/NASA'dan.
 
@@ -238,11 +238,11 @@ Create a 1080x1920 portrait cover, ACTION style: one dramatic, moving-looking sc
 ```
 
 ### Short 3
-Dosya: `bolumler/2026-12-07-curiosity-s-field-of-honeycomb-textured-polygons-o/shorts/short_3.mp4` · sahneler 20-28 · bölümde yaklaşık 01:38–02:24
+Dosya: `bolumler/2026-12-07-curiosity-s-field-of-honeycomb-textured-polygons-o/shorts/short_3.mp4` (yerel; teslim dalı `teslim/shorts-08`) · sahneler 20-27 · süre ≈ 39.2 sn · ilk cümle: "So what could crack a whole hillside into tiles?"
 
-Kanca (ilk 2 sn): **WHAT CRACKED THIS HILLSIDE?**
+Kanca (ilk 2 sn): **WHAT CRACKED THIS HILLSIDE?** — NASA LISTS SUSPECTS
 
-_Neden bu kesim:_ Sahne 20-28 (46 sn; hedefin 1 sn üstü, UYARI düzeyi): soru kancası, ilk şüpheli kuruma; Pontours 2023 Nature ve 'kimse bu alanı yaptığını göstermedi'. Farklı-tip uyarıları eski Gale bulguları etiketinde.
+_Neden bu kesim:_ Scenes 20-27 (39.2 s): cut at the sentence boundary 'The authors read them as repeated wet and dry spells.' (scene 28 dropped to stay under 42 s; loop to the opening question still works). Opening: moving real clip with label, then REAL PHOTO msl_4745_mahli.
 
 **Başlık:**
 ```
@@ -278,9 +278,9 @@ Create a 1080x1920 portrait cover, ACTION style: one dramatic, moving-looking sc
 ```
 
 ### Short 4
-Dosya: `bolumler/2026-12-07-curiosity-s-field-of-honeycomb-textured-polygons-o/shorts/short_4.mp4` · sahneler 38-46 · bölümde yaklaşık 03:16–03:59
+Dosya: `bolumler/2026-12-07-curiosity-s-field-of-honeycomb-textured-polygons-o/shorts/short_4.mp4` (yerel; teslim dalı `teslim/shorts-08`) · sahneler 38-46 · süre ≈ 43.0 sn · ilk cümle: "Four suspects, one crime scene."
 
-Kanca (ilk 2 sn): **FOUR SUSPECTS, ONE CRIME SCENE**
+Kanca (ilk 2 sn): **FOUR SUSPECTS, ONE CRIME SCENE** — NO VERDICT YET
 
 _Neden bu kesim:_ Sahne 38-46 (43 sn): 5 kelimelik ilk cümle; 4 şüpheli kartı ekranda adlandırılır (anlatıda sahneler 29-37'deki tek tek açıklamalar yok, kart bu boşluğu kapatır). Zincir: kim seçti → ne ölçülüyor → neden işe yarar.
 
@@ -317,15 +317,15 @@ Create a 1080x1920 portrait cover, ACTION style: one dramatic, moving-looking sc
 ```
 
 ### Short 5
-Dosya: `bolumler/2026-12-07-curiosity-s-field-of-honeycomb-textured-polygons-o/shorts/short_5.mp4` · sahneler 55-62 · bölümde yaklaşık 04:53–05:41
+Dosya: `bolumler/2026-12-07-curiosity-s-field-of-honeycomb-textured-polygons-o/shorts/short_5.mp4` (yerel; teslim dalı `teslim/shorts-08`) · sahneler 57-62 · yeni açılış cümlesi (Kokoro, sahne 102): "I searched. There is no paper on this yet." · süre ≈ 42.1 sn · ilk cümle: "I searched. There is no paper on this yet."
 
-Kanca (ilk 2 sn): **STILL DISCUSSING HOW THEY FORMED**
+Kanca (ilk 2 sn): **NO PAPER FOUND YET** — STILL AN OPEN QUESTION
 
-_Neden bu kesim:_ Sahne 55-62 (48 sn; hedefin 3 sn üstü, major eşiğinin altı): dürüst 'henüz cevap yok' Short'u; son beş cümle bölümün özeti. İlk cümle 8 kelime.
+_Neden bu kesim:_ Scenes 57-62 + new Kokoro opening line (9 words). Scenes 55 ('The team is still discussing…') and 56 (repeats the opener) dropped. 42.05 s. Hook text NO PAPER FOUND YET; cover keyword UNSOLVED.
 
 **Başlık:**
 ```
-The Team Is Still Discussing How These Mars Tiles Formed
+I Searched: There Is No Paper on These Mars Tiles Yet
 ```
 **Açıklama (kredilerle):**
 ```
@@ -344,15 +344,15 @@ Full episode: https://www.youtube.com/watch?v=AFxgS--TBPo
 ```
 **Etiketler:**
 ```
-Mars, Curiosity rover, Mount Sharp, unsolved, NASA, geology
+Mars, Curiosity rover, Mount Sharp, unsolved, no paper, NASA, geology
 ```
 **Dikey kapak (1080×1920) başlığı:**
 ```
-VERDICT?
+UNSOLVED
 ```
 **Canva görsel tarifi:**
 ```
-Create a 1080x1920 portrait cover, ACTION style: one dramatic, moving-looking scene (motion blur, speed streaks, strong perspective) with ONE glowing italic keyword. Base: real NASA image(s) PIA26729 / PIA26551 (upload from the NASA image library; keep it bright and sharp, undarkened). Scene: Wide Mars horizon at golden light, the tile field in sharp focus with a single large glowing question-mark-shaped crack highlight; panoramic energy. Headline: the single word 'VERDICT?' in bold italic capitals, glowing orange #FF6A00 with soft outer glow, large across the upper-middle band, readable at phone size. No other text, no logos, no faces. Keep key content out of the bottom 600 px and the right 180 px (app UI).
+Create a 1080x1920 portrait cover, ACTION style: one dramatic, moving-looking scene (motion blur, speed streaks, strong perspective) with ONE glowing italic keyword. Base: real NASA image(s) PIA26729 / PIA26551 (upload from the NASA image library; keep it bright and sharp, undarkened). Scene: Wide Mars horizon at golden light, the tile field in sharp focus with a single large glowing question-mark-shaped crack highlight; panoramic energy. Headline: the single word 'UNSOLVED' in bold italic capitals, glowing orange #FF6A00 with soft outer glow, large across the upper-middle band, readable at phone size. No other text, no logos, no faces. Keep key content out of the bottom 600 px and the right 180 px (app UI).
 ```
 
 ## Eksikler ve uyarılar

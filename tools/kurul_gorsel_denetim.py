@@ -202,7 +202,7 @@ UZUN_VIDEO_LINK = "youtube.com/watch?v="
 
 def denetle_shorts(sp: dict, ayar: dict):
     """shorts_plani.json -> (tablolar, hatalar, uyarilar). Her Short'un `gorsel_plan` adımları bölüm E denetiminden geçer;
-    ek olarak: adım süreleri (C-h: 3-5 sn; kısa cümle sahnelerinde en az 2.5 sn; açılışın ilk iki adımı 2-3 sn olabilir), ilk adım gerçek hareketli klip, 3 sn içinde REAL PHOTO,
+    ek olarak: adım süreleri (C-h: 3-5 sn; yalnızca anlatısı <= 3 sn olan sahnelerde tek görsel >= 2.5 sn; açılışın ilk iki adımı 2-3 sn), ilk adım gerçek hareketli klip, 3 sn içinde REAL PHOTO,
     kanca <= 6 kelime, açıklama + sabit yorumda uzun video bağlantısı, AI görsel yok."""
     hatalar, uyarilar, tablolar = [], [], {}
     for sh in sp.get("shorts", []):
@@ -219,8 +219,22 @@ def denetle_shorts(sp: dict, ayar: dict):
         mx = float(ayar.get("short_beat_max_s", 5.5))
         for i, g in enumerate(gp):
             d = float(g["duration_s"])
-            mn = 2.0 if i < 2 else 2.5  # anlatı süresi kısa olan sahnelerde (2.5-2.9 sn) tek görsel kalır
-            if d > mx:
+            # C-h: a visual changes every 3-5 s. Exceptions, each written in kanal/ogrenilenler.md C-h:
+            #  - first beat (the moving hook clip): 2.0-3.0 s; second beat (the REAL PHOTO after the hook): 2.5-3.0 s
+            #  - a scene whose narration is <= 3.0 s long keeps ONE picture of >= 2.5 s (`sahne_anlati_s` in the plan)
+            #  - every other beat: >= 3.0 s
+            anl = g.get("sahne_anlati_s")
+            if i == 0:
+                mn = 2.0
+            elif i == 1:
+                mn = 2.5
+                if d > 3.0 + 1e-9:
+                    hatalar.append(f"Short {n}: adım {g['id']} {d:g} sn; kancadan sonraki gerçek fotoğraf 2.5-3 sn olmalı")
+            elif anl is not None and float(anl) <= 3.0:
+                mn = 2.5
+            else:
+                mn = 3.0
+            if d > mx + 0.05:  # 0.05 s: rounding of the narration length (e.g. 5.51 s)
                 hatalar.append(f"Short {n}: adım {g['id']} {d:g} sn > {mx:g} sn (C-h: görsel 3-5 sn'de değişir)")
             elif d < mn:
                 hatalar.append(f"Short {n}: adım {g['id']} {d:g} sn < {mn:g} sn")

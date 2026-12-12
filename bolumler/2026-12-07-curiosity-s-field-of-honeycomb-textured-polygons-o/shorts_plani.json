@@ -7,7 +7,7 @@
     "text": "A FLOOR OF TILES ON MARS",
     "sub": "NOT YET EXPLAINED"
    },
-   "first_sentence": "On Mars. And nobody can yet say how it got there.",
+   "first_sentence": "Picture a floor of tiles running to the horizon.",
    "title": "On Mars, Nobody Can Yet Say How This Tile Floor Got There",
    "description": "Curiosity imaged a field of polygon-patterned rock tiles, each about the width of a golf ball to a tennis ball, in a 360-degree panorama stitched from 340 photos. NASA says it has never seen this many in one place. The cause is still open.\nThe opening footage is a real Curiosity panorama from elsewhere in Gale crater, not the tile field; the tile photos are labelled REAL PHOTO.\nFull episode: Mars Has a Floor of Tiles. The Cause Is Still Open\nhttps://www.youtube.com/watch?v=AFxgS--TBPo\n#Shorts",
    "pinned_comment": "Each tile is about the width of a golf ball to a tennis ball, and NASA says Curiosity has never seen this many in one place. If you could ask the rover for one measurement, which would you pick?\nFull episode: https://www.youtube.com/watch?v=AFxgS--TBPo",
@@ -21,27 +21,36 @@
     "NASA"
    ],
    "strongest_claim": "NASA says Curiosity has never seen this many such tiles in one place (JPL release, 29 Jul 2026 [S1]); each is about golf-ball to tennis-ball width [S1][S2].",
-   "loop_closing": "Son cümle 'But here is what makes it stranger.' → başa 'On Mars. And nobody can yet say how it got there.' (merak kapanmadan döner).",
-   "estimated_s": 45.0,
-   "why": "Sahne 3-11 (45 sn): ilk cümle (10 kelime) gizemi hemen açar; sahne 3'ün kendi gerçek panorama klibi ilk karede, 2.5 sn'de REAL PHOTO karo fotoğrafı. Karo/tenis topu ölçeği 15. sn'de (C-b ~10 sn hedefinin biraz gerisinde; ekran kancası 'A FLOOR OF TILES' ölçeği baştan veriyor). Alternatif: sahne 1'den başlamak ölçeği ilk saniyeye koyar ama ilk cümle 19 kelime olur.",
-   "hook_first_2s": "0-2.5 sn: hareketli GERÇEK Curiosity klibi (etiketli); 2-3 sn içinde gerçek karo fotoğrafına kesilir (REAL PHOTO). Büyük yazı: A FLOOR OF TILES ON MARS",
+   "loop_closing": "Last sentence 'But here is what makes it stranger.' → loops to 'Picture a floor of tiles running to the horizon.' (curiosity stays open).",
+   "estimated_s": 44.4,
+   "why": "Scenes 3-6, 8-11 (scene 7 cut for length) + new Kokoro opening line (9 words; same voice/speed/settings). First frame: moving real Gale clip, label REAL FOOTAGE · GALE CRATER (NOT THE TILE FIELD), hook text A FLOOR OF TILES ON MARS; 2.5 s later the real tile photo (PIA26729). Fallback if the line failed: start at scene 1 (19 words).",
+   "hook_first_2s": "0-2.5 s: moving REAL Curiosity clip with source label; 2.5-5.3 s: REAL PHOTO PIA26729 (tile field). Big text: A FLOOR OF TILES ON MARS",
    "visual_beats": [
     {
-     "scene": 3,
+     "scene": 1003,
      "beats": [
       {
        "t0": 0.0,
        "t1": 2.5,
        "focus_x": 0.5,
-       "asset": "scene_003.mp4",
-       "credit": "NASA's Scientific Visualization Studio — SVS-31343"
+       "asset": "kisa/s1_hook_a.mp4",
+       "credit": "NASA's Scientific Visualization Studio — SVS-31343",
+       "label": "REAL FOOTAGE · GALE CRATER (NOT THE TILE FIELD)"
       },
       {
        "t0": 2.5,
-       "t1": 5.0,
+       "t1": 5.3,
        "focus_x": 0.5,
        "asset": "scene_002.jpg",
        "credit": "NASA/JPL-Caltech/MSSS — PIA26729"
+      },
+      {
+       "t0": 5.3,
+       "t1": 8.699,
+       "focus_x": 0.5,
+       "asset": "kisa/s1_hook_b.mp4",
+       "credit": "NASA's Scientific Visualization Studio — SVS-31343",
+       "label": "REAL FOOTAGE · GALE CRATER (NOT THE TILE FIELD)"
       }
      ]
     },
@@ -72,7 +81,12 @@
        "t1": 3.4,
        "focus_x": 0.5,
        "asset": "scene_005.jpg",
-       "credit": "NASA/JPL-Caltech/MSSS — PIA26693"
+       "credit": "NASA/JPL-Caltech/MSSS — PIA26693",
+       "card": {
+        "title": "PHOTOS IN ONE PANORAMA",
+        "kicker": "OUR NUMBER GRAPHIC",
+        "hero": "340"
+       }
       }
      ]
     },
@@ -91,19 +105,12 @@
        "t1": 6.0,
        "focus_x": 0.5,
        "asset": "scene_002.jpg",
-       "credit": "NASA/JPL-Caltech/MSSS — PIA26729"
-      }
-     ]
-    },
-    {
-     "scene": 7,
-     "beats": [
-      {
-       "t0": 0.0,
-       "t1": 4.3,
-       "focus_x": 0.5,
-       "asset": "scene_014.jpg",
-       "credit": "NASA/JPL-Caltech/MSSS — msl_4745_mahli"
+       "credit": "NASA/JPL-Caltech/MSSS — PIA26729",
+       "card": {
+        "title": "EACH TILE ≈ A GOLF BALL TO A TENNIS BALL",
+        "kicker": "OUR SCALE GRAPHIC",
+        "foot": "size as given by NASA"
+       }
       }
      ]
     },
@@ -114,8 +121,13 @@
        "t0": 0.0,
        "t1": 4.7,
        "focus_x": 0.5,
-       "asset": "scene_004.jpg",
-       "credit": "NASA/JPL — JPL release"
+       "asset": "scene_001.jpg",
+       "credit": "NASA/JPL-Caltech/MSSS — msl_4932_mcam_b",
+       "card": {
+        "title": "NEVER THIS MANY IN ONE PLACE",
+        "kicker": "EVIDENCE · OUR CARD",
+        "foot": "NASA/JPL · 29 Jul 2026"
+       }
       }
      ]
     },
@@ -133,8 +145,13 @@
        "t0": 3.05,
        "t1": 6.1,
        "focus_x": 0.5,
-       "asset": "scene_009.jpg",
-       "credit": "NASA/JPL-Caltech/MSSS — PIA26730"
+       "asset": "scene_011.jpg",
+       "credit": "NASA/JPL-Caltech/MSSS — PIA26551",
+       "card": {
+        "title": "MIRAFLORES ≈ 6 m TALL",
+        "kicker": "OUR SCALE GRAPHIC",
+        "foot": "roughly a two-storey house"
+       }
       }
      ]
     },
@@ -173,26 +190,33 @@
    "gorsel_plan": [
     {
      "id": 1,
-     "scene": 3,
+     "scene": 1003,
      "t0": 0.0,
      "t1": 2.5,
      "duration_s": 2.5,
      "tur": "capa",
      "kaynak": "NASA SVS 31343 (Curiosity Mars rover panoramas; PIA26551/PIA26552 zoom-and-pan)",
      "lisans": "NASA kamu malı",
-     "etiket": "REAL FOOTAGE (Curiosity panorama, Gale crater, 2025 — not the tile field)",
+     "etiket": "REAL FOOTAGE (GALE CRATER (NOT THE TILE FIELD))",
      "gorsel_olay": [
       "gerçek hareket: panorama zoom/pan"
      ],
-     "asset": "scene_003.mp4",
-     "credit": "NASA's Scientific Visualization Studio — SVS-31343"
+     "asset": "kisa/s1_hook_a.mp4",
+     "credit": "NASA's Scientific Visualization Studio — SVS-31343",
+     "sahne_anlati_s": null,
+     "ekran_etiketi": "REAL FOOTAGE · GALE CRATER (NOT THE TILE FIELD)",
+     "clip": {
+      "src": "assets/scene_003.mp4",
+      "start": 0.0,
+      "dur": 2.5
+     }
     },
     {
      "id": 2,
-     "scene": 3,
+     "scene": 1003,
      "t0": 2.5,
-     "t1": 5.0,
-     "duration_s": 2.5,
+     "t1": 5.3,
+     "duration_s": 2.8,
      "tur": "gercek_veri",
      "kaynak": "NASA/JPL PIA26729 (Curiosity Mastcam polygon field)",
      "lisans": "NASA kamu malı",
@@ -201,29 +225,54 @@
       "yavaş push-in"
      ],
      "asset": "scene_002.jpg",
-     "credit": "NASA/JPL-Caltech/MSSS — PIA26729"
+     "credit": "NASA/JPL-Caltech/MSSS — PIA26729",
+     "sahne_anlati_s": null
     },
     {
      "id": 3,
+     "scene": 1003,
+     "t0": 5.3,
+     "t1": 8.699,
+     "duration_s": 3.399,
+     "tur": "capa",
+     "kaynak": "NASA SVS 31343 (Curiosity Mars rover panoramas; PIA26551/PIA26552 zoom-and-pan)",
+     "lisans": "NASA kamu malı",
+     "etiket": "REAL FOOTAGE (GALE CRATER (NOT THE TILE FIELD))",
+     "gorsel_olay": [
+      "gerçek hareket: panorama zoom/pan"
+     ],
+     "asset": "kisa/s1_hook_b.mp4",
+     "credit": "NASA's Scientific Visualization Studio — SVS-31343",
+     "sahne_anlati_s": null,
+     "ekran_etiketi": "REAL FOOTAGE · GALE CRATER (NOT THE TILE FIELD)",
+     "clip": {
+      "src": "assets/scene_003.mp4",
+      "start": 5.0,
+      "dur": 3.399
+     }
+    },
+    {
+     "id": 4,
      "scene": 4,
-     "t0": 5.0,
-     "t1": 8.3,
+     "t0": 8.699,
+     "t1": 11.999,
      "duration_s": 3.3,
      "tur": "misyon",
      "kaynak": "NASA/JPL PIA15106 (Curiosity's mast camera head)",
      "lisans": "NASA kamu malı",
      "etiket": "REAL PHOTO",
      "gorsel_olay": [
-      "push-in"
+      "yavaş push-in"
      ],
      "asset": "scene_048.jpg",
-     "credit": "NASA/JPL — PIA15106"
+     "credit": "NASA/JPL — PIA15106",
+     "sahne_anlati_s": 6.21
     },
     {
-     "id": 4,
+     "id": 5,
      "scene": 4,
-     "t0": 8.3,
-     "t1": 11.6,
+     "t0": 11.999,
+     "t1": 15.299,
      "duration_s": 3.3,
      "tur": "gercek_veri",
      "kaynak": "NASA/JPL PIA26729 (Curiosity Mastcam polygon field)",
@@ -233,174 +282,182 @@
       "yavaş push-in"
      ],
      "asset": "scene_004.jpg",
-     "credit": "NASA/JPL-Caltech/MSSS — PIA26729"
-    },
-    {
-     "id": 5,
-     "scene": 5,
-     "t0": 11.6,
-     "t1": 15.0,
-     "duration_s": 3.4,
-     "tur": "sayi",
-     "kaynak": "kendi sayı animasyonumuz; arka plan: PIA26693 Curiosity surveys the boxwork region",
-     "lisans": "kendi (Rebel Minds grafiği)",
-     "etiket": "ILLUSTRATION (our number graphic)",
-     "gorsel_olay": [
-      "sayaç: 340 PHOTOS"
-     ],
-     "asset": "scene_005.jpg",
-     "credit": "NASA/JPL-Caltech/MSSS — PIA26693",
-     "overlay": "Sayı animasyonu: 340 PHOTOS"
+     "credit": "NASA/JPL-Caltech/MSSS — PIA26729",
+     "sahne_anlati_s": 6.21
     },
     {
      "id": 6,
-     "scene": 6,
-     "t0": 15.0,
-     "t1": 18.0,
-     "duration_s": 3.0,
-     "tur": "gercek_veri",
-     "kaynak": "NASA/JPL msl_4745_mahli (MAHLI close-up, polygons in a hollow, sol 4745)",
+     "scene": 5,
+     "t0": 15.299,
+     "t1": 18.699,
+     "duration_s": 3.4,
+     "tur": "sayi",
+     "kaynak": "NASA/JPL PIA26693",
      "lisans": "NASA kamu malı",
-     "etiket": "REAL PHOTO",
+     "etiket": "ILLUSTRATION (our number graphic)",
      "gorsel_olay": [
-      "push-in"
+      "yavaş push-in"
      ],
-     "asset": "scene_014.jpg",
-     "credit": "NASA/JPL-Caltech/MSSS — msl_4745_mahli"
+     "asset": "scene_005.jpg",
+     "credit": "NASA/JPL-Caltech/MSSS — PIA26693",
+     "sahne_anlati_s": 2.96,
+     "overlay": "Kart (bizim tasarım): PHOTOS IN ONE PANORAMA"
     },
     {
      "id": 7,
      "scene": 6,
-     "t0": 18.0,
-     "t1": 21.0,
+     "t0": 18.699,
+     "t1": 21.699,
      "duration_s": 3.0,
-     "tur": "olcek",
-     "kaynak": "kendi ölçek grafiğimiz; arka plan: PIA26729",
-     "lisans": "kendi (Rebel Minds grafiği)",
-     "etiket": "ILLUSTRATION (our scale graphic)",
-     "gorsel_olay": [
-      "ölçek grafiği: karo ≈ golf topu–tenis topu genişliği, kavrayan el/top silüeti (ölçek; yalnızca NASA'nın verdiği boyut)"
-     ],
-     "asset": "scene_002.jpg",
-     "credit": "NASA/JPL-Caltech/MSSS — PIA26729",
-     "overlay": "Ölçek grafiği: karo ≈ golf topu–tenis topu genişliği, kavrayan el/top silüeti (ölçek; yalnızca NASA'nın verdiği boyut)"
-    },
-    {
-     "id": 8,
-     "scene": 7,
-     "t0": 21.0,
-     "t1": 25.3,
-     "duration_s": 4.3,
      "tur": "gercek_veri",
-     "kaynak": "NASA/JPL msl_4745_mahli (MAHLI close-up, polygons in a hollow, sol 4745)",
+     "kaynak": "NASA/JPL msl_4745_mahli (MAHLI close-up)",
      "lisans": "NASA kamu malı",
      "etiket": "REAL PHOTO",
      "gorsel_olay": [
-      "push-in"
+      "yavaş push-in"
      ],
      "asset": "scene_014.jpg",
-     "credit": "NASA/JPL-Caltech/MSSS — msl_4745_mahli"
+     "credit": "NASA/JPL-Caltech/MSSS — msl_4745_mahli",
+     "sahne_anlati_s": 4.1
+    },
+    {
+     "id": 8,
+     "scene": 6,
+     "t0": 21.699,
+     "t1": 24.699,
+     "duration_s": 3.0,
+     "tur": "olcek",
+     "kaynak": "NASA/JPL PIA26729 (Curiosity Mastcam polygon field)",
+     "lisans": "NASA kamu malı",
+     "etiket": "ILLUSTRATION (our scale graphic)",
+     "gorsel_olay": [
+      "yavaş push-in"
+     ],
+     "asset": "scene_002.jpg",
+     "credit": "NASA/JPL-Caltech/MSSS — PIA26729",
+     "sahne_anlati_s": 4.1,
+     "overlay": "Kart (bizim tasarım): EACH TILE ≈ A GOLF BALL TO A TENNIS BALL"
     },
     {
      "id": 9,
      "scene": 8,
-     "t0": 25.3,
-     "t1": 30.0,
+     "t0": 24.699,
+     "t1": 29.399,
      "duration_s": 4.7,
      "tur": "kanit_karti",
-     "kaynak": "JPL release 29 Jul 2026 [S1]; arka plan: PIA26729",
+     "kaynak": "NASA/JPL msl_4932_mcam_b (Mastcam sol 4932, honeycomb polygon ridges)",
      "lisans": "NASA kamu malı",
      "etiket": "ILLUSTRATION (our evidence card)",
      "gorsel_olay": [
-      "kart belirir: NEVER THIS MANY IN ONE PLACE — NASA/JPL, 29 Jul 2026"
+      "yavaş push-in"
      ],
-     "asset": "scene_004.jpg",
-     "credit": "NASA/JPL — JPL release",
-     "overlay": "Kanıt kartı (bizim tasarım): NEVER THIS MANY IN ONE PLACE — NASA/JPL, 29 Jul 2026"
+     "asset": "scene_001.jpg",
+     "credit": "NASA/JPL-Caltech/MSSS — msl_4932_mcam_b",
+     "sahne_anlati_s": 3.71,
+     "overlay": "Kart (bizim tasarım): NEVER THIS MANY IN ONE PLACE"
     },
     {
      "id": 10,
      "scene": 9,
-     "t0": 30.0,
-     "t1": 33.05,
+     "t0": 29.399,
+     "t1": 32.449,
      "duration_s": 3.05,
      "tur": "gercek_veri",
-     "kaynak": "NASA/JPL PIA26730 (Miraflores sand-capped butte)",
+     "kaynak": "NASA/JPL PIA26730 (Miraflores butte)",
      "lisans": "NASA kamu malı",
      "etiket": "REAL PHOTO",
      "gorsel_olay": [
-      "push-in"
+      "yavaş push-in"
      ],
      "asset": "scene_009.jpg",
-     "credit": "NASA/JPL-Caltech/MSSS — PIA26730"
+     "credit": "NASA/JPL-Caltech/MSSS — PIA26730",
+     "sahne_anlati_s": 5.27
     },
     {
      "id": 11,
      "scene": 9,
-     "t0": 33.05,
-     "t1": 36.1,
+     "t0": 32.449,
+     "t1": 35.499,
      "duration_s": 3.05,
      "tur": "olcek",
-     "kaynak": "kendi ölçek grafiğimiz; arka plan: PIA26730",
-     "lisans": "kendi (Rebel Minds grafiği)",
+     "kaynak": "NASA/JPL PIA26551 (panorama still)",
+     "lisans": "NASA kamu malı",
      "etiket": "ILLUSTRATION (our scale graphic)",
      "gorsel_olay": [
-      "ölçek grafiği: iki katlı ev silüeti Miraflores'in yanında (~6 m)"
+      "yavaş push-in"
      ],
-     "asset": "scene_009.jpg",
-     "credit": "NASA/JPL-Caltech/MSSS — PIA26730",
-     "overlay": "Ölçek grafiği: iki katlı ev silüeti Miraflores'in yanında (~6 m)"
+     "asset": "scene_011.jpg",
+     "credit": "NASA/JPL-Caltech/MSSS — PIA26551",
+     "sahne_anlati_s": 5.27,
+     "overlay": "Kart (bizim tasarım): MIRAFLORES ≈ 6 m TALL"
     },
     {
      "id": 12,
      "scene": 10,
-     "t0": 36.1,
-     "t1": 39.0,
+     "t0": 35.499,
+     "t1": 38.399,
      "duration_s": 2.9,
      "tur": "gercek_veri",
-     "kaynak": "NASA/JPL PIA26477 (Texoli butte, Mastcam)",
+     "kaynak": "NASA/JPL PIA26477",
      "lisans": "NASA kamu malı",
      "etiket": "REAL PHOTO",
      "gorsel_olay": [
-      "push-in"
+      "yavaş push-in"
      ],
      "asset": "scene_010.jpg",
-     "credit": "NASA/JPL-Caltech/MSSS — PIA26477"
+     "credit": "NASA/JPL-Caltech/MSSS — PIA26477",
+     "sahne_anlati_s": 2.41
     },
     {
      "id": 13,
      "scene": 11,
-     "t0": 39.0,
-     "t1": 42.0,
+     "t0": 38.399,
+     "t1": 41.399,
      "duration_s": 3.0,
      "tur": "misyon",
-     "kaynak": "NASA/JPL PIA20844 (Curiosity self-portrait, Murray Buttes)",
+     "kaynak": "NASA/JPL PIA20844",
      "lisans": "NASA kamu malı",
      "etiket": "REAL PHOTO",
      "gorsel_olay": [
-      "push-in"
+      "yavaş push-in"
      ],
      "asset": "scene_013.jpg",
-     "credit": "NASA/JPL-Caltech/MSSS — PIA20844"
+     "credit": "NASA/JPL-Caltech/MSSS — PIA20844",
+     "sahne_anlati_s": 5.11
     },
     {
      "id": 14,
      "scene": 11,
-     "t0": 42.0,
-     "t1": 45.0,
+     "t0": 41.399,
+     "t1": 44.399,
      "duration_s": 3.0,
      "tur": "gercek_veri",
-     "kaynak": "NASA/JPL msl_4932_mcam_b (Mastcam sol 4932 polygon ridges)",
+     "kaynak": "NASA/JPL msl_4932_mcam_b (Mastcam sol 4932, honeycomb polygon ridges)",
      "lisans": "NASA kamu malı",
      "etiket": "REAL PHOTO",
      "gorsel_olay": [
-      "push-in"
+      "yavaş push-in"
      ],
      "asset": "scene_001.jpg",
-     "credit": "NASA/JPL-Caltech/MSSS — msl_4932_mcam_b"
+     "credit": "NASA/JPL-Caltech/MSSS — msl_4932_mcam_b",
+     "sahne_anlati_s": 5.11
     }
    ],
-   "end_card": "Full episode on the channel"
+   "end_card": "Full episode on the channel",
+   "hook_line": {
+    "id": 101,
+    "text": "Picture a floor of tiles running to the horizon."
+   },
+   "synth_scene": {
+    "id": 1003,
+    "parts": [
+     101,
+     3
+    ]
+   },
+   "cut_scenes": [
+    7
+   ]
   },
   {
    "n": 2,
@@ -423,9 +480,9 @@
    ],
    "strongest_claim": "From a distance the patch looked smooth; up close the cracks, veins and layers appeared, too small to see in orbital or mast camera images (team blog [S4][S5]).",
    "loop_closing": "Son cümle '...thousands of these polygons on rocks along the route.' → başa 'The team expected this patch to be smooth, plain rock.' (tezat döngüsü).",
-   "estimated_s": 44.0,
+   "estimated_s": 44.6,
    "why": "Sahne 12-19 (44 sn): beklenti-gerçek tezadı; 2.5 sn'de gerçek karo fotoğrafı (REAL PHOTO) ekranda iken ses 'pürüzsüz' der, sahne 13'te 'uzaktan öyle görünüyordu' kartı. Her alıntı ekip blogundan/NASA'dan.",
-   "hook_first_2s": "0-2.5 sn: hareketli GERÇEK Curiosity klibi (etiketli); 2-3 sn içinde gerçek karo fotoğrafına kesilir (REAL PHOTO). Büyük yazı: THEY EXPECTED SMOOTH ROCK",
+   "hook_first_2s": "0-2.5 s: moving REAL clip (Curiosity 2021, label NOT THE TILE FIELD); 2.5-5 s: REAL PHOTO msl_4932_mcam_b. Big text: THEY EXPECTED SMOOTH ROCK",
    "visual_beats": [
     {
      "scene": 12,
@@ -434,8 +491,9 @@
        "t0": 0.0,
        "t1": 2.5,
        "focus_x": 0.5,
-       "asset": "scene_007.mp4",
-       "credit": "NASA/JPL — JPL-20210816-MSLf-0001-2160"
+       "asset": "kisa/s2_hook_a.mp4",
+       "credit": "NASA/JPL — JPL-20210816-MSLf-0001-2160",
+       "label": "REAL FOOTAGE · CURIOSITY 2021 (NOT THE TILE FIELD)"
       },
       {
        "t0": 2.5,
@@ -454,7 +512,12 @@
        "t1": 5.0,
        "focus_x": 0.5,
        "asset": "scene_012.jpg",
-       "credit": "NASA/JPL-Caltech — msl_4928_ncam"
+       "credit": "NASA/JPL-Caltech — msl_4928_ncam",
+       "card": {
+        "title": "THE SMOOTH-LOOKING AREA AHEAD",
+        "kicker": "EVIDENCE · OUR CARD",
+        "foot": "Team blog · 24 Jun 2026 · Navcam sol 4928"
+       }
       }
      ]
     },
@@ -485,7 +548,7 @@
        "t1": 7.0,
        "focus_x": 0.5,
        "asset": "scene_043.jpg",
-       "credit": "NASA/JPL — PIA17361"
+       "credit": "NASA/JPL-Caltech/MSSS — PIA17361"
       }
      ]
     },
@@ -497,7 +560,12 @@
        "t1": 3.5,
        "focus_x": 0.5,
        "asset": "scene_002.jpg",
-       "credit": "NASA/JPL-Caltech/MSSS — PIA26729"
+       "credit": "NASA/JPL-Caltech/MSSS — PIA26729",
+       "card": {
+        "title": "“TOP OF A GIANT MARTIAN HONEYCOMB”",
+        "kicker": "EVIDENCE · OUR CARD",
+        "foot": "team member · blog · 1 Jul 2026"
+       }
       },
       {
        "t0": 3.5,
@@ -515,8 +583,9 @@
        "t0": 0.0,
        "t1": 3.0,
        "focus_x": 0.5,
-       "asset": "scene_007.mp4",
-       "credit": "NASA/JPL — JPL-20210816-MSLf-0001-2160"
+       "asset": "kisa/s2_hook_b.mp4",
+       "credit": "NASA/JPL — JPL-20210816-MSLf-0001-2160",
+       "label": "REAL FOOTAGE · CURIOSITY 2021 (NOT THE TILE FIELD)"
       }
      ]
     },
@@ -525,10 +594,15 @@
      "beats": [
       {
        "t0": 0.0,
-       "t1": 4.0,
+       "t1": 4.63,
        "focus_x": 0.5,
        "asset": "scene_004.jpg",
-       "credit": "NASA/JPL-Caltech/MSSS — PIA26729"
+       "credit": "NASA/JPL-Caltech/MSSS — PIA26729",
+       "card": {
+        "title": "“MANY-SIDED POLYGONAL FRACTURES”",
+        "kicker": "EVIDENCE · OUR CARD",
+        "foot": "NASA/JPL · 29 Jul 2026"
+       }
       }
      ]
     },
@@ -539,15 +613,21 @@
        "t0": 0.0,
        "t1": 4.0,
        "focus_x": 0.5,
-       "asset": "scene_004.jpg",
-       "credit": "NASA/JPL-Caltech/MSSS — PIA26729"
+       "asset": "scene_019.jpg",
+       "credit": "NASA/JPL — PIA19083",
+       "card": {
+        "title": "OF THESE POLYGONS BY APRIL",
+        "kicker": "OUR NUMBER GRAPHIC",
+        "foot": "team blog · 14 Apr 2026",
+        "hero": "THOUSANDS"
+       }
       },
       {
        "t0": 4.0,
        "t1": 8.0,
        "focus_x": 0.5,
-       "asset": "scene_002.jpg",
-       "credit": "NASA/JPL-Caltech/MSSS — PIA26729"
+       "asset": "scene_001.jpg",
+       "credit": "NASA/JPL-Caltech/MSSS — msl_4932_mcam_b"
       }
      ]
     }
@@ -560,14 +640,21 @@
      "t1": 2.5,
      "duration_s": 2.5,
      "tur": "capa",
-     "kaynak": "NASA/JPL 20210816-MSLf-0001-2160 (Curiosity Mars Rover Finds A Changing Landscape, 2021)",
+     "kaynak": "NASA/JPL JPL-20210816-MSLf-0001-2160 (Curiosity, 2021)",
      "lisans": "NASA kamu malı",
-     "etiket": "REAL FOOTAGE (Curiosity, 2021 — not the tile field)",
+     "etiket": "REAL FOOTAGE (CURIOSITY 2021 (NOT THE TILE FIELD))",
      "gorsel_olay": [
-      "gerçek hareket: rover görüntüsü"
+      "gerçek hareket: panorama zoom/pan"
      ],
-     "asset": "scene_007.mp4",
-     "credit": "NASA/JPL — JPL-20210816-MSLf-0001-2160"
+     "asset": "kisa/s2_hook_a.mp4",
+     "credit": "NASA/JPL — JPL-20210816-MSLf-0001-2160",
+     "sahne_anlati_s": 3.54,
+     "ekran_etiketi": "REAL FOOTAGE · CURIOSITY 2021 (NOT THE TILE FIELD)",
+     "clip": {
+      "src": "assets/scene_007.mp4",
+      "start": 0.0,
+      "dur": 2.5
+     }
     },
     {
      "id": 2,
@@ -576,14 +663,15 @@
      "t1": 5.0,
      "duration_s": 2.5,
      "tur": "gercek_veri",
-     "kaynak": "NASA/JPL msl_4932_mcam_b (Mastcam sol 4932 polygon ridges)",
+     "kaynak": "NASA/JPL msl_4932_mcam_b (Mastcam sol 4932, honeycomb polygon ridges)",
      "lisans": "NASA kamu malı",
      "etiket": "REAL PHOTO",
      "gorsel_olay": [
-      "push-in"
+      "yavaş push-in"
      ],
      "asset": "scene_001.jpg",
-     "credit": "NASA/JPL-Caltech/MSSS — msl_4932_mcam_b"
+     "credit": "NASA/JPL-Caltech/MSSS — msl_4932_mcam_b",
+     "sahne_anlati_s": 3.54
     },
     {
      "id": 3,
@@ -592,15 +680,16 @@
      "t1": 10.0,
      "duration_s": 5.0,
      "tur": "kanit_karti",
-     "kaynak": "Curiosity team blog 24 Jun 2026 [S5]; arka plan: Navcam sol 4928 (msl_4928_ncam)",
+     "kaynak": "NASA/JPL msl_4928_ncam (Navcam sol 4928)",
      "lisans": "NASA kamu malı",
      "etiket": "ILLUSTRATION (our evidence card)",
      "gorsel_olay": [
-      "kart belirir: Team blog, 24 Jun 2026: the smooth-looking area ahead (Navcam sol 4928)"
+      "yavaş push-in"
      ],
      "asset": "scene_012.jpg",
      "credit": "NASA/JPL-Caltech — msl_4928_ncam",
-     "overlay": "Kanıt kartı (bizim tasarım): Team blog, 24 Jun 2026: the smooth-looking area ahead (Navcam sol 4928)"
+     "sahne_anlati_s": 3.18,
+     "overlay": "Kart (bizim tasarım): THE SMOOTH-LOOKING AREA AHEAD"
     },
     {
      "id": 4,
@@ -609,14 +698,15 @@
      "t1": 15.0,
      "duration_s": 5.0,
      "tur": "gercek_veri",
-     "kaynak": "NASA/JPL msl_4745_mahli (MAHLI close-up, polygons in a hollow, sol 4745)",
+     "kaynak": "NASA/JPL msl_4745_mahli (MAHLI close-up)",
      "lisans": "NASA kamu malı",
      "etiket": "REAL PHOTO",
      "gorsel_olay": [
-      "push-in"
+      "yavaş push-in"
      ],
      "asset": "scene_014.jpg",
-     "credit": "NASA/JPL-Caltech/MSSS — msl_4745_mahli"
+     "credit": "NASA/JPL-Caltech/MSSS — msl_4745_mahli",
+     "sahne_anlati_s": 4.3
     },
     {
      "id": 5,
@@ -625,14 +715,15 @@
      "t1": 18.5,
      "duration_s": 3.5,
      "tur": "misyon",
-     "kaynak": "NASA/JPL PIA07242 (MRO artist concept)",
+     "kaynak": "NASA/JPL PIA07242 (artist concept)",
      "lisans": "NASA kamu malı",
      "etiket": "ILLUSTRATION (artist concept)",
      "gorsel_olay": [
-      "push-in"
+      "yavaş push-in"
      ],
      "asset": "scene_015.jpg",
-     "credit": "NASA/JPL — PIA07242"
+     "credit": "NASA/JPL — PIA07242",
+     "sahne_anlati_s": 5.81
     },
     {
      "id": 6,
@@ -641,14 +732,15 @@
      "t1": 22.0,
      "duration_s": 3.5,
      "tur": "gercek_veri",
-     "kaynak": "NASA/JPL PIA17361 (ridge close-up in rock outcrop, other Gale site)",
+     "kaynak": "NASA/JPL PIA17361 (ridge, other Gale site)",
      "lisans": "NASA kamu malı",
      "etiket": "REAL PHOTO (ridge, other Gale site)",
      "gorsel_olay": [
-      "push-in"
+      "yavaş push-in"
      ],
      "asset": "scene_043.jpg",
-     "credit": "NASA/JPL — PIA17361"
+     "credit": "NASA/JPL-Caltech/MSSS — PIA17361",
+     "sahne_anlati_s": 5.81
     },
     {
      "id": 7,
@@ -657,15 +749,16 @@
      "t1": 25.5,
      "duration_s": 3.5,
      "tur": "kanit_karti",
-     "kaynak": "Curiosity team blog 1 Jul 2026 [S4]; arka plan: PIA26729",
+     "kaynak": "NASA/JPL PIA26729 (Curiosity Mastcam polygon field)",
      "lisans": "NASA kamu malı",
      "etiket": "ILLUSTRATION (our evidence card)",
      "gorsel_olay": [
-      "kart belirir: “top of a giant Martian honeycomb” — team member, blog 1 Jul 2026"
+      "yavaş push-in"
      ],
      "asset": "scene_002.jpg",
      "credit": "NASA/JPL-Caltech/MSSS — PIA26729",
-     "overlay": "Kanıt kartı (bizim tasarım): “top of a giant Martian honeycomb” — team member, blog 1 Jul 2026"
+     "sahne_anlati_s": 4.93,
+     "overlay": "Kart (bizim tasarım): “TOP OF A GIANT MARTIAN HONEYCOMB”"
     },
     {
      "id": 8,
@@ -674,14 +767,15 @@
      "t1": 29.0,
      "duration_s": 3.5,
      "tur": "gercek_veri",
-     "kaynak": "NASA/JPL msl_4932_mcam_b (Mastcam sol 4932 polygon ridges)",
+     "kaynak": "NASA/JPL msl_4932_mcam_b (Mastcam sol 4932, honeycomb polygon ridges)",
      "lisans": "NASA kamu malı",
      "etiket": "REAL PHOTO",
      "gorsel_olay": [
-      "push-in"
+      "yavaş push-in"
      ],
      "asset": "scene_001.jpg",
-     "credit": "NASA/JPL-Caltech/MSSS — msl_4932_mcam_b"
+     "credit": "NASA/JPL-Caltech/MSSS — msl_4932_mcam_b",
+     "sahne_anlati_s": 4.93
     },
     {
      "id": 9,
@@ -690,71 +784,82 @@
      "t1": 32.0,
      "duration_s": 3.0,
      "tur": "capa",
-     "kaynak": "NASA/JPL 20210816-MSLf-0001-2160 (Curiosity Mars Rover Finds A Changing Landscape, 2021)",
+     "kaynak": "NASA/JPL JPL-20210816-MSLf-0001-2160 (Curiosity, 2021)",
      "lisans": "NASA kamu malı",
-     "etiket": "REAL FOOTAGE (Curiosity, 2021 — not the tile field)",
+     "etiket": "REAL FOOTAGE (CURIOSITY 2021 (NOT THE TILE FIELD))",
      "gorsel_olay": [
-      "gerçek hareket: rover görüntüsü"
+      "gerçek hareket: panorama zoom/pan"
      ],
-     "asset": "scene_007.mp4",
-     "credit": "NASA/JPL — JPL-20210816-MSLf-0001-2160"
+     "asset": "kisa/s2_hook_b.mp4",
+     "credit": "NASA/JPL — JPL-20210816-MSLf-0001-2160",
+     "sahne_anlati_s": 2.35,
+     "ekran_etiketi": "REAL FOOTAGE · CURIOSITY 2021 (NOT THE TILE FIELD)",
+     "clip": {
+      "src": "assets/scene_007.mp4",
+      "start": 3.5,
+      "dur": 3.0
+     }
     },
     {
      "id": 10,
      "scene": 18,
      "t0": 32.0,
-     "t1": 36.0,
-     "duration_s": 4.0,
+     "t1": 36.63,
+     "duration_s": 4.63,
      "tur": "kanit_karti",
-     "kaynak": "JPL release 29 Jul 2026 [S1]; arka plan: PIA26729",
+     "kaynak": "NASA/JPL PIA26729 (Curiosity Mastcam polygon field)",
      "lisans": "NASA kamu malı",
      "etiket": "ILLUSTRATION (our evidence card)",
      "gorsel_olay": [
-      "kart belirir: “many-sided polygonal fractures” — NASA/JPL, 29 Jul 2026"
+      "yavaş push-in"
      ],
      "asset": "scene_004.jpg",
      "credit": "NASA/JPL-Caltech/MSSS — PIA26729",
-     "overlay": "Kanıt kartı (bizim tasarım): “many-sided polygonal fractures” — NASA/JPL, 29 Jul 2026"
+     "sahne_anlati_s": 3.92,
+     "overlay": "Kart (bizim tasarım): “MANY-SIDED POLYGONAL FRACTURES”"
     },
     {
      "id": 11,
      "scene": 19,
-     "t0": 36.0,
-     "t1": 40.0,
+     "t0": 36.625,
+     "t1": 40.625,
+     "duration_s": 4.0,
+     "tur": "sayi",
+     "kaynak": "NASA/JPL PIA19083",
+     "lisans": "NASA kamu malı",
+     "etiket": "ILLUSTRATION (our number graphic)",
+     "gorsel_olay": [
+      "yavaş push-in"
+     ],
+     "asset": "scene_019.jpg",
+     "credit": "NASA/JPL — PIA19083",
+     "sahne_anlati_s": 6.51,
+     "overlay": "Kart (bizim tasarım): OF THESE POLYGONS BY APRIL"
+    },
+    {
+     "id": 12,
+     "scene": 19,
+     "t0": 40.625,
+     "t1": 44.625,
      "duration_s": 4.0,
      "tur": "gercek_veri",
-     "kaynak": "NASA/JPL PIA26729 (Curiosity Mastcam polygon field)",
+     "kaynak": "NASA/JPL msl_4932_mcam_b (Mastcam sol 4932, honeycomb polygon ridges)",
      "lisans": "NASA kamu malı",
      "etiket": "REAL PHOTO",
      "gorsel_olay": [
       "yavaş push-in"
      ],
-     "asset": "scene_004.jpg",
-     "credit": "NASA/JPL-Caltech/MSSS — PIA26729"
-    },
-    {
-     "id": 12,
-     "scene": 19,
-     "t0": 40.0,
-     "t1": 44.0,
-     "duration_s": 4.0,
-     "tur": "sayi",
-     "kaynak": "kendi sayı animasyonumuz; arka plan: PIA26729",
-     "lisans": "kendi (Rebel Minds grafiği)",
-     "etiket": "ILLUSTRATION (our number graphic)",
-     "gorsel_olay": [
-      "sayaç: THOUSANDS of polygons by April (team blog, 14 Apr 2026)"
-     ],
-     "asset": "scene_002.jpg",
-     "credit": "NASA/JPL-Caltech/MSSS — PIA26729",
-     "overlay": "Sayı animasyonu: THOUSANDS of polygons by April (team blog, 14 Apr 2026)"
+     "asset": "scene_001.jpg",
+     "credit": "NASA/JPL-Caltech/MSSS — msl_4932_mcam_b",
+     "sahne_anlati_s": 6.51
     }
    ],
-   "end_card": "Full episode on the channel"
+   "end_card": "Full episode on the channel",
+   "cut_scenes": []
   },
   {
    "n": 3,
-   "scenes": "20-28",
+   "scenes": "20-27",
    "hook": {
     "text": "WHAT CRACKED THIS HILLSIDE?",
     "sub": "NASA LISTS SUSPECTS"
@@ -772,47 +877,47 @@
     "Nature",
     "NASA"
    ],
-   "strongest_claim": "Drying really happened at Gale (Nature 2023, Pontours [S8][S9]), but nobody has shown it made this field [S1].",
-   "loop_closing": "Son cümle 'But nobody has shown it made this field.' → başa 'So what could crack a whole hillside into tiles?' (soru geri döner).",
-   "estimated_s": 46.0,
-   "why": "Sahne 20-28 (46 sn; hedefin 1 sn üstü, UYARI düzeyi): soru kancası, ilk şüpheli kuruma; Pontours 2023 Nature ve 'kimse bu alanı yaptığını göstermedi'. Farklı-tip uyarıları eski Gale bulguları etiketinde.",
-   "hook_first_2s": "0-2.5 sn: hareketli GERÇEK Curiosity klibi (etiketli); 2-3 sn içinde gerçek karo fotoğrafına kesilir (REAL PHOTO). Büyük yazı: WHAT CRACKED THIS HILLSIDE?",
+   "strongest_claim": "Drying really happened at Gale: Nature 2023 reports hexagon-shaped mud cracks at Pontours in rock billions of years old [S8][S9]; the Short does not claim it made this field.",
+   "loop_closing": "Last sentence 'The authors read them as repeated wet and dry spells.' → loops to 'So what could crack a whole hillside into tiles?' (question returns).",
+   "estimated_s": 39.2,
+   "why": "Scenes 20-27 (39.2 s): cut at the sentence boundary 'The authors read them as repeated wet and dry spells.' (scene 28 dropped to stay under 42 s; loop to the opening question still works). Opening: moving real clip with label, then REAL PHOTO msl_4745_mahli.",
+   "hook_first_2s": "0-2.5 s: moving REAL clip (SVS 31343 panorama, label NOT THE TILE FIELD); 2.5-5.3 s: REAL PHOTO msl_4745_mahli. Big text: WHAT CRACKED THIS HILLSIDE?",
    "visual_beats": [
     {
-     "scene": 20,
+     "scene": 1020,
      "beats": [
       {
        "t0": 0.0,
-       "t1": 2.0,
+       "t1": 2.5,
        "focus_x": 0.5,
-       "asset": "scene_057.mp4",
-       "credit": "NASA's Scientific Visualization Studio — SVS-31343"
+       "asset": "kisa/s3_hook_a.mp4",
+       "credit": "NASA's Scientific Visualization Studio — SVS-31343",
+       "label": "REAL FOOTAGE · GALE CRATER (NOT THE TILE FIELD)"
       },
       {
-       "t0": 2.0,
-       "t1": 4.0,
+       "t0": 2.5,
+       "t1": 5.3,
        "focus_x": 0.5,
-       "asset": "scene_002.jpg",
-       "credit": "NASA/JPL-Caltech/MSSS — PIA26729"
-      }
-     ]
-    },
-    {
-     "scene": 21,
-     "beats": [
-      {
-       "t0": 0.0,
-       "t1": 3.0,
-       "focus_x": 0.5,
-       "asset": "scene_004.jpg",
-       "credit": "NASA/JPL"
+       "asset": "scene_014.jpg",
+       "credit": "NASA/JPL-Caltech/MSSS — msl_4745_mahli"
       },
       {
-       "t0": 3.0,
-       "t1": 6.0,
+       "t0": 5.3,
+       "t1": 10.0,
        "focus_x": 0.5,
        "asset": "scene_002.jpg",
-       "credit": "NASA/JPL-Caltech/MSSS — PIA26729"
+       "credit": "NASA/JPL-Caltech/MSSS — PIA26729",
+       "card": {
+        "title": "NASA LISTS SEVERAL SUSPECTS",
+        "kicker": "OUR EVIDENCE CARD",
+        "lines": [
+         "1 · DRYING",
+         "2 · TEMPERATURE CYCLING",
+         "3 · BURIAL",
+         "4 · SHRINKAGE"
+        ],
+        "foot": "JPL release, 29 Jul 2026"
+       }
       }
      ]
     },
@@ -821,7 +926,7 @@
      "beats": [
       {
        "t0": 0.0,
-       "t1": 2.5,
+       "t1": 2.57,
        "focus_x": 0.5,
        "asset": "scene_018.jpg",
        "credit": "NASA/JPL — PIA21261"
@@ -836,14 +941,22 @@
        "t1": 3.75,
        "focus_x": 0.5,
        "asset": "scene_022.jpg",
-       "credit": "NASA/JPL — PIA21262"
+       "credit": "NASA/JPL — PIA21262",
+       "card": {
+        "title": "WET → DRY",
+        "kicker": "OUR DIAGRAM",
+        "lines": [
+         "mud shrinks as it dries",
+         "and splits into polygons"
+        ]
+       }
       },
       {
        "t0": 3.75,
        "t1": 7.5,
        "focus_x": 0.5,
-       "asset": "scene_022.jpg",
-       "credit": "NASA/JPL — PIA21262"
+       "asset": "scene_023.jpg",
+       "credit": "NASA/JPL — PIA19080"
       }
      ]
     },
@@ -852,17 +965,15 @@
      "beats": [
       {
        "t0": 0.0,
-       "t1": 2.5,
-       "focus_x": 0.5,
-       "asset": "scene_013.jpg",
-       "credit": "NASA/JPL-Caltech/MSSS — PIA20844"
-      },
-      {
-       "t0": 2.5,
        "t1": 5.0,
        "focus_x": 0.5,
        "asset": "scene_024.jpg",
-       "credit": "NASA/JPL — PIA21263"
+       "credit": "NASA/JPL — PIA21263",
+       "card": {
+        "title": "REAL MUD CRACKS AT GALE",
+        "kicker": "EVIDENCE · OUR CARD",
+        "foot": "earlier Curiosity find, not this field"
+       }
       }
      ]
     },
@@ -874,14 +985,19 @@
        "t1": 3.2,
        "focus_x": 0.5,
        "asset": "scene_025.jpg",
-       "credit": "NASA/JPL-Caltech/MSSS — PIA25915"
+       "credit": "NASA/JPL-Caltech/MSSS — PIA25915_figA"
       },
       {
        "t0": 3.2,
        "t1": 6.4,
        "focus_x": 0.5,
-       "asset": "scene_025.jpg",
-       "credit": "NASA/JPL — PIA25915_figA"
+       "asset": "scene_026.jpg",
+       "credit": "NASA/JPL-Caltech/MSSS — PIA25915",
+       "card": {
+        "title": "HEXAGON-SHAPED MUD CRACKS AT PONTOURS",
+        "kicker": "EVIDENCE · OUR CARD",
+        "foot": "Nature · 2023"
+       }
       }
      ]
     },
@@ -890,10 +1006,14 @@
      "beats": [
       {
        "t0": 0.0,
-       "t1": 2.6,
+       "t1": 2.69,
        "focus_x": 0.5,
-       "asset": "scene_026.jpg",
-       "credit": "NASA/JPL-Caltech/MSSS — PIA25915"
+       "asset": "scene_025.jpg",
+       "credit": "NASA/JPL-Caltech/MSSS — PIA25915_figA",
+       "card": {
+        "title": "BILLIONS OF YEARS OLD",
+        "kicker": "OUR NUMBER GRAPHIC"
+       }
       }
      ]
     },
@@ -908,277 +1028,217 @@
        "credit": "NASA/JPL — PIA21256"
       }
      ]
-    },
-    {
-     "scene": 28,
-     "beats": [
-      {
-       "t0": 0.0,
-       "t1": 3.5,
-       "focus_x": 0.5,
-       "asset": "scene_019.jpg",
-       "credit": "NASA/JPL — PIA19083"
-      },
-      {
-       "t0": 3.5,
-       "t1": 7.0,
-       "focus_x": 0.5,
-       "asset": "scene_002.jpg",
-       "credit": "NASA/JPL-Caltech/MSSS — PIA26729"
-      }
-     ]
     }
    ],
    "gorsel_plan": [
     {
      "id": 1,
-     "scene": 20,
+     "scene": 1020,
      "t0": 0.0,
-     "t1": 2.0,
-     "duration_s": 2.0,
+     "t1": 2.5,
+     "duration_s": 2.5,
      "tur": "capa",
-     "kaynak": "NASA SVS 31343 (Curiosity Mars rover panoramas)",
+     "kaynak": "NASA SVS 31343 (Curiosity Mars rover panoramas; PIA26551/PIA26552 zoom-and-pan)",
      "lisans": "NASA kamu malı",
-     "etiket": "REAL FOOTAGE (Curiosity panorama, Gale crater, 2025 — not the tile field)",
+     "etiket": "REAL FOOTAGE (GALE CRATER (NOT THE TILE FIELD))",
      "gorsel_olay": [
-      "gerçek hareket: panorama pan"
+      "gerçek hareket: panorama zoom/pan"
      ],
-     "asset": "scene_057.mp4",
-     "credit": "NASA's Scientific Visualization Studio — SVS-31343"
+     "asset": "kisa/s3_hook_a.mp4",
+     "credit": "NASA's Scientific Visualization Studio — SVS-31343",
+     "sahne_anlati_s": null,
+     "ekran_etiketi": "REAL FOOTAGE · GALE CRATER (NOT THE TILE FIELD)",
+     "clip": {
+      "src": "assets/scene_057.mp4",
+      "start": 0.0,
+      "dur": 2.5
+     }
     },
     {
      "id": 2,
-     "scene": 20,
-     "t0": 2.0,
-     "t1": 4.0,
-     "duration_s": 2.0,
+     "scene": 1020,
+     "t0": 2.5,
+     "t1": 5.3,
+     "duration_s": 2.8,
      "tur": "gercek_veri",
-     "kaynak": "NASA/JPL PIA26729 (Curiosity Mastcam polygon field)",
+     "kaynak": "NASA/JPL msl_4745_mahli (MAHLI close-up)",
      "lisans": "NASA kamu malı",
      "etiket": "REAL PHOTO",
      "gorsel_olay": [
       "yavaş push-in"
      ],
-     "asset": "scene_002.jpg",
-     "credit": "NASA/JPL-Caltech/MSSS — PIA26729"
+     "asset": "scene_014.jpg",
+     "credit": "NASA/JPL-Caltech/MSSS — msl_4745_mahli",
+     "sahne_anlati_s": null
     },
     {
      "id": 3,
-     "scene": 21,
-     "t0": 4.0,
-     "t1": 7.0,
-     "duration_s": 3.0,
-     "tur": "kanit_karti",
-     "kaynak": "JPL release 29 Jul 2026 [S1]; arka plan: PIA26729",
-     "lisans": "NASA kamu malı",
-     "etiket": "ILLUSTRATION (our evidence card)",
-     "gorsel_olay": [
-      "kart belirir: NASA lists several suspects (JPL, 29 Jul 2026)"
-     ],
-     "asset": "scene_004.jpg",
-     "credit": "NASA/JPL",
-     "overlay": "Kanıt kartı (bizim tasarım): NASA lists several suspects (JPL, 29 Jul 2026)"
-    },
-    {
-     "id": 4,
-     "scene": 21,
-     "t0": 7.0,
+     "scene": 1020,
+     "t0": 5.3,
      "t1": 10.0,
-     "duration_s": 3.0,
+     "duration_s": 4.7,
      "tur": "diyagram",
-     "kaynak": "kendi diyagramımız; arka plan: PIA26729",
-     "lisans": "kendi (Rebel Minds grafiği)",
+     "kaynak": "NASA/JPL PIA26729 (Curiosity Mastcam polygon field)",
+     "lisans": "NASA kamu malı",
      "etiket": "ILLUSTRATION (our diagram)",
      "gorsel_olay": [
-      "diyagram adımı: 4 şüpheli kartı: DRYING · TEMPERATURE CYCLING · BURIAL · SHRINKAGE"
+      "yavaş push-in"
      ],
      "asset": "scene_002.jpg",
      "credit": "NASA/JPL-Caltech/MSSS — PIA26729",
-     "overlay": "Parlak, tam ekran diyagram: 4 şüpheli kartı: DRYING · TEMPERATURE CYCLING · BURIAL · SHRINKAGE"
+     "sahne_anlati_s": null,
+     "overlay": "Kart (bizim tasarım): NASA LISTS SEVERAL SUSPECTS"
     },
     {
-     "id": 5,
+     "id": 4,
      "scene": 22,
      "t0": 10.0,
-     "t1": 12.5,
-     "duration_s": 2.5,
+     "t1": 12.57,
+     "duration_s": 2.57,
      "tur": "gercek_veri",
-     "kaynak": "NASA/JPL PIA21261 (possible mud cracks preserved in Gale rock (earlier find))",
+     "kaynak": "NASA/JPL PIA21261 (earlier Gale find)",
      "lisans": "NASA kamu malı",
      "etiket": "REAL PHOTO (earlier Gale find, not this field)",
      "gorsel_olay": [
-      "push-in"
+      "yavaş push-in"
      ],
      "asset": "scene_018.jpg",
-     "credit": "NASA/JPL — PIA21261"
+     "credit": "NASA/JPL — PIA21261",
+     "sahne_anlati_s": 2.22
+    },
+    {
+     "id": 5,
+     "scene": 23,
+     "t0": 12.569,
+     "t1": 16.319,
+     "duration_s": 3.75,
+     "tur": "diyagram",
+     "kaynak": "NASA/JPL PIA21262 (earlier Gale find)",
+     "lisans": "NASA kamu malı",
+     "etiket": "ILLUSTRATION (our diagram)",
+     "gorsel_olay": [
+      "yavaş push-in"
+     ],
+     "asset": "scene_022.jpg",
+     "credit": "NASA/JPL — PIA21262",
+     "sahne_anlati_s": 6.62,
+     "overlay": "Kart (bizim tasarım): WET → DRY"
     },
     {
      "id": 6,
      "scene": 23,
-     "t0": 12.5,
-     "t1": 16.25,
+     "t0": 16.319,
+     "t1": 20.069,
      "duration_s": 3.75,
-     "tur": "diyagram",
-     "kaynak": "kendi diyagramımız; arka plan: PIA21262",
-     "lisans": "kendi (Rebel Minds grafiği)",
-     "etiket": "ILLUSTRATION (our diagram)",
+     "tur": "gercek_veri",
+     "kaynak": "NASA/JPL PIA19080 (earlier Gale find)",
+     "lisans": "NASA kamu malı",
+     "etiket": "REAL PHOTO (earlier Gale find, not this field)",
      "gorsel_olay": [
-      "diyagram adımı: ıslak → kuru: çamur büzülür, poligon çatlar (ikon animasyon)"
+      "yavaş push-in"
      ],
-     "asset": "scene_022.jpg",
-     "credit": "NASA/JPL — PIA21262",
-     "overlay": "Parlak, tam ekran diyagram: ıslak → kuru: çamur büzülür, poligon çatlar (ikon animasyon)"
+     "asset": "scene_023.jpg",
+     "credit": "NASA/JPL — PIA19080",
+     "sahne_anlati_s": 6.62
     },
     {
      "id": 7,
-     "scene": 23,
-     "t0": 16.25,
-     "t1": 20.0,
-     "duration_s": 3.75,
-     "tur": "gercek_veri",
-     "kaynak": "NASA/JPL PIA21262 (mud-crack-like pattern, Mastcam)",
+     "scene": 24,
+     "t0": 20.069,
+     "t1": 25.069,
+     "duration_s": 5.0,
+     "tur": "kanit_karti",
+     "kaynak": "NASA/JPL PIA21263 (earlier Gale mud cracks)",
      "lisans": "NASA kamu malı",
-     "etiket": "REAL PHOTO (earlier Gale find, not this field)",
+     "etiket": "ILLUSTRATION (our evidence card)",
      "gorsel_olay": [
-      "push-in"
+      "yavaş push-in"
      ],
-     "asset": "scene_022.jpg",
-     "credit": "NASA/JPL — PIA21262"
+     "asset": "scene_024.jpg",
+     "credit": "NASA/JPL — PIA21263",
+     "sahne_anlati_s": 4.52,
+     "overlay": "Kart (bizim tasarım): REAL MUD CRACKS AT GALE"
     },
     {
      "id": 8,
-     "scene": 24,
-     "t0": 20.0,
-     "t1": 22.5,
-     "duration_s": 2.5,
-     "tur": "misyon",
-     "kaynak": "NASA/JPL PIA20844 (Curiosity self-portrait, Murray Buttes)",
-     "lisans": "NASA kamu malı",
-     "etiket": "REAL PHOTO",
-     "gorsel_olay": [
-      "push-in"
-     ],
-     "asset": "scene_013.jpg",
-     "credit": "NASA/JPL-Caltech/MSSS — PIA20844"
-    },
-    {
-     "id": 9,
-     "scene": 24,
-     "t0": 22.5,
-     "t1": 25.0,
-     "duration_s": 2.5,
-     "tur": "gercek_veri",
-     "kaynak": "NASA/JPL PIA21263 (possible signs of ancient drying)",
-     "lisans": "NASA kamu malı",
-     "etiket": "REAL PHOTO (earlier Gale find, not this field)",
-     "gorsel_olay": [
-      "push-in"
-     ],
-     "asset": "scene_024.jpg",
-     "credit": "NASA/JPL — PIA21263"
-    },
-    {
-     "id": 10,
      "scene": 25,
-     "t0": 25.0,
-     "t1": 28.2,
-     "duration_s": 3.2,
-     "tur": "kanit_karti",
-     "kaynak": "JPL release 9 Aug 2023 [S8]; doi 10.1038/s41586-023-06220-3 [S9]; arka plan: PIA25915 fig A",
-     "lisans": "NASA kamu malı",
-     "etiket": "ILLUSTRATION (our evidence card)",
-     "gorsel_olay": [
-      "kart belirir: NATURE, 2023: hexagon-shaped mud cracks at Pontours (Rapin et al.)"
-     ],
-     "asset": "scene_025.jpg",
-     "credit": "NASA/JPL-Caltech/MSSS — PIA25915",
-     "overlay": "Kanıt kartı (bizim tasarım): NATURE, 2023: hexagon-shaped mud cracks at Pontours (Rapin et al.)"
-    },
-    {
-     "id": 11,
-     "scene": 25,
-     "t0": 28.2,
-     "t1": 31.4,
+     "t0": 25.069,
+     "t1": 28.269,
      "duration_s": 3.2,
      "tur": "gercek_veri",
-     "kaynak": "NASA/JPL PIA25915_figA (Pontours mud-crack close view (Mars))",
+     "kaynak": "NASA/JPL PIA25915 fig. A (Pontours)",
      "lisans": "NASA kamu malı",
      "etiket": "REAL PHOTO (Pontours, Gale)",
      "gorsel_olay": [
-      "push-in"
+      "yavaş push-in"
      ],
      "asset": "scene_025.jpg",
-     "credit": "NASA/JPL — PIA25915_figA"
+     "credit": "NASA/JPL-Caltech/MSSS — PIA25915_figA",
+     "sahne_anlati_s": 5.4
     },
     {
-     "id": 12,
-     "scene": 26,
-     "t0": 31.4,
-     "t1": 34.0,
-     "duration_s": 2.6,
-     "tur": "sayi",
-     "kaynak": "kendi sayı animasyonumuz; arka plan: PIA25915 (Pontours)",
-     "lisans": "kendi (Rebel Minds grafiği)",
-     "etiket": "ILLUSTRATION (our number graphic)",
-     "gorsel_olay": [
-      "sayaç: BILLIONS OF YEARS OLD"
-     ],
-     "asset": "scene_026.jpg",
-     "credit": "NASA/JPL-Caltech/MSSS — PIA25915",
-     "overlay": "Sayı animasyonu: BILLIONS OF YEARS OLD"
-    },
-    {
-     "id": 13,
-     "scene": 27,
-     "t0": 34.0,
-     "t1": 39.0,
-     "duration_s": 5.0,
-     "tur": "diyagram",
-     "kaynak": "kendi diyagramımız; arka plan: PIA21256",
-     "lisans": "kendi (Rebel Minds grafiği)",
-     "etiket": "ILLUSTRATION (our diagram)",
-     "gorsel_olay": [
-      "diyagram adımı: ISLAK → KURU → ISLAK (tekrarlı dönemler)"
-     ],
-     "asset": "scene_028.jpg",
-     "credit": "NASA/JPL — PIA21256",
-     "overlay": "Parlak, tam ekran diyagram: ISLAK → KURU → ISLAK (tekrarlı dönemler)"
-    },
-    {
-     "id": 14,
-     "scene": 28,
-     "t0": 39.0,
-     "t1": 42.5,
-     "duration_s": 3.5,
-     "tur": "gercek_veri",
-     "kaynak": "NASA/JPL PIA19083 (Mount Sharp buttes and layers)",
-     "lisans": "NASA kamu malı",
-     "etiket": "REAL PHOTO",
-     "gorsel_olay": [
-      "push-in"
-     ],
-     "asset": "scene_019.jpg",
-     "credit": "NASA/JPL — PIA19083"
-    },
-    {
-     "id": 15,
-     "scene": 28,
-     "t0": 42.5,
-     "t1": 46.0,
-     "duration_s": 3.5,
+     "id": 9,
+     "scene": 25,
+     "t0": 28.269,
+     "t1": 31.469,
+     "duration_s": 3.2,
      "tur": "kanit_karti",
-     "kaynak": "JPL release 29 Jul 2026 [S1]; arka plan: PIA26729",
+     "kaynak": "NASA/JPL PIA25915 (Pontours)",
      "lisans": "NASA kamu malı",
      "etiket": "ILLUSTRATION (our evidence card)",
      "gorsel_olay": [
-      "kart belirir: NOBODY HAS SHOWN IT MADE THIS FIELD (JPL, 29 Jul 2026)"
+      "yavaş push-in"
      ],
-     "asset": "scene_002.jpg",
-     "credit": "NASA/JPL-Caltech/MSSS — PIA26729",
-     "overlay": "Kanıt kartı (bizim tasarım): NOBODY HAS SHOWN IT MADE THIS FIELD (JPL, 29 Jul 2026)"
+     "asset": "scene_026.jpg",
+     "credit": "NASA/JPL-Caltech/MSSS — PIA25915",
+     "sahne_anlati_s": 5.4,
+     "overlay": "Kart (bizim tasarım): HEXAGON-SHAPED MUD CRACKS AT PONTOURS"
+    },
+    {
+     "id": 10,
+     "scene": 26,
+     "t0": 31.469,
+     "t1": 34.159,
+     "duration_s": 2.69,
+     "tur": "sayi",
+     "kaynak": "NASA/JPL PIA25915 fig. A (Pontours)",
+     "lisans": "NASA kamu malı",
+     "etiket": "ILLUSTRATION (our number graphic)",
+     "gorsel_olay": [
+      "yavaş push-in"
+     ],
+     "asset": "scene_025.jpg",
+     "credit": "NASA/JPL-Caltech/MSSS — PIA25915_figA",
+     "sahne_anlati_s": 2.34,
+     "overlay": "Kart (bizim tasarım): BILLIONS OF YEARS OLD"
+    },
+    {
+     "id": 11,
+     "scene": 27,
+     "t0": 34.162,
+     "t1": 39.162,
+     "duration_s": 5.0,
+     "tur": "gercek_veri",
+     "kaynak": "NASA/JPL PIA21256 (earlier Gale find)",
+     "lisans": "NASA kamu malı",
+     "etiket": "REAL PHOTO (earlier Gale find, not this field)",
+     "gorsel_olay": [
+      "yavaş push-in"
+     ],
+     "asset": "scene_028.jpg",
+     "credit": "NASA/JPL — PIA21256",
+     "sahne_anlati_s": 4.1
     }
    ],
-   "end_card": "Full episode on the channel"
+   "end_card": "Full episode on the channel",
+   "synth_scene": {
+    "id": 1020,
+    "parts": [
+     20,
+     21
+    ]
+   },
+   "cut_scenes": []
   },
   {
    "n": 4,
@@ -1203,20 +1263,21 @@
    "loop_closing": "Son cümle 'But it would narrow the field.' → başa 'Four suspects, one crime scene.'",
    "estimated_s": 43.0,
    "why": "Sahne 38-46 (43 sn): 5 kelimelik ilk cümle; 4 şüpheli kartı ekranda adlandırılır (anlatıda sahneler 29-37'deki tek tek açıklamalar yok, kart bu boşluğu kapatır). Zincir: kim seçti → ne ölçülüyor → neden işe yarar.",
-   "hook_first_2s": "0-2.5 sn: hareketli GERÇEK Curiosity klibi (etiketli); 2-3 sn içinde gerçek karo fotoğrafına kesilir (REAL PHOTO). Büyük yazı: FOUR SUSPECTS, ONE CRIME SCENE",
+   "hook_first_2s": "0-3 s: moving REAL clip (SVS 31343 PIA26552 window, label NOT THE TILE FIELD); 3-6 s: REAL PHOTO PIA26729. Big text: FOUR SUSPECTS, ONE CRIME SCENE",
    "visual_beats": [
     {
      "scene": 38,
      "beats": [
       {
        "t0": 0.0,
-       "t1": 2.5,
+       "t1": 3.0,
        "focus_x": 0.5,
-       "asset": "kisa/hook_pia26552_pan.mp4",
-       "credit": "NASA's Scientific Visualization Studio — SVS-31343"
+       "asset": "kisa/s4_hook_a.mp4",
+       "credit": "NASA's Scientific Visualization Studio — SVS-31343",
+       "label": "REAL FOOTAGE · GALE CRATER (NOT THE TILE FIELD)"
       },
       {
-       "t0": 2.5,
+       "t0": 3.0,
        "t1": 6.0,
        "focus_x": 0.5,
        "asset": "scene_002.jpg",
@@ -1231,8 +1292,18 @@
        "t0": 0.0,
        "t1": 5.0,
        "focus_x": 0.5,
-       "asset": "scene_004.jpg",
-       "credit": "NASA/JPL-Caltech/MSSS — PIA26729"
+       "asset": "scene_039.jpg",
+       "credit": "NASA/JPL-Caltech/MSSS — PIA26696",
+       "card": {
+        "title": "FOUR SUSPECTS",
+        "kicker": "OUR DIAGRAM",
+        "lines": [
+         "1 · DRYING",
+         "2 · TEMPERATURE CYCLING",
+         "3 · BURIAL",
+         "4 · SHRINKAGE"
+        ]
+       }
       }
      ]
     },
@@ -1244,7 +1315,12 @@
        "t1": 4.0,
        "focus_x": 0.5,
        "asset": "scene_043.jpg",
-       "credit": "NASA/JPL-Caltech/MSSS — PIA17361"
+       "credit": "NASA/JPL-Caltech/MSSS — PIA17361",
+       "card": {
+        "title": "THE TEAM IS MEASURING",
+        "kicker": "EVIDENCE · OUR CARD",
+        "foot": "ridges vs polygon centres · team blog · 1 Jul 2026"
+       }
       }
      ]
     },
@@ -1255,8 +1331,8 @@
        "t0": 0.0,
        "t1": 4.7,
        "focus_x": 0.5,
-       "asset": "scene_043.jpg",
-       "credit": "NASA/JPL-Caltech/MSSS — PIA17361"
+       "asset": "scene_041.jpg",
+       "credit": "NASA/JPL-Caltech/LANL — PIA26637"
       }
      ]
     },
@@ -1292,7 +1368,12 @@
        "t1": 5.1,
        "focus_x": 0.5,
        "asset": "scene_025.jpg",
-       "credit": "NASA/JPL-Caltech/MSSS — PIA25915"
+       "credit": "NASA/JPL-Caltech/MSSS — PIA25915_figA",
+       "card": {
+        "title": "PONTOURS: RIDGES ENRICHED IN SALTS",
+        "kicker": "EVIDENCE · OUR CARD",
+        "foot": "Nature · 2023"
+       }
       }
      ]
     },
@@ -1303,8 +1384,8 @@
        "t0": 0.0,
        "t1": 3.9,
        "focus_x": 0.5,
-       "asset": "scene_025.jpg",
-       "credit": "NASA/JPL-Caltech/MSSS — PIA25915"
+       "asset": "scene_024.jpg",
+       "credit": "NASA/JPL — PIA21263"
       }
      ]
     },
@@ -1316,14 +1397,25 @@
        "t1": 3.0,
        "focus_x": 0.5,
        "asset": "scene_004.jpg",
-       "credit": "NASA/JPL-Caltech/MSSS — PIA26729"
+       "credit": "NASA/JPL-Caltech/MSSS — PIA26729",
+       "card": {
+        "title": "NO SUSPECT ELIMINATED",
+        "kicker": "OUR DIAGRAM",
+        "lines": [
+         "1 · DRYING",
+         "2 · TEMPERATURE CYCLING",
+         "3 · BURIAL",
+         "4 · SHRINKAGE"
+        ]
+       }
       },
       {
        "t0": 3.0,
        "t1": 6.0,
        "focus_x": 0.5,
-       "asset": "kisa/hook_pia26552_pan.mp4",
-       "credit": "NASA's Scientific Visualization Studio — SVS-31343"
+       "asset": "kisa/s4_hook_b.mp4",
+       "credit": "NASA's Scientific Visualization Studio — SVS-31343",
+       "label": "REAL FOOTAGE · GALE CRATER (NOT THE TILE FIELD)"
       }
      ]
     }
@@ -1333,25 +1425,32 @@
      "id": 1,
      "scene": 38,
      "t0": 0.0,
-     "t1": 2.5,
-     "duration_s": 2.5,
+     "t1": 3.0,
+     "duration_s": 3.0,
      "tur": "capa",
-     "kaynak": "NASA SVS 31343 (mars_PIA26552_zoom_and_pan_1080p30.mp4)",
+     "kaynak": "NASA SVS 31343 (Curiosity Mars rover panoramas; PIA26551/PIA26552 zoom-and-pan)",
      "lisans": "NASA kamu malı",
-     "etiket": "REAL FOOTAGE (Curiosity panorama, Gale crater, 2025 — not the tile field)",
+     "etiket": "REAL FOOTAGE (GALE CRATER (NOT THE TILE FIELD))",
      "gorsel_olay": [
-      "gerçek hareket: panorama pan"
+      "gerçek hareket: panorama zoom/pan"
      ],
-     "asset": "kisa/hook_pia26552_pan.mp4",
+     "asset": "kisa/s4_hook_a.mp4",
      "credit": "NASA's Scientific Visualization Studio — SVS-31343",
-     "hazirla": "SVS 31343 sayfasından mars_PIA26552_zoom_and_pan_1080p30.mp4 (70.4 MB) indir; yaklaşık 20-30 sn penceresini kes; tools/kurul_kenar.py ile siyah kenarı kırp (panorama kenarları)"
+     "sahne_anlati_s": 4.79,
+     "ekran_etiketi": "REAL FOOTAGE · GALE CRATER (NOT THE TILE FIELD)",
+     "clip": {
+      "src": "kaynak/svs31343_PIA26552_1080p.mp4",
+      "start": 20.0,
+      "dur": 3.0,
+      "url": "https://svs.gsfc.nasa.gov/vis/a030000/a031300/a031343/mars_PIA26552_zoom_and_pan_1080p30.mp4"
+     }
     },
     {
      "id": 2,
      "scene": 38,
-     "t0": 2.5,
+     "t0": 3.0,
      "t1": 6.0,
-     "duration_s": 3.5,
+     "duration_s": 3.0,
      "tur": "gercek_veri",
      "kaynak": "NASA/JPL PIA26729 (Curiosity Mastcam polygon field)",
      "lisans": "NASA kamu malı",
@@ -1360,7 +1459,8 @@
       "yavaş push-in"
      ],
      "asset": "scene_002.jpg",
-     "credit": "NASA/JPL-Caltech/MSSS — PIA26729"
+     "credit": "NASA/JPL-Caltech/MSSS — PIA26729",
+     "sahne_anlati_s": 4.79
     },
     {
      "id": 3,
@@ -1369,15 +1469,16 @@
      "t1": 11.0,
      "duration_s": 5.0,
      "tur": "diyagram",
-     "kaynak": "kendi diyagramımız; arka plan: PIA26729",
-     "lisans": "kendi (Rebel Minds grafiği)",
+     "kaynak": "NASA/JPL PIA26696",
+     "lisans": "NASA kamu malı",
      "etiket": "ILLUSTRATION (our diagram)",
      "gorsel_olay": [
-      "diyagram adımı: 4 şüpheli kartı: DRYING · TEMPERATURE CYCLING · BURIAL · SHRINKAGE"
+      "yavaş push-in"
      ],
-     "asset": "scene_004.jpg",
-     "credit": "NASA/JPL-Caltech/MSSS — PIA26729",
-     "overlay": "Parlak, tam ekran diyagram: 4 şüpheli kartı: DRYING · TEMPERATURE CYCLING · BURIAL · SHRINKAGE"
+     "asset": "scene_039.jpg",
+     "credit": "NASA/JPL-Caltech/MSSS — PIA26696",
+     "sahne_anlati_s": 3.72,
+     "overlay": "Kart (bizim tasarım): FOUR SUSPECTS"
     },
     {
      "id": 4,
@@ -1386,15 +1487,16 @@
      "t1": 15.0,
      "duration_s": 4.0,
      "tur": "kanit_karti",
-     "kaynak": "Curiosity team blog 1 Jul 2026 [S4]; arka plan: PIA17361",
+     "kaynak": "NASA/JPL PIA17361 (ridge, other Gale site)",
      "lisans": "NASA kamu malı",
      "etiket": "ILLUSTRATION (our evidence card)",
      "gorsel_olay": [
-      "kart belirir: TEAM IS MEASURING: ridges vs polygon centres (team blog, 1 Jul 2026)"
+      "yavaş push-in"
      ],
      "asset": "scene_043.jpg",
      "credit": "NASA/JPL-Caltech/MSSS — PIA17361",
-     "overlay": "Kanıt kartı (bizim tasarım): TEAM IS MEASURING: ridges vs polygon centres (team blog, 1 Jul 2026)"
+     "sahne_anlati_s": 2.67,
+     "overlay": "Kart (bizim tasarım): THE TEAM IS MEASURING"
     },
     {
      "id": 5,
@@ -1403,14 +1505,15 @@
      "t1": 19.7,
      "duration_s": 4.7,
      "tur": "gercek_veri",
-     "kaynak": "NASA/JPL PIA17361 (ridge close-up in rock outcrop, other Gale site)",
+     "kaynak": "NASA/JPL PIA26637",
      "lisans": "NASA kamu malı",
-     "etiket": "REAL PHOTO (ridge, other Gale site)",
+     "etiket": "REAL PHOTO",
      "gorsel_olay": [
-      "push-in"
+      "yavaş push-in"
      ],
-     "asset": "scene_043.jpg",
-     "credit": "NASA/JPL-Caltech/MSSS — PIA17361"
+     "asset": "scene_041.jpg",
+     "credit": "NASA/JPL-Caltech/LANL — PIA26637",
+     "sahne_anlati_s": 4.43
     },
     {
      "id": 6,
@@ -1419,14 +1522,15 @@
      "t1": 24.0,
      "duration_s": 4.3,
      "tur": "misyon",
-     "kaynak": "NASA/JPL PIA15106 (Curiosity's mast camera head (ChemCam sits on the mast))",
+     "kaynak": "NASA/JPL PIA15106 (Curiosity's mast camera head)",
      "lisans": "NASA kamu malı",
      "etiket": "REAL PHOTO",
      "gorsel_olay": [
-      "push-in"
+      "yavaş push-in"
      ],
      "asset": "scene_048.jpg",
-     "credit": "NASA/JPL — PIA15106"
+     "credit": "NASA/JPL — PIA15106",
+     "sahne_anlati_s": 3.72
     },
     {
      "id": 7,
@@ -1435,14 +1539,15 @@
      "t1": 28.0,
      "duration_s": 4.0,
      "tur": "gercek_veri",
-     "kaynak": "NASA/JPL msl_4745_mahli (MAHLI close-up, polygons in a hollow, sol 4745)",
+     "kaynak": "NASA/JPL msl_4745_mahli (MAHLI close-up)",
      "lisans": "NASA kamu malı",
      "etiket": "REAL PHOTO",
      "gorsel_olay": [
-      "push-in"
+      "yavaş push-in"
      ],
      "asset": "scene_014.jpg",
-     "credit": "NASA/JPL-Caltech/MSSS — msl_4745_mahli"
+     "credit": "NASA/JPL-Caltech/MSSS — msl_4745_mahli",
+     "sahne_anlati_s": 3.14
     },
     {
      "id": 8,
@@ -1451,15 +1556,16 @@
      "t1": 33.1,
      "duration_s": 5.1,
      "tur": "kanit_karti",
-     "kaynak": "JPL release 9 Aug 2023 [S8]; doi 10.1038/s41586-023-06220-3 [S9]; arka plan: PIA25915 fig A",
+     "kaynak": "NASA/JPL PIA25915 fig. A (Pontours)",
      "lisans": "NASA kamu malı",
      "etiket": "ILLUSTRATION (our evidence card)",
      "gorsel_olay": [
-      "kart belirir: PONTOURS (Nature 2023): ridges enriched in salts"
+      "yavaş push-in"
      ],
      "asset": "scene_025.jpg",
-     "credit": "NASA/JPL-Caltech/MSSS — PIA25915",
-     "overlay": "Kanıt kartı (bizim tasarım): PONTOURS (Nature 2023): ridges enriched in salts"
+     "credit": "NASA/JPL-Caltech/MSSS — PIA25915_figA",
+     "sahne_anlati_s": 4.97,
+     "overlay": "Kart (bizim tasarım): PONTOURS: RIDGES ENRICHED IN SALTS"
     },
     {
      "id": 9,
@@ -1468,14 +1574,15 @@
      "t1": 37.0,
      "duration_s": 3.9,
      "tur": "gercek_veri",
-     "kaynak": "NASA/JPL PIA25915_figA (Pontours mud-crack close view)",
+     "kaynak": "NASA/JPL PIA21263 (earlier Gale mud cracks)",
      "lisans": "NASA kamu malı",
-     "etiket": "REAL PHOTO (Pontours, Gale)",
+     "etiket": "REAL PHOTO (earlier Gale find, not this field)",
      "gorsel_olay": [
-      "push-in"
+      "yavaş push-in"
      ],
-     "asset": "scene_025.jpg",
-     "credit": "NASA/JPL-Caltech/MSSS — PIA25915"
+     "asset": "scene_024.jpg",
+     "credit": "NASA/JPL — PIA21263",
+     "sahne_anlati_s": 3.42
     },
     {
      "id": 10,
@@ -1484,15 +1591,16 @@
      "t1": 40.0,
      "duration_s": 3.0,
      "tur": "diyagram",
-     "kaynak": "kendi diyagramımız; arka plan: PIA26729",
-     "lisans": "kendi (Rebel Minds grafiği)",
+     "kaynak": "NASA/JPL PIA26729 (Curiosity Mastcam polygon field)",
+     "lisans": "NASA kamu malı",
      "etiket": "ILLUSTRATION (our diagram)",
      "gorsel_olay": [
-      "diyagram adımı: 4 şüpheli kartı (karar yok: alan daralır, kimse elenmez)"
+      "yavaş push-in"
      ],
      "asset": "scene_004.jpg",
      "credit": "NASA/JPL-Caltech/MSSS — PIA26729",
-     "overlay": "Parlak, tam ekran diyagram: 4 şüpheli kartı (karar yok: alan daralır, kimse elenmez)"
+     "sahne_anlati_s": 4.15,
+     "overlay": "Kart (bizim tasarım): NO SUSPECT ELIMINATED"
     },
     {
      "id": 11,
@@ -1501,28 +1609,36 @@
      "t1": 43.0,
      "duration_s": 3.0,
      "tur": "capa",
-     "kaynak": "NASA SVS 31343 (mars_PIA26552_zoom_and_pan_1080p30.mp4)",
+     "kaynak": "NASA SVS 31343 (Curiosity Mars rover panoramas; PIA26551/PIA26552 zoom-and-pan)",
      "lisans": "NASA kamu malı",
-     "etiket": "REAL FOOTAGE (Curiosity panorama, Gale crater, 2025 — not the tile field)",
+     "etiket": "REAL FOOTAGE (GALE CRATER (NOT THE TILE FIELD))",
      "gorsel_olay": [
-      "gerçek hareket: panorama pan"
+      "gerçek hareket: panorama zoom/pan"
      ],
-     "asset": "kisa/hook_pia26552_pan.mp4",
+     "asset": "kisa/s4_hook_b.mp4",
      "credit": "NASA's Scientific Visualization Studio — SVS-31343",
-     "hazirla": "SVS 31343 sayfasından mars_PIA26552_zoom_and_pan_1080p30.mp4 (70.4 MB) indir; yaklaşık 40-50 sn (farklı pencere) penceresini kes; tools/kurul_kenar.py ile siyah kenarı kırp (panorama kenarları)"
+     "sahne_anlati_s": 4.15,
+     "ekran_etiketi": "REAL FOOTAGE · GALE CRATER (NOT THE TILE FIELD)",
+     "clip": {
+      "src": "kaynak/svs31343_PIA26552_1080p.mp4",
+      "start": 40.0,
+      "dur": 3.0,
+      "url": "https://svs.gsfc.nasa.gov/vis/a030000/a031300/a031343/mars_PIA26552_zoom_and_pan_1080p30.mp4"
+     }
     }
    ],
-   "end_card": "Full episode on the channel"
+   "end_card": "Full episode on the channel",
+   "cut_scenes": []
   },
   {
    "n": 5,
-   "scenes": "55-62",
+   "scenes": "57-62",
    "hook": {
-    "text": "STILL DISCUSSING HOW THEY FORMED",
-    "sub": "NO PAPER YET"
+    "text": "NO PAPER FOUND YET",
+    "sub": "STILL AN OPEN QUESTION"
    },
-   "first_sentence": "The team is still discussing how they formed.",
-   "title": "The Team Is Still Discussing How These Mars Tiles Formed",
+   "first_sentence": "I searched. There is no paper on this yet.",
+   "title": "I Searched: There Is No Paper on These Mars Tiles Yet",
    "description": "Months after the panorama, there is still no announced answer: no paper on this field yet, only NASA releases, image captions and the team's own blog. What we do know: a field of tiles, each the size of a ball you could hold, spreads across the slope of Mount Sharp, with a list of explanations and a plan to test them.\nFull episode: Mars Has a Floor of Tiles. The Cause Is Still Open\nhttps://www.youtube.com/watch?v=AFxgS--TBPo\n#Shorts",
    "pinned_comment": "No paper, no verdict yet. Mud, temperature, pressure, chemistry or several at once. What would you want the rover to take next?\nFull episode: https://www.youtube.com/watch?v=AFxgS--TBPo",
    "tags": [
@@ -1530,66 +1646,45 @@
     "Curiosity rover",
     "Mount Sharp",
     "unsolved",
+    "no paper",
     "NASA",
     "geology"
    ],
-   "strongest_claim": "Still open: the team is discussing how the tiles formed; no paper found, no announced answer (blog, Nov 2026 [S7]; author's search).",
-   "loop_closing": "Son cümle 'Maybe it was several at once.' → başa 'The team is still discussing how they formed.'",
-   "estimated_s": 48.0,
-   "why": "Sahne 55-62 (48 sn; hedefin 3 sn üstü, major eşiğinin altı): dürüst 'henüz cevap yok' Short'u; son beş cümle bölümün özeti. İlk cümle 8 kelime.",
-   "hook_first_2s": "0-2.5 sn: hareketli GERÇEK Curiosity klibi (etiketli); 2-3 sn içinde gerçek karo fotoğrafına kesilir (REAL PHOTO). Büyük yazı: STILL DISCUSSING HOW THEY FORMED",
+   "strongest_claim": "No paper found on this field yet, no announced answer (author's search; team blog, Nov 2026 [S7]); a list of explanations and a plan to test them exist.",
+   "loop_closing": "Last sentence 'Maybe it was several at once.' → loops to 'I searched. There is no paper on this yet.' (the question stays open).",
+   "estimated_s": 42.1,
+   "why": "Scenes 57-62 + new Kokoro opening line (9 words). Scenes 55 ('The team is still discussing…') and 56 (repeats the opener) dropped. 42.05 s. Hook text NO PAPER FOUND YET; cover keyword UNSOLVED.",
+   "hook_first_2s": "0-2.5 s: moving REAL clip (SVS 31343 PIA26552 window, label NOT THE TILE FIELD); 2.5-5.3 s: REAL PHOTO PIA26730 (Miraflores). Big text: NO PAPER FOUND YET",
    "visual_beats": [
     {
-     "scene": 55,
+     "scene": 1057,
      "beats": [
       {
        "t0": 0.0,
-       "t1": 2.0,
+       "t1": 2.5,
        "focus_x": 0.5,
-       "asset": "kisa/hook_pia26552_pan.mp4",
-       "credit": "NASA's Scientific Visualization Studio — SVS-31343"
+       "asset": "kisa/s5_hook_a.mp4",
+       "credit": "NASA's Scientific Visualization Studio — SVS-31343",
+       "label": "REAL FOOTAGE · GALE CRATER (NOT THE TILE FIELD)"
       },
       {
-       "t0": 2.0,
-       "t1": 4.0,
+       "t0": 2.5,
+       "t1": 5.3,
        "focus_x": 0.5,
-       "asset": "scene_001.jpg",
-       "credit": "NASA/JPL-Caltech/MSSS — msl_4932_mcam_b"
-      }
-     ]
-    },
-    {
-     "scene": 56,
-     "beats": [
-      {
-       "t0": 0.0,
-       "t1": 4.0,
-       "focus_x": 0.5,
-       "asset": "scene_002.jpg",
-       "credit": "NASA/JPL-Caltech/MSSS — PIA26729"
+       "asset": "scene_009.jpg",
+       "credit": "NASA/JPL-Caltech/MSSS — PIA26730"
       },
       {
-       "t0": 4.0,
-       "t1": 8.0,
+       "t0": 5.3,
+       "t1": 9.0,
        "focus_x": 0.5,
-       "asset": "scene_002.jpg",
-       "credit": "NASA/JPL-Caltech/MSSS — PIA26729"
-      }
-     ]
-    },
-    {
-     "scene": 57,
-     "beats": [
-      {
-       "t0": 0.0,
-       "t1": 4.0,
-       "focus_x": 0.5,
-       "asset": "scene_057.mp4",
-       "credit": "NASA's Scientific Visualization Studio — SVS-31343"
+       "asset": "kisa/s5_hook_b.mp4",
+       "credit": "NASA's Scientific Visualization Studio — SVS-31343",
+       "label": "REAL FOOTAGE · GALE CRATER (NOT THE TILE FIELD)"
       },
       {
-       "t0": 4.0,
-       "t1": 8.0,
+       "t0": 9.0,
+       "t1": 13.193,
        "focus_x": 0.5,
        "asset": "scene_055.jpg",
        "credit": "NASA/JPL — PIA20602"
@@ -1610,8 +1705,13 @@
        "t0": 3.5,
        "t1": 7.0,
        "focus_x": 0.5,
-       "asset": "scene_014.jpg",
-       "credit": "NASA/JPL-Caltech/MSSS — msl_4745_mahli"
+       "asset": "scene_001.jpg",
+       "credit": "NASA/JPL-Caltech/MSSS — msl_4932_mcam_b",
+       "card": {
+        "title": "A BALL YOU COULD HOLD",
+        "kicker": "OUR SCALE GRAPHIC",
+        "foot": "tile ≈ golf ball to tennis ball (NASA)"
+       }
       }
      ]
     },
@@ -1635,14 +1735,29 @@
        "t1": 3.0,
        "focus_x": 0.5,
        "asset": "scene_004.jpg",
-       "credit": "NASA/JPL-Caltech/MSSS — PIA26729"
+       "credit": "NASA/JPL-Caltech/MSSS — PIA26729",
+       "card": {
+        "title": "FOUR SUSPECTS + A PLAN TO TEST THEM",
+        "kicker": "OUR DIAGRAM",
+        "lines": [
+         "1 · DRYING",
+         "2 · TEMPERATURE CYCLING",
+         "3 · BURIAL",
+         "4 · SHRINKAGE"
+        ]
+       }
       },
       {
        "t0": 3.0,
        "t1": 6.0,
        "focus_x": 0.5,
-       "asset": "scene_002.jpg",
-       "credit": "NASA/JPL-Caltech/MSSS — PIA26729"
+       "asset": "scene_039.jpg",
+       "credit": "NASA/JPL-Caltech/MSSS — PIA26696",
+       "card": {
+        "title": "NO VERDICT YET",
+        "kicker": "EVIDENCE · OUR CARD",
+        "foot": "team blog · Nov 2026"
+       }
       }
      ]
     },
@@ -1651,17 +1766,17 @@
      "beats": [
       {
        "t0": 0.0,
-       "t1": 3.0,
+       "t1": 3.177,
        "focus_x": 0.5,
        "asset": "scene_024.jpg",
        "credit": "NASA/JPL — PIA21263"
       },
       {
-       "t0": 3.0,
-       "t1": 6.0,
+       "t0": 3.177,
+       "t1": 6.353,
        "focus_x": 0.5,
        "asset": "scene_030.jpg",
-       "credit": "NASA/JPL-Caltech/University of Arizona — PIA23581"
+       "credit": "NASA/JPL — PIA20175"
       }
      ]
     },
@@ -1670,7 +1785,7 @@
      "beats": [
       {
        "t0": 0.0,
-       "t1": 5.0,
+       "t1": 5.51,
        "focus_x": 0.5,
        "asset": "scene_001.jpg",
        "credit": "NASA/JPL-Caltech/MSSS — msl_4932_mcam_b"
@@ -1681,236 +1796,239 @@
    "gorsel_plan": [
     {
      "id": 1,
-     "scene": 55,
+     "scene": 1057,
      "t0": 0.0,
-     "t1": 2.0,
-     "duration_s": 2.0,
+     "t1": 2.5,
+     "duration_s": 2.5,
      "tur": "capa",
-     "kaynak": "NASA SVS 31343 (mars_PIA26552_zoom_and_pan_1080p30.mp4)",
+     "kaynak": "NASA SVS 31343 (Curiosity Mars rover panoramas; PIA26551/PIA26552 zoom-and-pan)",
      "lisans": "NASA kamu malı",
-     "etiket": "REAL FOOTAGE (Curiosity panorama, Gale crater, 2025 — not the tile field)",
+     "etiket": "REAL FOOTAGE (GALE CRATER (NOT THE TILE FIELD))",
      "gorsel_olay": [
-      "gerçek hareket: panorama pan"
+      "gerçek hareket: panorama zoom/pan"
      ],
-     "asset": "kisa/hook_pia26552_pan.mp4",
+     "asset": "kisa/s5_hook_a.mp4",
      "credit": "NASA's Scientific Visualization Studio — SVS-31343",
-     "hazirla": "SVS 31343 sayfasından mars_PIA26552_zoom_and_pan_1080p30.mp4 (70.4 MB) indir; yaklaşık 60-70 sn penceresini kes; tools/kurul_kenar.py ile siyah kenarı kırp (panorama kenarları)"
+     "sahne_anlati_s": null,
+     "ekran_etiketi": "REAL FOOTAGE · GALE CRATER (NOT THE TILE FIELD)",
+     "clip": {
+      "src": "kaynak/svs31343_PIA26552_1080p.mp4",
+      "start": 50.0,
+      "dur": 2.5,
+      "url": "https://svs.gsfc.nasa.gov/vis/a030000/a031300/a031343/mars_PIA26552_zoom_and_pan_1080p30.mp4"
+     }
     },
     {
      "id": 2,
-     "scene": 55,
-     "t0": 2.0,
-     "t1": 4.0,
-     "duration_s": 2.0,
+     "scene": 1057,
+     "t0": 2.5,
+     "t1": 5.3,
+     "duration_s": 2.8,
      "tur": "gercek_veri",
-     "kaynak": "NASA/JPL msl_4932_mcam_b (Mastcam sol 4932 polygon ridges)",
-     "lisans": "NASA kamu malı",
-     "etiket": "REAL PHOTO",
-     "gorsel_olay": [
-      "push-in"
-     ],
-     "asset": "scene_001.jpg",
-     "credit": "NASA/JPL-Caltech/MSSS — msl_4932_mcam_b"
-    },
-    {
-     "id": 3,
-     "scene": 56,
-     "t0": 4.0,
-     "t1": 8.0,
-     "duration_s": 4.0,
-     "tur": "kanit_karti",
-     "kaynak": "araştırma notu S1/S2/S7 (bu bölümün anlatısı); arka plan: PIA26729",
-     "lisans": "NASA kamu malı",
-     "etiket": "ILLUSTRATION (our evidence card)",
-     "gorsel_olay": [
-      "kart belirir: NO PAPER FOUND YET — only NASA releases, captions, team blog"
-     ],
-     "asset": "scene_002.jpg",
-     "credit": "NASA/JPL-Caltech/MSSS — PIA26729",
-     "overlay": "Kanıt kartı (bizim tasarım): NO PAPER FOUND YET — only NASA releases, captions, team blog"
-    },
-    {
-     "id": 4,
-     "scene": 56,
-     "t0": 8.0,
-     "t1": 12.0,
-     "duration_s": 4.0,
-     "tur": "gercek_veri",
-     "kaynak": "NASA/JPL PIA26729 (Curiosity Mastcam polygon field)",
+     "kaynak": "NASA/JPL PIA26730 (Miraflores butte)",
      "lisans": "NASA kamu malı",
      "etiket": "REAL PHOTO",
      "gorsel_olay": [
       "yavaş push-in"
      ],
-     "asset": "scene_002.jpg",
-     "credit": "NASA/JPL-Caltech/MSSS — PIA26729"
+     "asset": "scene_009.jpg",
+     "credit": "NASA/JPL-Caltech/MSSS — PIA26730",
+     "sahne_anlati_s": null
+    },
+    {
+     "id": 3,
+     "scene": 1057,
+     "t0": 5.3,
+     "t1": 9.0,
+     "duration_s": 3.7,
+     "tur": "capa",
+     "kaynak": "NASA SVS 31343 (Curiosity Mars rover panoramas; PIA26551/PIA26552 zoom-and-pan)",
+     "lisans": "NASA kamu malı",
+     "etiket": "REAL FOOTAGE (GALE CRATER (NOT THE TILE FIELD))",
+     "gorsel_olay": [
+      "gerçek hareket: panorama zoom/pan"
+     ],
+     "asset": "kisa/s5_hook_b.mp4",
+     "credit": "NASA's Scientific Visualization Studio — SVS-31343",
+     "sahne_anlati_s": null,
+     "ekran_etiketi": "REAL FOOTAGE · GALE CRATER (NOT THE TILE FIELD)",
+     "clip": {
+      "src": "assets/scene_057.mp4",
+      "start": 4.0,
+      "dur": 3.7
+     }
+    },
+    {
+     "id": 4,
+     "scene": 1057,
+     "t0": 9.0,
+     "t1": 13.193,
+     "duration_s": 4.193,
+     "tur": "misyon",
+     "kaynak": "NASA/JPL PIA20602",
+     "lisans": "NASA kamu malı",
+     "etiket": "REAL PHOTO",
+     "gorsel_olay": [
+      "yavaş push-in"
+     ],
+     "asset": "scene_055.jpg",
+     "credit": "NASA/JPL — PIA20602",
+     "sahne_anlati_s": null
     },
     {
      "id": 5,
-     "scene": 57,
-     "t0": 12.0,
-     "t1": 16.0,
-     "duration_s": 4.0,
-     "tur": "capa",
-     "kaynak": "NASA SVS 31343 (Curiosity Mars rover panoramas)",
-     "lisans": "NASA kamu malı",
-     "etiket": "REAL FOOTAGE (Curiosity panorama, Gale crater, 2025 — not the tile field)",
-     "gorsel_olay": [
-      "gerçek hareket: panorama pan"
-     ],
-     "asset": "scene_057.mp4",
-     "credit": "NASA's Scientific Visualization Studio — SVS-31343"
-    },
-    {
-     "id": 6,
-     "scene": 57,
-     "t0": 16.0,
-     "t1": 20.0,
-     "duration_s": 4.0,
-     "tur": "misyon",
-     "kaynak": "NASA/JPL PIA20602 (Curiosity self-portrait at Okoruso drill hole)",
-     "lisans": "NASA kamu malı",
-     "etiket": "REAL PHOTO",
-     "gorsel_olay": [
-      "push-in"
-     ],
-     "asset": "scene_055.jpg",
-     "credit": "NASA/JPL — PIA20602"
-    },
-    {
-     "id": 7,
      "scene": 58,
-     "t0": 20.0,
-     "t1": 23.5,
+     "t0": 13.193,
+     "t1": 16.693,
      "duration_s": 3.5,
      "tur": "gercek_veri",
-     "kaynak": "NASA/JPL msl_4745_mahli (MAHLI close-up, polygons in a hollow, sol 4745)",
+     "kaynak": "NASA/JPL msl_4745_mahli (MAHLI close-up)",
      "lisans": "NASA kamu malı",
      "etiket": "REAL PHOTO",
      "gorsel_olay": [
-      "push-in"
-     ],
-     "asset": "scene_014.jpg",
-     "credit": "NASA/JPL-Caltech/MSSS — msl_4745_mahli"
-    },
-    {
-     "id": 8,
-     "scene": 58,
-     "t0": 23.5,
-     "t1": 27.0,
-     "duration_s": 3.5,
-     "tur": "olcek",
-     "kaynak": "kendi ölçek grafiğimiz; arka plan: msl_4745 MAHLI",
-     "lisans": "kendi (Rebel Minds grafiği)",
-     "etiket": "ILLUSTRATION (our scale graphic)",
-     "gorsel_olay": [
-      "ölçek grafiği: el boyunda top: karo ≈ golf/tenis topu (NASA'nın verdiği boyut)"
+      "yavaş push-in"
      ],
      "asset": "scene_014.jpg",
      "credit": "NASA/JPL-Caltech/MSSS — msl_4745_mahli",
-     "overlay": "Ölçek grafiği: el boyunda top: karo ≈ golf/tenis topu (NASA'nın verdiği boyut)"
+     "sahne_anlati_s": 6.21
     },
     {
-     "id": 9,
+     "id": 6,
+     "scene": 58,
+     "t0": 16.693,
+     "t1": 20.193,
+     "duration_s": 3.5,
+     "tur": "olcek",
+     "kaynak": "NASA/JPL msl_4932_mcam_b (Mastcam sol 4932, honeycomb polygon ridges)",
+     "lisans": "NASA kamu malı",
+     "etiket": "ILLUSTRATION (our scale graphic)",
+     "gorsel_olay": [
+      "yavaş push-in"
+     ],
+     "asset": "scene_001.jpg",
+     "credit": "NASA/JPL-Caltech/MSSS — msl_4932_mcam_b",
+     "sahne_anlati_s": 6.21,
+     "overlay": "Kart (bizim tasarım): A BALL YOU COULD HOLD"
+    },
+    {
+     "id": 7,
      "scene": 59,
-     "t0": 27.0,
-     "t1": 31.0,
+     "t0": 20.193,
+     "t1": 24.193,
      "duration_s": 4.0,
      "tur": "gercek_veri",
-     "kaynak": "NASA/JPL PIA16105 (layers at the base of Mount Sharp)",
+     "kaynak": "NASA/JPL PIA16105",
      "lisans": "NASA kamu malı",
      "etiket": "REAL PHOTO",
      "gorsel_olay": [
-      "push-in"
+      "yavaş push-in"
      ],
      "asset": "scene_020.jpg",
-     "credit": "NASA/JPL — PIA16105"
+     "credit": "NASA/JPL — PIA16105",
+     "sahne_anlati_s": 2.75
     },
     {
-     "id": 10,
+     "id": 8,
      "scene": 60,
-     "t0": 31.0,
-     "t1": 34.0,
+     "t0": 24.193,
+     "t1": 27.193,
      "duration_s": 3.0,
      "tur": "diyagram",
-     "kaynak": "kendi diyagramımız; arka plan: PIA26729",
-     "lisans": "kendi (Rebel Minds grafiği)",
+     "kaynak": "NASA/JPL PIA26729 (Curiosity Mastcam polygon field)",
+     "lisans": "NASA kamu malı",
      "etiket": "ILLUSTRATION (our diagram)",
      "gorsel_olay": [
-      "diyagram adımı: 4 şüpheli kartı + deney planı"
+      "yavaş push-in"
      ],
      "asset": "scene_004.jpg",
      "credit": "NASA/JPL-Caltech/MSSS — PIA26729",
-     "overlay": "Parlak, tam ekran diyagram: 4 şüpheli kartı + deney planı"
+     "sahne_anlati_s": 5.21,
+     "overlay": "Kart (bizim tasarım): FOUR SUSPECTS + A PLAN TO TEST THEM"
     },
     {
-     "id": 11,
+     "id": 9,
      "scene": 60,
-     "t0": 34.0,
-     "t1": 37.0,
+     "t0": 27.193,
+     "t1": 30.193,
      "duration_s": 3.0,
      "tur": "kanit_karti",
-     "kaynak": "Curiosity team blog Nov 2026 [S7]; arka plan: PIA26729",
+     "kaynak": "NASA/JPL PIA26696",
      "lisans": "NASA kamu malı",
      "etiket": "ILLUSTRATION (our evidence card)",
      "gorsel_olay": [
-      "kart belirir: NO VERDICT YET (team blog, Nov 2026)"
+      "yavaş push-in"
      ],
-     "asset": "scene_002.jpg",
-     "credit": "NASA/JPL-Caltech/MSSS — PIA26729",
-     "overlay": "Kanıt kartı (bizim tasarım): NO VERDICT YET (team blog, Nov 2026)"
+     "asset": "scene_039.jpg",
+     "credit": "NASA/JPL-Caltech/MSSS — PIA26696",
+     "sahne_anlati_s": 5.21,
+     "overlay": "Kart (bizim tasarım): NO VERDICT YET"
     },
     {
-     "id": 12,
+     "id": 10,
      "scene": 61,
-     "t0": 37.0,
-     "t1": 40.0,
-     "duration_s": 3.0,
+     "t0": 30.193,
+     "t1": 33.37,
+     "duration_s": 3.177,
      "tur": "gercek_veri",
-     "kaynak": "NASA/JPL PIA21263 (possible signs of ancient drying)",
+     "kaynak": "NASA/JPL PIA21263 (earlier Gale mud cracks)",
      "lisans": "NASA kamu malı",
      "etiket": "REAL PHOTO (earlier Gale find, not this field)",
      "gorsel_olay": [
-      "push-in"
+      "yavaş push-in"
      ],
      "asset": "scene_024.jpg",
-     "credit": "NASA/JPL — PIA21263"
+     "credit": "NASA/JPL — PIA21263",
+     "sahne_anlati_s": 6.0
     },
     {
-     "id": 13,
+     "id": 11,
      "scene": 61,
-     "t0": 40.0,
-     "t1": 43.0,
-     "duration_s": 3.0,
+     "t0": 33.37,
+     "t1": 36.546,
+     "duration_s": 3.177,
      "tur": "misyon",
-     "kaynak": "NASA/JPL PIA23581 (MRO HiRISE polygons highlighted by frost — DIFFERENT TYPE: metre-scale polygons, not these tiles)",
+     "kaynak": "NASA/JPL PIA20175 (MRO HiRISE; different type, not these tiles)",
      "lisans": "NASA kamu malı",
      "etiket": "REAL PHOTO (MRO HiRISE; different type, not these tiles)",
      "gorsel_olay": [
-      "push-in"
+      "yavaş push-in"
      ],
      "asset": "scene_030.jpg",
-     "credit": "NASA/JPL-Caltech/University of Arizona — PIA23581"
+     "credit": "NASA/JPL — PIA20175",
+     "sahne_anlati_s": 6.0
     },
     {
-     "id": 14,
+     "id": 12,
      "scene": 62,
-     "t0": 43.0,
-     "t1": 48.0,
-     "duration_s": 5.0,
+     "t0": 36.546,
+     "t1": 42.056,
+     "duration_s": 5.51,
      "tur": "gercek_veri",
-     "kaynak": "NASA/JPL msl_4932_mcam_b (Mastcam sol 4932 polygon ridges)",
+     "kaynak": "NASA/JPL msl_4932_mcam_b (Mastcam sol 4932, honeycomb polygon ridges)",
      "lisans": "NASA kamu malı",
      "etiket": "REAL PHOTO",
      "gorsel_olay": [
-      "push-in"
+      "yavaş push-in"
      ],
      "asset": "scene_001.jpg",
-     "credit": "NASA/JPL-Caltech/MSSS — msl_4932_mcam_b"
+     "credit": "NASA/JPL-Caltech/MSSS — msl_4932_mcam_b",
+     "sahne_anlati_s": 4.81
     }
    ],
-   "end_card": "Full episode on the channel"
+   "end_card": "Full episode on the channel",
+   "hook_line": {
+    "id": 102,
+    "text": "I searched. There is no paper on this yet."
+   },
+   "synth_scene": {
+    "id": 1057,
+    "parts": [
+     102,
+     57
+    ]
+   },
+   "cut_scenes": []
   }
  ],
- "notes": "Yalnızca PLAN: render yok. Ses sahneleri (projects/<KOD>/assets/audio/scenes) bu depoda yok; render o dosyalar hazır olunca. Sahne aralıkları örtüşmez (3-11, 12-19, 20-28, 38-46, 55-62). Hook-önce-gerçek: ilk 2.5 sn gerçek hareketli klip, sonra REAL PHOTO. Klip dürüstlüğü: SVS 31343 klipleri 2025 Curiosity panoramalarıdır (PIA26551/PIA26552), karo alanı DEĞİL; ekranda etiketli. S4/S5'in kancası için SVS 31343'ten yeni pencere kesilip kurul_kenar uygulanmalı (beat.hazirla). Yayın sırası önerisi: S1 → S4 → S2 → S3 → S5, 1 gün arayla. İlk 2-3 sn açılış adımları 2-3 sn (C-h 3-5 sn kuralının istisnası: kanca formülü), diğerleri 3-5.5 sn (anlatısı 2.5-2.9 sn süren üç kısa cümle sahnesi tek görselle kalır)."
+ "notes": "Tile field plan v2 (decisions applied): Shorts 1/5 open with new Kokoro lines (scene ids 101/102) merged with the next scene into one synthetic scene (1003/1057), Short 3 opens with scenes 20+21 merged (1020). Each Short: moving real clip with on-screen label from frame 0, then a 2.5-3 s REAL PHOTO. Labels: 'REAL FOOTAGE · GALE CRATER (NOT THE TILE FIELD)' / 'REAL FOOTAGE · CURIOSITY 2021 (NOT THE TILE FIELD)'. Same photo never twice in a row. Cut: S1 drops scene 7; S3 ends at scene 27; S5 drops scenes 55-56. Our own cards are labelled ILLUSTRATION in the plan table."
 }

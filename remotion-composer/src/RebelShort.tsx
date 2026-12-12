@@ -136,6 +136,39 @@ const Backdrop: React.FC<{ b: NonNullable<EpisodeScene["backdrop"]>; t: number; 
   );
 };
 
+/** Source label ("REAL FOOTAGE · ..."): bright pill from the beat's first frame; sits between the hook block and the captions. */
+const BeatLabel: React.FC<{ text: string }> = ({ text }) => (
+  <div style={{ position: "absolute", left: SAFE_L, width: SAFE_W, top: 770, display: "flex", justifyContent: "center" }}>
+    <div style={{ display: "inline-flex", gap: 18, alignItems: "stretch", padding: "12px 26px 12px 18px", borderRadius: 10, background: "rgba(8,12,24,0.82)", boxShadow: "0 2px 18px rgba(0,0,0,0.5)" }}>
+      <div style={{ width: 7, background: AMBER, borderRadius: 3 }} />
+      <div style={{ fontFamily: "Inter, sans-serif", fontWeight: 700, fontSize: 38, lineHeight: 1.18, letterSpacing: 2, textTransform: "uppercase", color: "#FFFFFF", textAlign: "left" }}>{text}</div>
+    </div>
+  </div>
+);
+
+/** Our own graphic card (evidence / number / list / flow): labelled as our illustration by the plan; drawn above the captions. */
+const BeatCard: React.FC<{ card: NonNullable<NonNullable<EpisodeScene["beats"]>[number]["card"]> }> = ({ card }) => {
+  const frame = useCurrentFrame();
+  const a = interpolate(frame, [0, 8], [0, 1], CL);
+  return (
+    <div style={{ position: "absolute", left: SAFE_L, width: SAFE_W, top: 650, opacity: a, transform: `translateY(${(1 - a) * 24}px)`, fontFamily: "Inter, sans-serif" }}>
+      <div style={{ padding: "22px 30px 24px", borderRadius: 14, background: "rgba(8,12,24,0.86)", borderLeft: `8px solid ${TEAL}`, boxShadow: "0 4px 26px rgba(0,0,0,0.5)" }}>
+        {card.kicker ? <div style={{ fontWeight: 600, fontSize: 30, letterSpacing: 6, color: TEAL, textTransform: "uppercase", marginBottom: 10 }}>{card.kicker}</div> : null}
+        {card.hero ? <div style={{ fontWeight: 300, fontSize: Math.min(200, Math.floor(SAFE_W / (card.hero.length * 0.56))), lineHeight: 1.0, color: ICE, letterSpacing: -3, whiteSpace: "nowrap" }}>{card.hero}</div> : null}
+        <div style={{ fontWeight: 600, fontSize: card.hero ? 44 : 52, lineHeight: 1.15, color: "#FFFFFF", marginTop: card.hero ? 8 : 0 }}>{card.title}</div>
+        {card.lines && card.lines.length ? (
+          <div style={{ marginTop: 14, display: "flex", flexDirection: "column", gap: 6 }}>
+            {card.lines.map((l, i) => (
+              <div key={i} style={{ fontWeight: 500, fontSize: 38, color: ICE, letterSpacing: 2 }}>{l}</div>
+            ))}
+          </div>
+        ) : null}
+        {card.foot ? <div style={{ marginTop: 14, fontWeight: 400, fontSize: 28, color: GREY }}>{card.foot}</div> : null}
+      </div>
+    </div>
+  );
+};
+
 /** One scene, several pictures: each beat (<= ~4.5 s) is a photo or clip with its own slow zoom/pan, cross-faded; the narration runs on. */
 const BeatStack: React.FC<{ beats: NonNullable<EpisodeScene["beats"]>; durationInFrames: number; id: number }> = ({ beats, durationInFrames, id }) => {
   const frame = useCurrentFrame();
@@ -164,7 +197,28 @@ const BeatStack: React.FC<{ beats: NonNullable<EpisodeScene["beats"]>; durationI
           </AbsoluteFill>
         );
       })}
+      {/* labels and cards stay crisp: they are not part of the graded picture layer and not delayed by the hook */}
     </AbsoluteFill>
+  );
+};
+
+const BeatOverlays: React.FC<{ beats: NonNullable<EpisodeScene["beats"]>; durationInFrames: number }> = ({ beats, durationInFrames }) => {
+  const { fps } = useVideoConfig();
+  return (
+    <>
+      {beats.map((b, i) => {
+        if (!b.label && !b.card) return null;
+        const from = Math.round(b.t0 * fps);
+        const last = i === beats.length - 1;
+        const to = last ? durationInFrames : Math.round(b.t1 * fps) + (i < beats.length - 1 ? BEAT_XFADE : 0);
+        return (
+          <Sequence key={i} from={from} durationInFrames={Math.max(1, to - from)} layout="none">
+            {b.label ? <BeatLabel text={b.label} /> : null}
+            {b.card ? <BeatCard card={b.card} /> : null}
+          </Sequence>
+        );
+      })}
+    </>
   );
 };
 
@@ -243,6 +297,7 @@ const ShortVisual: React.FC<{ scene: EpisodeScene; durationInFrames: number; fir
   return (
     <AbsoluteFill style={{ backgroundColor: NAVY, overflow: "hidden" }}>
       {body}
+      {hasBeats ? <BeatOverlays beats={scene.beats!} durationInFrames={durationInFrames} /> : null}
       {scene.dim ? <AbsoluteFill style={{ backgroundColor: `rgba(5,7,12,${scene.dim})` }} /> : null}
       {scene.graphic && scene.graphic.kind === "thermal_inset" ? <SchematicVerticalOverlay spec={scene.graphic as SchematicSpec} /> : null}
       <VStarDust seed={scene.id} count={cosmic ? 90 : 40} opacity={cosmic ? 0.9 : 0.5} />

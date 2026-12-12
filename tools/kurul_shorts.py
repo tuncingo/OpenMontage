@@ -130,7 +130,8 @@ def gorsel_adimlari_uygula(props, sh, kod, ek):
         beats, kredi = [], []
         for i, b in enumerate(spec["beats"]):
             if not b.get("asset"):  # no picture: the schematic sits on the black space ground for this beat
-                beats.append({"t0": float(b["t0"]), "t1": float(b["t1"]), "w": None, "h": None, "focus_x": 0.5, "src": None, "video": None})
+                beats.append({"t0": float(b["t0"]), "t1": float(b["t1"]), "w": None, "h": None, "focus_x": 0.5, "src": None, "video": None,
+                              **({"card": b["card"]} if b.get("card") else {})})
                 continue
             src = os.path.join(ROOT, "bolumler", kod, "assets", b["asset"])
             if not os.path.exists(src):
@@ -140,6 +141,10 @@ def gorsel_adimlari_uygula(props, sh, kod, ek):
             sz = krp.media_size(src)
             item = {"t0": float(b["t0"]), "t1": float(b["t1"]), "w": sz[0] if sz else None, "h": sz[1] if sz else None,
                     "focus_x": float(b.get("focus_x", 0.5)), "src": None, "video": None}
+            if b.get("label"):  # source label pill, visible from the beat's first frame (not delayed by the hook)
+                item["label"] = b["label"]
+            if b.get("card"):   # our own graphic card (evidence / number / list / flow) drawn over the picture
+                item["card"] = b["card"]
             if ext == ".mp4":
                 dst = os.path.join(pub, "video", f"beat_{kod[-6:]}_{sc['id']}_{i}.mp4")
                 os.makedirs(os.path.dirname(dst), exist_ok=True)
@@ -185,12 +190,80 @@ def sahne_metninden(props, prod):
     return cues
 
 
+def uretim_ve_sahneler(kod, n, sh, prod, ar, ek):
+    """Returns (production path or None, `--scenes` argument). A Short with a `synth_scene` (hook line + following sentence(s) as ONE
+    scene, see tools/kurul_hook_tts.py) gets its own production file in which the parts are replaced by that scene."""
+    ilk, son = ar
+    ss = sh.get("synth_scene")
+    cut = {int(x) for x in sh.get("cut_scenes") or []}  # scenes of the range left out of this Short (length)
+    if not ss and not cut:
+        return None, f"{ilk}-{son}"
+    ss = ss or {"id": -1, "parts": []}
+    parts = [int(x) for x in ss["parts"]]
+    sid = int(ss["id"])
+    wav_json = os.path.join(ek, "assets", "audio", "scenes", f"scene_{sid:03d}.json")
+    wav = wav_json[:-5] + ".wav"
+    if parts and not (os.path.exists(wav) and os.path.exists(wav_json)):
+        sys.exit(f"HATA: birleşik sahne sesi yok: {wav} (önce tools/kurul_hook_tts.py {kod})")
+    import soundfile as sf
+    hl = sh.get("hook_line") or {}
+    text = " ".join(next((x.get("narration", "") for x in prod["scenes"] if int(x["id"]) == p), hl.get("text", "") if p == int(hl.get("id", -1)) else "") for p in parts)
+    new = None if not parts else {"id": sid, "narration": text, "purpose": "cutaway", "motion": "", "transition": "cut", "media": "photo", "image": None, "video": None,
+           "schematic": None, "ai_prompt": None, "overlays": [], "evidence_tracker": None,
+           "duration_s": round((lambda i: i.frames / i.samplerate)(sf.info(wav)), 3)} if parts else None
+    out, placed = [], not parts
+    for x in prod["scenes"]:
+        if int(x["id"]) in cut:
+            continue
+        if int(x["id"]) in parts:
+            if not placed:
+                out.append(new)
+                placed = True
+            continue
+        out.append(x)
+    if not placed:
+        sys.exit(f"HATA: Short {n}: synth_scene parçaları production.json'da yok: {parts}")
+    path = os.path.join(ek, f"production_short{n}.json")
+    with open(path, "w", encoding="utf-8") as f:
+        json.dump({**prod, "scenes": out}, f, ensure_ascii=False, indent=1)
+    ids = []
+    for x in out:
+        i = int(x["id"])
+        if i == sid or (ilk <= i <= son and i not in cut):
+            ids.append(i)
+    # compact "a-b" ranges
+    rng, k = [], 0
+    while k < len(ids):
+        j = k
+        while j + 1 < len(ids) and ids[j + 1] == ids[j] + 1:
+            j += 1
+        rng.append(f"{ids[k]}-{ids[j]}" if j > k else str(ids[k]))
+        k = j + 1
+    return path, ",".join(rng)
+
+
+def cues_segmentlerden(props, kod):
+    """Caption cues from the per-scene wav/json segment timings (tools/kurul_voice.py / kurul_hook_tts.py): exact for the Short's own timeline."""
+    cues = []
+    d = os.path.join(ROOT, "projects", kod, "assets", "audio", "scenes")
+    for sc in props["scenes"]:
+        jp = os.path.join(d, f"scene_{int(sc['id']):03d}.json")
+        if not os.path.exists(jp):
+            return []
+        for g in oku(jp)["segments"]:
+            cues.append((sc["start_s"] + g["start"], sc["start_s"] + g["end"], g["text"]))
+    return cues
+
+
 def cmd(kod, n, sh, prod, ar, props_only, concurrency, narration_file=None):
     ilk, son = ar
     ek = os.path.join(ROOT, "projects", kod)
     suffix = f"_short{n}"
-    komut_p = [sys.executable, os.path.join(TOOLS, "kurul_render_props.py"), kod, "--scenes", f"{ilk}-{son}",
+    prod_yol, sahne_arg = uretim_ve_sahneler(kod, n, sh, prod, ar, ek)
+    komut_p = [sys.executable, os.path.join(TOOLS, "kurul_render_props.py"), kod, "--scenes", sahne_arg,
                "--suffix", suffix, "--music-fade-in", str(SHORT_FADE_IN), "--music-fade-out", str(SHORT_FADE_OUT)]
+    if prod_yol:
+        komut_p += ["--production", prod_yol]
     if narration_file:
         komut_p += ["--narration-file", narration_file]
     if sh.get("first_backdrop_scene"):  # bright opening frame: this scene's picture sits behind the first scene (kanal/ogrenilenler.md C-a)
@@ -206,10 +279,12 @@ def cmd(kod, n, sh, prod, ar, props_only, concurrency, narration_file=None):
     elif toplam > 50:
         print(f"UYARI: Short {n} {toplam:.1f} sn — 50 sn üstü 'major'; hedef 40-45 sn")
 
-    srt = srt_oku(os.path.join(ROOT, "bolumler", kod, "subtitles_en.srt"))
-    kaynak = props.get("sourceStartS", 0.0)
-    cues = [(t0 - kaynak, t1 - kaynak, m) for t0, t1, m in srt if t1 > kaynak and t0 < kaynak + toplam]
-    kaynak_adi = "subtitles_en.srt"
+    cues, kaynak_adi = cues_segmentlerden(props, kod), "sahne ses segmentleri"
+    if not cues:
+        srt = srt_oku(os.path.join(ROOT, "bolumler", kod, "subtitles_en.srt"))
+        kaynak = props.get("sourceStartS", 0.0)
+        cues = [(t0 - kaynak, t1 - kaynak, m) for t0, t1, m in srt if t1 > kaynak and t0 < kaynak + toplam]
+        kaynak_adi = "subtitles_en.srt"
     if not cues:
         cues, kaynak_adi = sahne_metninden(props, prod), "sahne metni"
     hook = dict(sh.get("hook") or {})
@@ -217,6 +292,9 @@ def cmd(kod, n, sh, prod, ar, props_only, concurrency, narration_file=None):
                   "captions": altyazilar(cues, toplam), "endCard": sh.get("end_card") or "Full episode on the channel",
                   "hookSeconds": 2, "endSeconds": 2})
     gorsel_adimlari_uygula(props, sh, kod, ek)
+    for sc_ in props["scenes"]:  # beats with our own labels/cards replace the episode's overlays of that scene (no double text)
+        if any(b_.get("card") or b_.get("label") for b_ in sc_.get("beats") or []):
+            sc_["overlays"], sc_["evidence_tracker"] = [], None
     # overlays (lower thirds etc.) must not run into the end card
     son_s = toplam - 2.1
     for sc_ in props["scenes"]:
