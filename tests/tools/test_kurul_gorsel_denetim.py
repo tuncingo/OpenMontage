@@ -198,3 +198,32 @@ def test_shorts_min_adim_suresi_anlatiya_bagli():
     gp[1]["duration_s"] = 3.4                                   # kancadan sonraki gerçek fotoğraf en çok 3 sn
     _, h, _ = den.denetle_shorts(sp, AYAR)
     assert any("2.5-3 sn" in x for x in h)
+
+
+def test_shorts_model_etiketi_zorunlu():
+    sp = _kisa()
+    gp = sp["shorts"][0]["gorsel_plan"]
+    gp[2].update({"etiket": "ILLUSTRATION (MODEL OF AN ANCIENT LAKE)", "kaynak_turu": "model"})
+    _, h, _ = den.denetle_shorts(sp, AYAR)
+    assert any("ekran etiketi" in x and "boş" in x for x in h)
+    gp[2]["ekran_etiketi"] = "ILLUSTRATION (MODEL OF AN ANCIENT LAKE)"
+    _, h, _ = den.denetle_shorts(sp, AYAR)
+    assert not any("ekran etiketi" in x for x in h)
+
+
+def test_shorts_kart_tasmasi():
+    sp = _kisa()
+    sp["shorts"][0]["visual_beats"] = [{"scene": 1, "beats": [{"t0": 0, "t1": 3, "card": {"hero": "THOUSANDS", "title": "x"}}]}]
+    _, h, _ = den.denetle_shorts(sp, AYAR)
+    assert not any("taşma" in x for x in h)                     # hero küçülür ve sığar
+    sp["shorts"][0]["visual_beats"][0]["beats"][0]["card"] = {"title": "Supercalifragilisticexpialidocious" * 2}
+    _, h, _ = den.denetle_shorts(sp, AYAR)
+    assert any("taşma" in x for x in h)
+
+
+def test_shorts_real_photo_etiketi_yeni_bolumde_zorunlu():
+    sp = _kisa()
+    _, h, _ = den.denetle_shorts(sp, AYAR, "2026-12-12-yeni")
+    assert any("real_photo_label" in x for x in h)
+    _, h, _ = den.denetle_shorts(sp, AYAR, "2026-12-07-eski")
+    assert not any("real_photo_label" in x for x in h)

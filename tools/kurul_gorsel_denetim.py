@@ -200,7 +200,7 @@ def calistir(klasor: str, kod: str, ayar: dict) -> int:
 UZUN_VIDEO_LINK = "youtube.com/watch?v="
 
 
-def denetle_shorts(sp: dict, ayar: dict):
+def denetle_shorts(sp: dict, ayar: dict, kod: str = ""):
     """shorts_plani.json -> (tablolar, hatalar, uyarilar). Her Short'un `gorsel_plan` adımları bölüm E denetiminden geçer;
     ek olarak: adım süreleri (C-h: 3-5 sn; yalnızca anlatısı <= 3 sn olan sahnelerde tek görsel >= 2.5 sn; açılışın ilk iki adımı 2-3 sn), ilk adım gerçek hareketli klip, 3 sn içinde REAL PHOTO,
     kanca <= 6 kelime, açıklama + sabit yorumda uzun video bağlantısı, AI görsel yok."""
@@ -240,6 +240,26 @@ def denetle_shorts(sp: dict, ayar: dict):
                 hatalar.append(f"Short {n}: adım {g['id']} {d:g} sn < {mn:g} sn")
             if g.get("ai_gorsel"):
                 hatalar.append(f"Short {n}: adım {g['id']} AI görsel; bu plan yapay görsel içermez")
+        # (a) every CGI / model / animation / illustration picture carries an on-screen label (`ekran_etiketi`, a visible pill from frame 0)
+        for g in gp:
+            metin = (str(g.get("kaynak_turu", "")) + " " + str(g.get("etiket", "")) + " " + str(g.get("kaynak", ""))).lower()
+            if g.get("kaynak_turu") in ("model", "cgi", "animasyon", "illustrasyon") or any(k in metin for k in ("model of", "simulated", "artist concept", "artist's concept", "cgi", "animation")) \
+                    or str(g.get("etiket", "")).startswith("ILLUSTRATION") and not str(g.get("etiket", "")).startswith("ILLUSTRATION (our"):
+                if not str(g.get("ekran_etiketi", "")).strip():
+                    hatalar.append(f"Short {n}: adım {g['id']} model/CGI/illüstrasyon ({g.get('asset')}) ama ekran etiketi (ekran_etiketi) boş (zorunlu)")
+                elif "ILLUSTRATION" not in str(g["ekran_etiketi"]).upper() and "REAL FOOTAGE" not in str(g["ekran_etiketi"]).upper():
+                    hatalar.append(f"Short {n}: adım {g['id']} ekran etiketi 'ILLUSTRATION (...)' biçiminde olmalı")
+        # (b) card text must not overflow its box (tools/kurul_kart_olcu.py)
+        import sys as _sys
+        _sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
+        import kurul_kart_olcu
+        for vb in sh.get("visual_beats") or []:
+            for b in vb.get("beats", []):
+                for x in kurul_kart_olcu.kart_kontrol(b["card"]) if b.get("card") else []:
+                    hatalar.append(f"Short {n}: sahne {vb['scene']} kart taşması: {x}")
+        # (c) from episode code 2026-12-12 on, tile photos carry a short readable REAL PHOTO tag
+        if tur_zorunlu(kod) and not sh.get("real_photo_label"):
+            hatalar.append(f"Short {n}: real_photo_label açık değil (2026-12-12 ve sonrası: karo fotoğraflarında okunabilir 'REAL PHOTO' etiketi)")
         ilk, ikinci = gp[0], gp[1] if len(gp) > 1 else {}
         if ilk.get("tur") not in ("capa", "misyon", "gercek_veri") or not str(ilk.get("asset", "")).lower().endswith(".mp4"):
             hatalar.append(f"Short {n}: ilk adım hareketli gerçek klip (.mp4, tür capa/misyon/gercek_veri) olmalı (kanca formülü)")
@@ -279,7 +299,7 @@ def shorts_tablo_md(kod: str, sp: dict, tablolar, hatalar, uyarilar) -> str:
 
 def calistir_shorts(klasor: str, kod: str, ayar: dict) -> int:
     sp = json.load(open(os.path.join(klasor, "shorts_plani.json"), encoding="utf-8"))
-    tablolar, hatalar, uyarilar = denetle_shorts(sp, ayar)
+    tablolar, hatalar, uyarilar = denetle_shorts(sp, ayar, kod)
     with open(os.path.join(klasor, "shorts_gorsel_plan_tablosu.md"), "w", encoding="utf-8") as f:
         f.write(shorts_tablo_md(kod, sp, tablolar, hatalar, uyarilar))
     b = ["## Shorts planı ve görsel denetimi (E)", ""]

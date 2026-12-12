@@ -541,7 +541,8 @@
        "t1": 3.5,
        "focus_x": 0.5,
        "asset": "scene_015.jpg",
-       "credit": "NASA/JPL — PIA07242"
+       "credit": "NASA/JPL — PIA07242",
+       "label": "ILLUSTRATION (ARTIST CONCEPT)"
       },
       {
        "t0": 3.5,
@@ -717,13 +718,15 @@
      "tur": "misyon",
      "kaynak": "NASA/JPL PIA07242 (artist concept)",
      "lisans": "NASA kamu malı",
-     "etiket": "ILLUSTRATION (artist concept)",
+     "etiket": "ILLUSTRATION (ARTIST CONCEPT)",
      "gorsel_olay": [
       "yavaş push-in"
      ],
      "asset": "scene_015.jpg",
      "credit": "NASA/JPL — PIA07242",
-     "sahne_anlati_s": 5.81
+     "sahne_anlati_s": 5.81,
+     "ekran_etiketi": "ILLUSTRATION (ARTIST CONCEPT)",
+     "kaynak_turu": "illustrasyon"
     },
     {
      "id": 6,
@@ -956,7 +959,8 @@
        "t1": 7.5,
        "focus_x": 0.5,
        "asset": "scene_023.jpg",
-       "credit": "NASA/JPL — PIA19080"
+       "credit": "NASA/JPL — PIA19080",
+       "label": "ILLUSTRATION (MODEL OF AN ANCIENT LAKE)"
       }
      ]
     },
@@ -1130,16 +1134,18 @@
      "t0": 16.319,
      "t1": 20.069,
      "duration_s": 3.75,
-     "tur": "gercek_veri",
-     "kaynak": "NASA/JPL PIA19080 (earlier Gale find)",
+     "tur": "misyon",
+     "kaynak": "NASA/JPL PIA19080 (simulated view of an ancient lake in Gale crater; model/illustration)",
      "lisans": "NASA kamu malı",
-     "etiket": "REAL PHOTO (earlier Gale find, not this field)",
+     "etiket": "ILLUSTRATION (MODEL OF AN ANCIENT LAKE)",
      "gorsel_olay": [
       "yavaş push-in"
      ],
      "asset": "scene_023.jpg",
      "credit": "NASA/JPL — PIA19080",
-     "sahne_anlati_s": 6.62
+     "sahne_anlati_s": 6.62,
+     "ekran_etiketi": "ILLUSTRATION (MODEL OF AN ANCIENT LAKE)",
+     "kaynak_turu": "model"
     },
     {
      "id": 7,
@@ -1296,7 +1302,7 @@
        "credit": "NASA/JPL-Caltech/MSSS — PIA26696",
        "card": {
         "title": "FOUR SUSPECTS",
-        "kicker": "OUR DIAGRAM",
+        "kicker": "OUR LIST",
         "lines": [
          "1 · DRYING",
          "2 · TEMPERATURE CYCLING",
@@ -1400,7 +1406,7 @@
        "credit": "NASA/JPL-Caltech/MSSS — PIA26729",
        "card": {
         "title": "NO SUSPECT ELIMINATED",
-        "kicker": "OUR DIAGRAM",
+        "kicker": "OUR LIST",
         "lines": [
          "1 · DRYING",
          "2 · TEMPERATURE CYCLING",
@@ -1471,7 +1477,7 @@
      "tur": "diyagram",
      "kaynak": "NASA/JPL PIA26696",
      "lisans": "NASA kamu malı",
-     "etiket": "ILLUSTRATION (our diagram)",
+     "etiket": "ILLUSTRATION (our list)",
      "gorsel_olay": [
       "yavaş push-in"
      ],
@@ -1593,7 +1599,7 @@
      "tur": "diyagram",
      "kaynak": "NASA/JPL PIA26729 (Curiosity Mastcam polygon field)",
      "lisans": "NASA kamu malı",
-     "etiket": "ILLUSTRATION (our diagram)",
+     "etiket": "ILLUSTRATION (our list)",
      "gorsel_olay": [
       "yavaş push-in"
      ],
@@ -1628,7 +1634,8 @@
     }
    ],
    "end_card": "Full episode on the channel",
-   "cut_scenes": []
+   "cut_scenes": [],
+   "plan_notu": "Kart başlığı 'OUR DIAGRAM' → 'OUR LIST' (düz liste). Yalnızca plan güncellendi; yayınlanan short_4.mp4 eski başlıkla render edildi (yeniden render YOK), sonraki Shorts'ta geçerli."
   },
   {
    "n": 5,
@@ -2030,5 +2037,5 @@
    "cut_scenes": []
   }
  ],
- "notes": "Tile field plan v2 (decisions applied): Shorts 1/5 open with new Kokoro lines (scene ids 101/102) merged with the next scene into one synthetic scene (1003/1057), Short 3 opens with scenes 20+21 merged (1020). Each Short: moving real clip with on-screen label from frame 0, then a 2.5-3 s REAL PHOTO. Labels: 'REAL FOOTAGE · GALE CRATER (NOT THE TILE FIELD)' / 'REAL FOOTAGE · CURIOSITY 2021 (NOT THE TILE FIELD)'. Same photo never twice in a row. Cut: S1 drops scene 7; S3 ends at scene 27; S5 drops scenes 55-56. Our own cards are labelled ILLUSTRATION in the plan table."
+ "notes": "Tile field plan v2 (decisions applied): Shorts 1/5 open with new Kokoro lines (scene ids 101/102) merged with the next scene into one synthetic scene (1003/1057), Short 3 opens with scenes 20+21 merged (1020). Each Short: moving real clip with on-screen label from frame 0, then a 2.5-3 s REAL PHOTO. Labels: 'REAL FOOTAGE · GALE CRATER (NOT THE TILE FIELD)' / 'REAL FOOTAGE · CURIOSITY 2021 (NOT THE TILE FIELD)'. Same photo never twice in a row. Cut: S1 drops scene 7; S3 ends at scene 27; S5 drops scenes 55-56. Our own cards are labelled ILLUSTRATION in the plan table. v3: S2/S3 fixes (number-card auto-fit, labels for model/artist-concept pictures); S4 card kicker OUR LIST (plan only)."
 }

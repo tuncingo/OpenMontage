@@ -141,8 +141,15 @@ def gorsel_adimlari_uygula(props, sh, kod, ek):
             sz = krp.media_size(src)
             item = {"t0": float(b["t0"]), "t1": float(b["t1"]), "w": sz[0] if sz else None, "h": sz[1] if sz else None,
                     "focus_x": float(b.get("focus_x", 0.5)), "src": None, "video": None}
+            if b.get("card"):  # overflow check (tools/kurul_kart_olcu.py): text width + padding <= card width, card inside the safe area
+                import kurul_kart_olcu
+                for hata in kurul_kart_olcu.kart_kontrol(b["card"]):
+                    sys.exit(f"HATA: Short {sh.get('n')} sahne {sc['id']} kart taşması: {hata}")
             if b.get("label"):  # source label pill, visible from the beat's first frame (not delayed by the hook)
                 item["label"] = b["label"]
+            elif sh.get("real_photo_label") and any(g_.get("scene") == spec["scene"] and g_.get("asset") == b["asset"] and str(g_.get("etiket", "")).startswith("REAL PHOTO")
+                                                    for g_ in sh.get("gorsel_plan") or []):  # short readable "REAL PHOTO" tag on tile photos (plans of 2026-12-12 and later)
+                item["label"] = "REAL PHOTO"
             if b.get("card"):   # our own graphic card (evidence / number / list / flow) drawn over the picture
                 item["card"] = b["card"]
             if ext == ".mp4":

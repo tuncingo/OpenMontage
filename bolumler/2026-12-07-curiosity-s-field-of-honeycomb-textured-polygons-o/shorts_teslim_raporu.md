@@ -34,3 +34,24 @@ Etiketler (kare 0'dan itibaren, kanca yazısının altında): "REAL FOOTAGE · G
 
 ## Kontak şeritleri
 `kontak_shorts/short_N_ilk6sn.jpg` (ilk 6 sn, 0.5 sn adım) ve `short_N_tum.jpg` (tüm Short, 3 sn adım).
+
+---
+# v2 — Short 2 ve 3 düzeltmesi (Short 1, 4, 5 yeniden render EDİLMEDİ)
+
+Teslim dalı: `teslim/shorts-08-v2` (`teslim_shorts_08_v2/short_2.mp4`, `short_3.mp4`).
+
+| Short | Süre | Luma ilk kare / ort / p10 | Boyut | SSIM | Uyarılar |
+|---|---|---|---|---|---|
+| 2 | 44.63 sn | 93.3 / 101.3 / 49.9 | 34.6 MB | 0.9847 | E-h: ilk kare 93.3 < 100 (bloklamaz, eşik 52 üstünde); tek ton %56 |
+| 3 | 39.17 sn | 169.0 / 110.5 / 73.6 | 30.3 MB | 0.9857 | E-h: tek ton %59 |
+
+Her biri bir kez render edildi; luma GEÇTİ, 2 geçişli x264 6 Mbps, ilk 6 sn (0.5 sn adım) ve tüm Short (3 sn adım) şeritleri `kontak_shorts/` altında yenilendi.
+
+## Değişiklikler
+1. **Sayı kartı taşması.** "THOUSANDS" 166 px'te ≈1016 px genişlikteydi, kart iç genişliği 772 px. Büyük yazı artık kartın iç genişliğine göre ölçülüp küçültülüyor (THOUSANDS → ~121 px, 734 px; 340 → 200 px, 362 px; BILLIONS → 172 px). `tools/kurul_kart_olcu.py` (Inter ölçümü): metin genişliği + dolgu/kenar <= kart genişliği, kart <= ekran − güvenli kenar (x 60..900, sağda 180 px). Kontrol hem render öncesi (`kurul_shorts.py`, taşarsa hata) hem `gorsel-denetim --shorts` içinde. Short 1'deki "340" kartı kontrol edildi: sığıyor (362 px / 772 px), taşma yok; Short 1 yeniden render edilmedi.
+2. **Short 3 göl modeli** (PIA19080, ~16.3–20.1 sn): "ILLUSTRATION (MODEL OF AN ANCIENT LAKE)" etiketi kare 0'dan itibaren görüntü boyunca. Planda bu görüntü yanlışlıkla "REAL PHOTO (earlier Gale find)" idi; tür/etiket/kaynak düzeltildi. Aynı kuralla Short 2'deki sanatçı çizimi (PIA07242, ~15–18.5 sn) de "ILLUSTRATION (ARTIST CONCEPT)" etiketiyle işaretlendi (daha önce etiketsizdi).
+   **Denetim kuralı:** `gorsel-denetim --shorts`: kaynak türü model/CGI/animasyon/illüstrasyon ise `ekran_etiketi` boş olamaz (hata) ve "ILLUSTRATION (...)" biçiminde olmalı. Kural metni `kanal/ogrenilenler.md` C-h'ye yazıldı. Short 1, 4, 5 planları bu kontrolden geçiyor.
+3. **Short 4 "OUR DIAGRAM" → "OUR LIST"**: yalnızca plan (kart başlıkları + tablo etiketi) güncellendi; short_4.mp4 yeniden render edilmedi, yayındaki video eski başlıkla. Short 5'te de düz liste kartı ("OUR DIAGRAM") var; sizin talimatınızla dokunulmadı, sonraki render'da değiştirilmeli.
+4. **REAL PHOTO etiketi (sonraki Shorts için):** `shorts_plani.json` → `real_photo_label: true` ile `kurul_shorts.py` etiketi "REAL PHOTO" olan fotoğraf adımlarına okunabilir kısa etiket ekler; bölüm kodu >= 2026-12-12 olan planlarda denetim bunu zorunlu tutar. Bölüm 8 muaf; bu render'a eklenmedi.
+
+Testler: 44 geçti (yeni: model etiketi, kart taşması, REAL PHOTO zorunluluğu).

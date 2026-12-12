@@ -43,7 +43,7 @@ Bölüm E denetimi + C-h + kanca formülü. Render yok.
 | 2 | 12 | 2.5-5 | gercek_veri | NASA/JPL msl_4932_mcam_b (Mastcam sol 4932, honeycomb polygon ridges) | NASA kamu malı | REAL PHOTO |
 | 3 | 13 | 5-10 | kanit_karti | NASA/JPL msl_4928_ncam (Navcam sol 4928) | NASA kamu malı | ILLUSTRATION (our evidence card) |
 | 4 | 14 | 10-15 | gercek_veri | NASA/JPL msl_4745_mahli (MAHLI close-up) | NASA kamu malı | REAL PHOTO |
-| 5 | 15 | 15-18.5 | misyon | NASA/JPL PIA07242 (artist concept) | NASA kamu malı | ILLUSTRATION (artist concept) |
+| 5 | 15 | 15-18.5 | misyon | NASA/JPL PIA07242 (artist concept) | NASA kamu malı | ILLUSTRATION (ARTIST CONCEPT) |
 | 6 | 15 | 18.5-22 | gercek_veri | NASA/JPL PIA17361 (ridge, other Gale site) | NASA kamu malı | REAL PHOTO (ridge, other Gale site) |
 | 7 | 16 | 22-25.5 | kanit_karti | NASA/JPL PIA26729 (Curiosity Mastcam polygon field) | NASA kamu malı | ILLUSTRATION (our evidence card) |
 | 8 | 16 | 25.5-29 | gercek_veri | NASA/JPL msl_4932_mcam_b (Mastcam sol 4932, honeycomb polygon ridges) | NASA kamu malı | REAL PHOTO |
@@ -68,7 +68,7 @@ Bölüm E denetimi + C-h + kanca formülü. Render yok.
 | 3 | 1020 | 5.3-10 | diyagram | NASA/JPL PIA26729 (Curiosity Mastcam polygon field) | NASA kamu malı | ILLUSTRATION (our diagram) |
 | 4 | 22 | 10-12.57 | gercek_veri | NASA/JPL PIA21261 (earlier Gale find) | NASA kamu malı | REAL PHOTO (earlier Gale find, not this field) |
 | 5 | 23 | 12.569-16.319 | diyagram | NASA/JPL PIA21262 (earlier Gale find) | NASA kamu malı | ILLUSTRATION (our diagram) |
-| 6 | 23 | 16.319-20.069 | gercek_veri | NASA/JPL PIA19080 (earlier Gale find) | NASA kamu malı | REAL PHOTO (earlier Gale find, not this field) |
+| 6 | 23 | 16.319-20.069 | misyon | NASA/JPL PIA19080 (simulated view of an ancient lake in Gale crater; model/illustration) | NASA kamu malı | ILLUSTRATION (MODEL OF AN ANCIENT LAKE) |
 | 7 | 24 | 20.069-25.069 | kanit_karti | NASA/JPL PIA21263 (earlier Gale mud cracks) | NASA kamu malı | ILLUSTRATION (our evidence card) |
 | 8 | 25 | 25.069-28.269 | gercek_veri | NASA/JPL PIA25915 fig. A (Pontours) | NASA kamu malı | REAL PHOTO (Pontours, Gale) |
 | 9 | 25 | 28.269-31.469 | kanit_karti | NASA/JPL PIA25915 (Pontours) | NASA kamu malı | ILLUSTRATION (our evidence card) |
@@ -88,14 +88,14 @@ Bölüm E denetimi + C-h + kanca formülü. Render yok.
 |---|---|---|---|---|---|---|
 | 1 | 38 | 0-3 | capa | NASA SVS 31343 (Curiosity Mars rover panoramas; PIA26551/PIA26552 zoom-and-pan) | NASA kamu malı | REAL FOOTAGE (GALE CRATER (NOT THE TILE FIELD)) |
 | 2 | 38 | 3-6 | gercek_veri | NASA/JPL PIA26729 (Curiosity Mastcam polygon field) | NASA kamu malı | REAL PHOTO |
-| 3 | 39 | 6-11 | diyagram | NASA/JPL PIA26696 | NASA kamu malı | ILLUSTRATION (our diagram) |
+| 3 | 39 | 6-11 | diyagram | NASA/JPL PIA26696 | NASA kamu malı | ILLUSTRATION (our list) |
 | 4 | 40 | 11-15 | kanit_karti | NASA/JPL PIA17361 (ridge, other Gale site) | NASA kamu malı | ILLUSTRATION (our evidence card) |
 | 5 | 41 | 15-19.7 | gercek_veri | NASA/JPL PIA26637 | NASA kamu malı | REAL PHOTO |
 | 6 | 42 | 19.7-24 | misyon | NASA/JPL PIA15106 (Curiosity's mast camera head) | NASA kamu malı | REAL PHOTO |
 | 7 | 43 | 24-28 | gercek_veri | NASA/JPL msl_4745_mahli (MAHLI close-up) | NASA kamu malı | REAL PHOTO |
 | 8 | 44 | 28-33.1 | kanit_karti | NASA/JPL PIA25915 fig. A (Pontours) | NASA kamu malı | ILLUSTRATION (our evidence card) |
 | 9 | 45 | 33.1-37 | gercek_veri | NASA/JPL PIA21263 (earlier Gale mud cracks) | NASA kamu malı | REAL PHOTO (earlier Gale find, not this field) |
-| 10 | 46 | 37-40 | diyagram | NASA/JPL PIA26729 (Curiosity Mastcam polygon field) | NASA kamu malı | ILLUSTRATION (our diagram) |
+| 10 | 46 | 37-40 | diyagram | NASA/JPL PIA26729 (Curiosity Mastcam polygon field) | NASA kamu malı | ILLUSTRATION (our list) |
 | 11 | 46 | 40-43 | capa | NASA SVS 31343 (Curiosity Mars rover panoramas; PIA26551/PIA26552 zoom-and-pan) | NASA kamu malı | REAL FOOTAGE (GALE CRATER (NOT THE TILE FIELD)) |
 
 ## Short 5 — I Searched: There Is No Paper on These Mars Tiles Yet

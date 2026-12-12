@@ -146,6 +146,23 @@ const BeatLabel: React.FC<{ text: string }> = ({ text }) => (
   </div>
 );
 
+// Card geometry (tools/kurul_kart_olcu.py uses the same constants): inner width = 840 - 2*30 padding - 8 border.
+const CARD_INNER = 840 - 60 - 8; // = SAFE_W - 2*30 - 8 (SAFE_W is declared further down)
+/** Largest hero size (<= 200 px) whose single-line width, letter spacing included, fits the card's inner width (measured with the loaded Inter 300). */
+const heroSize = (text: string): number => {
+  try {
+    const c = document.createElement("canvas").getContext("2d");
+    if (c) {
+      c.font = "300 200px Inter, sans-serif";
+      const w200 = c.measureText(text).width + text.length * -3;
+      if (w200 > 0) return Math.max(60, Math.min(200, Math.floor((200 * CARD_INNER * 0.97) / w200)));
+    }
+  } catch (e) {
+    /* fall through */
+  }
+  return Math.max(60, Math.min(200, Math.floor(CARD_INNER / (text.length * 0.8))));
+};
+
 /** Our own graphic card (evidence / number / list / flow): labelled as our illustration by the plan; drawn above the captions. */
 const BeatCard: React.FC<{ card: NonNullable<NonNullable<EpisodeScene["beats"]>[number]["card"]> }> = ({ card }) => {
   const frame = useCurrentFrame();
@@ -154,7 +171,7 @@ const BeatCard: React.FC<{ card: NonNullable<NonNullable<EpisodeScene["beats"]>[
     <div style={{ position: "absolute", left: SAFE_L, width: SAFE_W, top: 650, opacity: a, transform: `translateY(${(1 - a) * 24}px)`, fontFamily: "Inter, sans-serif" }}>
       <div style={{ padding: "22px 30px 24px", borderRadius: 14, background: "rgba(8,12,24,0.86)", borderLeft: `8px solid ${TEAL}`, boxShadow: "0 4px 26px rgba(0,0,0,0.5)" }}>
         {card.kicker ? <div style={{ fontWeight: 600, fontSize: 30, letterSpacing: 6, color: TEAL, textTransform: "uppercase", marginBottom: 10 }}>{card.kicker}</div> : null}
-        {card.hero ? <div style={{ fontWeight: 300, fontSize: Math.min(200, Math.floor(SAFE_W / (card.hero.length * 0.56))), lineHeight: 1.0, color: ICE, letterSpacing: -3, whiteSpace: "nowrap" }}>{card.hero}</div> : null}
+        {card.hero ? <div style={{ fontWeight: 300, fontSize: heroSize(card.hero), lineHeight: 1.0, color: ICE, letterSpacing: -3, whiteSpace: "nowrap", overflow: "hidden" }}>{card.hero}</div> : null}
         <div style={{ fontWeight: 600, fontSize: card.hero ? 44 : 52, lineHeight: 1.15, color: "#FFFFFF", marginTop: card.hero ? 8 : 0 }}>{card.title}</div>
         {card.lines && card.lines.length ? (
           <div style={{ marginTop: 14, display: "flex", flexDirection: "column", gap: 6 }}>
