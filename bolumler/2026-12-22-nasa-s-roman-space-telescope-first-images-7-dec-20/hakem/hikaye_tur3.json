@@ -1,0 +1,73 @@
+{
+  "score": 7,
+  "verdict": "revise",
+  "summary": "Açılış güçlü, ikinci kanca yerinde ve geçiş/mikromercek diyagramı çok iyi kurulmuş. Ancak ortadaki galeri bölümü ana sorudan kopuyor, 'değişenlere bak' sözü tam ödenmiyor, merak sorusu cevabı verildikten sonra soruluyor ve final genel bir cümleyle sönüyor.",
+  "issues": [
+    {
+      "severity": "major",
+      "quote": "Six more to go. Watch for the ones that change.",
+      "problem": "En büyük izleyici kaybı noktası. 'Altı tane daha var' cümlesi izleyiciye bir liste başladığını söylüyor ve ana soru (yıldızların arasında ne saklı) Carina, Orion, Büyük Macellan ve koronagraf boyunca askıda kalıyor. 'Değişenlere bak' sözü de ödenmiyor: hiçbir ilk görüntü aranan gizli nesnelerdeki bir değişimi göstermiyor. 'It moves' diye sunulan şey bir teknoloji testi animasyonu.",
+      "fix": "Replace with a promise the gallery actually keeps and that ties to the central question, e.g. 'Six more first looks. Each shows what Roman can catch in one visit, and what a single visit misses.' Then end each gallery block with one short line on what stays hidden in a still. Tighten Carina and Orion to two or three sentences each, and tell the viewer the coronagraph clip is a side test before saying it moves."
+    },
+    {
+      "severity": "major",
+      "quote": "To catch them, you have to watch the sky change. So here is the one question for today. What is hiding among all those stars, and how will we ever find it?",
+      "problem": "'Nasıl bulacağız' sorusunun cevabı bir cümle önce verilmiş (göğün değişimini izleyerek), bu yüzden merak boşluğu kapanmış oluyor. 'So here is the one question for today' de ders gibi duyuluyor ve ikinci kancanın hızını kesiyor.",
+      "fix": "Keep the stakes but withhold the method: 'A single picture will not give them away. So what is hiding among all those stars? And what would it take to make something invisible show itself?' Delete 'So here is the one question for today' and move 'watch the sky change' to the Fornax or survey bridge."
+    },
+    {
+      "severity": "major",
+      "quote": "When it does, most changes may turn out to be ordinary, but a few may point to something new.",
+      "problem": "Bölümün son içerik cümlesi iki 'may' ile her videoya uyabilecek genel bir söze dönüşüyor. Açılıştaki görüntüye ve saklı dünyalara geri dönmüyor, bu yüzden abone çağrısından önce enerji düşüyor.",
+      "fix": "End on a concrete callback using only facts already in the script, e.g. 'When it does, Roman will look at slices of this crowd every twelve minutes. Somewhere in there, one ordinary star may briefly brighten, because a world with no sun passed in front of it.'"
+    },
+    {
+      "severity": "minor",
+      "quote": "This is a mosaic, stitched together from twenty-eight separate fields of view.",
+      "problem": "Kancadan hemen sonra, yaklaşık birinci dakikada mozaik, piksel, tarih ve uzaklık diye dört kuru veri art arda geliyor. İlk ciddi düşüş riski burada.",
+      "fix": "Cut the October-dates sentence or move it to the description, and lead the block with what the viewer sees (the orange core and the hidden black hole) before the mosaic and pixel numbers."
+    },
+    {
+      "severity": "minor",
+      "quote": "Most of this light is infrared, which your eyes cannot see, with some red added.",
+      "problem": "Uzman olmayan biri için karışık: 'ışığa kırmızı eklenmiş' gibi anlaşılıyor. Ardından gelen 'But why build a telescope...' sorusu da bu cümleye bağlanmıyor.",
+      "fix": "'Your eyes could not see most of this. Roman recorded mainly infrared light, plus a little red, and each filter was then given a visible color.' Start the next question without 'But': 'So why build a telescope that takes in this much at once?'"
+    },
+    {
+      "severity": "minor",
+      "quote": "Those wide views will also be used to study dark energy, but that is another story.",
+      "problem": "'O başka hikaye' izleyiciye önemli bir şeyin atlandığını hissettiriyor ve Hubble karşılaştırmasının güçlü finalini zayıflatıyor.",
+      "fix": "Drop 'but that is another story', or move the dark energy mention to before the Hubble numbers so the paragraph ends on 'fifty times as much sky'."
+    },
+    {
+      "severity": "minor",
+      "quote": "So how do you catch things that only show up in time?",
+      "problem": "Galeriden ana mekanizmaya geçen kilit soru belirsiz: 'show up in time' dinlerken 'zamanında gelmek' gibi anlaşılabilir.",
+      "fix": "'So how do you catch something that only shows itself by changing?'"
+    },
+    {
+      "severity": "minor",
+      "quote": "About the galactic center, she puts it this way. We have some photos, but not many movies of this region.",
+      "problem": "Seslendirmede tırnak duyulmadığı için 'We' kanalın sözü sanılabilir. Unvan cümlesi de uzun.",
+      "fix": "'Jessica Lu, a Berkeley astronomer who helps lead the Roman Science Collaboration, says of this region: astronomers have some photos of it, but not many movies.' If kept verbatim, show the quote on screen with her name."
+    },
+    {
+      "severity": "minor",
+      "quote": "And she says Roman may be able to detect them for the first time.",
+      "problem": "Kancada vaat edilen gizli kara delikler üç cümlede geçiliyor ve nasıl görülebilecekleri mikromercek diyagramına bağlanmıyor. Hemen ardından durum raporuna atlanıyor.",
+      "fix": "Keep the sentence and add one link back to the diagram, without claiming this is how Roman will detect that particular cluster: 'Remember, in microlensing the object doing the bending does not need to shine at all.'"
+    },
+    {
+      "severity": "minor",
+      "quote": "We have the first looks. None of them announces a new planet, or a new result on dark energy.",
+      "problem": "Finalden önce 'ne yok' listesi ve güncelleme tarihi enerjiyi düşürüyor. İzleyici videonun bittiğini düşünüp çıkabilir.",
+      "fix": "Compress the status block to two sentences (no new planet yet; Roman has arrived about a million miles out and full science is due by January first) and drop the December eleventh date from narration."
+    },
+    {
+      "severity": "minor",
+      "quote": "This is the central bar of the Large Magellanic Cloud, a neighboring galaxy.",
+      "problem": "Bu noktadan Fornax A sonuna kadar görseller koyu (Büyük Macellan, Abell, koronagraf, Fornax). Art arda koyu ve tekdüze bir bölüm, galerinin kayıp riskini artırıyor.",
+      "fix": "In the scene plan, alternate these four with bright material (scale card, Roman and Hubble comparison, tight crops of bright nebulae, narrated-tour moves) with a change at least every six seconds, and never hold a full dark frame."
+    }
+  ]
+}

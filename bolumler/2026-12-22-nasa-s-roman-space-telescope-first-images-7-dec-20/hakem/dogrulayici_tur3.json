@@ -1,0 +1,56 @@
+{
+  "score": 7.5,
+  "verdict": "revise",
+  "summary": "Sayılar, tarihler ve görev bilgileri kontrol edilen NASA sayfalarıyla uyuşuyor; kritik hata yok. Yayımdan önce iki sorun düzeltilmeli: Lu'nun 'olmalı' dediği kara delik kümesi kesin gerçek gibi aktarılıyor ve Büyük Macellan yayımındaki gerçek Roman değişen yıldız videosu yokmuş izlenimi veriliyor.",
+  "claims": {"verified": 58, "disputed": 2, "unsupported": 1},
+  "issues": [
+    {
+      "severity": "major",
+      "quote": "Lu says there are smaller black holes right around it, hundreds or maybe even thousands of them.",
+      "problem": "Kaynakta Lu 'there should be a big clump of smaller black holes, hundreds or maybe even thousands of them' diyor. Bu bir beklenti; senaryo ise onu doğrulanmış bir varlık gibi aktarıyor ve kesinlik düzeyini yükseltiyor. Hemen ardından gelen 'may be able to detect them' cümlesiyle de çelişiyor.",
+      "fix": "\"Lu says there should be a big clump of smaller black holes right around it, hundreds or maybe even thousands of them. [S1]\""
+    },
+    {
+      "severity": "major",
+      "quote": "A single still image cannot show that change; you need repeated looks. [...] Even so, it is a reading of one stretch of time. The next first look is different. It moves.",
+      "problem": "S5 sayfasında Roman'ın Büyük Macellan çubuğunu tekrar tekrar görüntüleyerek yakaladığı yanıp sönen değişen yıldız videosu var ('By repeatedly imaging the bar... caught multiple variable stars winking'). Senaryo, tekrarlı bakışın henüz yapılmadığı ve hareket eden tek ilk görüntünün koronagraf olduğu izlenimini veriyor. 'It is a reading of one stretch of time' cümlesi de neye işaret ettiği belirsiz ve anlamsız. Araştırma notları bu videoyu atlamış.",
+      "fix": "Replace with: \"Roman imaged this bar repeatedly, and NASA released a short clip of one of those stars winking. [S5]\" (show that clip on screen, credited as on the S5 page after checking it). Delete \"Even so, it is a reading of one stretch of time.\" and change \"The next first look is different. It moves.\" to \"The next first look is a movie of a very different kind.\""
+    },
+    {
+      "severity": "minor",
+      "quote": "Far beyond it lies a galaxy cluster called Abell thirty-one twenty-eight",
+      "problem": "'Beyond it' ifadesi kümenin gökyüzünde Büyük Macellan'ın arkasında olduğu izlenimini veriyor. İki hedef farklı yönlerde.",
+      "fix": "\"Much farther away, in a different patch of sky, lies a galaxy cluster called Abell thirty-one twenty-eight\""
+    },
+    {
+      "severity": "minor",
+      "quote": "Intervening dust reddens some stars and shows up as dark patches across the crowd. [S1]",
+      "problem": "S1 'reddened by intervening dust' ve 'patches of dust lit up by newborn stars' diyor; 'dark patches' ifadesi S1'de yok. S2'de ise merkezi boydan boya geçen kahverengi bir toz bandından söz ediliyor.",
+      "fix": "\"Intervening dust reddens some stars, and a wispy brown band of dust spans the center. [S1] [S2]\""
+    },
+    {
+      "severity": "minor",
+      "quote": "The orange glow marks the core of the Milky Way. [S1] It is not the black hole; that stays hidden inside. [S1]",
+      "problem": "Bilimsel olarak doğru. Ancak S1'in bir cümlesi kara deliğin görüntüde 'fiery orange' parladığı biçiminde okunabiliyor. Turuncu bölgeyi galaksinin kalbi olarak açıkça tanımlayan sayfa S2.",
+      "fix": "Cite [S2] on the first sentence: \"The orange glow marks the heart of our galaxy. [S2]\""
+    },
+    {
+      "severity": "minor",
+      "quote": "For one patch of sky, Hubble had to aim four hundred and thirty-two separate times. [S9] Roman could cover it by aiming just twice.",
+      "problem": "Kaynak 'roughly the same area' diyor; 'yaklaşık' kaydı düşmüş.",
+      "fix": "\"Roman could cover roughly the same area by aiming just twice.\""
+    },
+    {
+      "severity": "minor",
+      "quote": "Most of this light is infrared, which your eyes cannot see, with some red added. [S2]",
+      "problem": "'With some red added' ifadesi görüntüye kırmızı renk eklenmiş gibi anlaşılıyor. Kastedilen, görünür kırmızı ışık filtresinin (F062) de kullanılmış olması.",
+      "fix": "\"Roman recorded some visible red light here, but most of its filters capture infrared, which your eyes cannot see. [S2]\""
+    },
+    {
+      "severity": "minor",
+      "quote": "When it does, most changes may turn out to be ordinary, but a few may point to something new.",
+      "problem": "Kaynağa bağlı olmayan bir öngörü. 'May' ile yumuşatılmış olsa da notlarda desteği yok.",
+      "fix": "Tie it to the sourced microlensing point: \"When it does, a brightening could come from an ordinary star, or from something far stranger. [S1]\""
+    }
+  ]
+}

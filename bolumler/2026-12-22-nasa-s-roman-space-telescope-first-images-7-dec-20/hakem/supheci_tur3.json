@@ -1,0 +1,55 @@
+{
+  "score": 8.2,
+  "verdict": "pass",
+  "summary": "Metin ölçülü ve dürüst: tahminler ile gözlemler çoğunlukla ayrılıyor, mikromercekte sıradan yıldız seçeneği açıkça veriliyor ve abartılı dil yok. Kritik veya büyük sorun bulmadım; kalanlar birkaç cümlelik kesinlik, bağlam ve kaynak izi düzeltmeleri.",
+  "issues": [
+    {
+      "severity": "minor",
+      "quote": "The next first look is different. It moves.",
+      "problem": "Bölüm boyunca 'hareket' gökyüzünün zamanla değişmesi anlamında kullanılıyor. Buradaki film ise yıldızın değişimini değil, aletin yıldız ışığını bastırmasını gösteriyor (NASA sayfası bunu 'Starlight Cancellation Animation' olarak adlandırıyor). İzleyici bunu değişen bir gök cismi sanabilir.",
+      "fix": "Add one clause: \"It moves, but the star is not what changes. You are watching the instrument cancel the star's light.\" Label it on screen as an animation processed from real data."
+    },
+    {
+      "severity": "minor",
+      "quote": "Lu says there are smaller black holes right around it, hundreds or maybe even thousands of them.",
+      "problem": "Doğrudan sayılmamış bir topluluk, bir bilim insanının ağzından var olan bir gerçek gibi aktarılıyor. Kanıtın türü (beklenti mi, gözlem mi) söylenmiyor; bir sonraki cümledeki 'for the first time' bunu yalnızca dolaylı olarak sezdiriyor.",
+      "fix": "\"Lu says there should be smaller black holes right around it, hundreds or maybe even thousands. That is an expectation, not a count.\" Check the full quote on the S1 page first so that 'should be' does not misstate her."
+    },
+    {
+      "severity": "minor",
+      "quote": "NASA expects the method to turn up more than a thousand planets.",
+      "problem": "Geçiş tahmini için 'forecast, not a count' deniyor ama bu sayı için denmiyor. Araştırma notuna göre NASA'nın başka bir sayfası aynı yöntem için yaklaşık 2.500 veriyor; tahminin belirsizliği izleyiciye aktarılmıyor.",
+      "fix": "\"NASA expects the method to turn up more than a thousand planets, and that too is a forecast.\""
+    },
+    {
+      "severity": "minor",
+      "quote": "Roman's view holds more than ten million orange-toned stars, and some of them blink and change over time.",
+      "problem": "Araştırma notu yalnızca '10 milyondan fazla turuncu yıldız' ifadesini ve 'oddball stars blinking' başlığını belgeliyor. Değişen yıldızların bu turuncu yıldızlar arasında olduğu notta doğrulanmıyor; 'some of them' iki ayrı bilgiyi birleştiriyor olabilir.",
+      "fix": "Verify against S5. If the release does not link the two groups, write: \"Roman's view holds more than ten million orange-toned stars. This galaxy also has stars that blink and change over time.\""
+    },
+    {
+      "severity": "minor",
+      "quote": "Planets, starless worlds and lone black holes may all be there, in numbers nobody knows yet.",
+      "problem": "'Lone black holes' kapanışta ilk kez geçiyor; gövdede yalnızca merkezdeki kara delik topluluğu anlatıldı. İkisi farklı nüfuslar. Ayrıca Hubble'ın 2022'de mikromercekle tek başına bir kara delik için kanıt sunduğu artık anılmadığından, yöntem tamamen Roman'a özgü sanılabilir.",
+      "fix": "Either write \"smaller black holes\" here, or add in the microlensing section: \"Hubble has already used this effect to study one likely lone black hole.\" Cite the Hubble release and keep 'likely', because a second team allowed for a neutron star."
+    },
+    {
+      "severity": "minor",
+      "quote": "In five years, NASA says, Roman will cover more than fifty times as much sky as Hubble did in thirty.",
+      "problem": "Karşılaştırma yalnızca Roman'ın üstün olduğu ölçüyle (alan) yapılıyor ve üç ayrı sayıyla pekiştiriliyor. Araştırma notundaki 'Roman, Hubble veya Webb'in yerini almaz' uyarısı metne girmemiş; bu, tek taraflı bir izlenim bırakıyor.",
+      "fix": "Add one short sentence: \"That does not make Roman a replacement for Hubble or Webb. It does a different job: looking wide.\""
+    },
+    {
+      "severity": "minor",
+      "quote": "When it does, most changes may turn out to be ordinary, but a few may point to something new.",
+      "problem": "Kaynaksız ve belirsiz bir tahmin. 'Something new' yeni fizik gibi de okunabilir; bölümün dikkatli tonunun sonunda gereksiz bir ima bırakıyor.",
+      "fix": "\"When it does, each flicker will have to be checked. Some may be ordinary stars. Some may be worlds or black holes we could not see before.\""
+    },
+    {
+      "severity": "minor",
+      "quote": "Intervening dust reddens some stars and shows up as dark patches across the crowd.",
+      "problem": "Bu cümle ile kırmızı ışık/filtre cümlesi ve gezegen oluşum modelleri cümlesi research.md içinde alıntıyla belgelenmemiş. Muhtemelen doğrular, ancak 'hiçbir iddia kaynaksız kalmasın' kuralı açısından notlardan izlenemiyor.",
+      "fix": "Add the exact supporting quotes from S1, S2 and S11 to research.md for the dust, filter and planet-formation-model sentences. No script change is needed if they match."
+    }
+  ]
+}

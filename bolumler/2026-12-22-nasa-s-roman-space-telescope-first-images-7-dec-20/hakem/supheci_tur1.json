@@ -1,0 +1,61 @@
+{
+  "score": 7,
+  "verdict": "revise",
+  "summary": "Dürüst ve ölçülü bir taslak: tahminler tahmin olarak söyleniyor, abartı dili yok. Ancak ilk görüntüdeki yıldızlarla ileride izlenecek alan aynıymış gibi sunuluyor, 'ilk kez' iddiasının kapsamı bulanık, sinyallerin yanlış yorumlanma ihtimali hiç anılmıyor ve bir uzmanın kurumu doğrulanmalı.",
+  "issues": [
+    {
+      "severity": "major",
+      "quote": "When the same stars start to flicker, how will astronomers tell a planet from a black hole?",
+      "problem": "İzleyici, 300 milyon yıldızın tamamının 12 dakikada bir izleneceğini sanır. Kaynak yalnızca galaksi merkezinin 'dilimlerinden' (slices) söz ediyor; research.md de mozaik ile taramanın aynı alan ve aynı sayım olmadığını açıkça uyarıyor. Bölümün ana gerilimi (fotoğraf ve film) bu karışıklığa dayanıyor.",
+      "fix": "In the bulge survey section add: \"It will not re-film this whole mosaic. It will watch selected slices of the galaxy's center.\" Change the closing line to: \"When stars in those fields start to flicker, how will astronomers tell a planet from a black hole?\""
+    },
+    {
+      "severity": "major",
+      "quote": "The same trick could work on lone black holes. NASA says there may be hundreds or even thousands of black holes around the giant one at the center, and that Roman may be able to detect them for the first time.",
+      "problem": "İki ayrı konu birleşiyor: galaksideki yalnız kara delikler ve merkezdeki dev kara deliğin çevresindeki topluluk. 'İlk kez' ifadesi, yalnız bir kara deliğin mikromercekleme ile hiç bulunmadığı izlenimini veriyor. Bildiğim kadarıyla 2022'de Hubble verisiyle böyle bir aday/tespit yayımlandı (OGLE-2011-BLG-0462); bu bilgi research.md'de yok, araştırmacı doğrulamalı.",
+      "fix": "Limit the claim to the source's population: \"Around the giant black hole at the center, NASA says there may be hundreds or even thousands of smaller ones, and Roman may be able to detect that group for the first time.\" Have the researcher check the 2022 Hubble microlensing result (OGLE-2011-BLG-0462) and, if a NASA page confirms it, add one sentence saying that an isolated black hole has been reported this way before."
+    },
+    {
+      "severity": "major",
+      "quote": "It is looking for tiny changes.",
+      "problem": "Alternatif açıklamalar eksik. Bir yıldızın parlaklığı kendi değişkenliği, birbirini örten çift yıldızlar veya kalabalık alanda karışan ışık yüzünden de değişebilir. Senaryo her sönmeyi gezegene, her parlamayı gizli cisme bağlıyor gibi duruyor; 100.000 gezegen tahmini de bu yüzden fazla kesin algılanıyor.",
+      "fix": "After the transit forecast add one caveat, sourced by the researcher: \"And not every dip is a planet. Stars can vary on their own, and pairs of stars can mimic the signal, so each candidate has to be checked.\""
+    },
+    {
+      "severity": "major",
+      "quote": "Jessica Lu, a NASA scientist, said this about the galactic center.",
+      "problem": "Kurum bilgisi şüpheli: bildiğim kadarıyla Jessica Lu, UC Berkeley'de astronomi profesörü, NASA çalışanı değil. research.md 'NASA's scientist' diyor ama unvanı kaynaktan alıntılamıyor. Ayrıca research.md, alıntıların canlı sayfayla karşılaştırılması gerektiğini söylüyor.",
+      "fix": "Check the title and both quotes on the live S1 page and use the affiliation printed there. Until then say \"astronomer Jessica Lu, quoted in NASA's release\". Mark the spoken quote clearly, e.g. \"In her words: ...\""
+    },
+    {
+      "severity": "minor",
+      "quote": "So can Roman ever block out a star's glare and look right beside it?",
+      "problem": "Kara delik bölümünden koronografa bu geçiş, koronografın kalabalık merkezdeki gizli cisimleri bulmaya yarayacağını ima ediyor. Oysa koronograf, yakın yıldızların çevresine yönelik ayrı bir teknoloji denemesi.",
+      "fix": "Replace with: \"Roman is also testing a completely different way to find planets, around stars much closer to us.\""
+    },
+    {
+      "severity": "minor",
+      "quote": "As of December twenty-second, it is still being checked out, and NASA expects full science operations to begin by January first.",
+      "problem": "S14 11 Aralık tarihli; 22 Aralık'taki durumu doğrudan kanıtlamaz. Video 1 Ocak'tan sonra izlendiğinde cümle eskimiş olur.",
+      "fix": "\"In its December eleventh update, NASA said full science operations would begin by January first, twenty twenty-seven.\" Recheck the status on publication day."
+    },
+    {
+      "severity": "minor",
+      "quote": "Those are sharp, wide, still pictures.",
+      "problem": "Açılışta ilk görüntünün odak hassas ayarlanmadan çekildiği söyleniyor; burada niteleme yapılmadan 'keskin' denmesi çelişki gibi duyuluyor.",
+      "fix": "\"Those are wide, detailed, still pictures.\""
+    },
+    {
+      "severity": "minor",
+      "quote": "Astronomers do not yet know why it has had so many.",
+      "problem": "Dört olay çok küçük bir örneklem; şans ihtimali anılmadığı için arkasında mutlaka özel bir neden varmış gibi duyuluyor.",
+      "fix": "\"Astronomers do not yet know why it has had so many, and four events is a small number to draw conclusions from.\""
+    },
+    {
+      "severity": "minor",
+      "quote": "where massive stars reshape everything around them.",
+      "problem": "'Everything' gereksiz bir mutlaklık.",
+      "fix": "\"where massive stars reshape the gas and dust around them.\" Confirm the wording against S3."
+    }
+  ]
+}

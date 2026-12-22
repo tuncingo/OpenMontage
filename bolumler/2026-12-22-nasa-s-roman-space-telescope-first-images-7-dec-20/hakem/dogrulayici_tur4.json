@@ -1,0 +1,32 @@
+{
+  "score": 9,
+  "verdict": "pass",
+  "summary": "Ana sayılar, tarihler, isimler ve görev durumu kaynaklarla uyuşuyor; kritik veya büyük bir hata bulunmadı. Yalnızca birkaç küçük ifade ve atıf hassasiyeti kaldı.",
+  "claims": {"verified": 68, "disputed": 0, "unsupported": 2},
+  "issues": [
+    {
+      "severity": "minor",
+      "quote": "Roman recorded some visible red light here, but most of its filters capture infrared, which your eyes cannot see. [S2]",
+      "problem": "S2 filtre adlarını (F062, F106, F158, F184, F213) ve renk atamasını veriyor, ancak dalga boylarını vermiyor; 'görünür kırmızı ışık' ifadesi atıf yapılan sayfada yazmıyor. Ayrıca F062 geniş bir filtre (yaklaşık 0,48-0,76 mikrometre), yalnızca kırmızıyı kapsamıyor ve görselde mavi kanala atanmış.",
+      "fix": "Say: \"Roman recorded some visible light here, but most of its filters capture infrared, which your eyes cannot see.\" Add a NASA Wide Field Instrument filter page as a second citation for the wavelengths."
+    },
+    {
+      "severity": "minor",
+      "quote": "Roman's view holds more than ten million orange-toned stars. [S5]",
+      "problem": "Bültenin ilk cümlesi 'tangerine stars' diyor, ancak S5 görsel sayfasının betimlemesi yıldızların çoğunu hardal/sarı ve mavi, turuncu olanları ise 'birkaç' olarak anlatıyor. İzleyici ekranda on milyon turuncu yıldız görmeyecek.",
+      "fix": "Say: \"Roman's view holds more than ten million stars.\""
+    },
+    {
+      "severity": "minor",
+      "quote": "How common rogue planets are is still an open matter. [S11]",
+      "problem": "S11 başıboş gezegenlerin 'muhtemelen en yaygın gezegen türü' olduğunu ve bağlı gezegenlere oranının yaklaşık altıya bir olduğu tahminini veriyor; 'açık konu' ifadesi sayfada doğrudan yazmıyor, bizim çıkarımımız.",
+      "fix": "Say: \"How common rogue planets really are still rests on estimates. [S11]\""
+    },
+    {
+      "severity": "minor",
+      "quote": "Yapım notu: Büyük Macellan klibi research.md görsel listesinde yok; S5 sayfasından dosyası, kredisi ve cümlesi doğrulanıp eklenmeli",
+      "problem": "Bu yapım notu güncel değil: research.md A8 bölümünde klibin dosyası, kredisi ve cümlesi artık yer alıyor (izlenmediği ve video sayfasında kredi satırı olmadığı notuyla). Seslendirme metnini etkilemiyor.",
+      "fix": "Replace the note with: \"LMC clip is listed in research.md A8; watch it before use, check burned-in text, mute audio, and use the release credit.\""
+    }
+  ]
+}

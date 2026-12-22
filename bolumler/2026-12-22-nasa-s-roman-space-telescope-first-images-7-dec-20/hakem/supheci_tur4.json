@@ -1,0 +1,31 @@
+{
+  "score": 8.2,
+  "verdict": "pass",
+  "summary": "Tahminler tahmin olarak, tek çalışma tek çalışma olarak veriliyor; abartı dili yok ve bilinmeyenler açıkça söyleniyor. Kalan sorunlar küçük: parlamanın yıldızın kendisinden de gelebileceği söylenmiyor, 'film başlamadı' ifadesinin kapsamı ve kaynağı eksik, yöntemin Roman'dan önce de kullanıldığı belirtilmiyor.",
+  "issues": [
+    {
+      "severity": "minor",
+      "quote": "Somewhere in them, one star may briefly brighten. It could be an ordinary star passing in front of it. Or it could be a world with no sun, showing itself at last.",
+      "problem": "Eksik alternatif açıklama: Bölüm, Büyük Macellan klibinde yıldızların kendiliğinden parlayıp söndüğünü gösteriyor, ama finalde ve mikromercek bölümünde parlamanın yalnızca öne geçen bir cisimden geldiği izlenimi veriliyor. İzleyici her parlamayı mercek olayı sanabilir.",
+      "fix": "Add the intrinsic-variability option, using the LMC evidence already in the script. For example: \"Somewhere in them, one star may briefly brighten. It could be the star itself changing, like the ones we saw blinking. It could be an ordinary star passing in front of it. Or it could be a world with no sun, showing itself at last. [S1] [S5] [S11]\""
+    },
+    {
+      "severity": "minor",
+      "quote": "As of late December twenty twenty-six, the movie has not started.",
+      "problem": "Cümlede kaynak yok. Dayanağı, 11 Aralık tarihli 'tam bilim çalışmaları 1 Ocak 2027'ye kadar başlayacak' bilgisinden yapılan bir çıkarım. Hangi film olduğu da belirtilmiyor; Roman Büyük Macellan'da tekrarlı gözlem yaptığı için cümle klip bölümüyle çelişiyor gibi duyulabilir. Yayın Ocak ayına kalırsa bilgi eskir.",
+      "fix": "Scope it and cite it: \"As of NASA's December eleventh update, full science operations, and with them this long watch on the galaxy's center, were still ahead. [S14]\" Re-check the status on the Roman blog on publication day."
+    },
+    {
+      "severity": "minor",
+      "quote": "So the line does the opposite. It rises, then falls. This is called microlensing.",
+      "problem": "Kanıtın geçmişi verilmiyor: mikromercek Roman ile başlayan denenmemiş bir yöntem gibi duyuluyor. Oysa araştırma notlarında Hubble'ın 2022'de bu etkiyle tek başına dolaşan bir cismi incelediği, ikinci bir ekibin ise cismin nötron yıldızı da olabileceğini söylediği yazıyor. Bu örnek hem yöntemin sınandığını hem de cismin türünü belirlemenin zorluğunu gösterirdi.",
+      "fix": "Optional sentence, citing the Hubble release of 10 June 2022 as a new source: \"The method is not new. Hubble used it to weigh one dark, drifting object, which one team called a black hole and another said could be a neutron star.\""
+    },
+    {
+      "severity": "minor",
+      "quote": "And she says Roman may be able to detect them for the first time.",
+      "problem": "İddia tek bir bilim insanının beklentisi ve doğru biçimde ona atfedilmiş. Ancak kümenin henüz gözlenmediği açıkça söylenmiyor; 'hundreds or maybe even thousands' ifadesi ölçülmüş bir sayı gibi akılda kalabilir.",
+      "fix": "Add a short status line after it: \"For now that is an expectation, not a detection.\""
+    }
+  ]
+}

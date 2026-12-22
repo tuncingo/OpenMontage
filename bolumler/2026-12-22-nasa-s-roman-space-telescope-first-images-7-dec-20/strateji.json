@@ -1,0 +1,141 @@
+{
+  "status": "ÖNERİ: açılış, başlık ve kapak seçimi Tunç onaylayana kadar kesin değildir; onaydan önce senaryo final sayılmaz.",
+  "channel_promise": "Subscribe for one real space mystery every week: NASA pictures, the evidence, and what's still unknown.",
+  "opening_candidates": [
+    {
+      "id": "A",
+      "recommended": true,
+      "line": "More than three hundred million stars are packed into this one image.",
+      "score": 9,
+      "visual": "Galaktik merkez mozaiği (STScI-01M91239P2E7R443PXVB8R7Y3H). Kare 0: mavi üst bölgeyle turuncu çekirdeğin birleştiği parlak, yıldız dolu yakın kırpım; 0-6 sn geri çekilerek mozaiğin tamamı, pürüzlü siyah kenar kırpılmış.",
+      "script_change": "Yalnızca ilk cümle değişir. İkinci cümle aynen kalır; 'it' doğrudan 'image' sözcüğüne bağlanır.",
+      "reason": "Rakam ilk sözcüklerde duyuluyor, görselde ne söyleniyorsa o var, değişiklik en küçük. Eksi: tek başına gizem taşımıyor; gerilimi 4. cümle ve ikinci kanca getiriyor."
+    },
+    {
+      "id": "B",
+      "line": "A monster black hole is hiding in this picture, and you cannot see it.",
+      "score": 8,
+      "visual": "Aynı mozaiğin turuncu çekirdek kırpımı, yavaş yaklaşma (ok veya daire yok; kara deliğin yeri işaretlenmez).",
+      "script_change": "İkinci cümle: 'NASA's new Roman Space Telescope captured this view in under a day.' ('it' kara deliğe bağlanacağı için zorunlu). Üçüncü cümle: 'And Roman took it before its focus was even precisely tuned, with more than three hundred million stars in it.' Dördüncü cümle: 'It looks toward the heart of our own galaxy.'",
+      "reason": "Merak en yüksek olan bu; S1'deki 'monster black hole lurking unseen' ifadesine dayanıyor. Eksi: 300 milyon rakamı geriye düşüyor, kara delik görseli yok, turuncu kırpım tek ton riski taşıyor ve bazı izleyiciler kara delik görüntüsü bekleyebilir."
+    },
+    {
+      "id": "C",
+      "line": "Before its focus was precisely tuned, this telescope caught three hundred million stars.",
+      "score": 6.5,
+      "visual": "Galaktik merkez tam mozaik üzerinde hızlı yakınlaşma (temiz sürümü varsa NASA tur videosu, sessiz).",
+      "script_change": "İkinci cümle: 'NASA's new Roman Space Telescope needed less than a day.' Üçüncü cümle silinir.",
+      "reason": "'Daha ayar bitmeden' çelişkisi ilgi çekici ve S1'de var. Eksi: cümle yan cümleyle başladığı için yavaş; keskin görünen görüntüde odak vurgusu ilk anda anlaşılmaz."
+    }
+  ],
+  "titles": [
+    "NASA Captured 300M Stars",
+    "300M Stars Hide Something",
+    "Starless Worlds May Hide"
+  ],
+  "title_candidates": [
+    {
+      "title": "NASA Captured 300M Stars",
+      "recommended": true,
+      "score": 8.5,
+      "reason": "Dört kelime, eylem fiili, kurum adı ve doğrulanmış rakam (kaynakta 'over 300 million'). Önerilen kapakla aynı şeyi tekrar etmiyor: başlık rakamı, kapak gerilimi veriyor. Eksi: haber videolarıyla aynı dil, arama kalabalık."
+    },
+    {
+      "title": "300M Stars Hide Something",
+      "score": 8,
+      "reason": "Rakam ve gerilim birlikte; görünmeyen merkez kara deliği nedeniyle doğru. Eksi: 'Something' belirsiz ve önerilen kapakla 'hide' tekrarı oluyor; NASA adı yok."
+    },
+    {
+      "title": "Starless Worlds May Hide",
+      "score": 6.5,
+      "reason": "Özgün açı ve 'may' ile dürüst (S11). Eksi: görüntüden ve NASA'dan kopuk, nerede saklandıkları belli değil; bölümün yalnızca bir kısmını anlatıyor."
+    }
+  ],
+  "recommended_title": "NASA Captured 300M Stars",
+  "thumbnail": {
+    "headline": "SOMETHING HIDES HERE",
+    "concept": "Galaktik merkez mozaiğinden (STScI-01M91239P2E7R443PXVB8R7Y3H) parlak kırpım: üstte mavi-gri yıldız alanı, ortada turuncu çekirdek, koyu toz şeridi. Tam parlaklık, karartma yok. Yazı BÜYÜK HARF, üç satır; yalnızca yazı kutusunun arkasında yumuşak gölge. SOMETHING ve HERE beyaz, HIDES turuncu (#FF6A00). Ok, daire, sahte kara delik yok. Kredi: NASA, STScI, Caltech/IPAC.",
+    "image_prompt": "Not for AI generation. Upload the real Roman mosaic STScI-01M91239P2E7R443PXVB8R7Y3H. 16:9 crop with the blue-grey star field at the top, the orange galactic core slightly right of center and a dark dust lane, black jagged borders removed, full brightness, grade at most +15 percent, empty left third for the headline, no added objects, no text in image."
+  },
+  "cover_concepts": [
+    {
+      "type": "mystery",
+      "recommended": true,
+      "headline": "SOMETHING HIDES HERE",
+      "image_id": "STScI-01M91239P2E7R443PXVB8R7Y3H",
+      "score": 9,
+      "idea": "Galaktik merkez, parlak kırpım. Merkez kara deliği görüntüde görünmüyor (S1), yani iddia doğru; kara deliğin görüldüğünü veya bulunduğunu ima etmiyor. Kanalın en çok izlenen 'SOMETHING PUSHED IT' kalıbına yakın ve videonun ilk karesiyle uyumlu. Eksi: turuncu ağırlığı artarsa tek ton görünür, mavi üst bölge kadrajda kalmalı."
+    },
+    {
+      "type": "number",
+      "headline": "CAPTURED IN 9 HOURS",
+      "image_id": "STScI-01M9127D0NP9VQR3GVYXKY7AYM",
+      "score": 7,
+      "idea": "Carina (setin en parlak ve renkli görüntüsü). 9 saat yalnızca bu mini mozaik için NASA'nın verdiği süre (S3). Tıklanma görseli güçlü. Eksi: 9 saatin neden etkileyici olduğu kapakta anlaşılmıyor ve 300 milyon yıldızlık ana konu Carina'ya ait değil; bu yüzden o rakam bu görsele yazılmaz."
+    },
+    {
+      "type": "clean",
+      "headline": "ROMAN SEES ORION",
+      "image_id": "STScI-01M912197P56F57W76FA1F75HH",
+      "score": 5.5,
+      "idea": "Orion'un parlak mavi-beyaz çekirdeğine yakın kırpım, tek konu. Tamamen doğru (S4), tanıdık isim. Eksi: gerilim yok, Orion videoda kısa geçiyor ve dış bölgeler koyu olduğu için sıkı kırpım gerekiyor."
+    }
+  ],
+  "pinned_comment": "Roman will watch for stars that change: which would you most want it to catch first, a world with no star or a black hole nobody has picked out, and why?\nSources and image credits are in the description.\nSubscribe for one real space mystery every week: NASA pictures, the evidence, and what's still unknown.",
+  "description": "NASA's Roman Space Telescope released its first images, including a mosaic of the Milky Way's center with over 300 million stars, stitched from 28 views.\nWhat can a single picture not show? Planets, starless worlds and unseen black holes may be in there.\n\nSubscribe for one real space mystery every week: NASA pictures, the evidence, and what's still unknown.\n\nCHAPTERS\n00:00 What the picture does not show\n00:53 The center of the Milky Way\n02:06 Roman and Hubble\n03:08 Carina and Orion\n03:47 Blinking stars and a distant cluster\n04:41 Blocking a star's glare\n05:22 Fornax A\n05:54 Watching the galactic center\n07:05 Transits\n07:44 Microlensing\n08:31 Rogue planets\n09:05 Black holes near the center\n09:29 Where the mission stands\n10:00 The open question\n\nIMAGE CREDITS\nMilky Way center, Carina Nebula Complex, Orion Nebula, Large Magellanic Cloud, Fornax A: NASA, STScI, Caltech/IPAC\nAbell 3128: NASA, Caltech/IPAC, STScI\nBeta Carinae coronagraph animation (processed data): NASA, JPL, Caltech/IPAC, STScI; Image Processing: Garreth Ruane (JPL), Joon Seo (JPL)\nLarge Magellanic Cloud variable star animation: NASA, STScI, Caltech/IPAC; Image Processing: Alyssa Pagan (STScI), Joseph DePasquale (STScI), Robert Hurt (Caltech/IPAC), Dario Fadda (STScI), Maxime Rizzo (NASA Goddard)\nColors are assigned to infrared and red filters.\n\nSOURCES\nhttps://science.nasa.gov/missions/roman-space-telescope/nasas-roman-reveals-milky-way-heart-home-of-monster-black-hole/\nhttps://science.nasa.gov/asset/roman/galactic-center/\nhttps://science.nasa.gov/missions/roman-space-telescope/nasas-roman-sees-stellar-melting-pot-in-carina-nebula-complex/\nhttps://science.nasa.gov/missions/roman-space-telescope/nasas-roman-image-of-orion-nebula-showcases-widespread-star-birth\nhttps://science.nasa.gov/missions/roman-space-telescope/nasas-roman-captures-oddball-stars-blinking-in-large-magellanic-cloud/\nhttps://science.nasa.gov/missions/roman-space-telescope/in-single-new-image-nasas-roman-captures-galaxy-in-flux\nhttps://science.nasa.gov/missions/roman-space-telescope/nasas-roman-reveals-cosmic-confetti-sprinkled-in-distant-galaxy-cluster/\nhttps://science.nasa.gov/missions/roman-space-telescope/nasas-roman-successfully-masks-glare-of-nearby-star-beta-carinae\nhttps://science.nasa.gov/roman-and-hubble/\nhttps://science.nasa.gov/mission/roman-space-telescope/dark-energy/\nhttps://science.nasa.gov/mission/roman-space-telescope/rogue-planets/\nhttps://www.jpl.nasa.gov/news/nasa-releases-first-images-from-nancy-grace-roman-space-telescope/\nhttps://science.nasa.gov/mission/roman-space-telescope/exoplanets/\nhttps://science.nasa.gov/blogs/roman/2026/12/11/nasas-roman-completes-orbital-insertion-burn-arrives-at-l2\nhttps://science.nasa.gov/asset/roman/roman-cancels-out-beta-carinaes-light/\nhttps://science.nasa.gov/universe/exoplanets/roman-telescope-predicted-to-find-100000-transiting-planets/\nhttps://science.nasa.gov/mission/roman-space-telescope/first-images/\nhttps://science.nasa.gov/mission/roman-space-telescope/core-community-surveys/",
+  "tags": [
+    "Roman Space Telescope",
+    "Nancy Grace Roman",
+    "NASA Roman first images",
+    "Milky Way center",
+    "galactic center",
+    "300 million stars",
+    "rogue planets",
+    "microlensing",
+    "exoplanets",
+    "black holes",
+    "Carina Nebula",
+    "Orion Nebula",
+    "Hubble vs Roman",
+    "NASA",
+    "space documentary"
+  ],
+  "chapters": [
+    {"time_estimate": "00:00", "title": "What the picture does not show"},
+    {"time_estimate": "00:53", "title": "The center of the Milky Way"},
+    {"time_estimate": "02:06", "title": "Roman and Hubble"},
+    {"time_estimate": "03:08", "title": "Carina and Orion"},
+    {"time_estimate": "03:47", "title": "Blinking stars and a distant cluster"},
+    {"time_estimate": "04:41", "title": "Blocking a star's glare"},
+    {"time_estimate": "05:22", "title": "Fornax A"},
+    {"time_estimate": "05:54", "title": "Watching the galactic center"},
+    {"time_estimate": "07:05", "title": "Transits"},
+    {"time_estimate": "07:44", "title": "Microlensing"},
+    {"time_estimate": "08:31", "title": "Rogue planets"},
+    {"time_estimate": "09:05", "title": "Black holes near the center"},
+    {"time_estimate": "09:29", "title": "Where the mission stands"},
+    {"time_estimate": "10:00", "title": "The open question"}
+  ],
+  "originality": {
+    "score": 6.5,
+    "risk": "medium",
+    "similar_to": [
+      "The First Images From NASA's Roman Telescope Are More Incredible Than Expected (YouTube)",
+      "NASA's Newest Telescope Just Took a 10-Billion-Pixel Photo (YouTube)",
+      "NASA's New Telescope Just Saw 300 Million Stars in 1 image (YouTube Short)",
+      "NASA New Telescope Just Looked Into the Heart of Our Galaxy (YouTube)"
+    ],
+    "notes": "Konu tekrarı: kanal/onceki_bolumler.md içinde Roman bölümü yok (dosya eski; bolumler/ klasörü ayrıca listelenemedi). Konu YouTube'da kalabalık: aramada en az on Roman ilk görüntü videosu çıktı (yalnız başlıklar görüldü, videolar izlenmedi). Ayrışan yan: tek soru (yıldızların arasında ne saklı), tek gerilim (tek resim ile film), tahmin ile sonuç ayrımı, adım adım transit ve mikromercek diyagramları. Demonetizasyon (tekrarlayan/şablon içerik) riski: yalnızca NASA görüntüsü üstüne bülten okuma gibi görünürse yükselir; kendi diyagramlarımız, Roman-Hubble ölçek karşılaştırması ve 'henüz bilinmeyenler' bölümü bunu azaltır. Yedi görüntü turu liste hissi verebilir. NASA videolarındaki ses ve üçüncü taraf müzik kesilmeli (telif talebi riski). NASA logosu kapakta kullanılmamalı ve NASA onayı ima edilmemeli."
+  },
+  "publish_schedule": {
+    "main": "Salı 29 Aralık 2026, 22:00 TR (14:00 ET, 11:00 PT, 19:00 UK)",
+    "shorts": [
+      "Short 1: Çarşamba 30 Aralık, 20:00 TR (12:00 ET, 09:00 PT, 17:00 UK)",
+      "Short 2: Cumartesi 2 Ocak 2027, 20:00 TR (12:00 ET, 09:00 PT, 17:00 UK)",
+      "Short 3: Salı 5 Ocak, 22:00 TR (14:00 ET, 11:00 PT, 19:00 UK)",
+      "Short 4: Perşembe 7 Ocak, 22:00 TR (14:00 ET, 11:00 PT, 19:00 UK)"
+    ],
+    "note": "UTC farkları: TR +3, ET -5, PT -8, UK +0. Saatler genel uygulamaya dayalı varsayımdır, kanal verisiyle ölçülmedi."
+  },
+  "posting_notes": "ONAY BEKLİYOR: önerim açılış A, başlık 'NASA Captured 300M Stars', kapak 'SOMETHING HIDES HERE' (galaktik merkez).\n\nZAMANLAMA: Ana video 29 Aralık Salı 22:00 TR = 14:00 ET = 11:00 PT = 19:00 UK (TR UTC+3, ET UTC-5, PT UTC-8, UK UTC+0). YouTube Studio'dan zamanla. 24-25 Aralık (Noel) ile 31 Aralık-1 Ocak'tan kaçın. Bu saatler varsayımdır; kanalda veri birikince Analytics > Kitle > 'İzleyicileriniz ne zaman YouTube'da' ve ülke dağılımıyla değiştir.\n\nYAYINDAN ÖNCE: (1) Roman blogunu kontrol et. Tam bilim operasyonları 1 Ocak'a kadar başlayacak; video 1 Ocak'tan sonraya kalırsa 'As of late December' ve 'the movie has not started' cümleleri yeniden doğrulanmalı. (2) STScI telif sayfasını ve Büyük Macellan klibinin kredisini canlı sayfada aç. (3) Açıklamadaki kredi listesini son credits.txt ile karşılaştır: Hubble veya Webb karşılaştırma görseli (ESA/CSA koşullu), SVS animasyonu (NASA's Goddard Space Flight Center/CI Lab), simülasyon, ara plan ve müzik kullanılırsa kredi satırları eklenmeden yayınlama; kullanılmayan görselin kredisini sil. (4) YouTube açıklama sınırı 5000 karakter; yayin aracı credits.txt'yi ekleyince sınırı kontrol et. (5) AI görsel kullanılırsa 'AI NOTES' bölümü ekle ve 'altered or synthetic content' ayarını Yes yap; şu an planda AI yok. (6) Bölüm zamanları tahmindir; render sonrası güncelle.\n\nSABİTLENMİŞ YORUM (İngilizce): pinned_comment alanını aynen yapıştır.\n\nSHORTS FİKİRLERİ (zamanlar tahmini, kesimler sahne planından sonra kesinleşir): (1) 00:00-00:45, kanca '300M stars, what hides?'; parlak galaktik merkez. (2) 07:44-08:30 ile başlayan mikromercek ve yıldızsız gezegen anlatımı, 55 sn altında; kanca 'A planet with no star'. (3) 02:06-02:50 Roman-Hubble: '432 pointings versus 2', yaklaşık 10. sn'de ölçek karşılaştırması. (4) 09:05-09:30 kara delik beklentisi çok kısa kalırsa yerine 04:41-05:22 koronagraf; koyu görsel olduğu için ilk karede parlak Carina arka planı gerekir.\n\nSHORTS TAKVİMİ: 30 Aralık 20:00 TR (12:00 ET); 2 Ocak 20:00 TR (12:00 ET); 5 Ocak 22:00 TR (14:00 ET); 7 Ocak 22:00 TR (14:00 ET)."
+}

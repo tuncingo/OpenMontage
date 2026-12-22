@@ -1,0 +1,56 @@
+{
+  "score": 6,
+  "verdict": "revise",
+  "summary": "Sayıların ve görev bilgilerinin büyük çoğunluğu NASA kaynaklarıyla doğrulandı, ancak koronagraf yüzdesi bir fazla 'nine' ile yanlış okunuyor. İki söz de yanlış biçimde NASA'ya atfedilmiş ve bir yorum cümlesi kaynakta yok; bunlar düzeltilmeden yayımlanmamalı.",
+  "claims": {"verified": 52, "disputed": 3, "unsupported": 1},
+  "issues": [
+    {
+      "severity": "critical",
+      "quote": "it blocked more than ninety-nine point nine nine nine nine nine percent of the starlight. [S8]",
+      "problem": "Metinde ondalıktan sonra beş tane 'nine' var (%99,99999). NASA ise 'more than 99.9999%' diyor, yani ondalıktan sonra dört dokuz. Bu, geçen ışık miktarında on kat fark demek.",
+      "fix": "Write 'more than ninety-nine point nine nine nine nine percent' (exactly four nines after 'point'), and make sure the on-screen number animation reads 99.9999%."
+    },
+    {
+      "severity": "major",
+      "quote": "NASA has called microlensing the only technique for identifying those. [S17]",
+      "problem": "Bu cümle NASA'nın kurumsal ifadesi değil. S17 sayfasında STScI'den Kailash Sahu'nun alıntısı olarak geçiyor.",
+      "fix": "'In a NASA release, astronomer Kailash Sahu of the Space Telescope Science Institute called microlensing the only technique available for identifying isolated black holes. [S17]'"
+    },
+    {
+      "severity": "major",
+      "quote": "NASA's release says Roman may be able to detect them for the first time. [S1]",
+      "problem": "S1'de 'Roman may be able to detect them for the first time' sözü Jessica Lu'nun alıntısı; bültenin kendi iddiası değil. Senaryo onun beklentisini NASA'ya atfediyor (Lu NASA bilim insanı da değil).",
+      "fix": "'And she says Roman may be able to detect them for the first time. [S1]'"
+    },
+    {
+      "severity": "major",
+      "quote": "Astronomers do not yet know why it has had so many, though four is still a small number. [S6]",
+      "problem": "'though four is still a small number' S6'da yok. Kaynak tersine bunu 'record' olarak sunuyor ve Samanyolu'nda bu tür süpernovanın yalnızca 100-200 yılda bir beklendiğini söylüyor.",
+      "fix": "Delete the clause: 'Astronomers do not yet know why it has had so many. [S6]' Optionally add the sourced comparison: 'Our own galaxy is estimated to see one of this kind only every one hundred to two hundred years. [S6]'"
+    },
+    {
+      "severity": "minor",
+      "quote": "A still picture catches each one at a single instant.",
+      "problem": "Yanıltıcı bir basitleştirme. Görüntü uzun pozlamaların birleşimi ve S5'e göre Roman bölgeyi tekrar tekrar gözleyerek değişen yıldızları yakalamış bile.",
+      "fix": "Replace with: 'A single still image cannot show that change; you need repeated looks.'"
+    },
+    {
+      "severity": "minor",
+      "quote": "Each one raises the same issue. There is what a picture can show, and what it cannot settle.",
+      "problem": "Yedi görüntünün her birinde bu gösterilmiyor; Carina ve Orion bölümlerinde açık kalan hiçbir şey söylenmiyor. Cümle fazla genelleyici.",
+      "fix": "'Together they show what a picture can reveal, and where it has to stop.'"
+    },
+    {
+      "severity": "minor",
+      "quote": "black holes that give off no light. [S1] [S11]",
+      "problem": "Atıf zayıf: S11 başıboş gezegenler sayfası; yalnız ve ışık vermeyen kara delikler bilgisini asıl destekleyen S17.",
+      "fix": "Cite [S11] after the rogue planets and add [S17] for the isolated black holes."
+    },
+    {
+      "severity": "minor",
+      "quote": "Dark lanes of dust cut across the crowd of stars. [S1]",
+      "problem": "S1 araya giren tozdan ve yıldız oluşum bölgesindeki toz şeridinden söz ediyor; 'görüntüyü boydan kesen karanlık toz şeritleri' ifadesi metinde bu şekilde geçmiyor (görsel betimleme).",
+      "fix": "'Intervening dust reddens some stars and shows up as dark patches across the crowd. [S1]' or keep the sentence as a visual description and cite the image page [S2]."
+    }
+  ]
+}

@@ -1,0 +1,67 @@
+{
+  "score": 7,
+  "verdict": "revise",
+  "summary": "Açılış ve ikinci kanca güçlü, dört adımlı tek diyagram mekanizması da çok iyi. Ancak ortadaki yaklaşık üç dakikalık görüntü kataloğu ana soruyu bırakıyor ve asıl karşılık çok geç geliyor; kapanış da aynı fotoğraf/film fikrini üst üste tekrarlıyor.",
+  "issues": [
+    {
+      "severity": "major",
+      "quote": "NASA released seven first looks. [S12] Each one raises the same issue. There is what a picture can show, and what it cannot settle.",
+      "problem": "En büyük izleyici kaybı burada başlar. Verilen söz tutulmuyor: Carina, Orion ve Abell bölümlerinde 'neyi çözemediği' hiç söylenmiyor, her biri uzaklık ve süre listesi. 45. saniyede sorulan soru (yıldızların arasında ne saklı) yaklaşık üç-dört dakika boyunca askıda kalıyor. 'Next is Orion, only about fifteen hundred light-years from us.' cümlesinde izleyici bunun bir katalog olduğunu anlayıp çıkar.",
+      "fix": "Cut the gallery to about half its length and tie every stop to time with one closing line each, using only sourced facts (LMC stars that blink, Fornax A explosions, the coronagraph as a movie). For Carina, Orion and Abell, merge them into one fast run of two sentences each. Replace 'Each one raises the same issue' with a concrete promise such as: 'Six more first looks. Watch for the ones that change.' Aim to start the transit diagram at least a minute earlier."
+    },
+    {
+      "severity": "major",
+      "quote": "NASA says that printed at magazine resolution, it would be about fifteen feet tall and fifteen feet across. [S4]",
+      "problem": "Bölüm sonlarının çoğu açık soru bırakmadan kapanıyor (kanal kuralı B). Bu cümle, 'These first images do not answer that.', spektrum cümlesi ve 'This is a technology test...' izleyiciye kalması için neden vermeyen kapanışlar.",
+      "fix": "End each block with a short open loop that the next block answers. Example after Orion: 'So far, every one of these is a single moment. The next one has stars that will not hold still.' After the coronagraph: 'The next galaxy keeps blowing up, and nobody yet knows why it does it so often.' Keep the Fornax A claim within S6."
+    },
+    {
+      "severity": "major",
+      "quote": "The photograph has more than three hundred million stars. The movie has not started yet.",
+      "problem": "Kapanış tekrara düşüyor. 'We do not yet have the movie', Lu'nun 'photos but not many movies' alıntısı, 'something one picture cannot give, which is time' ve bu cümle aynı fikri dört kez söylüyor. 'So what is hiding' paragrafı yeni bir şey eklemiyor; izleyici cevabı aldığını hissedip abone çağrısından önce çıkar.",
+      "fix": "Merge the last two paragraphs into one of three or four sentences and say the photo/movie line only once there. For example: 'So what is hiding in there? Planets, starless worlds, lone black holes. How many, nobody knows yet. But when the movie starts, one small rise in one star's light could be the first sign.' Then go straight to the subscribe line. Cut 'We have the photograph. We do not yet have the movie.' or let Lu's quote carry that beat alone."
+    },
+    {
+      "severity": "major",
+      "quote": "Pointed at the star Beta Carinae, it blocked more than",
+      "problem": "Yüzde, sesli okumada 'nine nine nine...' dizisine dönüşüyor; uzman olmayan dinleyici hiçbir şey anlamaz. Ayrıca satırda noktadan sonraki 'nine' sayısı kaynaktaki 99.9999% değerinden (noktadan sonra dört tane) fazla okunuyor. Elle sayılmalı; fazlaysa bu bir sayı hatasıdır.",
+      "fix": "Replace with: 'it blocked all but less than one millionth of the starlight.' This is the same as more than 99.9999 percent, is easy to hear, and can be shown on screen as a number animation reading 99.9999%."
+    },
+    {
+      "severity": "minor",
+      "quote": "Wide views like that will also help study dark energy. NASA says it makes up about sixty-eight percent of the universe's total contents, yet we still don't know much about it. [S10] These first images do not answer that.",
+      "problem": "Tek soru ve tek gerilimden sapan, hemen 'cevap yok' diye kapanan bir yan yol. Büyük bir merak açıp aynı anda kapatıyor.",
+      "fix": "Shrink to one sentence inside the 'why build it' block, such as 'Those wide views will also be used to study dark energy, but that is another story.' Or cut it."
+    },
+    {
+      "severity": "minor",
+      "quote": "That glow is not the black hole itself. The black hole sits at the very center, and you cannot see it here. [S1]",
+      "problem": "Kara deliğin görünmediği ilk üç paragrafta üç kez söyleniyor. Ardından gelen 'NASA also points out... And it spots...' cümleleri liste gibi akıyor ve 'it' belirsiz. 'The center it looks toward' ifadesi de kulakta takılıyor.",
+      "fix": "Use: 'The orange glow marks the core of the Milky Way. It is not the black hole; that stays hidden inside.' Then: 'Dark lanes of dust cut across the stars. In places, new stars are forming, and one streak is likely a jet from a young one.' Change the earlier line to 'That center is about twenty-six thousand light-years from us.'"
+    },
+    {
+      "severity": "minor",
+      "quote": "This image is mostly infrared light, plus some red, and the colors were assigned to Roman's filters. [S2]",
+      "problem": "Uzman olmayan biri için bulanık: 'renkler filtrelere atandı' ne demek anlaşılmıyor.",
+      "fix": "'Most of this light is infrared, which your eyes cannot see. So each filter was given a color we can see.'"
+    },
+    {
+      "severity": "minor",
+      "quote": "But NASA noted before launch that astronomers typically have to confirm such planets with follow-up observations. [S16] And because many of Roman's targets are distant and faint, scientists will often have to lean on the mission's own large data set to check them. [S16]",
+      "problem": "Resmi ve uzun iki cümle, adım adım kurulan diyagramın ortasında tempoyu düşürüyor.",
+      "fix": "'A repeating dip is strong evidence, not proof. Such planets usually need a second check. And since many of these stars are faint, that check may often have to come from Roman's own data.'"
+    },
+    {
+      "severity": "minor",
+      "quote": "She is talking about the galactic center, and in her words, we have some photos but not many movies of this region. [S1]",
+      "problem": "Sesli okumada tırnak duyulmuyor; 'we have' anlatıcının sözü gibi işitiliyor. Uzun unvan cümlesinden sonra asıl söz zayıf kalıyor.",
+      "fix": "Put the quote in its own sentence: 'About the galactic center, she puts it this way. We have some photos, but not many movies of this region.' Keep the pause before the quote and show it as on-screen text."
+    },
+    {
+      "severity": "minor",
+      "quote": "This is the central bar of the Large Magellanic Cloud, a neighboring galaxy only about ten percent the size of the Milky Way. [S5]",
+      "problem": "Büyük Macellan Bulutu, Abell 3128, koronagraf ve Fornax A art arda gelen koyu veya düz görseller. Orta bölüm görsel olarak da sönebilir.",
+      "fix": "Note for the director: alternate these four with bright material (Carina or Orion crops, a narrated-tour zoom, a number or scale animation), use tight crops only, and change the picture at least every six seconds."
+    }
+  ]
+}

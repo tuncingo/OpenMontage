@@ -1,0 +1,759 @@
+{
+  "history": [
+    {
+      "round": 1,
+      "avg": 6.67,
+      "min": 6.5,
+      "critical": 1,
+      "decision": "revise",
+      "reviews": [
+        {
+          "role": "dogrulayici",
+          "name": "Doğrulayıcı",
+          "score": 6.5,
+          "verdict": "revise",
+          "summary": "Sayıların ve tarihlerin büyük çoğunluğu kaynaklarla uyuşuyor. Ancak Jessica Lu yanlışlıkla 'NASA bilim insanı' olarak tanıtılmış (kritik) ve kara delik bölümü ile gezegen belirsizliği kaynağın söylediğinin ötesine geçiyor.",
+          "claims": {
+            "verified": 50,
+            "disputed": 4,
+            "unsupported": 1
+          },
+          "issues": [
+            {
+              "severity": "critical",
+              "quote": "Jessica Lu, a NASA scientist, said this about the galactic center.",
+              "problem": "Yanlış bilgi. S1 sayfası Jessica Lu'yu UC Berkeley'de astronomi profesörü ve Roman Science Collaboration eş sözcüsü olarak tanıtıyor, NASA bilim insanı olarak değil. research.md içindeki 'NASA's scientist Jessica Lu' ifadesi de hatalı.",
+              "fix": "Replace with: \"Jessica Lu, an astronomy professor at UC Berkeley and a co-spokesperson of the Roman Science Collaboration, said this about the galactic center.\" Correct the same line in research.md and check any on-screen lower-third or description text."
+            },
+            {
+              "severity": "major",
+              "quote": "The same trick could work on lone black holes. NASA says there may be hundreds or even thousands of black holes around the giant one at the center, and that Roman may be able to detect them for the first time.",
+              "problem": "İki ayrı şey birleştirilmiş. 'Yüzlerce, belki binlerce' küme NASA'nın kendi ifadesi değil, S1'de Jessica Lu'nun alıntısı. Bunlar merkezdeki dev kara deliğin çevresindeki kara delikler; yalnız (izole) kara delikler olarak sunulmuyor. S1 bunların mikromercekleme ile bulunacağını söylemiyor; tespit, görüntülerin filme dönüştürülmesine ve titreşmeye bağlanıyor. 'Aynı yöntem' çıkarımı kaynakta yok.",
+              "fix": "Split the two claims: \"Roman's repeated views could also reveal isolated black holes. [S2] And Jessica Lu says there should be a clump of smaller black holes, hundreds or maybe even thousands, around the giant one at the center. NASA's release says Roman may be able to detect them for the first time, by stitching many images into a movie. [S1]\" If microlensing is kept for lone black holes, say only that a black hole can act as the lensing object [S1], and do not tie it to the central clump."
+            },
+            {
+              "severity": "major",
+              "quote": "How they form, and how common they really are, are still open questions. [S11]",
+              "problem": "S11 bunların 'açık soru' olduğunu söylemiyor. Tersine, araştırmalara göre en yaygın gezegen türü olduklarını (yaklaşık altıya bir) belirtiyor. Sayfa yalnızca Roman'ın gezegen oluşumuna dair rakip modelleri daraltmaya yardım edeceğini yazıyor.",
+              "fix": "Replace with what the page supports: \"NASA says studying them will help narrow down competing models of how planets form.\" [S11] If abundance is mentioned, label the six-to-one figure as a research estimate, not a Roman result."
+            },
+            {
+              "severity": "minor",
+              "quote": "Over its five-year primary mission, Roman is set to spend four hundred and thirty-eight days on this survey.",
+              "problem": "'This survey' hangi taramayı kastettiği belli değil. Senaryoda galaktik merkez taraması daha önce hiç tanıtılmamış. İzleyici bunu dark energy taramalarıyla karıştırabilir.",
+              "fix": "Say: \"...on a survey of the galaxy's crowded center, called the Galactic Bulge Time-Domain Survey.\""
+            },
+            {
+              "severity": "minor",
+              "quote": "NASA says that for roughly the same area, Hubble needed four hundred and thirty-two pointings, while Roman covers it with just two.",
+              "problem": "'Aynı alan'ın neye göre aynı olduğu belirsiz. Kaynak 'Roman could cover with just two' diyor; 'covers' yapılmış bir gözlem izlenimi veriyor. Sayı Hubble'ın Wide Field Camera 3 kamerasına ait bir animasyon altyazısından.",
+              "fix": "\"NASA gives one example: an area that took Hubble four hundred and thirty-two pointings, Roman could cover with just two.\" [S9]"
+            },
+            {
+              "severity": "minor",
+              "quote": "Roman sees infrared light, and the colors here were assigned to its filters.",
+              "problem": "Roman yalnızca kızılötesini görmüyor. S9'a göre görünür ışığı da kapsıyor; bu görüntüdeki F062 filtresi görünür kırmızı bölgede.",
+              "fix": "\"This image is mostly infrared light, plus some red, and the colors were assigned to Roman's filters.\" [S2]"
+            },
+            {
+              "severity": "minor",
+              "quote": "The blue disc you see is leftover starlight, not a planet. [S8]",
+              "problem": "S8 haber metninde mavi diskten veya artık yıldız ışığından söz edilmiyor. 'Leftover starlight after removal by coronagraph' ifadesi asset sayfasında geçiyor. Mavi renk görsel gözleme dayanıyor.",
+              "fix": "Add the asset page https://science.nasa.gov/asset/roman/roman-cancels-out-beta-carinaes-light/ as a source and cite it for this sentence."
+            },
+            {
+              "severity": "minor",
+              "quote": "how will astronomers tell a planet from a black hole?",
+              "problem": "Soru, ayırt etme yöntemi bilinmiyormuş izlenimi verebilir. Kaynaklarda bunun açık bir bilimsel sorun olduğuna dair bir ifade yok.",
+              "fix": "Reframe without implying the method is unknown: \"When the same stars start to flicker, which signals will turn out to be planets, and which black holes?\""
+            }
+          ]
+        },
+        {
+          "role": "supheci",
+          "name": "Şüpheci Hakem",
+          "score": 7.0,
+          "verdict": "revise",
+          "summary": "Dürüst ve ölçülü bir taslak: tahminler tahmin olarak söyleniyor, abartı dili yok. Ancak ilk görüntüdeki yıldızlarla ileride izlenecek alan aynıymış gibi sunuluyor, 'ilk kez' iddiasının kapsamı bulanık, sinyallerin yanlış yorumlanma ihtimali hiç anılmıyor ve bir uzmanın kurumu doğrulanmalı.",
+          "issues": [
+            {
+              "severity": "major",
+              "quote": "When the same stars start to flicker, how will astronomers tell a planet from a black hole?",
+              "problem": "İzleyici, 300 milyon yıldızın tamamının 12 dakikada bir izleneceğini sanır. Kaynak yalnızca galaksi merkezinin 'dilimlerinden' (slices) söz ediyor; research.md de mozaik ile taramanın aynı alan ve aynı sayım olmadığını açıkça uyarıyor. Bölümün ana gerilimi (fotoğraf ve film) bu karışıklığa dayanıyor.",
+              "fix": "In the bulge survey section add: \"It will not re-film this whole mosaic. It will watch selected slices of the galaxy's center.\" Change the closing line to: \"When stars in those fields start to flicker, how will astronomers tell a planet from a black hole?\""
+            },
+            {
+              "severity": "major",
+              "quote": "The same trick could work on lone black holes. NASA says there may be hundreds or even thousands of black holes around the giant one at the center, and that Roman may be able to detect them for the first time.",
+              "problem": "İki ayrı konu birleşiyor: galaksideki yalnız kara delikler ve merkezdeki dev kara deliğin çevresindeki topluluk. 'İlk kez' ifadesi, yalnız bir kara deliğin mikromercekleme ile hiç bulunmadığı izlenimini veriyor. Bildiğim kadarıyla 2022'de Hubble verisiyle böyle bir aday/tespit yayımlandı (OGLE-2011-BLG-0462); bu bilgi research.md'de yok, araştırmacı doğrulamalı.",
+              "fix": "Limit the claim to the source's population: \"Around the giant black hole at the center, NASA says there may be hundreds or even thousands of smaller ones, and Roman may be able to detect that group for the first time.\" Have the researcher check the 2022 Hubble microlensing result (OGLE-2011-BLG-0462) and, if a NASA page confirms it, add one sentence saying that an isolated black hole has been reported this way before."
+            },
+            {
+              "severity": "major",
+              "quote": "It is looking for tiny changes.",
+              "problem": "Alternatif açıklamalar eksik. Bir yıldızın parlaklığı kendi değişkenliği, birbirini örten çift yıldızlar veya kalabalık alanda karışan ışık yüzünden de değişebilir. Senaryo her sönmeyi gezegene, her parlamayı gizli cisme bağlıyor gibi duruyor; 100.000 gezegen tahmini de bu yüzden fazla kesin algılanıyor.",
+              "fix": "After the transit forecast add one caveat, sourced by the researcher: \"And not every dip is a planet. Stars can vary on their own, and pairs of stars can mimic the signal, so each candidate has to be checked.\""
+            },
+            {
+              "severity": "major",
+              "quote": "Jessica Lu, a NASA scientist, said this about the galactic center.",
+              "problem": "Kurum bilgisi şüpheli: bildiğim kadarıyla Jessica Lu, UC Berkeley'de astronomi profesörü, NASA çalışanı değil. research.md 'NASA's scientist' diyor ama unvanı kaynaktan alıntılamıyor. Ayrıca research.md, alıntıların canlı sayfayla karşılaştırılması gerektiğini söylüyor.",
+              "fix": "Check the title and both quotes on the live S1 page and use the affiliation printed there. Until then say \"astronomer Jessica Lu, quoted in NASA's release\". Mark the spoken quote clearly, e.g. \"In her words: ...\""
+            },
+            {
+              "severity": "minor",
+              "quote": "So can Roman ever block out a star's glare and look right beside it?",
+              "problem": "Kara delik bölümünden koronografa bu geçiş, koronografın kalabalık merkezdeki gizli cisimleri bulmaya yarayacağını ima ediyor. Oysa koronograf, yakın yıldızların çevresine yönelik ayrı bir teknoloji denemesi.",
+              "fix": "Replace with: \"Roman is also testing a completely different way to find planets, around stars much closer to us.\""
+            },
+            {
+              "severity": "minor",
+              "quote": "As of December twenty-second, it is still being checked out, and NASA expects full science operations to begin by January first.",
+              "problem": "S14 11 Aralık tarihli; 22 Aralık'taki durumu doğrudan kanıtlamaz. Video 1 Ocak'tan sonra izlendiğinde cümle eskimiş olur.",
+              "fix": "\"In its December eleventh update, NASA said full science operations would begin by January first, twenty twenty-seven.\" Recheck the status on publication day."
+            },
+            {
+              "severity": "minor",
+              "quote": "Those are sharp, wide, still pictures.",
+              "problem": "Açılışta ilk görüntünün odak hassas ayarlanmadan çekildiği söyleniyor; burada niteleme yapılmadan 'keskin' denmesi çelişki gibi duyuluyor.",
+              "fix": "\"Those are wide, detailed, still pictures.\""
+            },
+            {
+              "severity": "minor",
+              "quote": "Astronomers do not yet know why it has had so many.",
+              "problem": "Dört olay çok küçük bir örneklem; şans ihtimali anılmadığı için arkasında mutlaka özel bir neden varmış gibi duyuluyor.",
+              "fix": "\"Astronomers do not yet know why it has had so many, and four events is a small number to draw conclusions from.\""
+            },
+            {
+              "severity": "minor",
+              "quote": "where massive stars reshape everything around them.",
+              "problem": "'Everything' gereksiz bir mutlaklık.",
+              "fix": "\"where massive stars reshape the gas and dust around them.\" Confirm the wording against S3."
+            }
+          ]
+        },
+        {
+          "role": "hikaye",
+          "name": "Hikâye Editörü",
+          "score": 6.5,
+          "verdict": "revise",
+          "summary": "İlk 15 saniye ve 'fotoğraf var, film yok' gerilimi güçlü; ancak ortadaki yedi görüntülük katalog ana sorudan kopuyor ve izleyici kaybı yaratıyor. İkinci kanca geç ve görsel olarak boş kalıyor, mikrolensleme tek bir adım adım diyagram olarak kurulmamış, kapanış da yeni bir ayrımı açıkta bırakıyor.",
+          "issues": [
+            {
+              "severity": "major",
+              "quote": "NASA calls it a bleary-eyed, early morning view. [S1] It is also not a single snapshot. It is a mosaic, stitched together from twenty-eight separate fields of view. [S1] But the strangest part is what you cannot find in it.",
+              "problem": "30-60 saniye penceresi iki teknik düzeltmeyle açılıyor (bulanık görüş, mozaik). Yeni risk ancak yaklaşık 40. saniyede 'strangest part' ile geliyor ve yeni bir görsel ipucu yok; ekran aynı galaktik merkez görüntüsünde kalıyor. 'Bleary-eyed' cümlesi ayrıca kancadaki odak cümlesinin tekrarı.",
+              "fix": "Cut the bleary-eyed and mosaic sentences from here (move the 28-field fact to the Galactic center chapter). Start the re-hook at about 0:30: 'But the strangest part is what you cannot see in it.' Mark a new visual cue on that line, for example a push into one dense patch, then a labelled ILLUSTRATION of a dark lens passing a star (SVS 20315), before the central question."
+            },
+            {
+              "severity": "major",
+              "quote": "NASA released seven first looks. [S12] The most colorful may be the Carina Nebula Complex",
+              "problem": "En büyük kopma noktası burası. Carina, Orion, Fornax A ve Abell arka arkaya 'uzaklık, süre, yıldız sayısı' kalıbıyla listeleniyor; yaklaşık 1,5-2 dakika boyunca ana soru (yıldızların arasında ne saklanıyor) ilerlemiyor. 'So what else did it look at?', 'But what does Roman see far beyond our galaxy?' ve 'So is anything out there actually changing?' soruları yalnızca geçiş cümlesi, merak yaratmıyor.",
+              "fix": "Compress the four into a fast gallery of at most 45-55 seconds, framed by the central question: 'Every one of these is a still, and each one hides something a still cannot settle.' Give each image one surprising fact only. Use Fornax A's unexplained supernovae as the payoff that leads directly into the change-over-time argument. Replace the generic bridge questions with concrete stakes."
+            },
+            {
+              "severity": "major",
+              "quote": "When one object passes in front of a distant star, its gravity can bend and magnify that star's light. The star brightens for a while, then fades. This is called microlensing.",
+              "problem": "Mekanizma (transit, mikrolensleme, başıboş gezegen, kara delik) tek bir diyagram olarak adım adım kurulacak biçimde yazılmamış. Araya [EVIDENCE] başlığı giriyor, başıboş gezegen ve kara delik için anlatım başka resimlere atlamayı zorluyor. Uzman olmayan izleyici için ışık eğrisi (parlama ve sönme) somut bir benzetmeyle de desteklenmiyor.",
+              "fix": "Write the whole block as one progressive diagram, 'star plus brightness line': step 1 planet crosses, line dips (transit); step 2 a dark object passes in front, line rises and falls (microlensing); step 3 swap the object for a rogue planet; step 4 swap it for a lone black hole. Add one plain analogy such as 'like a magnifying glass sliding past a lamp', and one line that names the shape of the signal: dimming versus brightening."
+            },
+            {
+              "severity": "major",
+              "quote": "That leaves the next question. When the same stars start to flicker, how will astronomers tell a planet from a black hole? That is where the movie begins.",
+              "problem": "Kapanış, ana cevabın hemen ardından yeni ve karşılığı verilmeyen bir soru açıyor. Senaryo bu ayrımın nasıl yapılacağına dair hiçbir şey söylemiyor ve research.md bunu destekleyen kaynak içermiyor; izleyici eksik kalmış hissiyle ayrılıyor. 'That is where the movie begins' de boş bir son cümle.",
+              "fix": "Delete the new question. Close the loop on the opening image: 'The photograph has more than three hundred million stars. The movie has not started yet. When it does, some of those points will blink, and each blink may be a world nobody has seen.' Keep 'may'. Then go to the subscribe line."
+            },
+            {
+              "severity": "major",
+              "quote": "[EVIDENCE: Coronagraph test]",
+              "problem": "Koronagraf bölümü, mikrolensleme doruğundan sonra konuyu teknoloji denemesine kaydırıyor. 'So can Roman ever block out a star's glare and look right beside it?' sorusu ana soruyla bağlantısız; buradaki karanlık, tek tonlu film de izleyicinin ayrılacağı ikinci nokta.",
+              "fix": "Move the coronagraph into the gallery as the seventh image, in three short sentences, or bridge it explicitly to the central question: 'Waiting for a blink is one way to find a hidden world. The other is to switch off the star's glare.' Keep the clip short."
+            },
+            {
+              "severity": "major",
+              "quote": "[EVIDENCE: Fornax A image]",
+              "problem": "Görsel ihtiyaç karşılanmamış. Senaryo Fornax A, Abell 3128, LMC ve Beta Carinae üzerinde uzun süre duruyor; araştırmaya göre bunlar karanlık, gri pus veya tek tonlu. Metinde 6 saniyede bir değişim için Hubble/Webb karşılaştırması, ölçek, sayı veya diyagram ipucu yok; yalnızca 'görüntü' işaretleri var.",
+              "fix": "For each dark target give the narration a reason to switch picture type: a Hubble NGC 1316 comparison for Fornax A, a crop to a galaxy core or lens for Abell, a size scale for the LMC (ten percent of the Milky Way), and a number animation for the coronagraph percentage. Keep the dark beats short."
+            },
+            {
+              "severity": "minor",
+              "quote": "Here is where things stand. Roman launched on August thirtieth, twenty twenty-six. [S12] It reached its orbit, about a million miles away, on December eighth. [S14] As of December twenty-second, it is still being checked out",
+              "problem": "Doruktan sonra arka arkaya üç tarih geliyor; sona yakın tempo düşüyor ve izleyici kapanış sinyali alıp çıkıyor.",
+              "fix": "Shorten to 'Roman is about a million miles away, still being checked out. NASA expects full science to begin by January first.' Or move it just before the bulge survey plan."
+            },
+            {
+              "severity": "minor",
+              "quote": "One of the big reasons is dark energy. NASA says it makes up about sixty-eight percent of the universe's total contents, and that so far we don't know much more about it.",
+              "problem": "Karanlık enerji ikinci bir konu açıyor, hemen 'bu görüntüler cevap vermiyor' diyerek kapatıyor. Cümle yapısı da ('and that so far we don't') seslendirmede takılıyor.",
+              "fix": "Reduce to two sentences: 'Those wide views will also help study dark energy, something we still barely understand. These first images do not answer that.'"
+            },
+            {
+              "severity": "minor",
+              "quote": "NASA also points out regions where stars are being born, glowing clouds called planetary nebulae, and what is likely a jet from a young star.",
+              "problem": "Üçlü liste seslendirmede ağır ve 'planetary nebulae' uzman olmayan için gezegenle ilgili sanılabilir.",
+              "fix": "Split into short sentences and either explain it ('shells of gas shed by dying stars', only if sourced) or drop the term."
+            },
+            {
+              "severity": "minor",
+              "quote": "Blue, orange and purple gas fill the view. This is a place where stars are born, and where massive stars reshape everything around them.",
+              "problem": "Orion için de 'Young stars are forming all across it' deniyor, ardından 'Those two show places where stars are being born' geliyor; aynı fikir üç kez tekrarlanıyor.",
+              "fix": "State star birth once for both nebulae and cut 'Those two show places where stars are being born.'"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "round": 2,
+      "avg": 6.83,
+      "min": 6.0,
+      "critical": 1,
+      "decision": "needs_human",
+      "reviews": [
+        {
+          "role": "dogrulayici",
+          "name": "Doğrulayıcı",
+          "score": 6.0,
+          "verdict": "revise",
+          "summary": "Sayıların ve görev bilgilerinin büyük çoğunluğu NASA kaynaklarıyla doğrulandı, ancak koronagraf yüzdesi bir fazla 'nine' ile yanlış okunuyor. İki söz de yanlış biçimde NASA'ya atfedilmiş ve bir yorum cümlesi kaynakta yok; bunlar düzeltilmeden yayımlanmamalı.",
+          "claims": {
+            "verified": 52,
+            "disputed": 3,
+            "unsupported": 1
+          },
+          "issues": [
+            {
+              "severity": "critical",
+              "quote": "it blocked more than ninety-nine point nine nine nine nine nine percent of the starlight. [S8]",
+              "problem": "Metinde ondalıktan sonra beş tane 'nine' var (%99,99999). NASA ise 'more than 99.9999%' diyor, yani ondalıktan sonra dört dokuz. Bu, geçen ışık miktarında on kat fark demek.",
+              "fix": "Write 'more than ninety-nine point nine nine nine nine percent' (exactly four nines after 'point'), and make sure the on-screen number animation reads 99.9999%."
+            },
+            {
+              "severity": "major",
+              "quote": "NASA has called microlensing the only technique for identifying those. [S17]",
+              "problem": "Bu cümle NASA'nın kurumsal ifadesi değil. S17 sayfasında STScI'den Kailash Sahu'nun alıntısı olarak geçiyor.",
+              "fix": "'In a NASA release, astronomer Kailash Sahu of the Space Telescope Science Institute called microlensing the only technique available for identifying isolated black holes. [S17]'"
+            },
+            {
+              "severity": "major",
+              "quote": "NASA's release says Roman may be able to detect them for the first time. [S1]",
+              "problem": "S1'de 'Roman may be able to detect them for the first time' sözü Jessica Lu'nun alıntısı; bültenin kendi iddiası değil. Senaryo onun beklentisini NASA'ya atfediyor (Lu NASA bilim insanı da değil).",
+              "fix": "'And she says Roman may be able to detect them for the first time. [S1]'"
+            },
+            {
+              "severity": "major",
+              "quote": "Astronomers do not yet know why it has had so many, though four is still a small number. [S6]",
+              "problem": "'though four is still a small number' S6'da yok. Kaynak tersine bunu 'record' olarak sunuyor ve Samanyolu'nda bu tür süpernovanın yalnızca 100-200 yılda bir beklendiğini söylüyor.",
+              "fix": "Delete the clause: 'Astronomers do not yet know why it has had so many. [S6]' Optionally add the sourced comparison: 'Our own galaxy is estimated to see one of this kind only every one hundred to two hundred years. [S6]'"
+            },
+            {
+              "severity": "minor",
+              "quote": "A still picture catches each one at a single instant.",
+              "problem": "Yanıltıcı bir basitleştirme. Görüntü uzun pozlamaların birleşimi ve S5'e göre Roman bölgeyi tekrar tekrar gözleyerek değişen yıldızları yakalamış bile.",
+              "fix": "Replace with: 'A single still image cannot show that change; you need repeated looks.'"
+            },
+            {
+              "severity": "minor",
+              "quote": "Each one raises the same issue. There is what a picture can show, and what it cannot settle.",
+              "problem": "Yedi görüntünün her birinde bu gösterilmiyor; Carina ve Orion bölümlerinde açık kalan hiçbir şey söylenmiyor. Cümle fazla genelleyici.",
+              "fix": "'Together they show what a picture can reveal, and where it has to stop.'"
+            },
+            {
+              "severity": "minor",
+              "quote": "black holes that give off no light. [S1] [S11]",
+              "problem": "Atıf zayıf: S11 başıboş gezegenler sayfası; yalnız ve ışık vermeyen kara delikler bilgisini asıl destekleyen S17.",
+              "fix": "Cite [S11] after the rogue planets and add [S17] for the isolated black holes."
+            },
+            {
+              "severity": "minor",
+              "quote": "Dark lanes of dust cut across the crowd of stars. [S1]",
+              "problem": "S1 araya giren tozdan ve yıldız oluşum bölgesindeki toz şeridinden söz ediyor; 'görüntüyü boydan kesen karanlık toz şeritleri' ifadesi metinde bu şekilde geçmiyor (görsel betimleme).",
+              "fix": "'Intervening dust reddens some stars and shows up as dark patches across the crowd. [S1]' or keep the sentence as a visual description and cite the image page [S2]."
+            }
+          ]
+        },
+        {
+          "role": "supheci",
+          "name": "Şüpheci Hakem",
+          "score": 7.5,
+          "verdict": "revise",
+          "summary": "Senaryo ölçülü ve dürüst: tahminler tahmin olarak, tartışmalı 2022 kara delik sonucu tartışmalı olarak veriliyor. Yayından önce parlaklık değişimlerinin sıradan açıklamaları eklenmeli ve kapanıştaki 'her değişim bir ipucu' iddiası yumuşatılmalı.",
+          "issues": [
+            {
+              "severity": "major",
+              "quote": "When it does, some stars near the galaxy's heart may dim or brighten, and each change could be a clue to something nobody has seen.",
+              "problem": "Kapanış abartılı ve alternatif açıklamayı atlıyor. Birçok yıldız kendiliğinden parlaklık değiştirir; senaryo bunu Büyük Macellan Bulutu bölümünde zaten söylüyor. 'Each change' ifadesi her değişimi olası keşif gibi sunuyor.",
+              "fix": "Replace with: \"When it does, some stars near the galaxy's heart will dim or brighten. Many will simply be stars that vary on their own. A few may be the clue to something nobody has seen.\""
+            },
+            {
+              "severity": "major",
+              "quote": "So the line does the opposite. It rises, then falls. This is called microlensing.",
+              "problem": "Tek bir yükseliş ve düşüşün gezegeni veya kara deliği doğrudan ele verdiği izlenimi doğuyor. Öndeki cisim sıradan bir yıldız da olabilir ve eğri tek başına cismin kimliğini söylemez. Geçiş yöntemine doğrulama uyarısı konmuş, mikromerceklemeye konmamış. Araştırma notundaki altı yıllık Hubble gözlemi bu zorluğu gösteriyor ama kullanılmamış.",
+              "fix": "After \"The object doing the bending does not need to shine at all.\" add: \"But the bump alone does not say what passed by. It can be an ordinary star.\" In the black hole paragraph write: \"In twenty twenty-two, after six years of observations, NASA reported direct evidence from Hubble for one, though a second team...\" [S17]. Have the fact-checker source the ordinary-star line."
+            },
+            {
+              "severity": "minor",
+              "quote": "NASA's new Roman Space Telescope captured it in under a day.",
+              "problem": "Araştırma notuna göre pozlar 7-8, 12 ve 19-20 Ekim'e yayılıyor. 'In under a day' NASA'nın ifadesi, ancak izleyici bunu kesintisiz tek bir gün sanabilir; toplam gözlem süresi gibi görünüyor.",
+              "fix": "Keep the hook, but in the mosaic paragraph add: \"The exposures were taken on several dates in October.\" [S2]"
+            },
+            {
+              "severity": "minor",
+              "quote": "Astronomers do not yet know why it has had so many, though four is still a small number. [S6]",
+              "problem": "'Four is still a small number' uyarısı yerinde, fakat araştırma notlarında S6'ya dayanmıyor; bizim yorumumuz NASA kaynağına atfedilmiş görünüyor.",
+              "fix": "Move the citation: \"Astronomers do not yet know why it has had so many. [S6] Four is still a small number, so some caution is fair.\""
+            },
+            {
+              "severity": "minor",
+              "quote": "This is a technology test, a step toward someday photographing planets directly.",
+              "problem": "'Someday' kelimesi, hiçbir gezegenin henüz doğrudan görüntülenmediği izlenimini veriyor. Oysa bazı ötegezegenler zaten doğrudan görüntülendi; hedef çok daha sönük olanlar.",
+              "fix": "\"This is a technology test, a step toward directly photographing planets far fainter than their stars.\""
+            },
+            {
+              "severity": "minor",
+              "quote": "Each one raises the same issue. There is what a picture can show, and what it cannot settle.",
+              "problem": "Zorlama genelleme. Yedi üründen biri zaten film, Carina ve Orion bölümlerinde ise neyin çözülemediği hiç söylenmiyor; verilen söz tutulmuyor.",
+              "fix": "\"NASA released seven first looks. As we go through them, watch for the difference between what a picture can show and what it cannot settle.\""
+            },
+            {
+              "severity": "minor",
+              "quote": "The movie has not started yet.",
+              "problem": "22 Aralık itibarıyla doğru, ama tam bilim operasyonları en geç 1 Ocak 2027'de başlıyor. Video yılbaşından sonra yayınlanırsa bu cümle yanlış hale gelebilir.",
+              "fix": "Date it: \"As of late December twenty twenty-six, the movie has not started.\" Recheck the survey status on publication day."
+            }
+          ]
+        },
+        {
+          "role": "hikaye",
+          "name": "Hikâye Editörü",
+          "score": 7.0,
+          "verdict": "revise",
+          "summary": "Açılış ve ikinci kanca güçlü, dört adımlı tek diyagram mekanizması da çok iyi. Ancak ortadaki yaklaşık üç dakikalık görüntü kataloğu ana soruyu bırakıyor ve asıl karşılık çok geç geliyor; kapanış da aynı fotoğraf/film fikrini üst üste tekrarlıyor.",
+          "issues": [
+            {
+              "severity": "major",
+              "quote": "NASA released seven first looks. [S12] Each one raises the same issue. There is what a picture can show, and what it cannot settle.",
+              "problem": "En büyük izleyici kaybı burada başlar. Verilen söz tutulmuyor: Carina, Orion ve Abell bölümlerinde 'neyi çözemediği' hiç söylenmiyor, her biri uzaklık ve süre listesi. 45. saniyede sorulan soru (yıldızların arasında ne saklı) yaklaşık üç-dört dakika boyunca askıda kalıyor. 'Next is Orion, only about fifteen hundred light-years from us.' cümlesinde izleyici bunun bir katalog olduğunu anlayıp çıkar.",
+              "fix": "Cut the gallery to about half its length and tie every stop to time with one closing line each, using only sourced facts (LMC stars that blink, Fornax A explosions, the coronagraph as a movie). For Carina, Orion and Abell, merge them into one fast run of two sentences each. Replace 'Each one raises the same issue' with a concrete promise such as: 'Six more first looks. Watch for the ones that change.' Aim to start the transit diagram at least a minute earlier."
+            },
+            {
+              "severity": "major",
+              "quote": "NASA says that printed at magazine resolution, it would be about fifteen feet tall and fifteen feet across. [S4]",
+              "problem": "Bölüm sonlarının çoğu açık soru bırakmadan kapanıyor (kanal kuralı B). Bu cümle, 'These first images do not answer that.', spektrum cümlesi ve 'This is a technology test...' izleyiciye kalması için neden vermeyen kapanışlar.",
+              "fix": "End each block with a short open loop that the next block answers. Example after Orion: 'So far, every one of these is a single moment. The next one has stars that will not hold still.' After the coronagraph: 'The next galaxy keeps blowing up, and nobody yet knows why it does it so often.' Keep the Fornax A claim within S6."
+            },
+            {
+              "severity": "major",
+              "quote": "The photograph has more than three hundred million stars. The movie has not started yet.",
+              "problem": "Kapanış tekrara düşüyor. 'We do not yet have the movie', Lu'nun 'photos but not many movies' alıntısı, 'something one picture cannot give, which is time' ve bu cümle aynı fikri dört kez söylüyor. 'So what is hiding' paragrafı yeni bir şey eklemiyor; izleyici cevabı aldığını hissedip abone çağrısından önce çıkar.",
+              "fix": "Merge the last two paragraphs into one of three or four sentences and say the photo/movie line only once there. For example: 'So what is hiding in there? Planets, starless worlds, lone black holes. How many, nobody knows yet. But when the movie starts, one small rise in one star's light could be the first sign.' Then go straight to the subscribe line. Cut 'We have the photograph. We do not yet have the movie.' or let Lu's quote carry that beat alone."
+            },
+            {
+              "severity": "major",
+              "quote": "Pointed at the star Beta Carinae, it blocked more than",
+              "problem": "Yüzde, sesli okumada 'nine nine nine...' dizisine dönüşüyor; uzman olmayan dinleyici hiçbir şey anlamaz. Ayrıca satırda noktadan sonraki 'nine' sayısı kaynaktaki 99.9999% değerinden (noktadan sonra dört tane) fazla okunuyor. Elle sayılmalı; fazlaysa bu bir sayı hatasıdır.",
+              "fix": "Replace with: 'it blocked all but less than one millionth of the starlight.' This is the same as more than 99.9999 percent, is easy to hear, and can be shown on screen as a number animation reading 99.9999%."
+            },
+            {
+              "severity": "minor",
+              "quote": "Wide views like that will also help study dark energy. NASA says it makes up about sixty-eight percent of the universe's total contents, yet we still don't know much about it. [S10] These first images do not answer that.",
+              "problem": "Tek soru ve tek gerilimden sapan, hemen 'cevap yok' diye kapanan bir yan yol. Büyük bir merak açıp aynı anda kapatıyor.",
+              "fix": "Shrink to one sentence inside the 'why build it' block, such as 'Those wide views will also be used to study dark energy, but that is another story.' Or cut it."
+            },
+            {
+              "severity": "minor",
+              "quote": "That glow is not the black hole itself. The black hole sits at the very center, and you cannot see it here. [S1]",
+              "problem": "Kara deliğin görünmediği ilk üç paragrafta üç kez söyleniyor. Ardından gelen 'NASA also points out... And it spots...' cümleleri liste gibi akıyor ve 'it' belirsiz. 'The center it looks toward' ifadesi de kulakta takılıyor.",
+              "fix": "Use: 'The orange glow marks the core of the Milky Way. It is not the black hole; that stays hidden inside.' Then: 'Dark lanes of dust cut across the stars. In places, new stars are forming, and one streak is likely a jet from a young one.' Change the earlier line to 'That center is about twenty-six thousand light-years from us.'"
+            },
+            {
+              "severity": "minor",
+              "quote": "This image is mostly infrared light, plus some red, and the colors were assigned to Roman's filters. [S2]",
+              "problem": "Uzman olmayan biri için bulanık: 'renkler filtrelere atandı' ne demek anlaşılmıyor.",
+              "fix": "'Most of this light is infrared, which your eyes cannot see. So each filter was given a color we can see.'"
+            },
+            {
+              "severity": "minor",
+              "quote": "But NASA noted before launch that astronomers typically have to confirm such planets with follow-up observations. [S16] And because many of Roman's targets are distant and faint, scientists will often have to lean on the mission's own large data set to check them. [S16]",
+              "problem": "Resmi ve uzun iki cümle, adım adım kurulan diyagramın ortasında tempoyu düşürüyor.",
+              "fix": "'A repeating dip is strong evidence, not proof. Such planets usually need a second check. And since many of these stars are faint, that check may often have to come from Roman's own data.'"
+            },
+            {
+              "severity": "minor",
+              "quote": "She is talking about the galactic center, and in her words, we have some photos but not many movies of this region. [S1]",
+              "problem": "Sesli okumada tırnak duyulmuyor; 'we have' anlatıcının sözü gibi işitiliyor. Uzun unvan cümlesinden sonra asıl söz zayıf kalıyor.",
+              "fix": "Put the quote in its own sentence: 'About the galactic center, she puts it this way. We have some photos, but not many movies of this region.' Keep the pause before the quote and show it as on-screen text."
+            },
+            {
+              "severity": "minor",
+              "quote": "This is the central bar of the Large Magellanic Cloud, a neighboring galaxy only about ten percent the size of the Milky Way. [S5]",
+              "problem": "Büyük Macellan Bulutu, Abell 3128, koronagraf ve Fornax A art arda gelen koyu veya düz görseller. Orta bölüm görsel olarak da sönebilir.",
+              "fix": "Note for the director: alternate these four with bright material (Carina or Orion crops, a narrated-tour zoom, a number or scale animation), use tight crops only, and change the picture at least every six seconds."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "round": 3,
+      "avg": 7.57,
+      "min": 7.0,
+      "critical": 0,
+      "decision": "approved",
+      "reviews": [
+        {
+          "role": "dogrulayici",
+          "name": "Doğrulayıcı",
+          "score": 7.5,
+          "verdict": "revise",
+          "summary": "Sayılar, tarihler ve görev bilgileri kontrol edilen NASA sayfalarıyla uyuşuyor; kritik hata yok. Yayımdan önce iki sorun düzeltilmeli: Lu'nun 'olmalı' dediği kara delik kümesi kesin gerçek gibi aktarılıyor ve Büyük Macellan yayımındaki gerçek Roman değişen yıldız videosu yokmuş izlenimi veriliyor.",
+          "claims": {
+            "verified": 58,
+            "disputed": 2,
+            "unsupported": 1
+          },
+          "issues": [
+            {
+              "severity": "major",
+              "quote": "Lu says there are smaller black holes right around it, hundreds or maybe even thousands of them.",
+              "problem": "Kaynakta Lu 'there should be a big clump of smaller black holes, hundreds or maybe even thousands of them' diyor. Bu bir beklenti; senaryo ise onu doğrulanmış bir varlık gibi aktarıyor ve kesinlik düzeyini yükseltiyor. Hemen ardından gelen 'may be able to detect them' cümlesiyle de çelişiyor.",
+              "fix": "\"Lu says there should be a big clump of smaller black holes right around it, hundreds or maybe even thousands of them. [S1]\""
+            },
+            {
+              "severity": "major",
+              "quote": "A single still image cannot show that change; you need repeated looks. [...] Even so, it is a reading of one stretch of time. The next first look is different. It moves.",
+              "problem": "S5 sayfasında Roman'ın Büyük Macellan çubuğunu tekrar tekrar görüntüleyerek yakaladığı yanıp sönen değişen yıldız videosu var ('By repeatedly imaging the bar... caught multiple variable stars winking'). Senaryo, tekrarlı bakışın henüz yapılmadığı ve hareket eden tek ilk görüntünün koronagraf olduğu izlenimini veriyor. 'It is a reading of one stretch of time' cümlesi de neye işaret ettiği belirsiz ve anlamsız. Araştırma notları bu videoyu atlamış.",
+              "fix": "Replace with: \"Roman imaged this bar repeatedly, and NASA released a short clip of one of those stars winking. [S5]\" (show that clip on screen, credited as on the S5 page after checking it). Delete \"Even so, it is a reading of one stretch of time.\" and change \"The next first look is different. It moves.\" to \"The next first look is a movie of a very different kind.\""
+            },
+            {
+              "severity": "minor",
+              "quote": "Far beyond it lies a galaxy cluster called Abell thirty-one twenty-eight",
+              "problem": "'Beyond it' ifadesi kümenin gökyüzünde Büyük Macellan'ın arkasında olduğu izlenimini veriyor. İki hedef farklı yönlerde.",
+              "fix": "\"Much farther away, in a different patch of sky, lies a galaxy cluster called Abell thirty-one twenty-eight\""
+            },
+            {
+              "severity": "minor",
+              "quote": "Intervening dust reddens some stars and shows up as dark patches across the crowd. [S1]",
+              "problem": "S1 'reddened by intervening dust' ve 'patches of dust lit up by newborn stars' diyor; 'dark patches' ifadesi S1'de yok. S2'de ise merkezi boydan boya geçen kahverengi bir toz bandından söz ediliyor.",
+              "fix": "\"Intervening dust reddens some stars, and a wispy brown band of dust spans the center. [S1] [S2]\""
+            },
+            {
+              "severity": "minor",
+              "quote": "The orange glow marks the core of the Milky Way. [S1] It is not the black hole; that stays hidden inside. [S1]",
+              "problem": "Bilimsel olarak doğru. Ancak S1'in bir cümlesi kara deliğin görüntüde 'fiery orange' parladığı biçiminde okunabiliyor. Turuncu bölgeyi galaksinin kalbi olarak açıkça tanımlayan sayfa S2.",
+              "fix": "Cite [S2] on the first sentence: \"The orange glow marks the heart of our galaxy. [S2]\""
+            },
+            {
+              "severity": "minor",
+              "quote": "For one patch of sky, Hubble had to aim four hundred and thirty-two separate times. [S9] Roman could cover it by aiming just twice.",
+              "problem": "Kaynak 'roughly the same area' diyor; 'yaklaşık' kaydı düşmüş.",
+              "fix": "\"Roman could cover roughly the same area by aiming just twice.\""
+            },
+            {
+              "severity": "minor",
+              "quote": "Most of this light is infrared, which your eyes cannot see, with some red added. [S2]",
+              "problem": "'With some red added' ifadesi görüntüye kırmızı renk eklenmiş gibi anlaşılıyor. Kastedilen, görünür kırmızı ışık filtresinin (F062) de kullanılmış olması.",
+              "fix": "\"Roman recorded some visible red light here, but most of its filters capture infrared, which your eyes cannot see. [S2]\""
+            },
+            {
+              "severity": "minor",
+              "quote": "When it does, most changes may turn out to be ordinary, but a few may point to something new.",
+              "problem": "Kaynağa bağlı olmayan bir öngörü. 'May' ile yumuşatılmış olsa da notlarda desteği yok.",
+              "fix": "Tie it to the sourced microlensing point: \"When it does, a brightening could come from an ordinary star, or from something far stranger. [S1]\""
+            }
+          ]
+        },
+        {
+          "role": "supheci",
+          "name": "Şüpheci Hakem",
+          "score": 8.2,
+          "verdict": "pass",
+          "summary": "Metin ölçülü ve dürüst: tahminler ile gözlemler çoğunlukla ayrılıyor, mikromercekte sıradan yıldız seçeneği açıkça veriliyor ve abartılı dil yok. Kritik veya büyük sorun bulmadım; kalanlar birkaç cümlelik kesinlik, bağlam ve kaynak izi düzeltmeleri.",
+          "issues": [
+            {
+              "severity": "minor",
+              "quote": "The next first look is different. It moves.",
+              "problem": "Bölüm boyunca 'hareket' gökyüzünün zamanla değişmesi anlamında kullanılıyor. Buradaki film ise yıldızın değişimini değil, aletin yıldız ışığını bastırmasını gösteriyor (NASA sayfası bunu 'Starlight Cancellation Animation' olarak adlandırıyor). İzleyici bunu değişen bir gök cismi sanabilir.",
+              "fix": "Add one clause: \"It moves, but the star is not what changes. You are watching the instrument cancel the star's light.\" Label it on screen as an animation processed from real data."
+            },
+            {
+              "severity": "minor",
+              "quote": "Lu says there are smaller black holes right around it, hundreds or maybe even thousands of them.",
+              "problem": "Doğrudan sayılmamış bir topluluk, bir bilim insanının ağzından var olan bir gerçek gibi aktarılıyor. Kanıtın türü (beklenti mi, gözlem mi) söylenmiyor; bir sonraki cümledeki 'for the first time' bunu yalnızca dolaylı olarak sezdiriyor.",
+              "fix": "\"Lu says there should be smaller black holes right around it, hundreds or maybe even thousands. That is an expectation, not a count.\" Check the full quote on the S1 page first so that 'should be' does not misstate her."
+            },
+            {
+              "severity": "minor",
+              "quote": "NASA expects the method to turn up more than a thousand planets.",
+              "problem": "Geçiş tahmini için 'forecast, not a count' deniyor ama bu sayı için denmiyor. Araştırma notuna göre NASA'nın başka bir sayfası aynı yöntem için yaklaşık 2.500 veriyor; tahminin belirsizliği izleyiciye aktarılmıyor.",
+              "fix": "\"NASA expects the method to turn up more than a thousand planets, and that too is a forecast.\""
+            },
+            {
+              "severity": "minor",
+              "quote": "Roman's view holds more than ten million orange-toned stars, and some of them blink and change over time.",
+              "problem": "Araştırma notu yalnızca '10 milyondan fazla turuncu yıldız' ifadesini ve 'oddball stars blinking' başlığını belgeliyor. Değişen yıldızların bu turuncu yıldızlar arasında olduğu notta doğrulanmıyor; 'some of them' iki ayrı bilgiyi birleştiriyor olabilir.",
+              "fix": "Verify against S5. If the release does not link the two groups, write: \"Roman's view holds more than ten million orange-toned stars. This galaxy also has stars that blink and change over time.\""
+            },
+            {
+              "severity": "minor",
+              "quote": "Planets, starless worlds and lone black holes may all be there, in numbers nobody knows yet.",
+              "problem": "'Lone black holes' kapanışta ilk kez geçiyor; gövdede yalnızca merkezdeki kara delik topluluğu anlatıldı. İkisi farklı nüfuslar. Ayrıca Hubble'ın 2022'de mikromercekle tek başına bir kara delik için kanıt sunduğu artık anılmadığından, yöntem tamamen Roman'a özgü sanılabilir.",
+              "fix": "Either write \"smaller black holes\" here, or add in the microlensing section: \"Hubble has already used this effect to study one likely lone black hole.\" Cite the Hubble release and keep 'likely', because a second team allowed for a neutron star."
+            },
+            {
+              "severity": "minor",
+              "quote": "In five years, NASA says, Roman will cover more than fifty times as much sky as Hubble did in thirty.",
+              "problem": "Karşılaştırma yalnızca Roman'ın üstün olduğu ölçüyle (alan) yapılıyor ve üç ayrı sayıyla pekiştiriliyor. Araştırma notundaki 'Roman, Hubble veya Webb'in yerini almaz' uyarısı metne girmemiş; bu, tek taraflı bir izlenim bırakıyor.",
+              "fix": "Add one short sentence: \"That does not make Roman a replacement for Hubble or Webb. It does a different job: looking wide.\""
+            },
+            {
+              "severity": "minor",
+              "quote": "When it does, most changes may turn out to be ordinary, but a few may point to something new.",
+              "problem": "Kaynaksız ve belirsiz bir tahmin. 'Something new' yeni fizik gibi de okunabilir; bölümün dikkatli tonunun sonunda gereksiz bir ima bırakıyor.",
+              "fix": "\"When it does, each flicker will have to be checked. Some may be ordinary stars. Some may be worlds or black holes we could not see before.\""
+            },
+            {
+              "severity": "minor",
+              "quote": "Intervening dust reddens some stars and shows up as dark patches across the crowd.",
+              "problem": "Bu cümle ile kırmızı ışık/filtre cümlesi ve gezegen oluşum modelleri cümlesi research.md içinde alıntıyla belgelenmemiş. Muhtemelen doğrular, ancak 'hiçbir iddia kaynaksız kalmasın' kuralı açısından notlardan izlenemiyor.",
+              "fix": "Add the exact supporting quotes from S1, S2 and S11 to research.md for the dust, filter and planet-formation-model sentences. No script change is needed if they match."
+            }
+          ]
+        },
+        {
+          "role": "hikaye",
+          "name": "Hikâye Editörü",
+          "score": 7.0,
+          "verdict": "revise",
+          "summary": "Açılış güçlü, ikinci kanca yerinde ve geçiş/mikromercek diyagramı çok iyi kurulmuş. Ancak ortadaki galeri bölümü ana sorudan kopuyor, 'değişenlere bak' sözü tam ödenmiyor, merak sorusu cevabı verildikten sonra soruluyor ve final genel bir cümleyle sönüyor.",
+          "issues": [
+            {
+              "severity": "major",
+              "quote": "Six more to go. Watch for the ones that change.",
+              "problem": "En büyük izleyici kaybı noktası. 'Altı tane daha var' cümlesi izleyiciye bir liste başladığını söylüyor ve ana soru (yıldızların arasında ne saklı) Carina, Orion, Büyük Macellan ve koronagraf boyunca askıda kalıyor. 'Değişenlere bak' sözü de ödenmiyor: hiçbir ilk görüntü aranan gizli nesnelerdeki bir değişimi göstermiyor. 'It moves' diye sunulan şey bir teknoloji testi animasyonu.",
+              "fix": "Replace with a promise the gallery actually keeps and that ties to the central question, e.g. 'Six more first looks. Each shows what Roman can catch in one visit, and what a single visit misses.' Then end each gallery block with one short line on what stays hidden in a still. Tighten Carina and Orion to two or three sentences each, and tell the viewer the coronagraph clip is a side test before saying it moves."
+            },
+            {
+              "severity": "major",
+              "quote": "To catch them, you have to watch the sky change. So here is the one question for today. What is hiding among all those stars, and how will we ever find it?",
+              "problem": "'Nasıl bulacağız' sorusunun cevabı bir cümle önce verilmiş (göğün değişimini izleyerek), bu yüzden merak boşluğu kapanmış oluyor. 'So here is the one question for today' de ders gibi duyuluyor ve ikinci kancanın hızını kesiyor.",
+              "fix": "Keep the stakes but withhold the method: 'A single picture will not give them away. So what is hiding among all those stars? And what would it take to make something invisible show itself?' Delete 'So here is the one question for today' and move 'watch the sky change' to the Fornax or survey bridge."
+            },
+            {
+              "severity": "major",
+              "quote": "When it does, most changes may turn out to be ordinary, but a few may point to something new.",
+              "problem": "Bölümün son içerik cümlesi iki 'may' ile her videoya uyabilecek genel bir söze dönüşüyor. Açılıştaki görüntüye ve saklı dünyalara geri dönmüyor, bu yüzden abone çağrısından önce enerji düşüyor.",
+              "fix": "End on a concrete callback using only facts already in the script, e.g. 'When it does, Roman will look at slices of this crowd every twelve minutes. Somewhere in there, one ordinary star may briefly brighten, because a world with no sun passed in front of it.'"
+            },
+            {
+              "severity": "minor",
+              "quote": "This is a mosaic, stitched together from twenty-eight separate fields of view.",
+              "problem": "Kancadan hemen sonra, yaklaşık birinci dakikada mozaik, piksel, tarih ve uzaklık diye dört kuru veri art arda geliyor. İlk ciddi düşüş riski burada.",
+              "fix": "Cut the October-dates sentence or move it to the description, and lead the block with what the viewer sees (the orange core and the hidden black hole) before the mosaic and pixel numbers."
+            },
+            {
+              "severity": "minor",
+              "quote": "Most of this light is infrared, which your eyes cannot see, with some red added.",
+              "problem": "Uzman olmayan biri için karışık: 'ışığa kırmızı eklenmiş' gibi anlaşılıyor. Ardından gelen 'But why build a telescope...' sorusu da bu cümleye bağlanmıyor.",
+              "fix": "'Your eyes could not see most of this. Roman recorded mainly infrared light, plus a little red, and each filter was then given a visible color.' Start the next question without 'But': 'So why build a telescope that takes in this much at once?'"
+            },
+            {
+              "severity": "minor",
+              "quote": "Those wide views will also be used to study dark energy, but that is another story.",
+              "problem": "'O başka hikaye' izleyiciye önemli bir şeyin atlandığını hissettiriyor ve Hubble karşılaştırmasının güçlü finalini zayıflatıyor.",
+              "fix": "Drop 'but that is another story', or move the dark energy mention to before the Hubble numbers so the paragraph ends on 'fifty times as much sky'."
+            },
+            {
+              "severity": "minor",
+              "quote": "So how do you catch things that only show up in time?",
+              "problem": "Galeriden ana mekanizmaya geçen kilit soru belirsiz: 'show up in time' dinlerken 'zamanında gelmek' gibi anlaşılabilir.",
+              "fix": "'So how do you catch something that only shows itself by changing?'"
+            },
+            {
+              "severity": "minor",
+              "quote": "About the galactic center, she puts it this way. We have some photos, but not many movies of this region.",
+              "problem": "Seslendirmede tırnak duyulmadığı için 'We' kanalın sözü sanılabilir. Unvan cümlesi de uzun.",
+              "fix": "'Jessica Lu, a Berkeley astronomer who helps lead the Roman Science Collaboration, says of this region: astronomers have some photos of it, but not many movies.' If kept verbatim, show the quote on screen with her name."
+            },
+            {
+              "severity": "minor",
+              "quote": "And she says Roman may be able to detect them for the first time.",
+              "problem": "Kancada vaat edilen gizli kara delikler üç cümlede geçiliyor ve nasıl görülebilecekleri mikromercek diyagramına bağlanmıyor. Hemen ardından durum raporuna atlanıyor.",
+              "fix": "Keep the sentence and add one link back to the diagram, without claiming this is how Roman will detect that particular cluster: 'Remember, in microlensing the object doing the bending does not need to shine at all.'"
+            },
+            {
+              "severity": "minor",
+              "quote": "We have the first looks. None of them announces a new planet, or a new result on dark energy.",
+              "problem": "Finalden önce 'ne yok' listesi ve güncelleme tarihi enerjiyi düşürüyor. İzleyici videonun bittiğini düşünüp çıkabilir.",
+              "fix": "Compress the status block to two sentences (no new planet yet; Roman has arrived about a million miles out and full science is due by January first) and drop the December eleventh date from narration."
+            },
+            {
+              "severity": "minor",
+              "quote": "This is the central bar of the Large Magellanic Cloud, a neighboring galaxy.",
+              "problem": "Bu noktadan Fornax A sonuna kadar görseller koyu (Büyük Macellan, Abell, koronagraf, Fornax). Art arda koyu ve tekdüze bir bölüm, galerinin kayıp riskini artırıyor.",
+              "fix": "In the scene plan, alternate these four with bright material (scale card, Roman and Hubble comparison, tight crops of bright nebulae, narrated-tour moves) with a change at least every six seconds, and never hold a full dark frame."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "round": 4,
+      "avg": 8.23,
+      "min": 7.5,
+      "critical": 0,
+      "decision": "approved",
+      "reviews": [
+        {
+          "role": "dogrulayici",
+          "name": "Doğrulayıcı",
+          "score": 9.0,
+          "verdict": "pass",
+          "summary": "Ana sayılar, tarihler, isimler ve görev durumu kaynaklarla uyuşuyor; kritik veya büyük bir hata bulunmadı. Yalnızca birkaç küçük ifade ve atıf hassasiyeti kaldı.",
+          "claims": {
+            "verified": 68,
+            "disputed": 0,
+            "unsupported": 2
+          },
+          "issues": [
+            {
+              "severity": "minor",
+              "quote": "Roman recorded some visible red light here, but most of its filters capture infrared, which your eyes cannot see. [S2]",
+              "problem": "S2 filtre adlarını (F062, F106, F158, F184, F213) ve renk atamasını veriyor, ancak dalga boylarını vermiyor; 'görünür kırmızı ışık' ifadesi atıf yapılan sayfada yazmıyor. Ayrıca F062 geniş bir filtre (yaklaşık 0,48-0,76 mikrometre), yalnızca kırmızıyı kapsamıyor ve görselde mavi kanala atanmış.",
+              "fix": "Say: \"Roman recorded some visible light here, but most of its filters capture infrared, which your eyes cannot see.\" Add a NASA Wide Field Instrument filter page as a second citation for the wavelengths."
+            },
+            {
+              "severity": "minor",
+              "quote": "Roman's view holds more than ten million orange-toned stars. [S5]",
+              "problem": "Bültenin ilk cümlesi 'tangerine stars' diyor, ancak S5 görsel sayfasının betimlemesi yıldızların çoğunu hardal/sarı ve mavi, turuncu olanları ise 'birkaç' olarak anlatıyor. İzleyici ekranda on milyon turuncu yıldız görmeyecek.",
+              "fix": "Say: \"Roman's view holds more than ten million stars.\""
+            },
+            {
+              "severity": "minor",
+              "quote": "How common rogue planets are is still an open matter. [S11]",
+              "problem": "S11 başıboş gezegenlerin 'muhtemelen en yaygın gezegen türü' olduğunu ve bağlı gezegenlere oranının yaklaşık altıya bir olduğu tahminini veriyor; 'açık konu' ifadesi sayfada doğrudan yazmıyor, bizim çıkarımımız.",
+              "fix": "Say: \"How common rogue planets really are still rests on estimates. [S11]\""
+            },
+            {
+              "severity": "minor",
+              "quote": "Yapım notu: Büyük Macellan klibi research.md görsel listesinde yok; S5 sayfasından dosyası, kredisi ve cümlesi doğrulanıp eklenmeli",
+              "problem": "Bu yapım notu güncel değil: research.md A8 bölümünde klibin dosyası, kredisi ve cümlesi artık yer alıyor (izlenmediği ve video sayfasında kredi satırı olmadığı notuyla). Seslendirme metnini etkilemiyor.",
+              "fix": "Replace the note with: \"LMC clip is listed in research.md A8; watch it before use, check burned-in text, mute audio, and use the release credit.\""
+            }
+          ]
+        },
+        {
+          "role": "supheci",
+          "name": "Şüpheci Hakem",
+          "score": 8.2,
+          "verdict": "pass",
+          "summary": "Tahminler tahmin olarak, tek çalışma tek çalışma olarak veriliyor; abartı dili yok ve bilinmeyenler açıkça söyleniyor. Kalan sorunlar küçük: parlamanın yıldızın kendisinden de gelebileceği söylenmiyor, 'film başlamadı' ifadesinin kapsamı ve kaynağı eksik, yöntemin Roman'dan önce de kullanıldığı belirtilmiyor.",
+          "issues": [
+            {
+              "severity": "minor",
+              "quote": "Somewhere in them, one star may briefly brighten. It could be an ordinary star passing in front of it. Or it could be a world with no sun, showing itself at last.",
+              "problem": "Eksik alternatif açıklama: Bölüm, Büyük Macellan klibinde yıldızların kendiliğinden parlayıp söndüğünü gösteriyor, ama finalde ve mikromercek bölümünde parlamanın yalnızca öne geçen bir cisimden geldiği izlenimi veriliyor. İzleyici her parlamayı mercek olayı sanabilir.",
+              "fix": "Add the intrinsic-variability option, using the LMC evidence already in the script. For example: \"Somewhere in them, one star may briefly brighten. It could be the star itself changing, like the ones we saw blinking. It could be an ordinary star passing in front of it. Or it could be a world with no sun, showing itself at last. [S1] [S5] [S11]\""
+            },
+            {
+              "severity": "minor",
+              "quote": "As of late December twenty twenty-six, the movie has not started.",
+              "problem": "Cümlede kaynak yok. Dayanağı, 11 Aralık tarihli 'tam bilim çalışmaları 1 Ocak 2027'ye kadar başlayacak' bilgisinden yapılan bir çıkarım. Hangi film olduğu da belirtilmiyor; Roman Büyük Macellan'da tekrarlı gözlem yaptığı için cümle klip bölümüyle çelişiyor gibi duyulabilir. Yayın Ocak ayına kalırsa bilgi eskir.",
+              "fix": "Scope it and cite it: \"As of NASA's December eleventh update, full science operations, and with them this long watch on the galaxy's center, were still ahead. [S14]\" Re-check the status on the Roman blog on publication day."
+            },
+            {
+              "severity": "minor",
+              "quote": "So the line does the opposite. It rises, then falls. This is called microlensing.",
+              "problem": "Kanıtın geçmişi verilmiyor: mikromercek Roman ile başlayan denenmemiş bir yöntem gibi duyuluyor. Oysa araştırma notlarında Hubble'ın 2022'de bu etkiyle tek başına dolaşan bir cismi incelediği, ikinci bir ekibin ise cismin nötron yıldızı da olabileceğini söylediği yazıyor. Bu örnek hem yöntemin sınandığını hem de cismin türünü belirlemenin zorluğunu gösterirdi.",
+              "fix": "Optional sentence, citing the Hubble release of 10 June 2022 as a new source: \"The method is not new. Hubble used it to weigh one dark, drifting object, which one team called a black hole and another said could be a neutron star.\""
+            },
+            {
+              "severity": "minor",
+              "quote": "And she says Roman may be able to detect them for the first time.",
+              "problem": "İddia tek bir bilim insanının beklentisi ve doğru biçimde ona atfedilmiş. Ancak kümenin henüz gözlenmediği açıkça söylenmiyor; 'hundreds or maybe even thousands' ifadesi ölçülmüş bir sayı gibi akılda kalabilir.",
+              "fix": "Add a short status line after it: \"For now that is an expectation, not a detection.\""
+            }
+          ]
+        },
+        {
+          "role": "hikaye",
+          "name": "Hikâye Editörü",
+          "score": 7.5,
+          "verdict": "revise",
+          "summary": "Açılış güçlü, mikromercek anlatımı tek diyagramla kurulabiliyor ve final soruyu iyi kapatıyor. Ancak yaklaşık 2:15 ile 5:30 arasındaki görüntü turu ana soruyu bırakıp listeye dönüşüyor ve ikinci kancanın yeni görsel işareti tanımlanmamış.",
+          "issues": [
+            {
+              "severity": "major",
+              "quote": "Six more to go.",
+              "problem": "En büyük terk noktası. Cümle izleyiciye altı maddelik bir liste geleceğini haber veriyor. Sonraki yaklaşık üç dakikada (Carina, Orion, LMC, Abell, koronagraf, Fornax A) 'yıldızların arasında ne saklı' sorusu neredeyse hiç ilerlemiyor; yalnız LMC klibi ve Fornax A kapanışı soruya bağlanıyor.",
+              "fix": "Delete 'Six more to go.' and go straight to the promise: 'NASA released seven first looks. One of them already shows what a still picture leaves out.' Merge Carina and Orion into about 40 words, keep Abell to two sentences, and end each block with a short tie-back to the single question (e.g. after Carina and Orion: 'Gorgeous, and frozen. Nothing hidden can give itself away here yet.'; after the coronagraph: 'That is one way to reveal the faint. For a world with no star, there is no glare to block, so Roman needs another trick.'). Aim to reach the Bulge survey paragraph at least 45 seconds earlier."
+            },
+            {
+              "severity": "major",
+              "quote": "But the strangest part is what you cannot see in it.",
+              "problem": "İkinci kanca sözde yeni bir risk getiriyor ama yeni görsel işareti yok. Yaklaşık 23. saniyeden itibaren ekranda aynı galaksi merkezi mozaiğinin kalacağı anlaşılıyor; hemen ardından gelen EVIDENCE bölümü de aynı görüntü. 30-60 saniye penceresi tek görüntüyle geçebilir.",
+              "fix": "Add a production note that fixes the picture change for this paragraph: hard cut at 'But the strangest part' to the NASA CI Lab rogue planet microlensing animation (labelled ILLUSTRATION), cut again at 'black holes' to the black hole lens animation (ILLUSTRATION), then return to a tight, bright crop of the mosaic for 'So what is hiding'. Keep a new picture or zoom at least every six seconds."
+            },
+            {
+              "severity": "minor",
+              "quote": "A single picture will not give them away.",
+              "problem": "Başlık 'Now Comes the Movie' diyor ve bölümün tek gerilimi fotoğraf ile film karşıtlığı, ama açılışta 'film' hiç geçmiyor. Bu karşıtlık ancak Lu alıntısıyla, yaklaşık altıncı dakikada netleşiyor.",
+              "fix": "Make the tension explicit in the re-hook: 'A single picture will not give them away. To catch them, Roman has to make a movie.' Then shorten the closing question to 'So what is hiding among all those stars?'"
+            },
+            {
+              "severity": "minor",
+              "quote": "It also comes with spectra, light split into its colors for analysis.",
+              "problem": "Uzman olmayan izleyici için karşılığı olmayan bir bilgi. Ne işe yaradığı söylenmiyor, soruya bağlanmıyor ve LMC klibinin yarattığı yükselişten hemen sonra tempoyu düşürüyor.",
+              "fix": "Cut the sentence, or move the spectra to an on-screen label over the Abell crop."
+            },
+            {
+              "severity": "minor",
+              "quote": "It blocked all but less than one millionth of the starlight.",
+              "problem": "'All but less than' yapısı kulakla çözülmüyor; TTS'te izleyici ne kadar ışığın engellendiğini anlamaz.",
+              "fix": "'Less than one millionth of the starlight got through.'"
+            },
+            {
+              "severity": "minor",
+              "quote": "The answer for our own galaxy is called the Galactic Bulge Time-Domain Survey, a repeated watch on its crowded middle.",
+              "problem": "Fornax A süpernovalarından gelen soruya uzun ve teknik bir program adıyla yanıt veriliyor. Geçiş zorlama ve cevap sönük kalıyor.",
+              "fix": "Lead with the plain idea: 'In our own galaxy, Roman's answer is simple. Keep looking. NASA calls it the Galactic Bulge Time-Domain Survey.'"
+            },
+            {
+              "severity": "minor",
+              "quote": "It will not be replaying this whole mosaic. It watches chosen slices, again and again, looking for tiny changes.",
+              "problem": "Bir önceki cümlenin ('slices ... every twelve minutes') tekrarı. 'Every twelve minutes' finalde bir kez daha geliyor.",
+              "fix": "Compress to one sentence: 'Not this whole mosaic, but chosen slices, watched for tiny changes.'"
+            },
+            {
+              "severity": "minor",
+              "quote": "Jessica Lu is an astronomy professor at the University of California, Berkeley, and a co-spokesperson of the Roman Science Collaboration.",
+              "problem": "Uzun unvan cümlesi, altıncı dakika civarında dikkatin düştüğü yerde güçlü alıntıyı geciktiriyor.",
+              "fix": "Say 'Jessica Lu, a Berkeley astronomer who co-speaks for Roman's science team, puts it this way.' only if that wording is checked against the source; otherwise open with the quote, then give the title once, with the full credit on a lower third."
+            },
+            {
+              "severity": "minor",
+              "quote": "So where do things stand today?",
+              "problem": "Kapanış işareti gibi duyuluyor ve ardından 'henüz sonuç yok' ile görev durumu geliyor. Finaldeki güçlü ödemeden önce izleyici çıkabilir.",
+              "fix": "Replace with an open loop such as 'So has Roman found any of them yet?', answer 'Not yet.', then keep the status block to three short sentences and move the December eleventh attribution to the source line."
+            },
+            {
+              "severity": "minor",
+              "quote": "So why build a telescope that takes in this much at once?",
+              "problem": "Paragrafların çoğu aynı 'So ...?' kalıbıyla bitiyor. Seslendirmede mekanik bir ritim oluşturuyor.",
+              "fix": "Vary at least three chapter endings with statements or different forms, e.g. 'Which raises a fair question. Why build a telescope this wide?'"
+            },
+            {
+              "severity": "minor",
+              "quote": "Those wide views will also be used to study dark energy.",
+              "problem": "Tek cümlelik, açılıp bırakılan ikinci bir iplik. İzleyicide karşılanmayan bir beklenti yaratıyor.",
+              "fix": "Close it in the same breath: 'Those wide views will also be used to study dark energy, a story for later. Today's question is what hides in our own galaxy.'"
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "round": 4,
+  "decision": "approved",
+  "avg": 8.23
+}

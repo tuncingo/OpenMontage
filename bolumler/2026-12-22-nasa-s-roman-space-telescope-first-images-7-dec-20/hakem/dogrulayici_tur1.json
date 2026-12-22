@@ -1,0 +1,56 @@
+{
+  "score": 6.5,
+  "verdict": "revise",
+  "summary": "Sayıların ve tarihlerin büyük çoğunluğu kaynaklarla uyuşuyor. Ancak Jessica Lu yanlışlıkla 'NASA bilim insanı' olarak tanıtılmış (kritik) ve kara delik bölümü ile gezegen belirsizliği kaynağın söylediğinin ötesine geçiyor.",
+  "claims": {"verified": 50, "disputed": 4, "unsupported": 1},
+  "issues": [
+    {
+      "severity": "critical",
+      "quote": "Jessica Lu, a NASA scientist, said this about the galactic center.",
+      "problem": "Yanlış bilgi. S1 sayfası Jessica Lu'yu UC Berkeley'de astronomi profesörü ve Roman Science Collaboration eş sözcüsü olarak tanıtıyor, NASA bilim insanı olarak değil. research.md içindeki 'NASA's scientist Jessica Lu' ifadesi de hatalı.",
+      "fix": "Replace with: \"Jessica Lu, an astronomy professor at UC Berkeley and a co-spokesperson of the Roman Science Collaboration, said this about the galactic center.\" Correct the same line in research.md and check any on-screen lower-third or description text."
+    },
+    {
+      "severity": "major",
+      "quote": "The same trick could work on lone black holes. NASA says there may be hundreds or even thousands of black holes around the giant one at the center, and that Roman may be able to detect them for the first time.",
+      "problem": "İki ayrı şey birleştirilmiş. 'Yüzlerce, belki binlerce' küme NASA'nın kendi ifadesi değil, S1'de Jessica Lu'nun alıntısı. Bunlar merkezdeki dev kara deliğin çevresindeki kara delikler; yalnız (izole) kara delikler olarak sunulmuyor. S1 bunların mikromercekleme ile bulunacağını söylemiyor; tespit, görüntülerin filme dönüştürülmesine ve titreşmeye bağlanıyor. 'Aynı yöntem' çıkarımı kaynakta yok.",
+      "fix": "Split the two claims: \"Roman's repeated views could also reveal isolated black holes. [S2] And Jessica Lu says there should be a clump of smaller black holes, hundreds or maybe even thousands, around the giant one at the center. NASA's release says Roman may be able to detect them for the first time, by stitching many images into a movie. [S1]\" If microlensing is kept for lone black holes, say only that a black hole can act as the lensing object [S1], and do not tie it to the central clump."
+    },
+    {
+      "severity": "major",
+      "quote": "How they form, and how common they really are, are still open questions. [S11]",
+      "problem": "S11 bunların 'açık soru' olduğunu söylemiyor. Tersine, araştırmalara göre en yaygın gezegen türü olduklarını (yaklaşık altıya bir) belirtiyor. Sayfa yalnızca Roman'ın gezegen oluşumuna dair rakip modelleri daraltmaya yardım edeceğini yazıyor.",
+      "fix": "Replace with what the page supports: \"NASA says studying them will help narrow down competing models of how planets form.\" [S11] If abundance is mentioned, label the six-to-one figure as a research estimate, not a Roman result."
+    },
+    {
+      "severity": "minor",
+      "quote": "Over its five-year primary mission, Roman is set to spend four hundred and thirty-eight days on this survey.",
+      "problem": "'This survey' hangi taramayı kastettiği belli değil. Senaryoda galaktik merkez taraması daha önce hiç tanıtılmamış. İzleyici bunu dark energy taramalarıyla karıştırabilir.",
+      "fix": "Say: \"...on a survey of the galaxy's crowded center, called the Galactic Bulge Time-Domain Survey.\""
+    },
+    {
+      "severity": "minor",
+      "quote": "NASA says that for roughly the same area, Hubble needed four hundred and thirty-two pointings, while Roman covers it with just two.",
+      "problem": "'Aynı alan'ın neye göre aynı olduğu belirsiz. Kaynak 'Roman could cover with just two' diyor; 'covers' yapılmış bir gözlem izlenimi veriyor. Sayı Hubble'ın Wide Field Camera 3 kamerasına ait bir animasyon altyazısından.",
+      "fix": "\"NASA gives one example: an area that took Hubble four hundred and thirty-two pointings, Roman could cover with just two.\" [S9]"
+    },
+    {
+      "severity": "minor",
+      "quote": "Roman sees infrared light, and the colors here were assigned to its filters.",
+      "problem": "Roman yalnızca kızılötesini görmüyor. S9'a göre görünür ışığı da kapsıyor; bu görüntüdeki F062 filtresi görünür kırmızı bölgede.",
+      "fix": "\"This image is mostly infrared light, plus some red, and the colors were assigned to Roman's filters.\" [S2]"
+    },
+    {
+      "severity": "minor",
+      "quote": "The blue disc you see is leftover starlight, not a planet. [S8]",
+      "problem": "S8 haber metninde mavi diskten veya artık yıldız ışığından söz edilmiyor. 'Leftover starlight after removal by coronagraph' ifadesi asset sayfasında geçiyor. Mavi renk görsel gözleme dayanıyor.",
+      "fix": "Add the asset page https://science.nasa.gov/asset/roman/roman-cancels-out-beta-carinaes-light/ as a source and cite it for this sentence."
+    },
+    {
+      "severity": "minor",
+      "quote": "how will astronomers tell a planet from a black hole?",
+      "problem": "Soru, ayırt etme yöntemi bilinmiyormuş izlenimi verebilir. Kaynaklarda bunun açık bir bilimsel sorun olduğuna dair bir ifade yok.",
+      "fix": "Reframe without implying the method is unknown: \"When the same stars start to flicker, which signals will turn out to be planets, and which black holes?\""
+    }
+  ]
+}

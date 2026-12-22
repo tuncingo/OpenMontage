@@ -1,0 +1,49 @@
+{
+  "score": 7.5,
+  "verdict": "revise",
+  "summary": "Senaryo ölçülü ve dürüst: tahminler tahmin olarak, tartışmalı 2022 kara delik sonucu tartışmalı olarak veriliyor. Yayından önce parlaklık değişimlerinin sıradan açıklamaları eklenmeli ve kapanıştaki 'her değişim bir ipucu' iddiası yumuşatılmalı.",
+  "issues": [
+    {
+      "severity": "major",
+      "quote": "When it does, some stars near the galaxy's heart may dim or brighten, and each change could be a clue to something nobody has seen.",
+      "problem": "Kapanış abartılı ve alternatif açıklamayı atlıyor. Birçok yıldız kendiliğinden parlaklık değiştirir; senaryo bunu Büyük Macellan Bulutu bölümünde zaten söylüyor. 'Each change' ifadesi her değişimi olası keşif gibi sunuyor.",
+      "fix": "Replace with: \"When it does, some stars near the galaxy's heart will dim or brighten. Many will simply be stars that vary on their own. A few may be the clue to something nobody has seen.\""
+    },
+    {
+      "severity": "major",
+      "quote": "So the line does the opposite. It rises, then falls. This is called microlensing.",
+      "problem": "Tek bir yükseliş ve düşüşün gezegeni veya kara deliği doğrudan ele verdiği izlenimi doğuyor. Öndeki cisim sıradan bir yıldız da olabilir ve eğri tek başına cismin kimliğini söylemez. Geçiş yöntemine doğrulama uyarısı konmuş, mikromerceklemeye konmamış. Araştırma notundaki altı yıllık Hubble gözlemi bu zorluğu gösteriyor ama kullanılmamış.",
+      "fix": "After \"The object doing the bending does not need to shine at all.\" add: \"But the bump alone does not say what passed by. It can be an ordinary star.\" In the black hole paragraph write: \"In twenty twenty-two, after six years of observations, NASA reported direct evidence from Hubble for one, though a second team...\" [S17]. Have the fact-checker source the ordinary-star line."
+    },
+    {
+      "severity": "minor",
+      "quote": "NASA's new Roman Space Telescope captured it in under a day.",
+      "problem": "Araştırma notuna göre pozlar 7-8, 12 ve 19-20 Ekim'e yayılıyor. 'In under a day' NASA'nın ifadesi, ancak izleyici bunu kesintisiz tek bir gün sanabilir; toplam gözlem süresi gibi görünüyor.",
+      "fix": "Keep the hook, but in the mosaic paragraph add: \"The exposures were taken on several dates in October.\" [S2]"
+    },
+    {
+      "severity": "minor",
+      "quote": "Astronomers do not yet know why it has had so many, though four is still a small number. [S6]",
+      "problem": "'Four is still a small number' uyarısı yerinde, fakat araştırma notlarında S6'ya dayanmıyor; bizim yorumumuz NASA kaynağına atfedilmiş görünüyor.",
+      "fix": "Move the citation: \"Astronomers do not yet know why it has had so many. [S6] Four is still a small number, so some caution is fair.\""
+    },
+    {
+      "severity": "minor",
+      "quote": "This is a technology test, a step toward someday photographing planets directly.",
+      "problem": "'Someday' kelimesi, hiçbir gezegenin henüz doğrudan görüntülenmediği izlenimini veriyor. Oysa bazı ötegezegenler zaten doğrudan görüntülendi; hedef çok daha sönük olanlar.",
+      "fix": "\"This is a technology test, a step toward directly photographing planets far fainter than their stars.\""
+    },
+    {
+      "severity": "minor",
+      "quote": "Each one raises the same issue. There is what a picture can show, and what it cannot settle.",
+      "problem": "Zorlama genelleme. Yedi üründen biri zaten film, Carina ve Orion bölümlerinde ise neyin çözülemediği hiç söylenmiyor; verilen söz tutulmuyor.",
+      "fix": "\"NASA released seven first looks. As we go through them, watch for the difference between what a picture can show and what it cannot settle.\""
+    },
+    {
+      "severity": "minor",
+      "quote": "The movie has not started yet.",
+      "problem": "22 Aralık itibarıyla doğru, ama tam bilim operasyonları en geç 1 Ocak 2027'de başlıyor. Video yılbaşından sonra yayınlanırsa bu cümle yanlış hale gelebilir.",
+      "fix": "Date it: \"As of late December twenty twenty-six, the movie has not started.\" Recheck the survey status on publication day."
+    }
+  ]
+}
