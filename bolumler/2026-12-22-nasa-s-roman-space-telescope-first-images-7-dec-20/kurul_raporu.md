@@ -82,11 +82,11 @@ Açılış güçlü, mikromercek anlatımı tek diyagramla kurulabiliyor ve fina
   - Öneri: Close it in the same breath: 'Those wide views will also be used to study dark energy, a story for later. Today's question is what hides in our own galaxy.'
 
 ## Stratejist
-**Önerilen başlık:** NASA Captured 300M Stars
+**Önerilen başlık:** 300M Stars Hide Something
 
 **Alternatifler:**
-- NASA Captured 300M Stars
 - 300M Stars Hide Something
+- NASA Captured 300M Stars
 - Starless Worlds May Hide
 
 **Thumbnail:** "SOMETHING HIDES HERE" — Galaktik merkez mozaiğinden (STScI-01M91239P2E7R443PXVB8R7Y3H) parlak kırpım: üstte mavi-gri yıldız alanı, ortada turuncu çekirdek, koyu toz şeridi. Tam parlaklık, karartma yok. Yazı BÜYÜK HARF, üç satır; yalnızca yazı kutusunun arkasında yumuşak gölge. SOMETHING ve HERE beyaz, HIDES turuncu (#FF6A00). Ok, daire, sahte kara delik yok. Kredi: NASA, STScI, Caltech/IPAC.
@@ -96,7 +96,7 @@ Konu tekrarı: kanal/onceki_bolumler.md içinde Roman bölümü yok (dosya eski;
 
 Benzediği: The First Images From NASA's Roman Telescope Are More Incredible Than Expected (YouTube), NASA's Newest Telescope Just Took a 10-Billion-Pixel Photo (YouTube), NASA's New Telescope Just Saw 300 Million Stars in 1 image (YouTube Short), NASA New Telescope Just Looked Into the Heart of Our Galaxy (YouTube)
 
-**Yayın notları:** ONAY BEKLİYOR: önerim açılış A, başlık 'NASA Captured 300M Stars', kapak 'SOMETHING HIDES HERE' (galaktik merkez).
+**Yayın notları:** SEÇİM ONAYLANDI: açılış senaryodaki cümle, başlık '300M Stars Hide Something', kapak 'SOMETHING HIDES HERE'. Bölüm zamanları taslak 5 öncesi tahmindir; render sonrası güncellenmeli.
 
 ZAMANLAMA: Ana video 29 Aralık Salı 22:00 TR = 14:00 ET = 11:00 PT = 19:00 UK (TR UTC+3, ET UTC-5, PT UTC-8, UK UTC+0). YouTube Studio'dan zamanla. 24-25 Aralık (Noel) ile 31 Aralık-1 Ocak'tan kaçın. Bu saatler varsayımdır; kanalda veri birikince Analytics > Kitle > 'İzleyicileriniz ne zaman YouTube'da' ve ülke dağılımıyla değiştir.
 
@@ -113,7 +113,7 @@ SHORTS TAKVİMİ: 30 Aralık 20:00 TR (12:00 ET); 2 Ocak 20:00 TR (12:00 ET); 5 
 NASA's Roman Space Telescope released its first images, including a mosaic of the Milky Way's center with over 300 million stars, stitched from 28 views.
 What can a single picture not show? Planets, starless worlds and unseen black holes may be in there.
 
-Subscribe for one real space mystery every week: NASA pictures, the evidence, and what's still unknown.
+Subscribe for real space mysteries: NASA pictures, the evidence, and what's still unknown.
 
 CHAPTERS
 00:00 What the picture does not show
@@ -136,7 +136,7 @@ Milky Way center, Carina Nebula Complex, Orion Nebula, Large Magellanic Cloud, F
 Abell 3128: NASA, Caltech/IPAC, STScI
 Beta Carinae coronagraph animation (processed data): NASA, JPL, Caltech/IPAC, STScI; Image Processing: Garreth Ruane (JPL), Joon Seo (JPL)
 Large Magellanic Cloud variable star animation: NASA, STScI, Caltech/IPAC; Image Processing: Alyssa Pagan (STScI), Joseph DePasquale (STScI), Robert Hurt (Caltech/IPAC), Dario Fadda (STScI), Maxime Rizzo (NASA Goddard)
-Colors are assigned to infrared and red filters.
+Colors are assigned to infrared and visible-light filters.
 
 SOURCES
 https://science.nasa.gov/missions/roman-space-telescope/nasas-roman-reveals-milky-way-heart-home-of-monster-black-hole/
@@ -160,32 +160,10 @@ https://science.nasa.gov/mission/roman-space-telescope/core-community-surveys/
 
 **Etiketler:** Roman Space Telescope, Nancy Grace Roman, NASA Roman first images, Milky Way center, galactic center, 300 million stars, rogue planets, microlensing, exoplanets, black holes, Carina Nebula, Orion Nebula, Hubble vs Roman, NASA, space documentary
 
-## Genel yayın yönetmeni notu (Tunç onayı bekliyor)
-
-**Senaryo final DEĞİL.** Açılış, başlık ve kapak seçimini onaylaman gerekiyor. Senaryo şu an kendi açılışını kullanıyor ("This one image holds more than three hundred million stars."); seçtiğin açılış ilk cümlenin yerine konacak.
-
-| Aday | Açılış | Puan | Başlık | Puan | Kapak (ana görsel) | Puan |
-|---|---|---|---|---|---|---|
-| 1 | More than three hundred million stars are packed into this one image. | 9 | NASA Captured 300M Stars | 8.5 | SOMETHING HIDES HERE (galaksi merkezi) | 9 |
-| 2 | A monster black hole is hiding in this picture, and you cannot see it. | 8 | 300M Stars Hide Something | 8 | CAPTURED IN 9 HOURS (Carina) | 7 |
-| 3 | Before its focus was precisely tuned, this telescope caught three hundred million stars. | 6.5 | Starless Worlds May Hide | 6.5 | ROMAN SEES ORION (Orion) | 5.5 |
-
-Gerekçeler `strateji.json` içinde.
-
-**Turlar:** Aracın sınırı 2 tur. Eşik geçilmediği için (editör notu gereği) 3. tur, ardından gerçek hataları düzelten 4. tur yapıldı. Puanlar son metne (tur 4) aittir.
-
-**Açık kalanlar**
-- Hikâye editörü, 2 major: (a) yaklaşık 2:15-5:30 arasındaki görüntü turu ana sorudan kopuyor; (b) ikinci kancada ("But the strangest part...") yeni görsel tanımlı değil. (b) görsel kurulda çözülmeli.
-- "orange-toned stars" ifadesi ekranda turuncu görünmeyebilir; "visible red light" ifadesi atıf yapılan sayfada birebir yazmıyor (minor).
-- Konu başlığındaki "in one frame" yanlış: görüntü 28 görüş alanından birleştirilmiş mozaik. Senaryo, başlık ve kapakta kullanılmadı.
-- Senaryoda bülten dışı tek cümle: geçişlerin ek doğrulama istediği (NASA, 2021, fırlatma öncesi; sayı içermiyor, S16).
-- stsci.edu ve roman.ipac.caltech.edu bu ortamın ağ ayarlarında kapalı. Krediler NASA/JPL sayfalarından doğrulandı; STScI telif sayfası okunmadı.
-- Görsel sayfalarında ayrı lisans satırı yok; dayanak NASA medya kılavuzu.
-- Video 1 Ocak 2027 sonrasına kalırsa "As of late December" ve "the movie has not started" cümleleri yeniden doğrulanmalı.
-- Kanal sözü "NASA mystery" yerine "space mystery ... NASA pictures" diyor (kanalda NASA dışı konular da var) ve haftalık yayın taahhüdü içeriyor.
-
-## Görsel kurul notları
-- İkinci kanca: "But the strangest part" cümlesinde sert kesme (etiketli ILLUSTRATION mikromercek animasyonu), sonra mozaiğe parlak yakın kırpım.
-- Koyu görseller (Fornax A, Abell 3128, LMC, Beta Carinae): kısa süre, yakın kırpım, parlak görsellerle dönüşümlü.
-- LMC değişen yıldız klibi (research.md A8): kullanmadan önce izle, sesini kapat, gömülü yazı kontrolü yap, bülten kredisini kullan.
-- Koronagraf ekran sayısı: 99.9999% (noktadan sonra dört dokuz).
+## Editör onayı (23 Aralık 2026)
+- Açılış: "This one image holds more than three hundred million stars." (senaryodaki gibi)
+- Başlık: **300M Stars Hide Something** · Kapak: **SOMETHING HIDES HERE** (STScI-01M91239P2E7R443PXVB8R7Y3H)
+- Kanal sözü: "Subscribe for real space mysteries: NASA pictures, the evidence, and what's still unknown."
+- Onay sonrası düzeltmeler (taslak 5) tam kurul turu olmadan yalnızca değişen cümleler için kontrol edildi: Doğrulayıcı 8.8, Hikâye Editörü 8.0, kritik 0, major 0. Üstteki tablo ve hakem notları taslak 4'e aittir.
+- Editör metnine ek tek değişiklik: "When it does" → "When that watch begins" (yeni final cümlesinden sonra gönderge kopmuştu).
+- Açık minor öneriler (uygulanmadı): "Nothing hidden can give itself away here yet" fazla geniş; "Here is the change you were watching for" göndergesi zayıf; "like the ones we saw blinking" klip tek yıldıza yaklaşıyorsa "the one" olmalı.

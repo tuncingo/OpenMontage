@@ -32,3 +32,17 @@ Strateji ajanı, izleyicinin neden abone olması gerektiğini anlatan tek cümle
 - Kurul raporunda Tunç'a durup onay sorulur. /gorsel-kurul BAŞLATILMAZ.
 - Hakem puanları geçmeden (ortalama 7.5, en düşük 6, kritik sorun 0) rapor hazır sayılmaz. Rapor Türkçe özetlenir.
 - Önceki bölümler tekrarlanmaz: bolumler/ klasör adları ve kanal/onceki_bolumler.md (dosya eski; Merkür ve Bölüm 8 (Curiosity petek dokulu çokgenler) eksik).
+
+## Editör onayı (23 Aralık 2026)
+- Açılış: "This one image holds more than three hundred million stars." Başlık: "300M Stars Hide Something". Kapak: "SOMETHING HIDES HERE" (STScI-01M91239P2E7R443PXVB8R7Y3H).
+- Kanal sözü: "Subscribe for real space mysteries: NASA pictures, the evidence, and what's still unknown."
+
+## Yönetmen notu (bağlayıcı)
+- İkinci kanca: "But the strangest part" cümlesinde NASA CI Lab başıboş gezegen mikromercek animasyonuna SERT KESME (etiket ILLUSTRATION); "black holes" kelimesinde kara delik mercek animasyonuna kesme (ILLUSTRATION); sonra mozaiğin parlak, sıkı bir kırpımına dönüş. Dosyalar (SVS 20315, kredi "NASA's Goddard Space Flight Center/CI Lab", research.md D): 
+  https://assets.science.nasa.gov/content/dam/science/cds/svs/a020000/a020300/a020315/ROMAN_MicroL_RogueP_4k_30fps_h264.mp4
+  https://assets.science.nasa.gov/content/dam/science/cds/svs/a020000/a020300/a020315/Microlensing_BH_4k_30fps_h264.mp4
+  Kullanılamazsa o görselden vazgeçilir; yapay görüntüyle doldurulmaz.
+- Koyu görseller (LMC, Abell 3128, koronagraf, Fornax A) parlak Carina/Orion kırpımları ve ölçek animasyonlarıyla dönüşümlü. Görüntü en geç 6 sn'de bir değişir. Karartma yok.
+- LMC değişen yıldız klibi: kullanmadan önce izle, basılı yazı var mı bak, sesi kapat, kredisini BÜLTEN kredisi olarak yaz.
+- Yapay (AI) görüntü yok. Koronagraf ekran sayısı 99.9999% (noktadan sonra dört dokuz).
+- Silinen cümlelere (toz bandı, yeni yıldızlar, jet, 10 milyar piksel, Ekim tarihleri, elli kat gökyüzü) görsel/yazı planlanmaz.

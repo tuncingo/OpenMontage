@@ -1,0 +1,37 @@
+{
+  "score": 8.0,
+  "verdict": "pass",
+  "summary": "Taslak 5'teki değişiklikler akışı belirgin biçimde iyileştirdi: ikinci kanca daha keskin, Carina/Orion bloğu kısa, koronagraf başıboş gezegene köprü kuruyor, final netleşti. Kritik ya da büyük sorun yok; kalanlar küçük geçiş ve ifade pürüzleri.",
+  "issues": [
+    {
+      "severity": "minor",
+      "quote": "NASA released seven first looks. One of them already shows what a still picture leaves out.",
+      "problem": "Yeni geçiş iyi bir merak açıyor, ama karşılığı yaklaşık bir dakika sonra, LMC bloğunda geliyor. Arada hemen Carina ve Orion başladığı için izleyici 'one of them' ile ilk anlatılanı kastettiğinizi sanabilir. 'Gorgeous, and frozen' cümlesi bunu büyük ölçüde telafi ediyor.",
+      "fix": "Keep the sentences (editor-approved). In the edit, flash a one-second labelled glimpse of the LMC blinking clip on 'leaves out', then cut to Carina, so the viewer knows the payoff is still ahead."
+    },
+    {
+      "severity": "minor",
+      "quote": "Gorgeous, and frozen. Nothing hidden can give itself away here yet. [EVIDENCE: Large Magellanic Cloud and Abell 3128] This is the central bar of the Large Magellanic Cloud, a neighboring galaxy.",
+      "problem": "Eski 'stars that will not hold still' köprüsü silindi. Durağanlıktan sonra değişimin geleceği artık sözle haber verilmiyor; 'This is the central bar' düz bir katalog girişi gibi başlıyor. 'Here is the change you were watching for' ancak dört cümle sonra geliyor.",
+      "fix": "The requested closing lines stay. Carry the bridge visually: hard cut from the frozen Orion crop to a moving shot of the LMC on 'This is the central bar'. Optionally, if the editor allows, open the block with 'The next view does not stay frozen.'"
+    },
+    {
+      "severity": "minor",
+      "quote": "That is one way to reveal the faint. For a world with no star, there is no glare to block, so Roman needs another trick.",
+      "problem": "Köprü güçlü, ama 'another trick' cevabı mikromercek bölümünde, yaklaşık iki dakika sonra geliyor; hemen ardından Fornax A başlıyor ve açılan soru askıda kalıyor. 'Reveal the faint' ifadesi de seslendirmede biraz soyut.",
+      "fix": "Keep the sentences (editor-approved). Give them a clear pause before the Fornax A block, and call back visually at the microlensing section (for example an on-screen label 'NO GLARE TO BLOCK')."
+    },
+    {
+      "severity": "minor",
+      "quote": "Somewhere in them, one star may briefly brighten. It could be an ordinary star passing in front of it. It could be the star itself changing, like the ones we saw blinking. [S5] Or it could be a world with no sun, showing itself at last.",
+      "problem": "Yeni cümleyle zamirler karışıyor: 'It' önce geçen cisim, sonra yıldızın kendisi, sonra yine geçen dünya anlamında. Kulaktan takip eden izleyici 'the star itself changing' ile önceki 'ordinary star' arasında bir an duraksayabilir.",
+      "fix": "Keep the added sentence and only clarify the subjects: 'It could be an ordinary star passing in front. It could be the star itself changing, like the ones we saw blinking. Or it could be a world with no sun, showing itself at last.' Add a short TTS pause before 'Or'."
+    },
+    {
+      "severity": "minor",
+      "quote": "As of NASA's December eleventh update, full science operations, and with them this long watch on the galaxy's center, were still ahead.",
+      "problem": "Aynı güncelleme bir önceki paragrafta da anılıyor; finalde tekrar ve virgüllerle bölünmüş resmî yapı, duygusal kapanışın hızını TTS'te düşürüyor. 'This long watch' ifadesi burada ilk kez kullanılıyor.",
+      "fix": "If accuracy allows, keep the date anchor but shorten: 'As of that December update, the long watch on the galaxy's center was still ahead.' The preceding Mission status paragraph already gives the date and full science operations."
+    }
+  ]
+}

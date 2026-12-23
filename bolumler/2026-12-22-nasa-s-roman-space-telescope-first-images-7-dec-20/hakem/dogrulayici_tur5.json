@@ -1,0 +1,26 @@
+{
+  "score": 8.8,
+  "verdict": "pass",
+  "summary": "Değişen ve eklenen cümleler araştırma notları ve NASA kaynaklarıyla uyumlu; kritik veya büyük olgu hatası yok. Üç küçük ifade ve gönderge pürüzü var.",
+  "claims": {"verified": 15, "disputed": 1, "unsupported": 0},
+  "issues": [
+    {
+      "severity": "minor",
+      "quote": "Gorgeous, and frozen. Nothing hidden can give itself away here yet.",
+      "problem": "Harfi harfine alınırsa fazla geniş bir iddia. NASA'nın Carina ve Orion sayfaları, Roman'ın kızılötesi görüşünün bu durağan görüntülerde tozun gizlediği cisimleri ortaya çıkardığını anlatıyor. Kastedilen yalnızca değişimle kendini ele veren cisimler.",
+      "fix": "Replace the second sentence with: \"Nothing that only shows itself by changing can give itself away here yet.\""
+    },
+    {
+      "severity": "minor",
+      "quote": "Here is the change you were watching for.",
+      "problem": "Bu cümleyi hazırlayan \"In one of them, stars blink\" ve \"The next target has stars that will not hold still\" cümleleri silindi. Kalan \"One of them already shows what a still picture leaves out\" cümlesi yanıp sönmeden söz etmiyor ve araya Carina/Orion bloğu giriyor; gönderge zayıfladı. Olgu hatası değil.",
+      "fix": "Change to \"Here is what a still picture leaves out: change.\""
+    },
+    {
+      "severity": "minor",
+      "quote": "It could be the star itself changing, like the ones we saw blinking. [S5]",
+      "problem": "Olgu olarak doğru: S5 değişen yıldızların ritmik olarak parlayıp söndüğünü söylüyor. Ancak NASA klibi tek bir yıldıza yakınlaşıyor (\"winking like this one\"), bu yüzden izleyici çoğul \"ones\" görmemiş olabilir. S5 Büyük Macellan yıldızlarını destekliyor, galaksi merkezini değil.",
+      "fix": "Change to \"It could be the star itself changing, like the one we saw blinking.\" (keep the plural only if the on-screen clip shows more than one variable star)."
+    }
+  ]
+}
