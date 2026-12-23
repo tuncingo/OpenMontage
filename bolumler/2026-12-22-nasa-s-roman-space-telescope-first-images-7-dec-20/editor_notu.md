@@ -46,3 +46,7 @@ Strateji ajanı, izleyicinin neden abone olması gerektiğini anlatan tek cümle
 - LMC değişen yıldız klibi: kullanmadan önce izle, basılı yazı var mı bak, sesi kapat, kredisini BÜLTEN kredisi olarak yaz.
 - Yapay (AI) görüntü yok. Koronagraf ekran sayısı 99.9999% (noktadan sonra dört dokuz).
 - Silinen cümlelere (toz bandı, yeni yıldızlar, jet, 10 milyar piksel, Ekim tarihleri, elli kat gökyüzü) görsel/yazı planlanmaz.
+
+## Klip kontrolü (izlendi, 23 Aralık 2026; kare örnekleriyle)
+- LMC klibi (39 sn, 1600x900): basılı yazı VAR (üstte yıldız kataloğu adı, "7'' Field", "2'' Zoom", "N↑ E←", ölçek çizgileri, kirli beyaz zemin). Yalnızca sağdaki yazısız yakınlaştırma paneli kullanılır: ffmpeg crop=iw*0.42:ih*0.745:iw*0.52:ih*0.13. Kırpım koyu lacivert (luma ~39): en çok 3-5 sn, parlak görüntülerin arasında. Yanıp sönen TEK yıldız (panel ortasındaki sönük nokta). Ses kapalı.
+- Mercek animasyonları (SVS 20315; RogueP 11.9 sn, BH 11.4 sn): basılı yazı yok, sesleri var (kapatılacak), ÇOK KOYU (ortalama luma ~12). Her kesme en çok 3 sn, iki yıldızın parladığı an (klibin yaklaşık 4.5-7.5. saniyesi). Karartma ekleme; en fazla +%15 parlaklık/kontrast.

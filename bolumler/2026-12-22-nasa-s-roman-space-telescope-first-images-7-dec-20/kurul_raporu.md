@@ -167,3 +167,7 @@ https://science.nasa.gov/mission/roman-space-telescope/core-community-surveys/
 - Onay sonrası düzeltmeler (taslak 5) tam kurul turu olmadan yalnızca değişen cümleler için kontrol edildi: Doğrulayıcı 8.8, Hikâye Editörü 8.0, kritik 0, major 0. Üstteki tablo ve hakem notları taslak 4'e aittir.
 - Editör metnine ek tek değişiklik: "When it does" → "When that watch begins" (yeni final cümlesinden sonra gönderge kopmuştu).
 - Açık minor öneriler (uygulanmadı): "Nothing hidden can give itself away here yet" fazla geniş; "Here is the change you were watching for" göndergesi zayıf; "like the ones we saw blinking" klip tek yıldıza yaklaşıyorsa "the one" olmalı.
+
+## Görsel plan denetimi (E)
+
+Eksik yok; plan onaylanabilir.
