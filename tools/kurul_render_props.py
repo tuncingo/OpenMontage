@@ -87,6 +87,7 @@ def drop_legacy_tables() -> None:
     for tbl in (GRAPHICS, GRAPHIC_CREDITS, CREDIT_APPEND, TRANSITION_OVERRIDES, DIM, PROCEDURAL):
         tbl.clear()
     CROP_BLACK.clear()
+    KENAR_VIDEO.clear()
     FIT_CONTAIN.clear()
 
 
