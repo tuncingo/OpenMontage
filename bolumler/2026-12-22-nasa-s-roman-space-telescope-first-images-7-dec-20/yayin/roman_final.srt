@@ -1,0 +1,633 @@
+1
+00:00:00,000 --> 00:00:03,820
+This one image holds more than three
+hundred million stars.
+
+2
+00:00:05,000 --> 00:00:09,140
+NASA's new Roman Space Telescope captured
+it in under a day.
+
+3
+00:00:10,000 --> 00:00:14,375
+And Roman took it before its focus was
+even precisely tuned.
+
+4
+00:00:15,000 --> 00:00:19,874
+It looks toward the heart of our own
+galaxy, where a monster black hole is
+
+5
+00:00:19,894 --> 00:00:20,932
+lurking, unseen.
+
+6
+00:00:23,000 --> 00:00:26,137
+But the strangest part is what you cannot
+see in it.
+
+7
+00:00:27,500 --> 00:00:31,374
+Somewhere in this direction there may be
+planets with no star,
+
+8
+00:00:32,500 --> 00:00:35,882
+and black holes that nobody has ever
+picked out.
+
+9
+00:00:36,500 --> 00:00:39,275
+A single picture will not give them away.
+
+10
+00:00:39,645 --> 00:00:42,526
+To catch them, Roman has to make a movie.
+
+11
+00:00:44,000 --> 00:00:46,476
+So what is hiding among all those stars?
+
+12
+00:00:48,000 --> 00:00:50,391
+Start with what the image does show.
+
+13
+00:00:50,761 --> 00:00:55,626
+This is a mosaic, stitched together from
+twenty-eight separate fields of view.
+
+14
+00:00:56,500 --> 00:01:00,960
+The center it looks toward is about
+twenty-six thousand light-years from us.
+
+15
+00:01:02,500 --> 00:01:05,829
+The orange glow marks the core of the
+Milky Way.
+
+16
+00:01:06,199 --> 00:01:09,614
+It is not the black hole; that stays
+hidden inside.
+
+17
+00:01:11,000 --> 00:01:16,404
+Roman recorded some visible light here,
+but most of its filters capture infrared,
+
+18
+00:01:16,424 --> 00:01:18,212
+which your eyes cannot see.
+
+19
+00:01:19,000 --> 00:01:22,201
+So each filter was given a color we can
+see.
+
+20
+00:01:23,500 --> 00:01:27,107
+So why build a telescope that takes in
+this much at once?
+
+21
+00:01:29,000 --> 00:01:34,756
+Roman's mirror is about two point four
+meters wide, the same size as the mirror
+
+22
+00:01:34,776 --> 00:01:35,487
+on Hubble.
+
+23
+00:01:37,000 --> 00:01:39,583
+The difference is the width of the view.
+
+24
+00:01:39,953 --> 00:01:44,911
+At the same sharpness, Roman's field is at
+least a hundred times larger than
+
+25
+00:01:44,931 --> 00:01:45,501
+Hubble's.
+
+26
+00:01:47,500 --> 00:01:49,592
+NASA gives one example.
+
+27
+00:01:49,962 --> 00:01:54,964
+For one patch of sky, Hubble had to aim
+four hundred and thirty-two separate
+
+28
+00:01:54,984 --> 00:01:55,361
+times.
+
+29
+00:01:56,500 --> 00:02:00,832
+Roman could cover roughly the same area by
+aiming just twice.
+
+30
+00:02:01,500 --> 00:02:05,491
+Those wide views will also be used to
+study dark energy.
+
+31
+00:02:06,500 --> 00:02:08,912
+NASA released seven first looks.
+
+32
+00:02:09,282 --> 00:02:13,017
+One of them already shows what a still
+picture leaves out.
+
+33
+00:02:14,000 --> 00:02:19,548
+First, the Carina Nebula Complex, where
+stars are born, about seven and a half
+
+34
+00:02:19,568 --> 00:02:21,404
+thousand light-years away.
+
+35
+00:02:22,000 --> 00:02:25,991
+Then Orion, only about fifteen hundred
+light-years away.
+
+36
+00:02:26,361 --> 00:02:31,482
+Printed at magazine resolution, Roman's
+view would stand about fifteen feet tall.
+
+37
+00:02:32,361 --> 00:02:34,090
+Gorgeous, and frozen.
+
+38
+00:02:34,460 --> 00:02:37,576
+Nothing hidden can give itself away here
+yet.
+
+39
+00:02:38,296 --> 00:02:43,716
+This is the central bar of the Large
+Magellanic Cloud, a neighboring galaxy.
+
+40
+00:02:44,296 --> 00:02:47,668
+Roman's view holds more than ten million
+stars.
+
+41
+00:02:48,296 --> 00:02:52,585
+This galaxy also has stars that blink and
+change over time.
+
+42
+00:02:53,296 --> 00:02:58,702
+By imaging the bar again and again, Roman
+caught several of them winking, and NASA
+
+43
+00:02:58,722 --> 00:02:59,761
+released a clip.
+
+44
+00:03:01,296 --> 00:03:03,900
+Here is the change you were watching for.
+
+45
+00:03:05,296 --> 00:03:07,431
+A single picture would freeze it.
+
+46
+00:03:08,296 --> 00:03:13,122
+Another first look reaches much farther,
+to a galaxy cluster called Abell
+
+47
+00:03:13,142 --> 00:03:17,769
+thirty-one twenty-eight, about eight
+hundred million light-years away.
+
+48
+00:03:18,139 --> 00:03:22,876
+It also comes with spectra, light split
+into its colors for analysis.
+
+49
+00:03:23,639 --> 00:03:27,523
+The next first look is a movie of a very
+different kind.
+
+50
+00:03:29,139 --> 00:03:33,952
+It was made with Roman's coronagraph,
+which blocks a star's glare so that
+
+51
+00:03:33,972 --> 00:03:36,202
+fainter things nearby can be seen.
+
+52
+00:03:36,572 --> 00:03:39,389
+It moves, but this is not a star blinking.
+
+53
+00:03:41,139 --> 00:03:45,770
+You are watching the instrument suppress
+the light of the star Beta Carinae.
+
+54
+00:03:46,639 --> 00:03:49,968
+Less than one millionth of the starlight
+was left.
+
+55
+00:03:51,139 --> 00:03:54,895
+The blue disc you see is leftover
+starlight, not a planet.
+
+56
+00:03:56,139 --> 00:03:58,850
+Beta Carinae has no known planets.
+
+57
+00:03:59,220 --> 00:04:04,937
+This is a technology test, a step toward
+directly photographing planets far fainter
+
+58
+00:04:04,957 --> 00:04:06,112
+than their stars.
+
+59
+00:04:06,482 --> 00:04:08,873
+That is one way to reveal the faint.
+
+60
+00:04:09,243 --> 00:04:14,324
+For a world with no star, there is no
+glare to block, so Roman needs another
+
+61
+00:04:14,344 --> 00:04:14,727
+trick.
+
+62
+00:04:17,982 --> 00:04:23,573
+Last comes Fornax A, a galaxy about sixty-
+five million light-years away.
+
+63
+00:04:23,943 --> 00:04:28,900
+It is still in the middle of a merger that
+has been going on for about three billion
+
+64
+00:04:28,920 --> 00:04:29,256
+years.
+
+65
+00:04:32,443 --> 00:04:37,510
+It has also hosted a record four of a
+certain kind of exploding star since
+
+66
+00:04:37,530 --> 00:04:38,610
+nineteen eighty.
+
+67
+00:04:40,443 --> 00:04:43,943
+Astronomers do not yet know why it has had
+so many.
+
+68
+00:04:45,443 --> 00:04:48,218
+An explosion happens, and then it fades.
+
+69
+00:04:48,588 --> 00:04:52,514
+So how do you catch something that only
+shows itself by changing?
+
+70
+00:04:53,943 --> 00:04:59,466
+The answer for our own galaxy is called
+the Galactic Bulge Time-Domain Survey, a
+
+71
+00:04:59,486 --> 00:05:02,030
+repeated watch on its crowded middle.
+
+72
+00:05:02,943 --> 00:05:07,707
+Over its five-year primary mission, Roman
+is set to spend four hundred and
+
+73
+00:05:07,727 --> 00:05:09,259
+thirty-eight days on it.
+
+74
+00:05:10,943 --> 00:05:16,147
+During those days it will return to slices
+of the galaxy's center every twelve
+
+75
+00:05:16,167 --> 00:05:16,683
+minutes.
+
+76
+00:05:17,443 --> 00:05:19,983
+It will not be replaying this whole
+mosaic.
+
+77
+00:05:20,353 --> 00:05:25,645
+It watches chosen slices, again and again,
+looking for tiny changes.
+
+78
+00:05:26,365 --> 00:05:31,971
+Jessica Lu is an astronomy professor at
+the University of California, Berkeley,
+
+79
+00:05:31,991 --> 00:05:36,030
+and a co-spokesperson of the Roman Science
+Collaboration.
+
+80
+00:05:36,400 --> 00:05:39,409
+About the galactic center, she puts it
+this way.
+
+81
+00:05:40,400 --> 00:05:44,092
+We have some photos, but not many movies
+of this region.
+
+82
+00:05:45,400 --> 00:05:50,238
+The movies, she says, will show how the
+stars and black holes there flicker and
+
+83
+00:05:50,258 --> 00:05:50,607
+flare.
+
+84
+00:05:52,900 --> 00:05:55,440
+So what does a clue actually look like?
+
+85
+00:05:56,400 --> 00:06:01,009
+Picture a single star, and under it a line
+that tracks how bright it is.
+
+86
+00:06:01,379 --> 00:06:03,621
+Now a planet crosses in front.
+
+87
+00:06:03,991 --> 00:06:06,851
+The star dims a little, and the line dips.
+
+88
+00:06:07,221 --> 00:06:09,014
+That is called a transit.
+
+89
+00:06:11,900 --> 00:06:17,235
+A repeating dip is strong evidence, but it
+usually needs extra confirmation.
+
+90
+00:06:17,955 --> 00:06:23,204
+NASA expects this kind of shadow play to
+reveal about one hundred thousand planets.
+
+91
+00:06:23,574 --> 00:06:25,901
+That is a forecast, not a count.
+
+92
+00:06:26,955 --> 00:06:31,500
+But a transit only works when a planet
+passes across its own star.
+
+93
+00:06:31,870 --> 00:06:35,306
+What if the thing you are hunting has no
+star at all?
+
+94
+00:06:35,676 --> 00:06:40,371
+Keep the same star and the same line, and
+change what passes in front.
+
+95
+00:06:40,741 --> 00:06:44,433
+This time it is the passing object's
+gravity that matters.
+
+96
+00:06:49,455 --> 00:06:55,342
+It bends and magnifies the light of the
+star behind it, a bit like a magnifying
+
+97
+00:06:55,362 --> 00:06:57,286
+glass sliding past a lamp.
+
+98
+00:06:58,455 --> 00:07:00,547
+So the line does the opposite.
+
+99
+00:07:00,917 --> 00:07:02,753
+It rises, then falls.
+
+100
+00:07:03,123 --> 00:07:05,343
+This is called microlensing.
+
+101
+00:07:05,713 --> 00:07:09,405
+The object doing the bending does not need
+to shine at all.
+
+102
+00:07:11,213 --> 00:07:16,185
+It can be a planet or a black hole, but it
+can also be an ordinary star.
+
+103
+00:07:18,213 --> 00:07:23,671
+NASA expects the method to turn up more
+than a thousand planets, and that too is a
+
+104
+00:07:23,691 --> 00:07:24,273
+forecast.
+
+105
+00:07:24,643 --> 00:07:27,140
+Which brings us to the strangest of them.
+
+106
+00:07:29,213 --> 00:07:33,353
+Make the passing object a planet that
+belongs to no star.
+
+107
+00:07:34,213 --> 00:07:39,526
+NASA calls these rogue planets, and
+describes them as essentially invisible.
+
+108
+00:07:39,896 --> 00:07:45,039
+For such a world, that brief rise in
+another star's light can be the giveaway.
+
+109
+00:07:46,396 --> 00:07:52,000
+One study suggests Roman could find four
+hundred rogue planets with masses similar
+
+110
+00:07:52,020 --> 00:07:52,755
+to Earth's.
+
+111
+00:07:53,125 --> 00:07:58,822
+NASA says studying them will help narrow
+down competing models of how planets form.
+
+112
+00:07:59,192 --> 00:08:02,073
+And planets are not the only hidden crowd.
+
+113
+00:08:03,192 --> 00:08:06,479
+At the very center sits the giant black
+hole.
+
+114
+00:08:07,192 --> 00:08:12,289
+Lu says there should be a big clump of
+smaller black holes right around it,
+
+115
+00:08:12,309 --> 00:08:15,087
+hundreds or maybe even thousands of them.
+
+116
+00:08:17,192 --> 00:08:21,524
+And she says Roman may be able to detect
+them for the first time.
+
+117
+00:08:23,192 --> 00:08:26,329
+For now that is an expectation, not a
+detection.
+
+118
+00:08:26,699 --> 00:08:28,727
+So where do things stand today?
+
+119
+00:08:30,192 --> 00:08:31,751
+We have the first looks.
+
+120
+00:08:32,121 --> 00:08:37,050
+None of them announces a new planet, or a
+new result on dark energy.
+
+121
+00:08:38,692 --> 00:08:42,256
+How common rogue planets are still rests
+on estimates.
+
+122
+00:08:42,692 --> 00:08:46,171
+Roman is now about a million miles from
+Earth.
+
+123
+00:08:46,692 --> 00:08:52,437
+In its December eleventh update, NASA said
+full science operations would begin by
+
+124
+00:08:52,457 --> 00:08:54,928
+January first, twenty twenty-seven.
+
+125
+00:08:55,648 --> 00:08:57,825
+So what is hiding among those stars?
+
+126
+00:08:59,648 --> 00:09:05,683
+Planets, starless worlds and unseen black
+holes may all be there, in numbers nobody
+
+127
+00:09:05,703 --> 00:09:06,412
+knows yet.
+
+128
+00:09:07,148 --> 00:09:12,399
+As of NASA's December eleventh update,
+full science operations, and with them
+
+129
+00:09:12,419 --> 00:09:16,301
+this long watch on the galaxy's center,
+were still ahead.
+
+130
+00:09:17,148 --> 00:09:22,088
+When that watch begins, Roman is set to
+look back into slices of that crowded
+
+131
+00:09:22,108 --> 00:09:23,891
+center every twelve minutes.
+
+132
+00:09:25,148 --> 00:09:28,392
+Somewhere in them, one star may briefly
+brighten.
+
+133
+00:09:28,762 --> 00:09:32,027
+It could be an ordinary star passing in
+front of it.
+
+134
+00:09:33,148 --> 00:09:37,437
+It could be the star itself changing, like
+the ones we saw blinking.
+
+135
+00:09:38,648 --> 00:09:42,383
+Or it could be a world with no sun,
+showing itself at last.
+
+136
+00:09:44,648 --> 00:09:50,394
+Subscribe for real space mysteries: NASA
+pictures, the evidence, and what's still
+
+137
+00:09:50,414 --> 00:09:50,964
+unknown.
