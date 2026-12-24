@@ -1,0 +1,24 @@
+{
+  "scene_id": 31,
+  "media": "photo",
+  "scene_duration_s": 3.0,
+  "narration": "A single picture would freeze it.",
+  "visual_brief": "One frame of the clip freezes inside a bright white-edged photo print over a colorful Carina crop",
+  "purpose": "explain",
+  "nasa_query": "",
+  "candidates": [
+    {
+      "index": 0,
+      "file": "bolumler/2026-12-22-nasa-s-roman-space-telescope-first-images-7-dec-20/adaylar/scene_031/aday_0.jpg",
+      "nasa_id": "STScI-01M912A0QA0JKBN3A99GAVHWZQ",
+      "title": "LMC karesi, baskı olarak donmuş",
+      "center": "NASA",
+      "credit_line": "NASA, STScI, Caltech/IPAC",
+      "full_url": "/home/user/OpenMontage/bolumler/2026-12-22-nasa-s-roman-space-telescope-first-images-7-dec-20/kaynak/donmus_31.jpg",
+      "media": "photo",
+      "source": "science.nasa.gov",
+      "license": "public domain (NASA)",
+      "links": []
+    }
+  ]
+}

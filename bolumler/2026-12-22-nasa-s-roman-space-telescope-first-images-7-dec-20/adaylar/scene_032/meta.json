@@ -1,0 +1,50 @@
+{
+  "scene_id": 32,
+  "media": "photo",
+  "scene_duration_s": 9.5,
+  "narration": "Another first look reaches much farther, to a galaxy cluster called Abell thirty-one twenty-eight, about eight hundred million light-years away.",
+  "visual_brief": "Zoomed Abell galaxies for 4 s, then a bright distance scale: 26,000 light-years to the galactic center versus about 800 million to Abell 3128 (not to scale)",
+  "purpose": "evidence",
+  "nasa_query": "",
+  "candidates": [
+    {
+      "index": 0,
+      "file": "bolumler/2026-12-22-nasa-s-roman-space-telescope-first-images-7-dec-20/adaylar/scene_032/aday_0.jpg",
+      "nasa_id": "STScI-01M8YEM6DKGDVYNZAXYC0F3DBX",
+      "title": "Roman abl kırpım 0",
+      "center": "NASA",
+      "credit_line": "NASA, Caltech/IPAC, STScI",
+      "full_url": "/home/user/OpenMontage/bolumler/2026-12-22-nasa-s-roman-space-telescope-first-images-7-dec-20/kaynak/kirp_abl_0.jpg",
+      "media": "photo",
+      "source": "science.nasa.gov",
+      "license": "public domain (NASA)",
+      "links": []
+    },
+    {
+      "index": 1,
+      "file": "bolumler/2026-12-22-nasa-s-roman-space-telescope-first-images-7-dec-20/adaylar/scene_032/aday_1.jpg",
+      "nasa_id": "STScI-01M8YEM6DKGDVYNZAXYC0F3DBX",
+      "title": "Roman abl kırpım 1",
+      "center": "NASA",
+      "credit_line": "NASA, Caltech/IPAC, STScI",
+      "full_url": "/home/user/OpenMontage/bolumler/2026-12-22-nasa-s-roman-space-telescope-first-images-7-dec-20/kaynak/kirp_abl_1.jpg",
+      "media": "photo",
+      "source": "science.nasa.gov",
+      "license": "public domain (NASA)",
+      "links": []
+    },
+    {
+      "index": 2,
+      "file": "bolumler/2026-12-22-nasa-s-roman-space-telescope-first-images-7-dec-20/adaylar/scene_032/aday_2.jpg",
+      "nasa_id": "STScI-01M8YEM6DKGDVYNZAXYC0F3DBX",
+      "title": "Roman abl kırpım 2",
+      "center": "NASA",
+      "credit_line": "NASA, Caltech/IPAC, STScI",
+      "full_url": "/home/user/OpenMontage/bolumler/2026-12-22-nasa-s-roman-space-telescope-first-images-7-dec-20/kaynak/kirp_abl_2.jpg",
+      "media": "photo",
+      "source": "science.nasa.gov",
+      "license": "public domain (NASA)",
+      "links": []
+    }
+  ]
+}

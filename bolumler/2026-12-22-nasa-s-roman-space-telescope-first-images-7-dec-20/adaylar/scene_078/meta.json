@@ -1,0 +1,50 @@
+{
+  "scene_id": 78,
+  "media": "photo",
+  "scene_duration_s": 4.0,
+  "narration": "So what is hiding among those stars?",
+  "visual_brief": "Anchor returns: the opening bright crop",
+  "purpose": "outro",
+  "nasa_query": "",
+  "candidates": [
+    {
+      "index": 0,
+      "file": "bolumler/2026-12-22-nasa-s-roman-space-telescope-first-images-7-dec-20/adaylar/scene_078/aday_0.jpg",
+      "nasa_id": "STScI-01M91239P2E7R443PXVB8R7Y3H",
+      "title": "Roman mw kırpım 7",
+      "center": "NASA",
+      "credit_line": "NASA, STScI, Caltech/IPAC",
+      "full_url": "/home/user/OpenMontage/bolumler/2026-12-22-nasa-s-roman-space-telescope-first-images-7-dec-20/kaynak/kirp_mw_7.jpg",
+      "media": "photo",
+      "source": "science.nasa.gov",
+      "license": "public domain (NASA)",
+      "links": []
+    },
+    {
+      "index": 1,
+      "file": "bolumler/2026-12-22-nasa-s-roman-space-telescope-first-images-7-dec-20/adaylar/scene_078/aday_1.jpg",
+      "nasa_id": "STScI-01M91239P2E7R443PXVB8R7Y3H",
+      "title": "Roman mw kırpım 0",
+      "center": "NASA",
+      "credit_line": "NASA, STScI, Caltech/IPAC",
+      "full_url": "/home/user/OpenMontage/bolumler/2026-12-22-nasa-s-roman-space-telescope-first-images-7-dec-20/kaynak/kirp_mw_0.jpg",
+      "media": "photo",
+      "source": "science.nasa.gov",
+      "license": "public domain (NASA)",
+      "links": []
+    },
+    {
+      "index": 2,
+      "file": "bolumler/2026-12-22-nasa-s-roman-space-telescope-first-images-7-dec-20/adaylar/scene_078/aday_2.jpg",
+      "nasa_id": "STScI-01M91239P2E7R443PXVB8R7Y3H",
+      "title": "Roman mw kırpım 3",
+      "center": "NASA",
+      "credit_line": "NASA, STScI, Caltech/IPAC",
+      "full_url": "/home/user/OpenMontage/bolumler/2026-12-22-nasa-s-roman-space-telescope-first-images-7-dec-20/kaynak/kirp_mw_3.jpg",
+      "media": "photo",
+      "source": "science.nasa.gov",
+      "license": "public domain (NASA)",
+      "links": []
+    }
+  ]
+}

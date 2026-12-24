@@ -1,0 +1,148 @@
+{
+  "selections": [
+    {
+      "scene_id": 5,
+      "chosen": 0,
+      "focus_x": 0.5,
+      "start_s": 0,
+      "fit_score": 8,
+      "reason": "Onaylı plandaki klip.",
+      "issues": []
+    },
+    {
+      "scene_id": 7,
+      "chosen": 0,
+      "focus_x": 0.5,
+      "start_s": 0,
+      "fit_score": 8,
+      "reason": "Onaylı plandaki klip.",
+      "issues": []
+    },
+    {
+      "scene_id": 15,
+      "chosen": 0,
+      "focus_x": 0.5,
+      "start_s": 5,
+      "fit_score": 8,
+      "reason": "Onaylı plandaki klip.",
+      "issues": []
+    },
+    {
+      "scene_id": 20,
+      "chosen": 0,
+      "focus_x": 0.5,
+      "start_s": 30,
+      "fit_score": 8,
+      "reason": "Onaylı plandaki klip.",
+      "issues": []
+    },
+    {
+      "scene_id": 22,
+      "chosen": 0,
+      "focus_x": 0.5,
+      "start_s": 20,
+      "fit_score": 8,
+      "reason": "Onaylı plandaki klip.",
+      "issues": []
+    },
+    {
+      "scene_id": 30,
+      "chosen": 0,
+      "focus_x": 0.5,
+      "start_s": 0,
+      "fit_score": 8,
+      "reason": "Onaylı plandaki klip.",
+      "issues": []
+    },
+    {
+      "scene_id": 34,
+      "chosen": 0,
+      "focus_x": 0.5,
+      "start_s": 36,
+      "fit_score": 8,
+      "reason": "Onaylı plandaki klip.",
+      "issues": []
+    },
+    {
+      "scene_id": 36,
+      "chosen": 0,
+      "focus_x": 0.5,
+      "start_s": 0,
+      "fit_score": 8,
+      "reason": "Onaylı plandaki klip.",
+      "issues": []
+    },
+    {
+      "scene_id": 49,
+      "chosen": 0,
+      "focus_x": 0.5,
+      "start_s": 0,
+      "fit_score": 8,
+      "reason": "Onaylı plandaki klip.",
+      "issues": []
+    },
+    {
+      "scene_id": 53,
+      "chosen": 0,
+      "focus_x": 0.5,
+      "start_s": 20,
+      "fit_score": 8,
+      "reason": "Onaylı plandaki klip.",
+      "issues": []
+    },
+    {
+      "scene_id": 54,
+      "chosen": 0,
+      "focus_x": 0.5,
+      "start_s": 48,
+      "fit_score": 8,
+      "reason": "Onaylı plandaki klip.",
+      "issues": []
+    },
+    {
+      "scene_id": 61,
+      "chosen": 0,
+      "focus_x": 0.5,
+      "start_s": 0,
+      "fit_score": 8,
+      "reason": "Onaylı plandaki klip.",
+      "issues": []
+    },
+    {
+      "scene_id": 65,
+      "chosen": 0,
+      "focus_x": 0.5,
+      "start_s": 0,
+      "fit_score": 8,
+      "reason": "Onaylı plandaki klip.",
+      "issues": []
+    },
+    {
+      "scene_id": 72,
+      "chosen": 0,
+      "focus_x": 0.5,
+      "start_s": 0,
+      "fit_score": 8,
+      "reason": "Onaylı plandaki klip.",
+      "issues": []
+    },
+    {
+      "scene_id": 83,
+      "chosen": 0,
+      "focus_x": 0.5,
+      "start_s": 0,
+      "fit_score": 8,
+      "reason": "Onaylı plandaki klip.",
+      "issues": []
+    },
+    {
+      "scene_id": 84,
+      "chosen": 0,
+      "focus_x": 0.5,
+      "start_s": 0,
+      "fit_score": 8,
+      "reason": "Onaylı plandaki klip.",
+      "issues": []
+    }
+  ]
+}

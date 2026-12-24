@@ -1,0 +1,50 @@
+{
+  "scene_id": 64,
+  "media": "photo",
+  "scene_duration_s": 5.0,
+  "narration": "Make the passing object a planet that belongs to no star.",
+  "visual_brief": "Same diagram, step 5: the lens is a lone planet",
+  "purpose": "explain",
+  "nasa_query": "",
+  "candidates": [
+    {
+      "index": 0,
+      "file": "bolumler/2026-12-22-nasa-s-roman-space-telescope-first-images-7-dec-20/adaylar/scene_064/aday_0.jpg",
+      "nasa_id": "STScI-01M912197P56F57W76FA1F75HH",
+      "title": "Roman ori kırpım 5",
+      "center": "NASA",
+      "credit_line": "NASA, STScI, Caltech/IPAC",
+      "full_url": "/home/user/OpenMontage/bolumler/2026-12-22-nasa-s-roman-space-telescope-first-images-7-dec-20/kaynak/kirp_ori_5.jpg",
+      "media": "photo",
+      "source": "science.nasa.gov",
+      "license": "public domain (NASA)",
+      "links": []
+    },
+    {
+      "index": 1,
+      "file": "bolumler/2026-12-22-nasa-s-roman-space-telescope-first-images-7-dec-20/adaylar/scene_064/aday_1.jpg",
+      "nasa_id": "STScI-01M912197P56F57W76FA1F75HH",
+      "title": "Roman ori kırpım 2",
+      "center": "NASA",
+      "credit_line": "NASA, STScI, Caltech/IPAC",
+      "full_url": "/home/user/OpenMontage/bolumler/2026-12-22-nasa-s-roman-space-telescope-first-images-7-dec-20/kaynak/kirp_ori_2.jpg",
+      "media": "photo",
+      "source": "science.nasa.gov",
+      "license": "public domain (NASA)",
+      "links": []
+    },
+    {
+      "index": 2,
+      "file": "bolumler/2026-12-22-nasa-s-roman-space-telescope-first-images-7-dec-20/adaylar/scene_064/aday_2.jpg",
+      "nasa_id": "STScI-01M912197P56F57W76FA1F75HH",
+      "title": "Roman ori kırpım 5",
+      "center": "NASA",
+      "credit_line": "NASA, STScI, Caltech/IPAC",
+      "full_url": "/home/user/OpenMontage/bolumler/2026-12-22-nasa-s-roman-space-telescope-first-images-7-dec-20/kaynak/kirp_ori_5.jpg",
+      "media": "photo",
+      "source": "science.nasa.gov",
+      "license": "public domain (NASA)",
+      "links": []
+    }
+  ]
+}

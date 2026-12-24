@@ -1,0 +1,28 @@
+{
+  "scene_id": 22,
+  "media": "video",
+  "scene_duration_s": 8.0,
+  "narration": "First, the Carina Nebula Complex, where stars are born, about seven and a half thousand light-years away.",
+  "visual_brief": "Camera travels through the blue bubble and orange gas of Carina (different part from scene 15) KLİP: yalnız 20-28.0 sn aralığı, sessiz. (temiz pencere 5-48 sn: öncesinde başlık yazısı, sonrasında siyah kenar/logo)",
+  "purpose": "evidence",
+  "nasa_query": "",
+  "candidates": [
+    {
+      "index": 0,
+      "file": "bolumler/2026-12-22-nasa-s-roman-space-telescope-first-images-7-dec-20/adaylar/scene_022/aday_0.jpg",
+      "nasa_id": "Roman-tour-car",
+      "title": "Camera travels through the blue bubble and orange gas of Carina (different part from scene 15) KLİP:",
+      "center": "NASA",
+      "credit_line": "NASA, STScI, Caltech/IPAC; Producer: Scott Wiessinger (NASA Goddard)",
+      "full_url": "https://assets.science.nasa.gov/content/dam/science/missions/rst/science/first-images/carina-nebula-complex/Carina%20Short%20HORIZ%201080%2010.mp4",
+      "media": "video",
+      "source": "science.nasa.gov",
+      "license": "public domain (NASA)",
+      "links": [],
+      "video_url": "https://assets.science.nasa.gov/content/dam/science/missions/rst/science/first-images/carina-nebula-complex/Carina%20Short%20HORIZ%201080%2010.mp4",
+      "duration_s": null,
+      "width": 1920,
+      "height": 1080
+    }
+  ]
+}

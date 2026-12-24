@@ -1,0 +1,24 @@
+{
+  "scene_id": 21,
+  "media": "photo",
+  "scene_duration_s": 7.5,
+  "narration": "NASA released seven first looks. One of them already shows what a still picture leaves out.",
+  "visual_brief": "Contact sheet: the seven first looks pop in as bright tiles, then the LMC tile lights up and enlarges",
+  "purpose": "transition",
+  "nasa_query": "",
+  "candidates": [
+    {
+      "index": 0,
+      "file": "bolumler/2026-12-22-nasa-s-roman-space-telescope-first-images-7-dec-20/adaylar/scene_021/aday_0.jpg",
+      "nasa_id": "Roman-seven-first-looks-21",
+      "title": "Yedi ilk görüntü ızgarası",
+      "center": "NASA",
+      "credit_line": "NASA, STScI, Caltech/IPAC; Beta Carinae: NASA, JPL, Caltech/IPAC, STScI",
+      "full_url": "/home/user/OpenMontage/bolumler/2026-12-22-nasa-s-roman-space-telescope-first-images-7-dec-20/kaynak/izgara_21.jpg",
+      "media": "photo",
+      "source": "science.nasa.gov",
+      "license": "public domain (NASA)",
+      "links": []
+    }
+  ]
+}

@@ -1,0 +1,50 @@
+{
+  "scene_id": 28,
+  "media": "photo",
+  "scene_duration_s": 5.0,
+  "narration": "This galaxy also has stars that blink and change over time.",
+  "visual_brief": "Bright diagram: a star icon brightens and dims while a line tracks it",
+  "purpose": "explain",
+  "nasa_query": "",
+  "candidates": [
+    {
+      "index": 0,
+      "file": "bolumler/2026-12-22-nasa-s-roman-space-telescope-first-images-7-dec-20/adaylar/scene_028/aday_0.jpg",
+      "nasa_id": "STScI-01M912A0QA0JKBN3A99GAVHWZQ",
+      "title": "Roman lmc kırpım 2",
+      "center": "NASA",
+      "credit_line": "NASA, STScI, Caltech/IPAC",
+      "full_url": "/home/user/OpenMontage/bolumler/2026-12-22-nasa-s-roman-space-telescope-first-images-7-dec-20/kaynak/kirp_lmc_2.jpg",
+      "media": "photo",
+      "source": "science.nasa.gov",
+      "license": "public domain (NASA)",
+      "links": []
+    },
+    {
+      "index": 1,
+      "file": "bolumler/2026-12-22-nasa-s-roman-space-telescope-first-images-7-dec-20/adaylar/scene_028/aday_1.jpg",
+      "nasa_id": "STScI-01M912A0QA0JKBN3A99GAVHWZQ",
+      "title": "Roman lmc kırpım 1",
+      "center": "NASA",
+      "credit_line": "NASA, STScI, Caltech/IPAC",
+      "full_url": "/home/user/OpenMontage/bolumler/2026-12-22-nasa-s-roman-space-telescope-first-images-7-dec-20/kaynak/kirp_lmc_1.jpg",
+      "media": "photo",
+      "source": "science.nasa.gov",
+      "license": "public domain (NASA)",
+      "links": []
+    },
+    {
+      "index": 2,
+      "file": "bolumler/2026-12-22-nasa-s-roman-space-telescope-first-images-7-dec-20/adaylar/scene_028/aday_2.jpg",
+      "nasa_id": "STScI-01M912A0QA0JKBN3A99GAVHWZQ",
+      "title": "Roman lmc kırpım 0",
+      "center": "NASA",
+      "credit_line": "NASA, STScI, Caltech/IPAC",
+      "full_url": "/home/user/OpenMontage/bolumler/2026-12-22-nasa-s-roman-space-telescope-first-images-7-dec-20/kaynak/kirp_lmc_0.jpg",
+      "media": "photo",
+      "source": "science.nasa.gov",
+      "license": "public domain (NASA)",
+      "links": []
+    }
+  ]
+}

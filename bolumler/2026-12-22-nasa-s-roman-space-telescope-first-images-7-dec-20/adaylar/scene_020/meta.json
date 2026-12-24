@@ -1,0 +1,28 @@
+{
+  "scene_id": 20,
+  "media": "video",
+  "scene_duration_s": 5.0,
+  "narration": "Those wide views will also be used to study dark energy.",
+  "visual_brief": "Moving camera over the bright Orion core KLİP: yalnız 30-35.0 sn aralığı, sessiz. (temiz pencere 17-56 sn: öncesinde başlık yazısı, sonrasında siyah kenar/logo)",
+  "purpose": "cutaway",
+  "nasa_query": "",
+  "candidates": [
+    {
+      "index": 0,
+      "file": "bolumler/2026-12-22-nasa-s-roman-space-telescope-first-images-7-dec-20/adaylar/scene_020/aday_0.jpg",
+      "nasa_id": "Roman-tour-ori",
+      "title": "Moving camera over the bright Orion core KLİP: yalnız 30-35.0 sn aralığı, sessiz. (temiz pencere 17-",
+      "center": "NASA",
+      "credit_line": "NASA, STScI, Caltech/IPAC; Producer: Scott Wiessinger (NASA Goddard)",
+      "full_url": "https://assets.science.nasa.gov/content/dam/science/missions/rst/science/first-images/orion-nebula/ORION%20Short%20HORIZ%201080%2010.mp4",
+      "media": "video",
+      "source": "science.nasa.gov",
+      "license": "public domain (NASA)",
+      "links": [],
+      "video_url": "https://assets.science.nasa.gov/content/dam/science/missions/rst/science/first-images/orion-nebula/ORION%20Short%20HORIZ%201080%2010.mp4",
+      "duration_s": null,
+      "width": 1920,
+      "height": 1080
+    }
+  ]
+}

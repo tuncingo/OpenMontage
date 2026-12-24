@@ -1,0 +1,28 @@
+{
+  "scene_id": 49,
+  "media": "video",
+  "scene_duration_s": 8.0,
+  "narration": "It will not be replaying this whole mosaic. It watches chosen slices, again and again, looking for tiny changes.",
+  "visual_brief": "NASA tiled survey simulation; any 'every 2 minutes' text must be cropped out KLİP: yalnız 10.0-14.5 sn aralığı, sessiz. Kalan süre kendi diyagramımız (seçilen dilimler). Ekranda SIMULATION etiketi.",
+  "purpose": "explain",
+  "nasa_query": "",
+  "candidates": [
+    {
+      "index": 0,
+      "file": "bolumler/2026-12-22-nasa-s-roman-space-telescope-first-images-7-dec-20/adaylar/scene_049/aday_0.jpg",
+      "nasa_id": "Galactic_Bulge_Survey_SIM_14452",
+      "title": "NASA tiled survey simulation; any 'every 2 minutes' text must be cropped out KLİP: yalnız 10.0-14.5 ",
+      "center": "NASA",
+      "credit_line": "NASA's Goddard Space Flight Center / Matthew Penny (LSU); still: NASA, STScI, Caltech/IPAC",
+      "full_url": "/home/user/OpenMontage/bolumler/2026-12-22-nasa-s-roman-space-telescope-first-images-7-dec-20/kaynak/klip_049.mp4",
+      "media": "video",
+      "source": "science.nasa.gov",
+      "license": "public domain (NASA)",
+      "links": [],
+      "video_url": "/home/user/OpenMontage/bolumler/2026-12-22-nasa-s-roman-space-telescope-first-images-7-dec-20/kaynak/klip_049.mp4",
+      "duration_s": null,
+      "width": 1920,
+      "height": 1080
+    }
+  ]
+}

@@ -1,0 +1,50 @@
+{
+  "scene_id": 63,
+  "media": "photo",
+  "scene_duration_s": 11.0,
+  "narration": "NASA expects the method to turn up more than a thousand planets, and that too is a forecast. Which brings us to the strangest of them.",
+  "visual_brief": "Counter to 1,000+ with FORECAST over Carina, then push to a single dark-outlined planet marker",
+  "purpose": "transition",
+  "nasa_query": "",
+  "candidates": [
+    {
+      "index": 0,
+      "file": "bolumler/2026-12-22-nasa-s-roman-space-telescope-first-images-7-dec-20/adaylar/scene_063/aday_0.jpg",
+      "nasa_id": "STScI-01M9127D0NP9VQR3GVYXKY7AYM",
+      "title": "Roman car kırpım 3",
+      "center": "NASA",
+      "credit_line": "NASA, STScI, Caltech/IPAC",
+      "full_url": "/home/user/OpenMontage/bolumler/2026-12-22-nasa-s-roman-space-telescope-first-images-7-dec-20/kaynak/kirp_car_3.jpg",
+      "media": "photo",
+      "source": "science.nasa.gov",
+      "license": "public domain (NASA)",
+      "links": []
+    },
+    {
+      "index": 1,
+      "file": "bolumler/2026-12-22-nasa-s-roman-space-telescope-first-images-7-dec-20/adaylar/scene_063/aday_1.jpg",
+      "nasa_id": "STScI-01M9127D0NP9VQR3GVYXKY7AYM",
+      "title": "Roman car kırpım 6",
+      "center": "NASA",
+      "credit_line": "NASA, STScI, Caltech/IPAC",
+      "full_url": "/home/user/OpenMontage/bolumler/2026-12-22-nasa-s-roman-space-telescope-first-images-7-dec-20/kaynak/kirp_car_6.jpg",
+      "media": "photo",
+      "source": "science.nasa.gov",
+      "license": "public domain (NASA)",
+      "links": []
+    },
+    {
+      "index": 2,
+      "file": "bolumler/2026-12-22-nasa-s-roman-space-telescope-first-images-7-dec-20/adaylar/scene_063/aday_2.jpg",
+      "nasa_id": "STScI-01M9127D0NP9VQR3GVYXKY7AYM",
+      "title": "Roman car kırpım 9",
+      "center": "NASA",
+      "credit_line": "NASA, STScI, Caltech/IPAC",
+      "full_url": "/home/user/OpenMontage/bolumler/2026-12-22-nasa-s-roman-space-telescope-first-images-7-dec-20/kaynak/kirp_car_9.jpg",
+      "media": "photo",
+      "source": "science.nasa.gov",
+      "license": "public domain (NASA)",
+      "links": []
+    }
+  ]
+}

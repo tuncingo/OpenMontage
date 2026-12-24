@@ -1,0 +1,50 @@
+{
+  "scene_id": 77,
+  "media": "photo",
+  "scene_duration_s": 8.0,
+  "narration": "In its December eleventh update, NASA said full science operations would begin by January first, twenty twenty-seven.",
+  "visual_brief": "Card: NASA blog, 11 December 2026, full science operations by 1 January 2027",
+  "purpose": "evidence",
+  "nasa_query": "",
+  "candidates": [
+    {
+      "index": 0,
+      "file": "bolumler/2026-12-22-nasa-s-roman-space-telescope-first-images-7-dec-20/adaylar/scene_077/aday_0.jpg",
+      "nasa_id": "STScI-01M912197P56F57W76FA1F75HH",
+      "title": "Roman ori kırpım 4",
+      "center": "NASA",
+      "credit_line": "NASA, STScI, Caltech/IPAC",
+      "full_url": "/home/user/OpenMontage/bolumler/2026-12-22-nasa-s-roman-space-telescope-first-images-7-dec-20/kaynak/kirp_ori_4.jpg",
+      "media": "photo",
+      "source": "science.nasa.gov",
+      "license": "public domain (NASA)",
+      "links": []
+    },
+    {
+      "index": 1,
+      "file": "bolumler/2026-12-22-nasa-s-roman-space-telescope-first-images-7-dec-20/adaylar/scene_077/aday_1.jpg",
+      "nasa_id": "STScI-01M912197P56F57W76FA1F75HH",
+      "title": "Roman ori kırpım 1",
+      "center": "NASA",
+      "credit_line": "NASA, STScI, Caltech/IPAC",
+      "full_url": "/home/user/OpenMontage/bolumler/2026-12-22-nasa-s-roman-space-telescope-first-images-7-dec-20/kaynak/kirp_ori_1.jpg",
+      "media": "photo",
+      "source": "science.nasa.gov",
+      "license": "public domain (NASA)",
+      "links": []
+    },
+    {
+      "index": 2,
+      "file": "bolumler/2026-12-22-nasa-s-roman-space-telescope-first-images-7-dec-20/adaylar/scene_077/aday_2.jpg",
+      "nasa_id": "STScI-01M912197P56F57W76FA1F75HH",
+      "title": "Roman ori kırpım 4",
+      "center": "NASA",
+      "credit_line": "NASA, STScI, Caltech/IPAC",
+      "full_url": "/home/user/OpenMontage/bolumler/2026-12-22-nasa-s-roman-space-telescope-first-images-7-dec-20/kaynak/kirp_ori_4.jpg",
+      "media": "photo",
+      "source": "science.nasa.gov",
+      "license": "public domain (NASA)",
+      "links": []
+    }
+  ]
+}

@@ -1,0 +1,50 @@
+{
+  "scene_id": 73,
+  "media": "photo",
+  "scene_duration_s": 7.0,
+  "narration": "For now that is an expectation, not a detection. So where do things stand today?",
+  "visual_brief": "Card: EXPECTATION (lit) versus DETECTION (empty)",
+  "purpose": "transition",
+  "nasa_query": "",
+  "candidates": [
+    {
+      "index": 0,
+      "file": "bolumler/2026-12-22-nasa-s-roman-space-telescope-first-images-7-dec-20/adaylar/scene_073/aday_0.jpg",
+      "nasa_id": "STScI-01M912197P56F57W76FA1F75HH",
+      "title": "Roman ori kırpım 2",
+      "center": "NASA",
+      "credit_line": "NASA, STScI, Caltech/IPAC",
+      "full_url": "/home/user/OpenMontage/bolumler/2026-12-22-nasa-s-roman-space-telescope-first-images-7-dec-20/kaynak/kirp_ori_2.jpg",
+      "media": "photo",
+      "source": "science.nasa.gov",
+      "license": "public domain (NASA)",
+      "links": []
+    },
+    {
+      "index": 1,
+      "file": "bolumler/2026-12-22-nasa-s-roman-space-telescope-first-images-7-dec-20/adaylar/scene_073/aday_1.jpg",
+      "nasa_id": "STScI-01M912197P56F57W76FA1F75HH",
+      "title": "Roman ori kırpım 5",
+      "center": "NASA",
+      "credit_line": "NASA, STScI, Caltech/IPAC",
+      "full_url": "/home/user/OpenMontage/bolumler/2026-12-22-nasa-s-roman-space-telescope-first-images-7-dec-20/kaynak/kirp_ori_5.jpg",
+      "media": "photo",
+      "source": "science.nasa.gov",
+      "license": "public domain (NASA)",
+      "links": []
+    },
+    {
+      "index": 2,
+      "file": "bolumler/2026-12-22-nasa-s-roman-space-telescope-first-images-7-dec-20/adaylar/scene_073/aday_2.jpg",
+      "nasa_id": "STScI-01M912197P56F57W76FA1F75HH",
+      "title": "Roman ori kırpım 2",
+      "center": "NASA",
+      "credit_line": "NASA, STScI, Caltech/IPAC",
+      "full_url": "/home/user/OpenMontage/bolumler/2026-12-22-nasa-s-roman-space-telescope-first-images-7-dec-20/kaynak/kirp_ori_2.jpg",
+      "media": "photo",
+      "source": "science.nasa.gov",
+      "license": "public domain (NASA)",
+      "links": []
+    }
+  ]
+}

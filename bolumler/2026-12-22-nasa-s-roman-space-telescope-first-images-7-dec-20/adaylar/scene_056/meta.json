@@ -1,0 +1,50 @@
+{
+  "scene_id": 56,
+  "media": "photo",
+  "scene_duration_s": 5.5,
+  "narration": "A repeating dip is strong evidence, but it usually needs extra confirmation.",
+  "visual_brief": "Card: repeating dip = strong evidence; follow-up usually needed (our paraphrase, not a NASA quote)",
+  "purpose": "evidence",
+  "nasa_query": "",
+  "candidates": [
+    {
+      "index": 0,
+      "file": "bolumler/2026-12-22-nasa-s-roman-space-telescope-first-images-7-dec-20/adaylar/scene_056/aday_0.jpg",
+      "nasa_id": "STScI-01M9127D0NP9VQR3GVYXKY7AYM",
+      "title": "Roman car kırpım 9",
+      "center": "NASA",
+      "credit_line": "NASA, STScI, Caltech/IPAC",
+      "full_url": "/home/user/OpenMontage/bolumler/2026-12-22-nasa-s-roman-space-telescope-first-images-7-dec-20/kaynak/kirp_car_9.jpg",
+      "media": "photo",
+      "source": "science.nasa.gov",
+      "license": "public domain (NASA)",
+      "links": []
+    },
+    {
+      "index": 1,
+      "file": "bolumler/2026-12-22-nasa-s-roman-space-telescope-first-images-7-dec-20/adaylar/scene_056/aday_1.jpg",
+      "nasa_id": "STScI-01M9127D0NP9VQR3GVYXKY7AYM",
+      "title": "Roman car kırpım 2",
+      "center": "NASA",
+      "credit_line": "NASA, STScI, Caltech/IPAC",
+      "full_url": "/home/user/OpenMontage/bolumler/2026-12-22-nasa-s-roman-space-telescope-first-images-7-dec-20/kaynak/kirp_car_2.jpg",
+      "media": "photo",
+      "source": "science.nasa.gov",
+      "license": "public domain (NASA)",
+      "links": []
+    },
+    {
+      "index": 2,
+      "file": "bolumler/2026-12-22-nasa-s-roman-space-telescope-first-images-7-dec-20/adaylar/scene_056/aday_2.jpg",
+      "nasa_id": "STScI-01M9127D0NP9VQR3GVYXKY7AYM",
+      "title": "Roman car kırpım 5",
+      "center": "NASA",
+      "credit_line": "NASA, STScI, Caltech/IPAC",
+      "full_url": "/home/user/OpenMontage/bolumler/2026-12-22-nasa-s-roman-space-telescope-first-images-7-dec-20/kaynak/kirp_car_5.jpg",
+      "media": "photo",
+      "source": "science.nasa.gov",
+      "license": "public domain (NASA)",
+      "links": []
+    }
+  ]
+}

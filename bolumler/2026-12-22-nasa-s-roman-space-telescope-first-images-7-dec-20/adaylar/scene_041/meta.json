@@ -1,0 +1,50 @@
+{
+  "scene_id": 41,
+  "media": "photo",
+  "scene_duration_s": 5.5,
+  "narration": "Last comes Fornax A, a galaxy about sixty-five million light-years away.",
+  "visual_brief": "Tight crop on the bright galaxy core and nearby stars, no grey haze areas",
+  "purpose": "evidence",
+  "nasa_query": "",
+  "candidates": [
+    {
+      "index": 0,
+      "file": "bolumler/2026-12-22-nasa-s-roman-space-telescope-first-images-7-dec-20/adaylar/scene_041/aday_0.jpg",
+      "nasa_id": "STScI-01M90ZZTSTZEH4SZN6SVCJZVN4",
+      "title": "Roman fnx kırpım 0",
+      "center": "NASA",
+      "credit_line": "NASA, STScI, Caltech/IPAC",
+      "full_url": "/home/user/OpenMontage/bolumler/2026-12-22-nasa-s-roman-space-telescope-first-images-7-dec-20/kaynak/kirp_fnx_0.jpg",
+      "media": "photo",
+      "source": "science.nasa.gov",
+      "license": "public domain (NASA)",
+      "links": []
+    },
+    {
+      "index": 1,
+      "file": "bolumler/2026-12-22-nasa-s-roman-space-telescope-first-images-7-dec-20/adaylar/scene_041/aday_1.jpg",
+      "nasa_id": "STScI-01M90ZZTSTZEH4SZN6SVCJZVN4",
+      "title": "Roman fnx kırpım 3",
+      "center": "NASA",
+      "credit_line": "NASA, STScI, Caltech/IPAC",
+      "full_url": "/home/user/OpenMontage/bolumler/2026-12-22-nasa-s-roman-space-telescope-first-images-7-dec-20/kaynak/kirp_fnx_3.jpg",
+      "media": "photo",
+      "source": "science.nasa.gov",
+      "license": "public domain (NASA)",
+      "links": []
+    },
+    {
+      "index": 2,
+      "file": "bolumler/2026-12-22-nasa-s-roman-space-telescope-first-images-7-dec-20/adaylar/scene_041/aday_2.jpg",
+      "nasa_id": "STScI-01M90ZZTSTZEH4SZN6SVCJZVN4",
+      "title": "Roman fnx kırpım 2",
+      "center": "NASA",
+      "credit_line": "NASA, STScI, Caltech/IPAC",
+      "full_url": "/home/user/OpenMontage/bolumler/2026-12-22-nasa-s-roman-space-telescope-first-images-7-dec-20/kaynak/kirp_fnx_2.jpg",
+      "media": "photo",
+      "source": "science.nasa.gov",
+      "license": "public domain (NASA)",
+      "links": []
+    }
+  ]
+}

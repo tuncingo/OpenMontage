@@ -1,0 +1,50 @@
+{
+  "scene_id": 67,
+  "media": "photo",
+  "scene_duration_s": 6.0,
+  "narration": "One study suggests Roman could find four hundred rogue planets with masses similar to Earth's.",
+  "visual_brief": "Counter to 400 small planet dots over a bright Orion crop; MAY / ONE STUDY",
+  "purpose": "explain",
+  "nasa_query": "",
+  "candidates": [
+    {
+      "index": 0,
+      "file": "bolumler/2026-12-22-nasa-s-roman-space-telescope-first-images-7-dec-20/adaylar/scene_067/aday_0.jpg",
+      "nasa_id": "STScI-01M912197P56F57W76FA1F75HH",
+      "title": "Roman ori kırpım 1",
+      "center": "NASA",
+      "credit_line": "NASA, STScI, Caltech/IPAC",
+      "full_url": "/home/user/OpenMontage/bolumler/2026-12-22-nasa-s-roman-space-telescope-first-images-7-dec-20/kaynak/kirp_ori_1.jpg",
+      "media": "photo",
+      "source": "science.nasa.gov",
+      "license": "public domain (NASA)",
+      "links": []
+    },
+    {
+      "index": 1,
+      "file": "bolumler/2026-12-22-nasa-s-roman-space-telescope-first-images-7-dec-20/adaylar/scene_067/aday_1.jpg",
+      "nasa_id": "STScI-01M912197P56F57W76FA1F75HH",
+      "title": "Roman ori kırpım 4",
+      "center": "NASA",
+      "credit_line": "NASA, STScI, Caltech/IPAC",
+      "full_url": "/home/user/OpenMontage/bolumler/2026-12-22-nasa-s-roman-space-telescope-first-images-7-dec-20/kaynak/kirp_ori_4.jpg",
+      "media": "photo",
+      "source": "science.nasa.gov",
+      "license": "public domain (NASA)",
+      "links": []
+    },
+    {
+      "index": 2,
+      "file": "bolumler/2026-12-22-nasa-s-roman-space-telescope-first-images-7-dec-20/adaylar/scene_067/aday_2.jpg",
+      "nasa_id": "STScI-01M912197P56F57W76FA1F75HH",
+      "title": "Roman ori kırpım 1",
+      "center": "NASA",
+      "credit_line": "NASA, STScI, Caltech/IPAC",
+      "full_url": "/home/user/OpenMontage/bolumler/2026-12-22-nasa-s-roman-space-telescope-first-images-7-dec-20/kaynak/kirp_ori_1.jpg",
+      "media": "photo",
+      "source": "science.nasa.gov",
+      "license": "public domain (NASA)",
+      "links": []
+    }
+  ]
+}

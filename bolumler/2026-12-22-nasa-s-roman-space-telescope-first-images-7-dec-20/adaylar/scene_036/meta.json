@@ -1,0 +1,28 @@
+{
+  "scene_id": 36,
+  "media": "video",
+  "scene_duration_s": 5.5,
+  "narration": "You are watching the instrument suppress the light of the star Beta Carinae.",
+  "visual_brief": "The real coronagraph movie, framed on a bright surround (no darkening), muted KLİP: yalnız 0-5.5 sn aralığı, sessiz. Kare klip (1080x1080): parlak Roman kırpımı üzerinde panel olarak.",
+  "purpose": "evidence",
+  "nasa_query": "",
+  "candidates": [
+    {
+      "index": 0,
+      "file": "bolumler/2026-12-22-nasa-s-roman-space-telescope-first-images-7-dec-20/adaylar/scene_036/aday_0.jpg",
+      "nasa_id": "Coronagraph-CLIP",
+      "title": "The real coronagraph movie, framed on a bright surround (no darkening), muted KLİP: yalnız 0-5.5 sn ",
+      "center": "NASA",
+      "credit_line": "NASA, JPL, Caltech/IPAC, STScI; Image Processing: Garreth Ruane (JPL), Joon Seo (JPL)",
+      "full_url": "/home/user/OpenMontage/bolumler/2026-12-22-nasa-s-roman-space-telescope-first-images-7-dec-20/kaynak/klip_036.mp4",
+      "media": "video",
+      "source": "science.nasa.gov",
+      "license": "public domain (NASA)",
+      "links": [],
+      "video_url": "/home/user/OpenMontage/bolumler/2026-12-22-nasa-s-roman-space-telescope-first-images-7-dec-20/kaynak/klip_036.mp4",
+      "duration_s": null,
+      "width": 1920,
+      "height": 1080
+    }
+  ]
+}

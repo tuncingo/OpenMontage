@@ -1,0 +1,50 @@
+{
+  "scene_id": 8,
+  "media": "photo",
+  "scene_duration_s": 7.5,
+  "narration": "A single picture will not give them away. To catch them, Roman has to make a movie.",
+  "visual_brief": "Bright tight mosaic crop sits still as one photo card, then multiplies into a running film strip",
+  "purpose": "hook",
+  "nasa_query": "",
+  "candidates": [
+    {
+      "index": 0,
+      "file": "bolumler/2026-12-22-nasa-s-roman-space-telescope-first-images-7-dec-20/adaylar/scene_008/aday_0.jpg",
+      "nasa_id": "STScI-01M91239P2E7R443PXVB8R7Y3H",
+      "title": "Roman mw kırpım 5",
+      "center": "NASA",
+      "credit_line": "NASA, STScI, Caltech/IPAC",
+      "full_url": "/home/user/OpenMontage/bolumler/2026-12-22-nasa-s-roman-space-telescope-first-images-7-dec-20/kaynak/kirp_mw_5.jpg",
+      "media": "photo",
+      "source": "science.nasa.gov",
+      "license": "public domain (NASA)",
+      "links": []
+    },
+    {
+      "index": 1,
+      "file": "bolumler/2026-12-22-nasa-s-roman-space-telescope-first-images-7-dec-20/adaylar/scene_008/aday_1.jpg",
+      "nasa_id": "STScI-01M91239P2E7R443PXVB8R7Y3H",
+      "title": "Roman mw kırpım 8",
+      "center": "NASA",
+      "credit_line": "NASA, STScI, Caltech/IPAC",
+      "full_url": "/home/user/OpenMontage/bolumler/2026-12-22-nasa-s-roman-space-telescope-first-images-7-dec-20/kaynak/kirp_mw_8.jpg",
+      "media": "photo",
+      "source": "science.nasa.gov",
+      "license": "public domain (NASA)",
+      "links": []
+    },
+    {
+      "index": 2,
+      "file": "bolumler/2026-12-22-nasa-s-roman-space-telescope-first-images-7-dec-20/adaylar/scene_008/aday_2.jpg",
+      "nasa_id": "STScI-01M91239P2E7R443PXVB8R7Y3H",
+      "title": "Roman mw kırpım 1",
+      "center": "NASA",
+      "credit_line": "NASA, STScI, Caltech/IPAC",
+      "full_url": "/home/user/OpenMontage/bolumler/2026-12-22-nasa-s-roman-space-telescope-first-images-7-dec-20/kaynak/kirp_mw_1.jpg",
+      "media": "photo",
+      "source": "science.nasa.gov",
+      "license": "public domain (NASA)",
+      "links": []
+    }
+  ]
+}

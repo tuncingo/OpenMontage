@@ -1,0 +1,50 @@
+{
+  "scene_id": 80,
+  "media": "photo",
+  "scene_duration_s": 10.0,
+  "narration": "As of NASA's December eleventh update, full science operations, and with them this long watch on the galaxy's center, were still ahead.",
+  "visual_brief": "Timeline: 11 December update, science operations by 1 January 2027, watch ahead",
+  "purpose": "outro",
+  "nasa_query": "",
+  "candidates": [
+    {
+      "index": 0,
+      "file": "bolumler/2026-12-22-nasa-s-roman-space-telescope-first-images-7-dec-20/adaylar/scene_080/aday_0.jpg",
+      "nasa_id": "STScI-01M9127D0NP9VQR3GVYXKY7AYM",
+      "title": "Roman car kırpım 6",
+      "center": "NASA",
+      "credit_line": "NASA, STScI, Caltech/IPAC",
+      "full_url": "/home/user/OpenMontage/bolumler/2026-12-22-nasa-s-roman-space-telescope-first-images-7-dec-20/kaynak/kirp_car_6.jpg",
+      "media": "photo",
+      "source": "science.nasa.gov",
+      "license": "public domain (NASA)",
+      "links": []
+    },
+    {
+      "index": 1,
+      "file": "bolumler/2026-12-22-nasa-s-roman-space-telescope-first-images-7-dec-20/adaylar/scene_080/aday_1.jpg",
+      "nasa_id": "STScI-01M9127D0NP9VQR3GVYXKY7AYM",
+      "title": "Roman car kırpım 9",
+      "center": "NASA",
+      "credit_line": "NASA, STScI, Caltech/IPAC",
+      "full_url": "/home/user/OpenMontage/bolumler/2026-12-22-nasa-s-roman-space-telescope-first-images-7-dec-20/kaynak/kirp_car_9.jpg",
+      "media": "photo",
+      "source": "science.nasa.gov",
+      "license": "public domain (NASA)",
+      "links": []
+    },
+    {
+      "index": 2,
+      "file": "bolumler/2026-12-22-nasa-s-roman-space-telescope-first-images-7-dec-20/adaylar/scene_080/aday_2.jpg",
+      "nasa_id": "STScI-01M9127D0NP9VQR3GVYXKY7AYM",
+      "title": "Roman car kırpım 2",
+      "center": "NASA",
+      "credit_line": "NASA, STScI, Caltech/IPAC",
+      "full_url": "/home/user/OpenMontage/bolumler/2026-12-22-nasa-s-roman-space-telescope-first-images-7-dec-20/kaynak/kirp_car_2.jpg",
+      "media": "photo",
+      "source": "science.nasa.gov",
+      "license": "public domain (NASA)",
+      "links": []
+    }
+  ]
+}

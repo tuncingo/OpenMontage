@@ -1,0 +1,28 @@
+{
+  "scene_id": 72,
+  "media": "video",
+  "scene_duration_s": 6.0,
+  "narration": "And she says Roman may be able to detect them for the first time.",
+  "visual_brief": "Black hole lens animation 3 s, then bright core crop KLİP: yalnız 4.5-7.5 sn aralığı, sessiz. Çok koyu klip: en çok 3 sn.",
+  "purpose": "explain",
+  "nasa_query": "",
+  "candidates": [
+    {
+      "index": 0,
+      "file": "bolumler/2026-12-22-nasa-s-roman-space-telescope-first-images-7-dec-20/adaylar/scene_072/aday_0.jpg",
+      "nasa_id": "SVS-20315-BH",
+      "title": "Black hole lens animation 3 s, then bright core crop KLİP: yalnız 4.5-7.5 sn aralığı, sessiz. Çok ko",
+      "center": "NASA",
+      "credit_line": "NASA's Goddard Space Flight Center/CI Lab; still: NASA, STScI, Caltech/IPAC",
+      "full_url": "/home/user/OpenMontage/bolumler/2026-12-22-nasa-s-roman-space-telescope-first-images-7-dec-20/kaynak/klip_072.mp4",
+      "media": "video",
+      "source": "science.nasa.gov",
+      "license": "public domain (NASA)",
+      "links": [],
+      "video_url": "/home/user/OpenMontage/bolumler/2026-12-22-nasa-s-roman-space-telescope-first-images-7-dec-20/kaynak/klip_072.mp4",
+      "duration_s": null,
+      "width": 1920,
+      "height": 1080
+    }
+  ]
+}

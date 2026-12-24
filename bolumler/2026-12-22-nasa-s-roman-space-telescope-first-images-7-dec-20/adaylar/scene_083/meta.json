@@ -1,0 +1,28 @@
+{
+  "scene_id": 83,
+  "media": "video",
+  "scene_duration_s": 5.5,
+  "narration": "It could be the star itself changing, like the ones we saw blinking.",
+  "visual_brief": "Callback: text-free zoom panel of the LMC variable star clip, muted KLİP: yalnız 5-10 sn aralığı, sessiz. Kırpım: crop=iw*0.42:ih*0.745:iw*0.52:ih*0.13 (yazısız yakınlaştırma paneli), parlak arka plan üzerinde panel.",
+  "purpose": "outro",
+  "nasa_query": "",
+  "candidates": [
+    {
+      "index": 0,
+      "file": "bolumler/2026-12-22-nasa-s-roman-space-telescope-first-images-7-dec-20/adaylar/scene_083/aday_0.jpg",
+      "nasa_id": "Roman-LMC-Variable-Star-Animation",
+      "title": "Callback: text-free zoom panel of the LMC variable star clip, muted KLİP: yalnız 5-10 sn aralığı, se",
+      "center": "NASA",
+      "credit_line": "NASA, STScI, Caltech/IPAC; Image Processing: Alyssa Pagan (STScI), Joseph DePasquale (STScI), Robert Hurt (Caltech/IPAC), Dario Fadda (STScI), Maxime Rizzo (NASA Goddard)",
+      "full_url": "/home/user/OpenMontage/bolumler/2026-12-22-nasa-s-roman-space-telescope-first-images-7-dec-20/kaynak/klip_083.mp4",
+      "media": "video",
+      "source": "science.nasa.gov",
+      "license": "public domain (NASA)",
+      "links": [],
+      "video_url": "/home/user/OpenMontage/bolumler/2026-12-22-nasa-s-roman-space-telescope-first-images-7-dec-20/kaynak/klip_083.mp4",
+      "duration_s": null,
+      "width": 1920,
+      "height": 1080
+    }
+  ]
+}

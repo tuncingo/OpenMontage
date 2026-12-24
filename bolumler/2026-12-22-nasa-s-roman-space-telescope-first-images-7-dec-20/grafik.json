@@ -1,0 +1,345 @@
+{
+ "overlays": [
+  {
+   "scene_id": 1,
+   "text": "300,000,000+ STARS",
+   "position": "top",
+   "style": "number",
+   "in_s": 0,
+   "out_s": 4.8
+  },
+  {
+   "scene_id": 3,
+   "text": "BEFORE PRECISE FOCUS",
+   "position": "lower-third",
+   "style": "headline",
+   "in_s": 0.5,
+   "out_s": 4.5
+  },
+  {
+   "scene_id": 5,
+   "text": "ILLUSTRATION",
+   "position": "lower-third",
+   "style": "label",
+   "in_s": 0,
+   "out_s": 3
+  },
+  {
+   "scene_id": 6,
+   "text": "PLANETS WITH NO STAR?",
+   "position": "center",
+   "style": "headline",
+   "in_s": 0.3,
+   "out_s": 4.6
+  },
+  {
+   "scene_id": 7,
+   "text": "ILLUSTRATION",
+   "position": "lower-third",
+   "style": "label",
+   "in_s": 0,
+   "out_s": 3
+  },
+  {
+   "scene_id": 9,
+   "text": "WHAT IS HIDING?",
+   "position": "center",
+   "style": "headline",
+   "in_s": 0.3,
+   "out_s": 3.7
+  },
+  {
+   "scene_id": 12,
+   "text": "THE CORE, NOT THE BLACK HOLE",
+   "position": "lower-third",
+   "style": "headline",
+   "in_s": 4,
+   "out_s": 8
+  },
+  {
+   "scene_id": 14,
+   "text": "COLORS ASSIGNED TO FILTERS",
+   "position": "lower-third",
+   "style": "label",
+   "in_s": 0.5,
+   "out_s": 4.2
+  },
+  {
+   "scene_id": 21,
+   "text": "SEVEN FIRST LOOKS",
+   "position": "top",
+   "style": "headline",
+   "in_s": 0.5,
+   "out_s": 4.8
+  },
+  {
+   "scene_id": 22,
+   "text": "CARINA: ~7,500 LIGHT-YEARS",
+   "position": "lower-third",
+   "style": "number",
+   "in_s": 3.5,
+   "out_s": 7.5
+  },
+  {
+   "scene_id": 23,
+   "text": "ORION: ~1,500 LIGHT-YEARS",
+   "position": "lower-third",
+   "style": "number",
+   "in_s": 0.3,
+   "out_s": 3.8
+  },
+  {
+   "scene_id": 25,
+   "text": "A STILL PICTURE",
+   "position": "lower-third",
+   "style": "headline",
+   "in_s": 0.8,
+   "out_s": 5
+  },
+  {
+   "scene_id": 26,
+   "text": "LARGE MAGELLANIC CLOUD",
+   "position": "lower-third",
+   "style": "headline",
+   "in_s": 0.8,
+   "out_s": 5.5
+  },
+  {
+   "scene_id": 30,
+   "text": "ANIMATION OF ROMAN DATA",
+   "position": "lower-third",
+   "style": "label",
+   "in_s": 0,
+   "out_s": 4
+  },
+  {
+   "scene_id": 30,
+   "text": "WATCH THIS STAR",
+   "position": "top",
+   "style": "headline",
+   "in_s": 0.2,
+   "out_s": 3.6
+  },
+  {
+   "scene_id": 36,
+   "text": "PROCESSED DATA ANIMATION",
+   "position": "lower-third",
+   "style": "label",
+   "in_s": 0,
+   "out_s": 5.5
+  },
+  {
+   "scene_id": 36,
+   "text": "BETA CARINAE",
+   "position": "top",
+   "style": "headline",
+   "in_s": 1.5,
+   "out_s": 5
+  },
+  {
+   "scene_id": 41,
+   "text": "FORNAX A: ~65 MILLION LIGHT-YEARS",
+   "position": "lower-third",
+   "style": "number",
+   "in_s": 1.5,
+   "out_s": 5.2
+  },
+  {
+   "scene_id": 44,
+   "text": "WHY SO MANY?",
+   "position": "center",
+   "style": "headline",
+   "in_s": 0.8,
+   "out_s": 4.5
+  },
+  {
+   "scene_id": 49,
+   "text": "ILLUSTRATION (SIMULATION)",
+   "position": "lower-third",
+   "style": "label",
+   "in_s": 0,
+   "out_s": 4.5
+  },
+  {
+   "scene_id": 61,
+   "text": "ILLUSTRATION",
+   "position": "lower-third",
+   "style": "label",
+   "in_s": 0,
+   "out_s": 3
+  },
+  {
+   "scene_id": 61,
+   "text": "IT DOES NOT NEED TO SHINE",
+   "position": "lower-third",
+   "style": "headline",
+   "in_s": 3.1,
+   "out_s": 5.4
+  },
+  {
+   "scene_id": 65,
+   "text": "ILLUSTRATION",
+   "position": "lower-third",
+   "style": "label",
+   "in_s": 0,
+   "out_s": 3
+  },
+  {
+   "scene_id": 65,
+   "text": "ESSENTIALLY INVISIBLE",
+   "position": "lower-third",
+   "style": "headline",
+   "in_s": 3.1,
+   "out_s": 4.9
+  },
+  {
+   "scene_id": 72,
+   "text": "ILLUSTRATION",
+   "position": "lower-third",
+   "style": "label",
+   "in_s": 0,
+   "out_s": 3
+  },
+  {
+   "scene_id": 72,
+   "text": "ROMAN MAY DETECT THEM",
+   "position": "lower-third",
+   "style": "headline",
+   "in_s": 3.1,
+   "out_s": 5.8
+  },
+  {
+   "scene_id": 75,
+   "text": "STILL ESTIMATES",
+   "position": "lower-third",
+   "style": "headline",
+   "in_s": 0.5,
+   "out_s": 3.7
+  },
+  {
+   "scene_id": 78,
+   "text": "WHAT IS HIDING?",
+   "position": "center",
+   "style": "headline",
+   "in_s": 0.3,
+   "out_s": 3.7
+  },
+  {
+   "scene_id": 83,
+   "text": "ANIMATION OF ROMAN DATA",
+   "position": "lower-third",
+   "style": "label",
+   "in_s": 0,
+   "out_s": 5.5
+  },
+  {
+   "scene_id": 83,
+   "text": "OR THE STAR ITSELF?",
+   "position": "top",
+   "style": "headline",
+   "in_s": 0.8,
+   "out_s": 5
+  },
+  {
+   "scene_id": 84,
+   "text": "ILLUSTRATION",
+   "position": "lower-third",
+   "style": "label",
+   "in_s": 0,
+   "out_s": 3
+  },
+  {
+   "scene_id": 85,
+   "text": "SUBSCRIBE: REAL SPACE MYSTERIES",
+   "position": "lower-third",
+   "style": "headline",
+   "in_s": 0.8,
+   "out_s": 6
+  }
+ ],
+ "evidence_tracker": [
+  {
+   "scene_id": 10,
+   "count": 1,
+   "label": "Galactic center mosaic"
+  },
+  {
+   "scene_id": 16,
+   "count": 2,
+   "label": "Roman and Hubble"
+  },
+  {
+   "scene_id": 22,
+   "count": 3,
+   "label": "Carina and Orion"
+  },
+  {
+   "scene_id": 26,
+   "count": 4,
+   "label": "LMC and Abell 3128"
+  },
+  {
+   "scene_id": 35,
+   "count": 5,
+   "label": "Coronagraph test"
+  },
+  {
+   "scene_id": 41,
+   "count": 6,
+   "label": "Fornax A image"
+  },
+  {
+   "scene_id": 46,
+   "count": 7,
+   "label": "Bulge survey plan"
+  },
+  {
+   "scene_id": 55,
+   "count": 8,
+   "label": "Transit signal"
+  },
+  {
+   "scene_id": 60,
+   "count": 9,
+   "label": "Microlensing"
+  },
+  {
+   "scene_id": 70,
+   "count": 10,
+   "label": "Black holes near center"
+  },
+  {
+   "scene_id": 74,
+   "count": 11,
+   "label": "Mission status"
+  }
+ ],
+ "thumbnail": {
+  "headline": "SOMETHING HIDES HERE",
+  "layout": "1280x720. Onaylı kapak: Roman galaksi merkezi mozaiği (STScI-01M91239P2E7R443PXVB8R7Y3H), tam parlaklık. Üstte mavi-gri yıldız alanı kadrajda kalır, turuncu çekirdek ortanın biraz sağında, koyu toz şeridi görünür, pürüzlü siyah kenarlar kırpılır. Sol üçte birde üç satır büyük harf: SOMETHING (beyaz), HIDES (turuncu), HERE (beyaz). Yalnızca yazının arkasında yumuşak gölge. Ok, daire, sahte kara delik, logo yok.",
+  "image_prompt": "Not for AI generation. Upload the real Roman galactic center mosaic STScI-01M91239P2E7R443PXVB8R7Y3H as a 16:9 crop: blue-grey star field at the top, orange core slightly right of center, one dark dust lane, jagged black borders removed, full brightness, grade at most +15 percent, calm left third for type, no added objects, no text.",
+  "text_color": "#FFFFFF",
+  "accent_color": "#FF6A00"
+ },
+ "cover_concepts": [
+  {
+   "type": "mystery",
+   "headline": "SOMETHING HIDES HERE",
+   "canva_brief": "Make a 1280x720 landscape cover and upload the real NASA Roman mosaic STScI-01M91239P2E7R443PXVB8R7Y3H as the full-frame base. Crop it so the blue-grey star field fills the top, the orange galactic core sits slightly right of center and a dark dust lane stays visible, with no jagged black edges. Keep the picture bright and sharp, with at most a 15 percent grade. Set the headline in three stacked lines of capitals in the left third, in a clean sans-serif such as Inter Medium: SOMETHING and HERE in white, HIDES in orange #FF6A00. Add only a soft local shadow of near-black #05070C behind the words so they stay readable at phone size. The mood is curious and quiet, a crowded sky with a secret in it. No arrows, no circles, no drawn black hole, no extra text, no logos, no faces.",
+   "accuracy_note": "Kaynak S1: görüntü, görünmeyen dev kara deliğin bulunduğu galaksi merkezine bakıyor; kapak kara deliğin görüldüğünü söylemiyor."
+  },
+  {
+   "type": "number",
+   "headline": "~7,500 LIGHT-YEARS",
+   "canva_brief": "Make a 1280x720 landscape cover with the real NASA Roman image of the Carina Nebula Complex, STScI-01M9127D0NP9VQR3GVYXKY7AYM, as the full-frame base. Crop to the brightest blue bubble and orange gas, placed right of center, and keep the picture at full brightness. Put the headline large in the lower left on two lines, ~7,500 in muted amber #D9A25B and LIGHT-YEARS in ice white #F2F5FF, in Inter Medium capitals. Add a thin teal #62C2CF line under the number and a soft local scrim of near-black #05070C behind the type only. The number must be readable at phone size. The mood is wonder and vast distance. No extra text, no logos, no faces.",
+   "accuracy_note": "Senaryo ve S3: Karina Bulutsusu yaklaşık 7.500 ışık yılı uzakta; '~' işareti korunmalı."
+  },
+  {
+   "type": "clean",
+   "headline": "ROMAN SEES ORION",
+   "canva_brief": "Make a 1280x720 landscape cover on a near-black #05070C ground. Upload the real NASA Roman image of the Orion Nebula, STScI-01M912197P56F57W76FA1F75HH, and let its bright blue-white core fill the right two thirds at full brightness as the single subject. Keep the left third calm and dark, and set ROMAN SEES ORION there on three lines in ice white #F2F5FF, Inter Medium capitals, large enough to read on a phone. Add one hairline teal #62C2CF rule under the words. The mood is restrained and precise. No extra text, no logos, no faces.",
+   "accuracy_note": "Senaryo ve S4: yedi ilk görüntüden biri Roman'ın Orion Bulutsusu görüntüsü."
+  }
+ ],
+ "design_notes": "Sayaç, kart, diyagram, ölçek ve benzetme sahnelerine (2, 4, 8, diyagram ve kart sahneleri) overlay konmadı; metinleri ayrı çizim dosyasında olmalı, sahne 49'un 4.5 sn sonrasındaki CHOSEN SLICES yazısı da oraya aittir. Sahne 74'te overlay NO NEW PLANET ANNOUNCED var; çizim dosyası aynı cümleyi boş yuva etiketi olarak tekrarlamamalı. Zorunlu etiketler 0. saniyede tam opak görünmeli (solarak girmemeli); sahne 1'deki 300,000,000+ STARS da kare 0'da tam opak olmalı. Etiketler alt üçte birde, sağ alttaki kaynak satırıyla çakışmayacak şekilde yerleştirilmeli. Yazıların arkasında yalnızca yerel yumuşak gölge; kare karartılmaz. Sahne 14'te filtre kodları senaryoda olmadığı için yazılmadı; renk çipleri çizilecekse kod rakamı kullanılmamalı. Sahne 53'te planın TODAY: A STILL IMAGE ipucu senaryoda karşılığı olmadığı için kullanılmadı. Sayı kapağı: strateji.json'daki CAPTURED IN 9 HOURS rakamı script.md'de olmadığı için ~7,500 LIGHT-YEARS ile değiştirildi (aynı Carina görseli). Onaylı kapakta turuncu #FF6A00 kullanıldı (ogrenilenler.md A8 ve onaylı konsept). Üç kapağın ana görselleri farklı. Süreler plan sürelerine göredir; seslendirme sonrası sahne süresi değişirse out_s değerleri ve 49, 61, 65, 72 numaralı sahnelerin kesme anları yeniden kontrol edilmeli."
+}

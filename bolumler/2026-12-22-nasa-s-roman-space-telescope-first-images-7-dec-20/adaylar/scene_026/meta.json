@@ -1,0 +1,50 @@
+{
+  "scene_id": 26,
+  "media": "photo",
+  "scene_duration_s": 6.0,
+  "narration": "This is the central bar of the Large Magellanic Cloud, a neighboring galaxy.",
+  "visual_brief": "Tight zooms on the two purple nebulae of the LMC image, never the dark full frame",
+  "purpose": "evidence",
+  "nasa_query": "",
+  "candidates": [
+    {
+      "index": 0,
+      "file": "bolumler/2026-12-22-nasa-s-roman-space-telescope-first-images-7-dec-20/adaylar/scene_026/aday_0.jpg",
+      "nasa_id": "STScI-01M912A0QA0JKBN3A99GAVHWZQ",
+      "title": "Roman lmc kırpım 0",
+      "center": "NASA",
+      "credit_line": "NASA, STScI, Caltech/IPAC",
+      "full_url": "/home/user/OpenMontage/bolumler/2026-12-22-nasa-s-roman-space-telescope-first-images-7-dec-20/kaynak/kirp_lmc_0.jpg",
+      "media": "photo",
+      "source": "science.nasa.gov",
+      "license": "public domain (NASA)",
+      "links": []
+    },
+    {
+      "index": 1,
+      "file": "bolumler/2026-12-22-nasa-s-roman-space-telescope-first-images-7-dec-20/adaylar/scene_026/aday_1.jpg",
+      "nasa_id": "STScI-01M912A0QA0JKBN3A99GAVHWZQ",
+      "title": "Roman lmc kırpım 3",
+      "center": "NASA",
+      "credit_line": "NASA, STScI, Caltech/IPAC",
+      "full_url": "/home/user/OpenMontage/bolumler/2026-12-22-nasa-s-roman-space-telescope-first-images-7-dec-20/kaynak/kirp_lmc_3.jpg",
+      "media": "photo",
+      "source": "science.nasa.gov",
+      "license": "public domain (NASA)",
+      "links": []
+    },
+    {
+      "index": 2,
+      "file": "bolumler/2026-12-22-nasa-s-roman-space-telescope-first-images-7-dec-20/adaylar/scene_026/aday_2.jpg",
+      "nasa_id": "STScI-01M912A0QA0JKBN3A99GAVHWZQ",
+      "title": "Roman lmc kırpım 2",
+      "center": "NASA",
+      "credit_line": "NASA, STScI, Caltech/IPAC",
+      "full_url": "/home/user/OpenMontage/bolumler/2026-12-22-nasa-s-roman-space-telescope-first-images-7-dec-20/kaynak/kirp_lmc_2.jpg",
+      "media": "photo",
+      "source": "science.nasa.gov",
+      "license": "public domain (NASA)",
+      "links": []
+    }
+  ]
+}

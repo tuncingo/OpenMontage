@@ -1,0 +1,50 @@
+{
+  "scene_id": 35,
+  "media": "photo",
+  "scene_duration_s": 12.0,
+  "narration": "It was made with Roman's coronagraph, which blocks a star's glare so that fainter things nearby can be seen. It moves, but this is not a star blinking.",
+  "visual_brief": "Bright diagram: star glare, a mask slides over it, glare drops and a faint dot appears as a generic example",
+  "purpose": "evidence",
+  "nasa_query": "",
+  "candidates": [
+    {
+      "index": 0,
+      "file": "bolumler/2026-12-22-nasa-s-roman-space-telescope-first-images-7-dec-20/adaylar/scene_035/aday_0.jpg",
+      "nasa_id": "STScI-01M9127D0NP9VQR3GVYXKY7AYM",
+      "title": "Roman car kırpım 6",
+      "center": "NASA",
+      "credit_line": "NASA, STScI, Caltech/IPAC",
+      "full_url": "/home/user/OpenMontage/bolumler/2026-12-22-nasa-s-roman-space-telescope-first-images-7-dec-20/kaynak/kirp_car_6.jpg",
+      "media": "photo",
+      "source": "science.nasa.gov",
+      "license": "public domain (NASA)",
+      "links": []
+    },
+    {
+      "index": 1,
+      "file": "bolumler/2026-12-22-nasa-s-roman-space-telescope-first-images-7-dec-20/adaylar/scene_035/aday_1.jpg",
+      "nasa_id": "STScI-01M9127D0NP9VQR3GVYXKY7AYM",
+      "title": "Roman car kırpım 9",
+      "center": "NASA",
+      "credit_line": "NASA, STScI, Caltech/IPAC",
+      "full_url": "/home/user/OpenMontage/bolumler/2026-12-22-nasa-s-roman-space-telescope-first-images-7-dec-20/kaynak/kirp_car_9.jpg",
+      "media": "photo",
+      "source": "science.nasa.gov",
+      "license": "public domain (NASA)",
+      "links": []
+    },
+    {
+      "index": 2,
+      "file": "bolumler/2026-12-22-nasa-s-roman-space-telescope-first-images-7-dec-20/adaylar/scene_035/aday_2.jpg",
+      "nasa_id": "STScI-01M9127D0NP9VQR3GVYXKY7AYM",
+      "title": "Roman car kırpım 2",
+      "center": "NASA",
+      "credit_line": "NASA, STScI, Caltech/IPAC",
+      "full_url": "/home/user/OpenMontage/bolumler/2026-12-22-nasa-s-roman-space-telescope-first-images-7-dec-20/kaynak/kirp_car_2.jpg",
+      "media": "photo",
+      "source": "science.nasa.gov",
+      "license": "public domain (NASA)",
+      "links": []
+    }
+  ]
+}

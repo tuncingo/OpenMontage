@@ -1,0 +1,36 @@
+{
+ "selections": [
+  {
+   "scene_id": 4,
+   "chosen": 3,
+   "focus_x": 0.5,
+   "fit_score": 7,
+   "reason": "Turuncu çekirdek merkezde.",
+   "issues": []
+  },
+  {
+   "scene_id": 71,
+   "chosen": 3,
+   "focus_x": 0.5,
+   "fit_score": 7,
+   "reason": "Çekirdek merkezde.",
+   "issues": []
+  },
+  {
+   "scene_id": 78,
+   "chosen": 1,
+   "focus_x": 0.5,
+   "fit_score": 7,
+   "reason": "Plandaki açılış karesi geri dönüyor.",
+   "issues": []
+  },
+  {
+   "scene_id": 9,
+   "chosen": 2,
+   "focus_x": 0.5,
+   "fit_score": 7,
+   "reason": "Parlak mozaik kırpımı.",
+   "issues": []
+  }
+ ]
+}

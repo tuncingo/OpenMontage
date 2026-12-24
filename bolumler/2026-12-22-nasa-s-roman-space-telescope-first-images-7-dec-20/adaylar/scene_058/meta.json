@@ -1,0 +1,50 @@
+{
+  "scene_id": 58,
+  "media": "photo",
+  "scene_duration_s": 22.5,
+  "narration": "But a transit only works when a planet passes across its own star. What if the thing you are hunting has no star at all? Keep the same star and the same line, and change what passes in front. This time it is the passing object's gravity that matters.",
+  "visual_brief": "Same diagram, step 2: planet with its own orbit shown, its star link is removed, the lone object approaches the same background star; gravity rings appear around it",
+  "purpose": "explain",
+  "nasa_query": "",
+  "candidates": [
+    {
+      "index": 0,
+      "file": "bolumler/2026-12-22-nasa-s-roman-space-telescope-first-images-7-dec-20/adaylar/scene_058/aday_0.jpg",
+      "nasa_id": "STScI-01M912197P56F57W76FA1F75HH",
+      "title": "Roman ori kırpım 3",
+      "center": "NASA",
+      "credit_line": "NASA, STScI, Caltech/IPAC",
+      "full_url": "/home/user/OpenMontage/bolumler/2026-12-22-nasa-s-roman-space-telescope-first-images-7-dec-20/kaynak/kirp_ori_3.jpg",
+      "media": "photo",
+      "source": "science.nasa.gov",
+      "license": "public domain (NASA)",
+      "links": []
+    },
+    {
+      "index": 1,
+      "file": "bolumler/2026-12-22-nasa-s-roman-space-telescope-first-images-7-dec-20/adaylar/scene_058/aday_1.jpg",
+      "nasa_id": "STScI-01M912197P56F57W76FA1F75HH",
+      "title": "Roman ori kırpım 0",
+      "center": "NASA",
+      "credit_line": "NASA, STScI, Caltech/IPAC",
+      "full_url": "/home/user/OpenMontage/bolumler/2026-12-22-nasa-s-roman-space-telescope-first-images-7-dec-20/kaynak/kirp_ori_0.jpg",
+      "media": "photo",
+      "source": "science.nasa.gov",
+      "license": "public domain (NASA)",
+      "links": []
+    },
+    {
+      "index": 2,
+      "file": "bolumler/2026-12-22-nasa-s-roman-space-telescope-first-images-7-dec-20/adaylar/scene_058/aday_2.jpg",
+      "nasa_id": "STScI-01M912197P56F57W76FA1F75HH",
+      "title": "Roman ori kırpım 3",
+      "center": "NASA",
+      "credit_line": "NASA, STScI, Caltech/IPAC",
+      "full_url": "/home/user/OpenMontage/bolumler/2026-12-22-nasa-s-roman-space-telescope-first-images-7-dec-20/kaynak/kirp_ori_3.jpg",
+      "media": "photo",
+      "source": "science.nasa.gov",
+      "license": "public domain (NASA)",
+      "links": []
+    }
+  ]
+}

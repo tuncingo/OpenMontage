@@ -1,0 +1,24 @@
+{
+  "scene_id": 74,
+  "media": "photo",
+  "scene_duration_s": 8.5,
+  "narration": "We have the first looks. None of them announces a new planet, or a new result on dark energy.",
+  "visual_brief": "Seven first looks as a bright grid in a new order, two empty slots labelled NEW PLANET and DARK ENERGY RESULT",
+  "purpose": "evidence",
+  "nasa_query": "",
+  "candidates": [
+    {
+      "index": 0,
+      "file": "bolumler/2026-12-22-nasa-s-roman-space-telescope-first-images-7-dec-20/adaylar/scene_074/aday_0.jpg",
+      "nasa_id": "Roman-seven-first-looks-74",
+      "title": "Yedi ilk görüntü ızgarası",
+      "center": "NASA",
+      "credit_line": "NASA, STScI, Caltech/IPAC; Beta Carinae: NASA, JPL, Caltech/IPAC, STScI",
+      "full_url": "/home/user/OpenMontage/bolumler/2026-12-22-nasa-s-roman-space-telescope-first-images-7-dec-20/kaynak/izgara_74.jpg",
+      "media": "photo",
+      "source": "science.nasa.gov",
+      "license": "public domain (NASA)",
+      "links": []
+    }
+  ]
+}
