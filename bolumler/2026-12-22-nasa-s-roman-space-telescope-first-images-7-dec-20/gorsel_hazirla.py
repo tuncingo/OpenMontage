@@ -35,6 +35,27 @@ TUR = {"car": TUR_URL + "carina-nebula-complex/Carina%20Short%20HORIZ%201080%201
 MERCEK = {5: ("rogue", 0), 7: ("bh", 3), 61: ("bh", 5), 65: ("rogue", 6), 72: ("bh", 4), 84: ("rogue", 0)}  # (klip, mozaik kırpımı)
 TURLU = {15: ("car", 5), 20: ("ori", 30), 22: ("car", 20), 34: ("car", 36), 53: ("gc", 20), 54: ("ori", 48)}
 kaynaklar = {}
+PLANK = json.load(open(D + "/kirpim_plani.json", encoding="utf-8")) if os.path.exists(D + "/kirpim_plani.json") else {}
+for _s, _b in PLANK.get("tur_baslangic", {}).items():
+    TURLU[int(_s)] = (TURLU[int(_s)][0], _b)
+
+
+def kirp_sahne(anahtar, w=2560):
+    """kirpim_plani.json'daki bölge; yoksa None."""
+    r = PLANK.get("rect", {}).get(str(anahtar))
+    if not r:
+        return None
+    k, cx, cy, f = r
+    if k not in kaynaklar:
+        kaynaklar[k] = Image.open(K + k + ".jpg").convert("RGB")
+    im = kaynaklar[k]; cw = im.width * f; ch = cw * 9 / 16
+    x = min(max(0, im.width * cx - cw / 2), im.width - cw); y = min(max(0, im.height * cy - ch / 2), im.height - ch)
+    out = im.crop((round(x), round(y), round(x + cw), round(y + ch)))
+    w = min(w, max(1920, out.width))
+    out = out.resize((w, w * 9 // 16), Image.LANCZOS)
+    if k in ("lmc", "fnx", "abl"):
+        out = ImageEnhance.Contrast(ImageEnhance.Brightness(out).enhance(1.14)).enhance(1.05)
+    return out
 
 
 def kirp(k, i, w=2560):
@@ -94,12 +115,15 @@ def klip(sid, sure):
             ad, bas, n, c, grade = "sim", 10.0, 4.5, 5, "null"
         else:
             ad, c = MERCEK[sid]; bas, n, grade = 4.5, 3.0, "eq=brightness=0.03:contrast=1.12"
-        ff("-ss", str(bas), "-i", K + ad + ".mp4", "-t", str(n), "-vf", f"scale=1920:1080,{grade},fps=30", *ENC, a)
-        duragan(kirp("mw", c), max(1.0, L - n), b); birlestir(a, b, out)
+            m = PLANK.get("mercek", {}).get(str(sid))
+            if m:
+                bas, grade = m["bas"], m["crop"] + "," + grade
+        ff("-ss", str(bas), "-i", K + ad + ".mp4", "-t", str(n), "-vf", f"{grade},scale=1920:1080,fps=30", *ENC, a)
+        duragan(kirp_sahne(sid) or kirp("mw", c), max(1.0, L - n), b); birlestir(a, b, out)
         nid = "Galactic_Bulge_Survey_SIM_14452" if sid == 49 else ("SVS-20315-RogueP" if ad == "rogue" else "SVS-20315-BH")
         kr = "NASA's Goddard Space Flight Center / Matthew Penny (LSU)" if sid == 49 else "NASA's Goddard Space Flight Center/CI Lab"
         return out, nid, f"{kr}; still: {STD}"
-    bg = K + "tmp_bg.jpg"; kirp("car", {30: 1, 83: 8, 36: 6}[sid], 1920).resize((1920, 1080)).save(bg, quality=93)
+    bg = K + "tmp_bg.jpg"; (kirp_sahne(sid, 1920) or kirp("car", {30: 1, 83: 8, 36: 6}[sid], 1920)).resize((1920, 1080)).save(bg, quality=93)
     if sid == 36:
         src, ss, vf, nid = K + "cor.mp4", 0, "scale=900:900:flags=neighbor", "Coronagraph-CLIP"
         kr = "NASA, JPL, Caltech/IPAC, STScI; Image Processing: Garreth Ruane (JPL), Joon Seo (JPL)"
@@ -167,8 +191,19 @@ def assets():
             L = min(25.0, float(s["duration_s"]) * 1.6 + 1.5)
             if not kurul.video_kes(c, f"{D}/assets/scene_{sid:03d}.mp4", float(x.get("start_s") or 0), L):
                 hata.append(sid)
+            if sid in PLANK.get("ters", []):
+                v = f"{D}/assets/scene_{sid:03d}.mp4"; kes = min(float(s["duration_s"]) + 1.0, L)
+                ff("-t", f"{kes:.2f}", "-i", v, "-vf", "reverse", *ENC, K + "ters.mp4"); shutil.copy(K + "ters.mp4", v)
         else:
-            shutil.copy(c["full_url"], f"{D}/assets/scene_{sid:03d}.jpg")
+            hedef = f"{D}/assets/scene_{sid:03d}.jpg"; img = kirp_sahne(sid)
+            if img is None:
+                shutil.copy(c["full_url"], hedef)
+            elif sid == 31:
+                ff("-ss", "9", "-i", K + "lmc.mp4", "-vf", "crop=iw*0.42:ih*0.745:iw*0.52:ih*0.13,scale=900:900", "-frames:v", "1", K + "tmp_kare.jpg")
+                foto = ImageOps.expand(Image.open(K + "tmp_kare.jpg").convert("RGB"), 36, "white")
+                img.paste(foto, ((img.width - foto.width) // 2, (img.height - foto.height) // 2)); img.save(hedef, quality=93)
+            else:
+                img.save(hedef, quality=93)
     for p in glob.glob(D + "/adaylar/scene_*/meta.json"):  # kredi listesi kırpım başına değil, görüntü başına
         m = kurul.oku_json(p)
         for c in m["candidates"]:
@@ -180,7 +215,8 @@ def assets():
 R = "https://assets.science.nasa.gov/content/dam/science/missions/rst/releases/2026/12/"
 SVS = "https://assets.science.nasa.gov/content/dam/science/cds/svs/"
 FI = TUR_URL
-INDIR = {**{k + ".jpg": R + ID[k] + ".jpg" for k in ("mw", "car", "ori", "lmc", "fnx", "abl")},
+INDIR = {"mwb.jpg": R + ID["mw"] + ".jpg/jcr:content/renditions/12.5-.jpeg",
+         **{k + ".jpg": R + ID[k] + ".jpg" for k in ("mw", "car", "ori", "lmc", "fnx", "abl")},
          "beta.jpg": FI + "beta-carinae/Roman-Beta-Carina-Thumb.jpg",
          "car_tur.mp4": TUR["car"], "ori_tur.mp4": TUR["ori"], "gc_tur.mp4": TUR["gc"],
          "lmc.mp4": FI + "lmc-bar/Roman%20LMC%20Variable%20Star%20Animation.mp4", "cor.mp4": FI + "beta-carinae/Coronagraph%20CLIP.mp4",

@@ -5,6 +5,7 @@ Kullanım: python3 grafik_sahneleri.py [sahne,sahne] | ornek sahne,sahne (yalnı
 import glob, json, math, os, subprocess, sys
 from multiprocessing import Pool
 from PIL import Image, ImageDraw, ImageFont, ImageEnhance, ImageOps
+import gorsel_hazirla as G
 D = os.path.dirname(os.path.abspath(__file__)); K = D + "/kaynak/"
 W, H, FPS = 1920, 1080, 30
 TEAL, AMBER, WHITE, INK = (98, 214, 230), (255, 184, 92), (246, 248, 255), (8, 16, 34)
@@ -88,6 +89,9 @@ def yukle(path):
 
 
 def arka(sid):
+    img = G.kirp_sahne(sid)
+    if img is not None:
+        return ImageOps.fit(img, (W, H), Image.LANCZOS)
     m = json.load(open(f"{D}/adaylar/scene_{sid:03d}/meta.json")); sec = 0
     for f in sorted(glob.glob(D + "/secimler/*.json")):
         for x in json.load(open(f))["selections"]:
@@ -98,6 +102,9 @@ def arka(sid):
 
 
 def ikinci(sid):
+    img = G.kirp_sahne(f"{sid}.2")
+    if img is not None:
+        return ImageOps.fit(img, (W, H), Image.LANCZOS)
     m = json.load(open(f"{D}/adaylar/scene_{sid:03d}/meta.json"))
     sec = 0
     for f in sorted(glob.glob(D + "/secimler/*.json")):
@@ -530,11 +537,11 @@ def ciz(sid, t, T, B):
         c.circle(960, 540, 150 + 8 * math.sin(t * 3), outline=WHITE, width=12, a=a)
         c.panel((560, 760, 1360, 940), a); c.text(960, 815, "GIANT BLACK HOLE", 60, AMBER, a, "Bold"); c.text(960, 890, "position marker, not a picture of it", 38, WHITE, a)
     elif sid == 71:
-        out = zoom(bg, 1 + .08 * t / T); c.circle(960, 520, 70, outline=AMBER, width=12, a=p(t, .5))
+        out = zoom(bg, 1.15 + .08 * t / T); c.circle(960, 540, 150 - 80 * p(t, .2, 1.2), outline=AMBER if t > .8 else WHITE, width=12)
         for i in range(90):
             a = p(t, 3 + i * .03, 1.2)
             q = i * 2.39996; r = 105 + 190 * ((i * 37) % 90) / 90; rr = r + (1 - a) * 500
-            c.circle(960 + math.cos(q) * rr * 1.25, 520 + math.sin(q) * rr * .8, 12, fill=INK, outline=WHITE, width=4, a=a)
+            c.circle(960 + math.cos(q) * rr * 1.25, 540 + math.sin(q) * rr * .8, 12, fill=INK, outline=WHITE, width=4, a=a)
         a = p(t, 7)
         c.panel((360, 830, 1560, 990), a); c.text(960, 885, "HUNDREDS to THOUSANDS ?", 72, AMBER, a, "Bold"); c.text(960, 955, "expected, positions illustrative", 36, WHITE, a)
     elif sid == 73:
@@ -629,7 +636,7 @@ def kare(sid, t, T, B):
 
 
 def dilim(T, hedef):
-    L = T * 1.6 + 1.5 - 4.5; bg = arka(48); tmp = K + "g_049.mp4"; son = K + "g_049b.mp4"
+    L = T * 1.6 + 1.5 - 4.5; bg = arka(49); tmp = K + "g_049.mp4"; son = K + "g_049b.mp4"
     enc = ["-c:v", "libx264", "-preset", "veryfast", "-crf", "19", "-pix_fmt", "yuv420p", "-an"]
     pr = subprocess.Popen(["ffmpeg", "-loglevel", "error", "-y", "-f", "rawvideo", "-pix_fmt", "rgb24", "-s", "1920x1080", "-r", "15", "-i", "-", "-vf", "fps=30", *enc, tmp], stdin=subprocess.PIPE)
     for i in range(int(L * 15)):
