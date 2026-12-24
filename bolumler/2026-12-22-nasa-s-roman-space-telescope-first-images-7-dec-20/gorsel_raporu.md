@@ -1,7 +1,21 @@
 # Görsel Kurulu Raporu — 2026-12-22-nasa-s-roman-space-telescope-first-images-7-dec-20
 
 **Sahne:** 85 · **Tahmini süre:** 9 dk 43 sn
-**Görsel kaynağı:** 85 NASA/SVS arşivi (67 video klibi, 18 fotoğraf) · 0 sahne şematik grafikle çizilecek · 0 sahne AI promptlu (eski) · 0 sahne BOŞ
+**Görsel kaynağı (85 sahne):**
+
+| Tür | Sahne | Sahne numaraları / not |
+|---|---|---|
+| NASA klibi | 16 | 5, 7, 15, 20, 22, 30, 34, 36, 49, 53, 54, 61, 65, 72, 83, 84 |
+| Fotoğraf (durağan) | 18 | 1, 3, 6, 9, 12, 14, 21, 23, 25, 26, 31, 41, 44, 51, 69, 75, 78, 85 |
+| Kendi kart, sayaç ve diyagramımız | 51 | Roman kırpımı zeminli, bizim çizdiğimiz animasyon |
+| AI görsel | 0 | |
+| Boş | 0 | |
+
+Notlar:
+- `production.json` içinde 67 sahne "video" görünür: 16 NASA klibi + 51 kendi grafiğimiz (grafikler hazır mp4 olarak `assets/` içinde).
+- Karışık sahneler: 5, 7, 61, 65, 72, 84 kısa animasyondan sonra mozaik fotoğrafına geçer; 49 simülasyondan sonra kendi diyagramımıza geçer (NASA klibi sayıldı). 29 LMC klibi kareleri, 35 ise 8. saniyeden sonra koronagraf filmi içerir (kendi grafiğimiz sayıldı).
+- 21 (yedi görüntülük ızgara) ve 31 (baskı kompozisyonu) NASA görüntülerinden bizim dizdiğimiz durağan karelerdir.
+- Bu özet elle güncellendi; `kurul.py paketle` yeniden çalıştırılırsa üzerine yazılır.
 **Müzik:** kanal/muzik/long_voyage_to_outer_space.mp3
 
 ## Yönetmen notu
