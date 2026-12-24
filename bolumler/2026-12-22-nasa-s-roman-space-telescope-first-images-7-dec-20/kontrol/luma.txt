@@ -1,0 +1,2 @@
+GEÇTİ: final.mp4 — ilk kare luma 103.9 (eşik 52) · UZUN video, 2 sn arayla örneklendi, 296 kare · ort 72.1, min 8.2, p10 53.9 · kontrast(std) ort 33.5, min 16.0, p10 21.3 · gri/beyaz 2 sn, doku p10 21.18, cam gibi 0 sn · tek ton: ort 0.18, 27/296 örnek tek tonlu, en uzun dizi 14 sn (bilgi)
+YÖNTEM-UYARISI (bölüm E-h, bloklamaz): final.mp4 — ortalama luma 72.1 < 80
