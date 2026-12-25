@@ -1,43 +1,17 @@
 {
-  "batch_score": 8,
+  "batch_score": 7.3,
   "range": "02:30-04:55",
   "problems": [
-    {
-      "time": "03:05",
-      "type": "etiket",
-      "detail": "Gerçek Roman verisinden yapılan değişen yıldız animasyonu \"ILLUSTRATION (our graphic)\" rozeti taşıyor. 03:00'te aynı görüntü \"ANIMATION OF ROMAN DATA\" olarak, rozetsiz gösteriliyor. İzleyici verinin gerçek mi çizim mi olduğunu karıştırır. Kaynak satırı da 03:00'te \"Video:\", 03:05'te \"Image:\" diye başlıyor. Ayrıca kaynak şeridi beyaz çerçevenin altına biniyor.",
-      "fix": "Bu sahnede de 03:00'teki \"ANIMATION OF ROMAN DATA\" etiketini kullan, ya da rozeti yalnızca çizilen çerçeveyi kastedecek şekilde yeniden yaz. Kaynak ön ekini tutarlı yap. Animasyon kutusunu kaynak satırının üstünde bitir."
-    },
-    {
-      "time": "03:35",
-      "type": "okunabilirlik",
-      "detail": "Üstteki \"PROCESSED DATA ANIMATION\" kutusu karenin üst kenarına yapışık (1080p'de yaklaşık 12 px), güvenli alanın dışında. 03:40'ta aynı etiket alt üçte bire atlıyor.",
-      "fix": "Etiketi iki karede de aynı yerde, güvenli alan içinde tut (03:40'taki konum uygun)."
-    },
-    {
-      "time": "03:00",
-      "type": "okunabilirlik",
-      "detail": "\"WATCH THIS STAR\" yazıyor ama hangi yıldız olduğu işaretli değil. Karede birkaç parlak nokta var.",
-      "fix": "İzlenecek yıldıza ok ya da halka ekle."
-    },
-    {
-      "time": "04:05",
-      "type": "tekrar",
-      "detail": "04:05-04:15 arasında (üç örnek kare) aynı koyu panelli koronagraf şeması ve aynı mavi arka plan duruyor. 04:10 ile 04:15 arasındaki tek fark soru işareti. 03:30'daki şema da aynı tasarımda.",
-      "fix": "Bu aralığa 3-5 saniyelik renkli bir NASA ara görüntüsü koy, ya da şemada belirgin bir yakınlaşma veya yeni adım ekle."
-    },
-    {
-      "time": "02:30",
-      "type": "tekrar",
-      "detail": "02:30 ve 02:35 karelerinde aynı yıldız alanı görünüyor. Yalnızca yavaş kayma ve yakınlaşma var, görüntü 4 saniyeden uzun süre değişmiyor.",
-      "fix": "Araya ikinci bir kırpım ya da belirgin bir yakınlaştırma kesmesi ekle."
-    },
-    {
-      "time": "04:25",
-      "type": "okunabilirlik",
-      "detail": "\"2.3 billion years\" altındaki ilerleme çubuğunun ekseni ve uç etiketi yok. Yaklaşık yüzde 77'deki nokta, kaynağı belli olmayan bir oran ima ediyor.",
-      "fix": "Çubuğa uç etiketleri ekle (\"merger began\" ve \"today, still going on\") ve noktayı sona yakın değil açık uçlu göster, ya da çubuğu kaldır."
-    }
+    {"time": "02:30", "type": "tekrar", "detail": "02:30 ve 02:35 karelerinde aynı Carina kırpımı duruyor; yalnızca çok yavaş bir yakınlaşma var. Aynı resim 4 saniyeyi aşıyor.", "fix": "Ortasına farklı bir NASA kırpımı koy ya da kaydırmayı belirgin biçimde hızlandır."},
+    {"time": "02:55", "type": "tekrar", "detail": "Değişen yıldız verisi 02:55'te kart içinde küçük karelerle, 03:00 ve 03:05'te büyük çerçevede gösteriliyor. Yaklaşık 15 saniye aynı yıldız alanı görünüyor; 03:00 ve 03:05 karelerinde yıldız parlaklığı gözle farklı değil, 'WATCH THIS STAR' denen değişim seçilemiyor. Hangi yıldız olduğu da işaretli değil.", "fix": "İzlenecek yıldızı halka ile işaretle, klibin parlaklık değiştiren kısmını kullan ve 03:05'ten sonra başka bir görüntüye geç."},
+    {"time": "03:05", "type": "etiket", "detail": "Gerçek NASA veri animasyonu 'ILLUSTRATION (our graphic)' rozetiyle gösteriliyor. 03:00'te ise aynı görüntü 'ANIMATION OF ROMAN DATA' etiketli. Kaynak satırı da 'Video:' yerine 'Image:' olmuş ve beyaz çerçevenin alt kenarına biniyor.", "fix": "03:05'te de 'ANIMATION OF ROMAN DATA' etiketini kullan, ILLUSTRATION rozetini kaldır, kaynağı 'Video:' yap ve çerçeveyi kaynak satırının üstünde bitir."},
+    {"time": "03:00", "type": "okunabilirlik", "detail": "'WATCH THIS STAR' ve 'ANIMATION OF ROMAN DATA' yazı kutuları veri çerçevesinin üstüne biniyor; alttaki yıldızın bir kısmı kutu ve kaynak satırı arkasında kalıyor.", "fix": "Veri çerçevesini küçültüp başlık ve etiketi çerçevenin dışına al."},
+    {"time": "03:10", "type": "teknik", "detail": "Ölçek kartı bu karede neredeyse görünmüyor: yalnızca çok soluk bir panel, nokta ve 'us' yazısı var. Kart belirme anında yakalanmış olabilir.", "fix": "Kartın belirme süresini kısalt ve kartı sahne başında tam opak getir."},
+    {"time": "03:30", "type": "kredi", "detail": "Koronagraf verisinin kaynak satırında yalnızca 'NASA, JPL, Caltech/IPAC, STScI' yazıyor. credits.txt ile 03:35 ve 03:40 kareleri ayrıca 'Image Processing: Garreth Ruane (JPL), Joon Seo (JPL)' veriyor.", "fix": "03:30 sahnesinin kaynak satırına görüntü işleme kredisini de ekle."},
+    {"time": "03:35", "type": "tekrar", "detail": "Aynı koronagraf diski 03:30, 03:35 ve 03:40 karelerinde görülüyor (arada 03:45'te sayı kartı var). 03:35 ve 03:40 arka arkaya aynı görsel türde; 'PROCESSED DATA ANIMATION' etiketi de üstten alta yer değiştiriyor.", "fix": "Ardışık iki sahneden birine farklı bir görsel koy ve etiketi iki sahnede aynı yerde tut."},
+    {"time": "03:55", "type": "tempo", "detail": "'NO KNOWN PLANETS' kartı 03:55 ve 04:00 karelerinde neredeyse aynı; yalnızca bir satır ekleniyor. Kartın alt yarısı boş ve resim 6 saniyeyi aşkın süre değişmiyor görünüyor.", "fix": "Kartı içeriğe göre küçült ve ortasında kullanılmamış bir NASA kırpımına 4-5 saniyelik geçiş yap."},
+    {"time": "04:05", "type": "tempo", "detail": "04:05, 04:10 ve 04:15 kareleri aynı düzende koronagraf diyagramı (04:10 ile 04:15 yalnızca soru işaretiyle ayrılıyor). 03:55'teki kartla birlikte 04:20'ye kadar yaklaşık 25 saniye kesintisiz kart ve diyagram var; kartların büyük bölümü boş ve arka plan soluk mavi.", "fix": "04:10 civarına 4-6 saniyelik parlak bir NASA görüntüsü koy, diyagramı kartı dolduracak biçimde büyüt ve ortala."},
+    {"time": "04:35", "type": "teknik", "detail": "Fornax A kartında büyük '4' yazarken yalnızca üç simge dolu, dördüncüsü boş; sayı ile çizim çelişiyor (animasyon arasında yakalanmış). 'type Ia' yazısı da telefonda 'type la' gibi okunuyor.", "fix": "'4' sayısını dördüncü simge dolduğunda göster; 'Ia' yerine 'one kind of supernova' ifadesini kullan."}
   ],
-  "notes": "Taşma, siyah ya da boş kare, ilgisiz görsel ve AI bozulması görmedim. 04:20'deki Fornax A başlığı güvenli alan içinde. Kanıt sayacı (4-7) hiçbir karede şema yazılarına binmiyor. Çizimlerde ILLUSTRATION rozeti var, gerçek NASA karelerinde kaynak satırı var. AI görsel yok (AI payı yüzde 0). Ekrandaki kaynaklar credits.txt ile uyumlu. Renk dengesi iyi: en uzun mavi ağırlıklı bölüm yaklaşık 20 saniye, 30 saniyeyi aşan tek ton yok. 03:10-03:20 arasında iki şema (ölçek, tayf) art arda geliyor; küçük bir tür tekrarı. 03:55-04:00 NASA kartının alt yarısı boş. Doğrulanmalı: 04:35'te sayaç \"3\" gösterirken alt yazı \"four\" diyor; büyük olasılıkla sayma animasyonunun ortası, sahne bitmeden 4'e ulaşıp okunacak kadar kaldığı kontrol edilmeli. 03:10'daki neredeyse boş panel giriş animasyonu olarak değerlendirildi. Örnekleme 5 saniyede bir olduğundan süre tahminleri yaklaşıktır."
+  "notes": "30 karenin tamamı görüldü. Siyah ya da boş kare, filigran, uzay dışı görüntü ve yapay zeka görseli yok (AI payı %0). Gerçek NASA görüntülerinde kaynak satırı var ve rozet yok; çizimlerde ILLUSTRATION rozeti ve kaynak satırı var (tek tutarsızlık 03:05). Görülen kaynaklar credits.txt ile uyumlu; tek eksik 03:30'daki görüntü işleme kredisi. Renk dengesi iyi: arka arkaya ikiden fazla turuncu ya da kahverengi resim yok, 30 saniyeyi aşan tek ton yok. 03:00'ten 04:20'ye kadar mavi ağırlıklı kare sık, ama aralarda Carina ve Orion karışık renkleri var. İlk kare bu grubun dışında. Büyük başlık ve sayılar telefonda okunuyor; üç satırlık uzun kaynak satırları küçük ama kaynak satırı olduğu için sorun sayılmadı. 04:20'deki '~65 MILLION' senaryodaki son değerle aynı; sayaç ara değeri değil. Kareler sahne ortasından örneklendiği için süre ve hareketle ilgili tespitler videodan teyit edilmeli."
 }

@@ -537,11 +537,11 @@ def ciz(sid, t, T, B):
     elif sid == 68:
         out = z(.05); c.panel((200, 190, 1720, 890), 1, al=205)
         c.text(960, 270, "HOW DO PLANETS FORM?", 60, WHITE, 1, "Bold"); c.text(960, 345, "NASA expects rogue planets to help narrow the models", 42, TEAL)
-        for i, ad in enumerate("ABC"):
-            y = 470 + i * 140; sil = p(t, 2.5 + i * .8) if i != 1 else 0
-            c.line([(500, y), (800, y), (1050, 610), (1300, 610)], AMBER if i == 1 else TEAL, 14, 1 - .75 * sil, p(t, .3, 2))
-            c.text(380, y, f"model {ad}", 46, WHITE, 1 - .65 * sil)
-        c.text(1480, 610, "EXPECTED", 48, AMBER, p(t, 3), "Bold")
+        for i, ad in enumerate("ABC"):  # hiçbir model öne çıkarılmaz: kaynak yalnızca "daraltmaya yardım" diyor (S11)
+            y = 470 + i * 140
+            c.line([(500, y), (800, y), (1050, 610), (1300, 610)], TEAL, 14, 1, p(t, .3, 2))
+            c.text(380, y, f"model {ad}", 46, WHITE)
+        c.text(1470, 610, "WHICH ONES?", 44, AMBER, p(t, 3), "Bold")
         c.text(960, 840, KAYNAK11, 36, TEAL)
     elif sid == 70:
         out = zoom(bg, 1 + .15 * t / T); a = p(t, .4)

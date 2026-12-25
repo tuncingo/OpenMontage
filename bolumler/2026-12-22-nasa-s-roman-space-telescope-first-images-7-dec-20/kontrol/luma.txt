@@ -1,2 +1,2 @@
-GEÇTİ: final.mp4 — ilk kare luma 102.4 (eşik 52) · UZUN video, 2 sn arayla örneklendi, 296 kare · ort 76.1, min 21.9, p10 54.8 · kontrast(std) ort 33.5, min 17.4, p10 22.2 · gri/beyaz 2 sn, doku p10 20.78, cam gibi 0 sn · tek ton: ort 0.15, 21/296 örnek tek tonlu, en uzun dizi 14 sn (bilgi)
-YÖNTEM-UYARISI (bölüm E-h, bloklamaz): final.mp4 — ortalama luma 76.1 < 80
+GEÇTİ: final.mp4 — ilk kare luma 102.4 (eşik 52) · UZUN video, 2 sn arayla örneklendi, 296 kare · ort 76.4, min 21.9, p10 54.5 · kontrast(std) ort 32.9, min 15.4, p10 21.3 · gri/beyaz 2 sn, doku p10 20.78, cam gibi 0 sn · tek ton: ort 0.14, 16/296 örnek tek tonlu, en uzun dizi 8 sn (bilgi)
+YÖNTEM-UYARISI (bölüm E-h, bloklamaz): final.mp4 — ortalama luma 76.4 < 80
