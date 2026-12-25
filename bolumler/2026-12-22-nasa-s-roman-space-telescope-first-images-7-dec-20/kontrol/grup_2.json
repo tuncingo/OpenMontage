@@ -1,20 +1,43 @@
 {
-  "batch_score": 5,
+  "batch_score": 8,
   "range": "02:30-04:55",
   "problems": [
-    {"time": "04:20", "type": "okunabilirlik", "detail": "'FORNAX A: ~65 MILLION...' başlığı sağ kenardan taşıyor; 'LY' ve cümlenin sonu görünmüyor.", "fix": "Metni genişliğe sığdırın (daha küçük punto veya iki satır: 'FORNAX A' / '~65 MILLION LY') ve %10 güvenli alanda tutun."},
-    {"time": "03:00", "type": "kredi", "detail": "Uzun 'Image Processing' kredi satırı ekrandan taşıyor; soldaki 'Video: NASA, STScI, Caltech/IPAC' kısmı ve 'Image' kelimesinin ilk harfi kesik.", "fix": "Krediyi iki satıra bölün veya sığacak şekilde küçültün; kurum adları mutlaka görünsün."},
-    {"time": "03:30", "type": "okunabilirlik", "detail": "Kanıt sayacı ('5 EVIDENCE / CORONAGRAPH TEST') diyagramdaki 'STAR GLARE' başlığının üstüne biniyor.", "fix": "Başlığı ve paneli aşağı alın veya sayaç kapandıktan sonra başlığı gösterin."},
-    {"time": "02:50", "type": "etiket", "detail": "Kendi diyagram, kart, sayaç ve zaman çizgisi karelerinde 'ILLUSTRATION (...)' etiketi görünmüyor (02:45, 02:50, 02:55, 03:15, 03:20, 03:30, 03:45, 03:55-04:15, 04:25-04:35, 04:45-04:55). Oysa sahne_plani.json bu sahnelere etiket tanımlıyor. 03:15'te yalnızca 'NOT TO SCALE' var.", "fix": "Plandaki 'etiket' alanını bu sahnelerde ilk kareden itibaren ekrana basın."},
-    {"time": "03:05", "type": "etiket", "detail": "Veri animasyonundan alınan kare beyaz baskı çerçevesinde, hiçbir etiket olmadan gösteriliyor (planda 'ILLUSTRATION (OUR GRAPHIC)' ve 'FROZEN' yazısı var, ikisi de görünmüyor). Bir önceki canlı animasyondan yalnızca arka planla ayrılıyor.", "fix": "Etiketi ve 'FROZEN' yazısını ekleyin."},
-    {"time": "03:35", "type": "kredi", "detail": "Koronagraf veri animasyonu gösterilirken kaynak satırı 'NASA, STScI, Caltech/IPAC' olarak kalıyor; credits.txt'teki Coronagraph-CLIP kredisi (NASA, JPL, Caltech/IPAC, STScI; Garreth Ruane, Joon Seo) eksik. 03:05 (LMC klip karesi) ve 03:50 (Beta Carinae karesi) için de görüntü işleme adları yok.", "fix": "Klip veya kare ekrandayken kaynak satırını o varlığın credits.txt kredisine çevirin; durağan karelerde 'Video:' yerine 'Image:' yazın."},
-    {"time": "03:35", "type": "okunabilirlik", "detail": "Alttaki 'PROCESSED DATA ANIMATION' etiketi kaynak satırı kutusuna değiyor ve animasyon çerçevesinin kenarını kesiyor; 03:40'taki aynı etiketten farklı boyut ve konumda.", "fix": "03:40'taki stil ve konumu kullanın; kaynak satırıyla çakışmasın."},
-    {"time": "02:50", "type": "okunabilirlik", "detail": "Diyagramdaki 'BRIGHTNESS' etiketi küçük ve parlaklık eğrisinin tepesi yazının içinden geçiyor.", "fix": "Eğriyi aşağı alın veya etiketi panelin dışına, en az 48 px boyutunda yerleştirin."},
-    {"time": "03:50", "type": "artefakt", "detail": "Ok çizimi bozuk görünüyor: soluk ok ucu, parlak çizginin ucundan kopuk ve kaymış (çift ok izlenimi).", "fix": "Ok ucunu çizginin bitişine hizalayın ve aynı opaklıkta çizin."},
-    {"time": "04:05", "type": "tekrar", "detail": "Aynı koronagraf maskesi diyagramı ve aynı soluk mavi-gri arka plan 04:05-04:15 boyunca sürüyor; 04:10 ile 04:15 neredeyse aynı (yalnızca soru işareti eklenmiş). Panelin büyük kısmı boş.", "fix": "Ortada bir yakınlaştırma veya kesme ekleyin, ya da 3-5 saniyelik renkli bir ara görüntü koyun; arka planı daha dokulu ve parlak seçin."},
-    {"time": "03:55", "type": "tempo", "detail": "'NO KNOWN PLANETS' kartı yaklaşık 10 saniye neredeyse aynı kalıyor; 04:00'te yalnızca bir satır ekleniyor, kartın alt yarısı boş. Plandaki 'doğrudan görüntülemeye' ok adımı bu karelerde görünmüyor.", "fix": "Üçüncü adımı (ok) daha erken gösterin veya kartı küçültüp ikinci bir görüntüye kesin."},
-    {"time": "02:30", "type": "tekrar", "detail": "Aynı yıldız alanı 02:30 ve 02:35 karelerinde neredeyse hiç değişmiyor (4 saniyeden uzun aynı resim).", "fix": "İkinci bir kırpıma kesin veya hareketi belirgin biçimde artırın."},
-    {"time": "04:20", "type": "teknik", "detail": "Fornax A karesi koyu ve soluk gri; sol yarıda doku ve kontrast çok az, galaksi çekirdeği seçilmiyor.", "fix": "Plandaki gibi parlak çekirdeğe ve yakın yıldızlara sıkı kırpım yapın; gri pus alanlarını kadraj dışında bırakın, en fazla %15 parlaklık ve kontrast artışı uygulayın."}
+    {
+      "time": "03:05",
+      "type": "etiket",
+      "detail": "Gerçek Roman verisinden yapılan değişen yıldız animasyonu \"ILLUSTRATION (our graphic)\" rozeti taşıyor. 03:00'te aynı görüntü \"ANIMATION OF ROMAN DATA\" olarak, rozetsiz gösteriliyor. İzleyici verinin gerçek mi çizim mi olduğunu karıştırır. Kaynak satırı da 03:00'te \"Video:\", 03:05'te \"Image:\" diye başlıyor. Ayrıca kaynak şeridi beyaz çerçevenin altına biniyor.",
+      "fix": "Bu sahnede de 03:00'teki \"ANIMATION OF ROMAN DATA\" etiketini kullan, ya da rozeti yalnızca çizilen çerçeveyi kastedecek şekilde yeniden yaz. Kaynak ön ekini tutarlı yap. Animasyon kutusunu kaynak satırının üstünde bitir."
+    },
+    {
+      "time": "03:35",
+      "type": "okunabilirlik",
+      "detail": "Üstteki \"PROCESSED DATA ANIMATION\" kutusu karenin üst kenarına yapışık (1080p'de yaklaşık 12 px), güvenli alanın dışında. 03:40'ta aynı etiket alt üçte bire atlıyor.",
+      "fix": "Etiketi iki karede de aynı yerde, güvenli alan içinde tut (03:40'taki konum uygun)."
+    },
+    {
+      "time": "03:00",
+      "type": "okunabilirlik",
+      "detail": "\"WATCH THIS STAR\" yazıyor ama hangi yıldız olduğu işaretli değil. Karede birkaç parlak nokta var.",
+      "fix": "İzlenecek yıldıza ok ya da halka ekle."
+    },
+    {
+      "time": "04:05",
+      "type": "tekrar",
+      "detail": "04:05-04:15 arasında (üç örnek kare) aynı koyu panelli koronagraf şeması ve aynı mavi arka plan duruyor. 04:10 ile 04:15 arasındaki tek fark soru işareti. 03:30'daki şema da aynı tasarımda.",
+      "fix": "Bu aralığa 3-5 saniyelik renkli bir NASA ara görüntüsü koy, ya da şemada belirgin bir yakınlaşma veya yeni adım ekle."
+    },
+    {
+      "time": "02:30",
+      "type": "tekrar",
+      "detail": "02:30 ve 02:35 karelerinde aynı yıldız alanı görünüyor. Yalnızca yavaş kayma ve yakınlaşma var, görüntü 4 saniyeden uzun süre değişmiyor.",
+      "fix": "Araya ikinci bir kırpım ya da belirgin bir yakınlaştırma kesmesi ekle."
+    },
+    {
+      "time": "04:25",
+      "type": "okunabilirlik",
+      "detail": "\"2.3 billion years\" altındaki ilerleme çubuğunun ekseni ve uç etiketi yok. Yaklaşık yüzde 77'deki nokta, kaynağı belli olmayan bir oran ima ediyor.",
+      "fix": "Çubuğa uç etiketleri ekle (\"merger began\" ve \"today, still going on\") ve noktayı sona yakın değil açık uçlu göster, ya da çubuğu kaldır."
+    }
   ],
-  "notes": "Bu grupta yapay zekâ görüntüsü görülmedi (süre payı %0). Ekrandaki kurum kredileri genel olarak credits.txt ile uyumlu; istisnalar yukarıdaki kredi maddelerinde. Renk dengesinde arka arkaya turuncu/kahverengi tek ton sorunu yok; diyagram arka planlarında mavi-gri ton sık tekrarlanıyor. Plana göre bu aralıkta art arda aynı görsel türde sahne yok. İlk kare bu grubun dışında. 04:25'te '2.3 billion years' ve 04:35'te '3' sayaç ara değerleri; sayacın anlatımdaki 'yaklaşık 3 milyar' ve 'dört' değerine ulaşıp yeterince ekranda kaldığı videoda kontrol edilmeli. 02:30, 03:10 ve 04:30 karelerinde kaynak satırının görünmemesi veya kartın boş olması geçiş anı gibi duruyor (03:10'da yalnızca kaynak satırı var), sorun sayılmadı. kontrol/luma.txt okunduğunda boştu, parlaklık değerlendirmesi gözle yapıldı."
+  "notes": "Taşma, siyah ya da boş kare, ilgisiz görsel ve AI bozulması görmedim. 04:20'deki Fornax A başlığı güvenli alan içinde. Kanıt sayacı (4-7) hiçbir karede şema yazılarına binmiyor. Çizimlerde ILLUSTRATION rozeti var, gerçek NASA karelerinde kaynak satırı var. AI görsel yok (AI payı yüzde 0). Ekrandaki kaynaklar credits.txt ile uyumlu. Renk dengesi iyi: en uzun mavi ağırlıklı bölüm yaklaşık 20 saniye, 30 saniyeyi aşan tek ton yok. 03:10-03:20 arasında iki şema (ölçek, tayf) art arda geliyor; küçük bir tür tekrarı. 03:55-04:00 NASA kartının alt yarısı boş. Doğrulanmalı: 04:35'te sayaç \"3\" gösterirken alt yazı \"four\" diyor; büyük olasılıkla sayma animasyonunun ortası, sahne bitmeden 4'e ulaşıp okunacak kadar kaldığı kontrol edilmeli. 03:10'daki neredeyse boş panel giriş animasyonu olarak değerlendirildi. Örnekleme 5 saniyede bir olduğundan süre tahminleri yaklaşıktır."
 }
