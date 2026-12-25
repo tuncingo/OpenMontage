@@ -1,66 +1,70 @@
 # Yönetmen Son Kontrol — 2026-12-22-nasa-s-roman-space-telescope-first-images-7-dec-20
 
 **Karar:** 🔴 Düzeltme gerekiyor
-**Genel puan:** 7.7/10 · **Sorun:** 22
-**Türlere göre:** etiket 2 · artefakt 2 · tekrar 7 · okunabilirlik 7 · tempo 1 · teknik 2 · kredi 1
+**Genel puan:** 7.7/10 · **Sorun:** 24
+**Türlere göre:** tekrar 8 · kredi 2 · okunabilirlik 6 · etiket 2 · teknik 4 · tempo 2
 
 ## Zaman sırasıyla sorunlar
-- **00:00** [etiket] Bizim çizdiğimiz '300,000,000+ STARS' sayaç kartında ILLUSTRATION rozeti yok; aynı türdeki diğer kart ve sayaçlarda (00:05, 00:55) rozet var.
-  - Çözüm: Sol alta 0. saniyeden itibaren 'ILLUSTRATION (our graphic)' rozeti ekleyin ya da sayacın yalnızca başlık sayıldığını kanal kuralında açıkça belirtin.
-- **01:15** [artefakt] Sürüklenen yıldız/toz parçacıkları kart yazılarının üstünde çiziliyor: 'this part' ifadesi 'this.part' gibi okunuyor. 01:00 karesinde 'US' etiketindeki S de altında nokta varmış gibi ('UŞ') görünüyor.
-  - Çözüm: Parçacık katmanını metin ve kartların arkasına alın.
-- **02:05** [tekrar] Yedi görüntülük kolaj 02:05 ve 02:10 karelerinde neredeyse aynı; yalnızca hafif yakınlaşma var. Sahne 7,5 sn sürüyor (126,5-134,0), 6 sn sınırını aşıyor. Yakınlaşınca dıştaki karolar kadraj kenarından kesiliyor ve kaynak satırı alt sıradaki karoların üstüne biniyor.
-  - Çözüm: Sahnenin ikinci yarısında bir karoya (ör. Orion veya Carina) kesme ya da belirgin yakınlaşma ekleyin; karo ızgarasını kenarlardan 96 px içeride tutun ve kaynak satırı için altta boşluk bırakın.
-- **02:30** [tekrar] 02:30 ve 02:35 karelerinde aynı yıldız alanı görünüyor. Yalnızca yavaş kayma ve yakınlaşma var, görüntü 4 saniyeden uzun süre değişmiyor.
-  - Çözüm: Araya ikinci bir kırpım ya da belirgin bir yakınlaştırma kesmesi ekle.
-- **03:00** [okunabilirlik] "WATCH THIS STAR" yazıyor ama hangi yıldız olduğu işaretli değil. Karede birkaç parlak nokta var.
-  - Çözüm: İzlenecek yıldıza ok ya da halka ekle.
-- **03:05** [etiket] Gerçek Roman verisinden yapılan değişen yıldız animasyonu "ILLUSTRATION (our graphic)" rozeti taşıyor. 03:00'te aynı görüntü "ANIMATION OF ROMAN DATA" olarak, rozetsiz gösteriliyor. İzleyici verinin gerçek mi çizim mi olduğunu karıştırır. Kaynak satırı da 03:00'te "Video:", 03:05'te "Image:" diye başlıyor. Ayrıca kaynak şeridi beyaz çerçevenin altına biniyor.
-  - Çözüm: Bu sahnede de 03:00'teki "ANIMATION OF ROMAN DATA" etiketini kullan, ya da rozeti yalnızca çizilen çerçeveyi kastedecek şekilde yeniden yaz. Kaynak ön ekini tutarlı yap. Animasyon kutusunu kaynak satırının üstünde bitir.
-- **03:35** [okunabilirlik] Üstteki "PROCESSED DATA ANIMATION" kutusu karenin üst kenarına yapışık (1080p'de yaklaşık 12 px), güvenli alanın dışında. 03:40'ta aynı etiket alt üçte bire atlıyor.
-  - Çözüm: Etiketi iki karede de aynı yerde, güvenli alan içinde tut (03:40'taki konum uygun).
-- **04:05** [tekrar] 04:05-04:15 arasında (üç örnek kare) aynı koyu panelli koronagraf şeması ve aynı mavi arka plan duruyor. 04:10 ile 04:15 arasındaki tek fark soru işareti. 03:30'daki şema da aynı tasarımda.
-  - Çözüm: Bu aralığa 3-5 saniyelik renkli bir NASA ara görüntüsü koy, ya da şemada belirgin bir yakınlaşma veya yeni adım ekle.
-- **04:25** [okunabilirlik] "2.3 billion years" altındaki ilerleme çubuğunun ekseni ve uç etiketi yok. Yaklaşık yüzde 77'deki nokta, kaynağı belli olmayan bir oran ima ediyor.
-  - Çözüm: Çubuğa uç etiketleri ekle ("merger began" ve "today, still going on") ve noktayı sona yakın değil açık uçlu göster, ya da çubuğu kaldır.
-- **05:10** [okunabilirlik] 05:10 ve 05:20 karelerindeki çerçeve şemalarında (altı dikdörtgen; iki dikey dikdörtgen) hiçbir yazı yok; çerçevelerin neyi gösterdiği tek karede anlaşılmıyor. 05:20'de çerçeveler ince ve soluk, turuncu-kahverengi zeminde kayboluyor.
-  - Çözüm: Kısa ve büyük bir etiket ekle (en az 36 px), çizgileri kalınlaştır ve koyu hale ver.
-- **05:45** [tekrar] 05:45 ve 05:50 kareleri neredeyse aynı galaksi merkezi görüntüsü (yalnızca çok yavaş hareket); aynı turuncu-kahverengi görüntü 4 saniyeden uzun sürüyor.
-  - Çözüm: Sahneyi ikiye bölüp mavi veya parlak bulutsu bir kırpım ekle ya da hareketi belirgin hızlandır.
-- **05:55** [tempo] 05:55'ten 06:55'e kadar ekran kesintisiz bizim kart ve diyagramlarımız; büyük koyu panel kadrajın çoğunu kaplıyor, bir dakika boyunca gerçek görüntü kesmesi örneklenen karelerde yok.
-  - Çözüm: Araya 3-5 saniyelik gerçek NASA görüntüsü veya animasyonu koy; paneli küçültüp arka planı daha görünür bırak.
-- **06:10** [teknik] 06:10 karesinde büyük koyu panel neredeyse boş; yalnızca küçük bir turkuaz çizgi var (kare yapım animasyonunun başında yakalanmış olabilir).
-  - Çözüm: Panel açılır açılmaz çizginin veya başlığın görünmesini sağla; boş panel süresini 0,5 saniyenin altına indir.
-- **06:15** [artefakt] Tekrarlayan düşüş grafiğinin sağında açıklamasız boş beyaz bir kare var; eksik simge veya yer tutucu gibi görünüyor.
-  - Çözüm: Onay kutusuysa işareti aynı anda çiz veya yanına etiket koy; değilse kaldır.
-- **06:25** [tekrar] 06:25-06:45 arasındaki beş karede aynı yıldız, gezegen ve parlaklık düzeni aynı soluk mavi zeminde duruyor; değişiklikler küçük (gezegenin yeri, çarpı, halkalar). Zemin mat, 06:40-06:45'te parlaklık eğrisi çok soluk.
-  - Çözüm: Bölümü gerçek görüntü kesmesiyle böl, yakınlaştırma veya belirgin adım ekle, arka planı parlaklaştır ve soluk eğriyi daha görünür yap.
-- **07:00** [okunabilirlik] 'transit, for contrast' yazısı telefonda çok küçük (yaklaşık 28 px); 'BRIGHTNESS' etiketi de 36 px sınırının altında görünüyor (07:00 ve diğer parlaklık grafikleri).
-  - Çözüm: Her iki etiketi de en az 36-40 px yap.
-- **07:10** [teknik] 07:10 ve 07:15 diyagramlarında büyük yıldızın üst ışınları panelin üst kenarına değiyor veya biraz dışına taşıyor.
-  - Çözüm: Yıldızı 20-30 px aşağı al veya paneli yukarı doğru büyüt.
-- **07:25** [okunabilirlik] 'the strangest: no star at all' yazısı ve halka parlak bulutsu üzerinde neredeyse okunmuyor (belirme animasyonu sırasında yakalanmış olabilir).
-  - Çözüm: Yazıyı daha hızlı tam opak yap; arkasına yerel yumuşak koyu zemin ve gölge ekle, rengi buz beyazı veya parlak kehribar yap.
-- **07:45** [kredi] 'ONE STUDY: ROMAN COULD FIND 73/400' kartında ve 07:55'teki 'HOW DO PLANETS FORM?' kartında sağ altta yalnızca arka plan görselinin kredisi var; sayının ve iddianın kaynağı ekranda yazmıyor. Stil rehberine göre her grafik veri kaynağını belirtmeli.
-  - Çözüm: Kaynak satırına script.md/research.md'deki ilgili veri kaynağını ekleyin (örneğin 'Source: ... ; Image: NASA, STScI, Caltech/IPAC'); satır güvenli kenar içinde iki satıra bölünebilir.
-- **08:00** [tekrar] 08:00, 08:05 ve 08:10 kareleri art arda tek tonlu turuncu-kahverengi galaksi merkezi (üç kare, en az yaklaşık 10 sn). İkiden fazla tek tonlu görsel arka arkaya gelmemeli.
-  - Çözüm: 08:00 sahnesinde mavi ağırlıklı bir mozaik bölgesi ya da Orion/Carina kırpımı kullanın.
-- **08:30** [okunabilirlik] Görsel dizilimindeki boş kartların yazıları ('NEW PLANET', 'DARK ENERGY RESULT', 'not yet') yaklaşık 26-28 px; 36 px alt sınırının altında ve telefonda zor okunur (tam yazılar 08:35'te görünüyor).
-  - Çözüm: Kart yazılarını en az 36 px yapın; gerekirse kartları büyütün ya da 'DARK ENERGY' olarak kısaltın.
-- **09:05** [tekrar] 09:05-09:10 zaman çizelgesi, 08:45-08:50'deki NASA blog kartıyla aynı bilgiyi (11 Aralık 2026 güncellemesi, 1 Ocak 2027'ye kadar tam bilim operasyonları) yaklaşık 20 sn sonra yeniden gösteriyor.
-  - Çözüm: Anlatım bu tekrarı gerektirmiyorsa ikinci grafiği gerçek bir NASA görseliyle değiştirin; gerektiriyorsa olduğu gibi kalabilir (küçük sorun).
+- **00:15** [tekrar] Aynı turuncu galaksi merkezi görüntüsü 00:15 ve 00:20 karelerinde, yaklaşık 10 saniye ekranda; 00:20'de yalnızca halka ve etiket ekleniyor. Ardından gelen 00:25 karesi de kahverengi tonlu, yani üç sıcak tonlu kare art arda.
+  - Çözüm: 00:25 sahnesinde mavi veya çok renkli bir Orion/Carina kırpımı kullanın; isterseniz 00:15'teki düz görüntüye 4-6 saniyede bir kesme ya da belirgin bir yakınlaşma ekleyin.
+- **00:25** [kredi] Yıldız alanı karesinde (örnek yaklaşık 00:27) sağ altta kaynak satırı hiç görünmüyor. Diğer gerçek görüntülerin hepsinde kredi var.
+  - Çözüm: Bu sahneye de 'Image: NASA, STScI, Caltech/IPAC' satırını ekleyin; kredi yalnızca geçişte sönük kalıyorsa görünme süresini uzatın.
+- **02:10** [okunabilirlik] Yedi görüntülü ızgarada (02:10-02:19) dış karolar kenarlardan kırpılıyor, alt sıradaki karolar ekranın altına taşıyor ve kredi bandı görüntülerin üzerine biniyor. Aynı ızgara yaklaşık 10 saniye kalıyor.
+  - Çözüm: Izgarayı yaklaşık yüzde 90'a küçültüp güvenli alana alın, altta kredi için boşluk bırakın; ikinci yarıda karoları sırayla vurgulayın veya büyütün.
+- **02:30** [tekrar] 02:30 ve 02:35 karelerinde aynı Carina kırpımı duruyor; yalnızca çok yavaş bir yakınlaşma var. Aynı resim 4 saniyeyi aşıyor.
+  - Çözüm: Ortasına farklı bir NASA kırpımı koy ya da kaydırmayı belirgin biçimde hızlandır.
+- **02:55** [tekrar] Değişen yıldız verisi 02:55'te kart içinde küçük karelerle, 03:00 ve 03:05'te büyük çerçevede gösteriliyor. Yaklaşık 15 saniye aynı yıldız alanı görünüyor; 03:00 ve 03:05 karelerinde yıldız parlaklığı gözle farklı değil, 'WATCH THIS STAR' denen değişim seçilemiyor. Hangi yıldız olduğu da işaretli değil.
+  - Çözüm: İzlenecek yıldızı halka ile işaretle, klibin parlaklık değiştiren kısmını kullan ve 03:05'ten sonra başka bir görüntüye geç.
+- **03:00** [okunabilirlik] 'WATCH THIS STAR' ve 'ANIMATION OF ROMAN DATA' yazı kutuları veri çerçevesinin üstüne biniyor; alttaki yıldızın bir kısmı kutu ve kaynak satırı arkasında kalıyor.
+  - Çözüm: Veri çerçevesini küçültüp başlık ve etiketi çerçevenin dışına al.
+- **03:05** [etiket] Gerçek NASA veri animasyonu 'ILLUSTRATION (our graphic)' rozetiyle gösteriliyor. 03:00'te ise aynı görüntü 'ANIMATION OF ROMAN DATA' etiketli. Kaynak satırı da 'Video:' yerine 'Image:' olmuş ve beyaz çerçevenin alt kenarına biniyor.
+  - Çözüm: 03:05'te de 'ANIMATION OF ROMAN DATA' etiketini kullan, ILLUSTRATION rozetini kaldır, kaynağı 'Video:' yap ve çerçeveyi kaynak satırının üstünde bitir.
+- **03:10** [teknik] Ölçek kartı bu karede neredeyse görünmüyor: yalnızca çok soluk bir panel, nokta ve 'us' yazısı var. Kart belirme anında yakalanmış olabilir.
+  - Çözüm: Kartın belirme süresini kısalt ve kartı sahne başında tam opak getir.
+- **03:30** [kredi] Koronagraf verisinin kaynak satırında yalnızca 'NASA, JPL, Caltech/IPAC, STScI' yazıyor. credits.txt ile 03:35 ve 03:40 kareleri ayrıca 'Image Processing: Garreth Ruane (JPL), Joon Seo (JPL)' veriyor.
+  - Çözüm: 03:30 sahnesinin kaynak satırına görüntü işleme kredisini de ekle.
+- **03:35** [tekrar] Aynı koronagraf diski 03:30, 03:35 ve 03:40 karelerinde görülüyor (arada 03:45'te sayı kartı var). 03:35 ve 03:40 arka arkaya aynı görsel türde; 'PROCESSED DATA ANIMATION' etiketi de üstten alta yer değiştiriyor.
+  - Çözüm: Ardışık iki sahneden birine farklı bir görsel koy ve etiketi iki sahnede aynı yerde tut.
+- **03:55** [tempo] 'NO KNOWN PLANETS' kartı 03:55 ve 04:00 karelerinde neredeyse aynı; yalnızca bir satır ekleniyor. Kartın alt yarısı boş ve resim 6 saniyeyi aşkın süre değişmiyor görünüyor.
+  - Çözüm: Kartı içeriğe göre küçült ve ortasında kullanılmamış bir NASA kırpımına 4-5 saniyelik geçiş yap.
+- **04:05** [tempo] 04:05, 04:10 ve 04:15 kareleri aynı düzende koronagraf diyagramı (04:10 ile 04:15 yalnızca soru işaretiyle ayrılıyor). 03:55'teki kartla birlikte 04:20'ye kadar yaklaşık 25 saniye kesintisiz kart ve diyagram var; kartların büyük bölümü boş ve arka plan soluk mavi.
+  - Çözüm: 04:10 civarına 4-6 saniyelik parlak bir NASA görüntüsü koy, diyagramı kartı dolduracak biçimde büyüt ve ortala.
+- **04:35** [teknik] Fornax A kartında büyük '4' yazarken yalnızca üç simge dolu, dördüncüsü boş; sayı ile çizim çelişiyor (animasyon arasında yakalanmış). 'type Ia' yazısı da telefonda 'type la' gibi okunuyor.
+  - Çözüm: '4' sayısını dördüncü simge dolduğunda göster; 'Ia' yerine 'one kind of supernova' ifadesini kullan.
+- **05:20** [okunabilirlik] 05:22 karesinde alt ortada okunamayan, hayalet gibi soluk bir yazı kalıntısı var; iki ince çerçeve de (özellikle kehribar olan) yıldız alanında zor seçiliyor ve ne oldukları yazmıyor.
+  - Çözüm: Yazıyı ya tam opak ve yumuşak gölgeli göster ya da kaldır; çerçeveleri kalınlaştırıp koyu hale ekle.
+- **05:45** [tekrar] 05:47 ve 05:52 kareleri neredeyse aynı turuncu galaksi merkezi (Roman-tour-gc): yaklaşık 10 sn boyunca yalnızca yavaş kayma var.
+  - Çözüm: 05:50 civarında 4-5 sn'lik farklı tonda bir NASA kırpımı ekle ya da klibin belirgin biçimde farklı bir bölümüne kes.
+- **06:10** [tekrar] 06:12 ve 06:17 kareleri aynı mavi bulutsu; yalnızca çok hafif yakınlaşma var, aynı görüntü 4 sn'yi aşıyor.
+  - Çözüm: Kaydırma/yakınlaşmayı artır ya da ortada ikinci bir kırpıma geç.
+- **06:40** [tekrar] 06:40-06:55 arasında aynı yıldız + 'BRIGHTNESS' kartı düzeni ve ardından lamba kartı art arda geliyor (aynı görsel türü, yaklaşık 15 sn). Bu düzen 05:55-06:10, 06:25-06:35 ve 07:00-07:20'de de tekrarlanıyor. Kartlar ilerledikçe değiştiği için hafif bir sorun.
+  - Çözüm: 06:50'deki lamba benzetmesinden önce 4 sn'lik gerçek bir NASA kırpımı koy.
+- **07:25** [okunabilirlik] 07:27 civarındaki karede 'the strangest: no star at all' yazısı çok soluk: ince kehribar harfler turuncu bulutsu üzerinde telefonda okunmuyor, halka da yarı saydam. Tek kare olduğu için beliriş/kayboluş anına denk gelmiş olabilir.
+  - Çözüm: Yazının en az 2 sn tam opak kaldığını kontrol et; buz beyazı renk, en az 44 px ve arkasına belirgin yumuşak gölge/kutu kullan.
+- **07:35** [teknik] Alt başlık kutusu boş görünüyor (yalnızca imleç çizgisi). Kare, yazı belirme animasyonu sırasında yakalanmış olabilir.
+  - Çözüm: Videoda yazının hemen geldiğini kontrol et; gecikme varsa kutu ile yazıyı birlikte başlat.
+- **07:55** [etiket] 'HOW DO PLANETS FORM?' kartında 'model B' turuncuyla vurgulanmış ve yanında 'EXPECTED' yazıyor. Bu, NASA'nın model B'yi beklediği izlenimini veriyor. Anlatım ve kaynak (S11) yalnızca rakip modellerin daraltılmasına yardım edeceğini söylüyor.
+  - Çözüm: Tek modelin vurgusunu kaldır, üç çizgiyi aynı renkte göster. 'EXPECTED' yerine 'EXPECTED: FEWER MODELS' ya da 'NARROWER RANGE' yaz.
+- **08:05** [teknik] 08:05-08:10 galaksi merkezi arka planı soluk, puslu ve tek düze mavi-haki görünüyor; doku yumuşamış. Yaklaşık 10 sn aynı arka plan kalıyor, yalnızca daire ve noktalar değişiyor.
+  - Çözüm: Arka planı tam parlaklık ve kontrastta, keskin kullan (yıkama katmanı varsa kaldır) ve belirgin bir yakınlaşma ya da kaydırma ver.
+- **08:25** [okunabilirlik] 'DETECTION' kartındaki 'none yet' yazısı lacivert zemin üzerinde sönük gri; telefonda güç seçiliyor. Sahnenin asıl mesajı bu satır.
+  - Çözüm: Yazıyı buz beyazı ya da parlak amber yap.
+- **09:15** [okunabilirlik] '12 MIN' yazısı tek başına duruyor. 09:15 ve 09:20 karelerinde bunun 'her 12 dakikada bir' tekrar olduğu ekranda anlaşılmıyor; saat grafiği süre gibi de okunabilir.
+  - Çözüm: Yazıyı 'EVERY 12 MIN' yap.
+- **09:25** [tekrar] 07:30 ve 07:40'taki yıldız ve parlaklık eğrisi diyagramı 09:25-09:30'da aynı arka plan ve düzenle yeniden kullanılıyor. Kapanışta bilinçli bir geri dönüş, ama görsel olarak tekrar hissi veriyor.
+  - Çözüm: İsteğe bağlı: finalde farklı bir arka plan kullan ya da 09:25 bölümünü kısa bir gerçek NASA görüntüsüyle böl.
 
 ## Bölüm bölüm notlar
-- 00:00-02:25 (8/10): 30 karenin tamamı incelendi. Yazılar telefonda okunur boyutta; kaynak satırları ve rozetler sol/sağ 96 px payı içinde; 00:50, 01:30 ve 02:15 karelerinde kanıt sayacı diyagramla çakışmıyor; 01:45'te çizilen alan oranı (yaklaşık 97 kat) 'at least 100x' ifadesiyle uyumlu. Ekrandaki krediler credits.txt ile çelişmiyor. Renk dengesi iyi: turuncu, mavi ve parlak bulutsu kareleri dönüşümlü; ikiden fazla tek tonlu görüntü art arda gelmiyor. Yapay zeka görüntüsü yok. Kare zamanları render_props ile karşılaştırınca dosya adından yaklaşık 2,5 sn sonrasına denk geliyor; bu yüzden gerçek 0. kare doğrulanamadı (eldeki ilk kare parlak ve keskin). Aynı nedenle 00:23-00:26 ve 00:32-00:35 arasındaki CI Lab sanatçı animasyonlarının rozet ve kredisi bu örneklemde görülmedi (render_props'ta tanımlı), ayrıca kontrol edilmeli. 00:25, 00:30, 01:00, 01:45 karelerinde kaynak satırının olmaması veya soluk olması sahne sonu sönmesiyle açıklanıyor; hata sayılmadı. 00:45, 01:05, 02:05 ve 02:20'deki yarım yazılar giriş animasyonu. 00:55'teki '2,200' ve 01:50'deki '205' sayaçların ara değerleri (son değerler 26,000 ve 432); hata sayılmadı.
-- 02:30-04:55 (8/10): Taşma, siyah ya da boş kare, ilgisiz görsel ve AI bozulması görmedim. 04:20'deki Fornax A başlığı güvenli alan içinde. Kanıt sayacı (4-7) hiçbir karede şema yazılarına binmiyor. Çizimlerde ILLUSTRATION rozeti var, gerçek NASA karelerinde kaynak satırı var. AI görsel yok (AI payı yüzde 0). Ekrandaki kaynaklar credits.txt ile uyumlu. Renk dengesi iyi: en uzun mavi ağırlıklı bölüm yaklaşık 20 saniye, 30 saniyeyi aşan tek ton yok. 03:10-03:20 arasında iki şema (ölçek, tayf) art arda geliyor; küçük bir tür tekrarı. 03:55-04:00 NASA kartının alt yarısı boş. Doğrulanmalı: 04:35'te sayaç "3" gösterirken alt yazı "four" diyor; büyük olasılıkla sayma animasyonunun ortası, sahne bitmeden 4'e ulaşıp okunacak kadar kaldığı kontrol edilmeli. 03:10'daki neredeyse boş panel giriş animasyonu olarak değerlendirildi. Örnekleme 5 saniyede bir olduğundan süre tahminleri yaklaşıktır.
-- 05:00-07:25 (7/10): 30 karenin tamamı incelendi (05:00-07:25). Etiketler: bizim çizdiğimiz tüm kart ve diyagramlarda ILLUSTRATION rozeti sol altta görünüyor; simülasyon ve sanatçı animasyonu da etiketli; gerçek NASA görüntülerinde (05:35, 05:45, 05:50) rozet yok, kredi satırı var. Kredi: ekrandaki satırlar credits.txt ile uyumlu; diyagramlardaki sağ alt satır yalnızca arka plan görüntüsünü belirtiyor. Kenar boşluğu: örneklenen karelerde rozet ve kaynak satırları güvenli alanda, taşan veya kesik yazı görülmedi. Kanıt sayacı 8 ve 9 diyagramlarla çakışmıyor. Renk dengesi: turuncu-kahverengi, mavi ve karışık bulutsu dönüşümlü; 30 saniyeyi aşan turuncu dizi yok, ancak 06:25-06:55 arası tek tip soluk mavi. Yapay zekâ görüntüsü fark edilmedi (pay 0). 05:20 karesinin alt ortasında çok soluk, yazı benzeri bir iz seçiliyor gibi; tam çözünürlükte kontrol edilmesi iyi olur. kontrol/luma.txt boş olduğu için parlaklık ölçümü kullanılmadı, değerlendirme gözle yapıldı.
-- 07:30-09:45 (7.8/10): 28 karenin tümü incelendi. Çizdiğimiz tüm kart, diyagram, sayaç ve animasyonlarda sol altta ILLUSTRATION etiketi var (08:10 karadelik noktaları dahil); gerçek NASA görsellerinde etiket yok, kredi çizgisi var. 09:35'teki veri animasyonunda 'ANIMATION OF ROMAN DATA' etiketi ve iki satırlı kredi kesilmeden görünüyor. 08:30'da kanıt sayacı görsellerin üstüne binmiyor. Görünen kaynak satırlarında ve başlıklarda taşma ya da kesilme görülmedi (gözle kontrol; piksel ölçümü yapılmadı). Ekrandaki krediler credits.txt ile uyumlu. Not: 08:20 ve 09:40'ta 'Video: ...CI Lab; still: ...' kredisi, karede yalnızca durağan mozaik görünürken de duruyor. 07:35'te başlık kutusu henüz yazılma aşamasında boş; kurulum animasyonu sayıldı. 07:40-07:55 arasında aynı koyu panel tarzında grafikler art arda geliyor (içerik değiştiği için sorun sayılmadı). Yapay zeka görseli görülmedi (pay %0). 4 sn'den uzun tamamen aynı kare, 5 sn aralıklı örneklemede kesin olarak saptanmadı. kontrol/luma.txt boştu, parlaklık yalnızca gözle değerlendirildi; 08:15 mercekleme animasyonu diğerlerine göre koyu ama NASA'nın kendi görüntüsü.
+- 00:00-02:29 (7.8/10): 30 karenin tamamı incelendi. İlk kare parlak ve keskin (luma 102.4). Yapay zekâ görüntüsü, bozulma, filigran, boş/siyah kare veya konu dışı görsel görülmedi. Çizdiğimiz grafiklerin hepsinde sol altta ILLUSTRATION etiketi ve sağ altta kaynak satırı var. Görünen krediler credits.txt ile uyumlu. Telefonda okunurluk genel olarak iyi. 00:45, 01:05, 02:10 ve 02:25 karelerinde yazılar belirme animasyonu sırasında yakalanmış, hata sayılmadı; 02:25'te kart o anda yalnızca 'ORIO ~1' gösteriyor, bunun harf açılması olduğu ve ara sayaç değeri olmadığı hareketli videoda teyit edilebilir. 01:40-01:54 arasında aynı arka plan görüntüsü üzerinde şema ilerliyor, hareket olduğu için sorun yazılmadı. Ortalama luma videonun tamamı için 76.4 (yöntem uyarısı eşiği 80, bloklamaz); tek ton oranı 0.14, en uzun dizi 8 saniye.
+- 02:30-04:55 (7.3/10): 30 karenin tamamı görüldü. Siyah ya da boş kare, filigran, uzay dışı görüntü ve yapay zeka görseli yok (AI payı %0). Gerçek NASA görüntülerinde kaynak satırı var ve rozet yok; çizimlerde ILLUSTRATION rozeti ve kaynak satırı var (tek tutarsızlık 03:05). Görülen kaynaklar credits.txt ile uyumlu; tek eksik 03:30'daki görüntü işleme kredisi. Renk dengesi iyi: arka arkaya ikiden fazla turuncu ya da kahverengi resim yok, 30 saniyeyi aşan tek ton yok. 03:00'ten 04:20'ye kadar mavi ağırlıklı kare sık, ama aralarda Carina ve Orion karışık renkleri var. İlk kare bu grubun dışında. Büyük başlık ve sayılar telefonda okunuyor; üç satırlık uzun kaynak satırları küçük ama kaynak satırı olduğu için sorun sayılmadı. 04:20'deki '~65 MILLION' senaryodaki son değerle aynı; sayaç ara değeri değil. Kareler sahne ortasından örneklendiği için süre ve hareketle ilgili tespitler videodan teyit edilmeli.
+- 05:00-07:27 (7.8/10): 30 karenin hepsi incelendi. Diyagram bloğu gerçek görüntülerle bölünmüş (06:10-06:20, 06:35, 06:55); renk çeşitliliği iyi, üst üste ikiden fazla tek tonlu (turuncu) görüntü görülmedi. Kendi çizimlerimizin hepsinde sol altta ILLUSTRATION rozeti ve kaynak satırı var; gerçek görüntülerde yalnızca kredi var. Görünen krediler credits.txt ile uyumlu. Yapay zeka görüntüsü görülmedi (pay %0). Karartılmış, boş ya da siyah kare yok. 07:00'deki 'transit, for contrast' yazısı okunuyor (1080p'de yaklaşık 36-40 px). 05:27'deki isim kartının yarım görünmesi beliriş anı, sorun sayılmadı. İlk kare bu aralıkta olmadığı için değerlendirilmedi.
+- 07:30-09:45 (7.8/10): 28 karenin tamamı incelendi. Siyah ya da boş kare, yapay zeka görüntüsü veya uzay dışı görsel yok. Çizimlerde ILLUSTRATION rozeti ve kredi satırı var; gerçek görsellerde yalnızca kredi var. 07:45 ve 07:55 kartlarında kaynak URL'si görünüyor (script.md S11 ile uyumlu); küçük ama okunur. Ekrandaki krediler credits.txt ile uyumlu. 07:35, 08:20 ve 09:40 karelerinde hareketsiz galaksi görüntüsü gibi görünen sahnede kredi 'Video: ... CI Lab; still: ...' biçiminde; klibin o sahnede gerçekten kullanıldığı doğrulanabilir. Renk dengesi iyi: turuncu-kahve kareler art arda ikiyi geçmiyor. 08:45-08:50 blog kartı ile 09:05-09:10 zaman çizelgesi aynı iki tarihi tekrar veriyor; bu anlatımı izliyor, sorun sayılmadı. Art arda aynı türde sorunlu sahne görülmedi. Yapay zeka görüntüsü oranı yüzde 0. Kareler sahne ortasından örneklendiği için 4-6 sn'lik hareket süreleri karelerden kesin ölçülemez.
 
 ## Yöntem denetimi (E): parlaklık, doku ve renk dengesi
 
 ```
-GEÇTİ: final.mp4 — ilk kare luma 102.4 (eşik 52) · UZUN video, 2 sn arayla örneklendi, 296 kare · ort 76.1, min 21.9, p10 54.8 · kontrast(std) ort 33.5, min 17.4, p10 22.2 · gri/beyaz 2 sn, doku p10 20.78, cam gibi 0 sn · tek ton: ort 0.15, 21/296 örnek tek tonlu, en uzun dizi 14 sn (bilgi)
-YÖNTEM-UYARISI (bölüm E-h, bloklamaz): final.mp4 — ortalama luma 76.1 < 80
+GEÇTİ: final.mp4 — ilk kare luma 102.4 (eşik 52) · UZUN video, 2 sn arayla örneklendi, 296 kare · ort 76.4, min 21.9, p10 54.5 · kontrast(std) ort 32.9, min 15.4, p10 21.3 · gri/beyaz 2 sn, doku p10 20.78, cam gibi 0 sn · tek ton: ort 0.14, 16/296 örnek tek tonlu, en uzun dizi 8 sn (bilgi)
+YÖNTEM-UYARISI (bölüm E-h, bloklamaz): final.mp4 — ortalama luma 76.4 < 80
 ```
 
 YÖNTEM-UYARISI satırları (E-h) bloklamaz; eşikleri henüz izleyici verisiyle doğrulanmadı.
