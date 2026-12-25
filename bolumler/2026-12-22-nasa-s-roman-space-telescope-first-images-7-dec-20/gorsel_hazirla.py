@@ -114,7 +114,7 @@ def klip(sid, sure):
         if sid == 49:
             ad, bas, n, c, grade = "sim", 10.0, 4.5, 5, "null"
         else:
-            ad, c = MERCEK[sid]; bas, n, grade = 4.5, 3.0, "eq=brightness=0.03:contrast=1.12"
+            ad, c = MERCEK[sid]; bas, n, grade = 4.5, 3.0, "eq=brightness=0.05:gamma=1.3:contrast=1.1"
             m = PLANK.get("mercek", {}).get(str(sid))
             if m:
                 bas, grade = m["bas"], m["crop"] + "," + grade
@@ -199,7 +199,7 @@ def assets():
             if img is None:
                 shutil.copy(c["full_url"], hedef)
             elif sid == 31:
-                ff("-ss", "9", "-i", K + "lmc.mp4", "-vf", "crop=iw*0.42:ih*0.745:iw*0.52:ih*0.13,scale=900:900", "-frames:v", "1", K + "tmp_kare.jpg")
+                ff("-ss", "9", "-i", K + "lmc.mp4", "-vf", "crop=iw*0.42:ih*0.745:iw*0.52:ih*0.13,scale=760:760", "-frames:v", "1", K + "tmp_kare.jpg")
                 foto = ImageOps.expand(Image.open(K + "tmp_kare.jpg").convert("RGB"), 36, "white")
                 img.paste(foto, ((img.width - foto.width) // 2, (img.height - foto.height) // 2)); img.save(hedef, quality=93)
             else:

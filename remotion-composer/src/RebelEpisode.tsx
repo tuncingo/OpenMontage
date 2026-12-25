@@ -19,6 +19,7 @@ import { ProceduralScene, ProceduralVariant } from "./components/ProceduralScene
 import { Schematic, SchematicOverlay, SchematicSpec } from "./components/Schematic";
 import { Diagram, DiagramSpec } from "./components/Diagram";
 import {
+  Badge,
   CornerLabel,
   Credit,
   EvidenceTracker,
@@ -107,6 +108,10 @@ export interface EpisodeScene {
   dim?: number;
   /** Short image credit shown bottom-right (e.g. "Image: NASA/JSC"). */
   credit?: string;
+  /** "ILLUSTRATION ..." badge window, seconds from the scene start. */
+  badge?: { text: string; t0: number; t1: number } | null;
+  /** Credit that changes inside the scene (replaces `credit` when set). */
+  credit_spans?: { t0: number; t1: number; text: string }[] | null;
   motion: string;
   transition: string;
   overlays: EpisodeOverlay[];
@@ -121,6 +126,8 @@ export type EpisodeProps = {
   narration?: string;
   /** Seconds into the full episode where this cut starts (only set for partial renders / Shorts). */
   sourceStartS?: number;
+  /** Measurement renders: draw the text layers only, on transparent ground. */
+  textOnly?: boolean;
 };
 
 /** Slow camera move derived from the director's motion text. Deterministic. */
@@ -341,7 +348,7 @@ export const EpisodeVisuals: React.FC<{ fps: number; scenes: EpisodeScene[] }> =
 const creditSpans = (s: EpisodeScene, fps: number): [number, number][] => {
   if (!s.credit) return [];
   const own = Math.max(1, Math.round(s.duration_s * fps));
-  let spans: [number, number][] = [[Math.round(0.3 * fps), own - Math.round(0.2 * fps)]];
+  let spans: [number, number][] = [[0, own]];
   for (const ins of (s.inserts ?? []).filter((i) => !i.same)) {
     const a = Math.round(ins.t0 * fps);
     const b = Math.round(ins.t1 * fps);
@@ -358,12 +365,12 @@ const creditSpans = (s: EpisodeScene, fps: number): [number, number][] => {
   return spans.filter(([x, y]) => y - x >= 20);
 };
 
-export const RebelEpisode: React.FC<EpisodeProps> = ({ fps, scenes, narration }) => {
+export const RebelEpisode: React.FC<EpisodeProps> = ({ fps, scenes, narration, textOnly }) => {
   loadInterFamily();
 
   return (
-    <AbsoluteFill style={{ backgroundColor: NAVY }}>
-      <EpisodeVisuals fps={fps} scenes={scenes} />
+    <AbsoluteFill style={{ backgroundColor: textOnly ? "transparent" : NAVY }}>
+      {textOnly ? null : <EpisodeVisuals fps={fps} scenes={scenes} />}
 
       {/* overlays and tracker sit above the series so transitions never smear the text */}
       {scenes.map((s) => {
@@ -401,11 +408,30 @@ export const RebelEpisode: React.FC<EpisodeProps> = ({ fps, scenes, narration })
                 );
               });
             })}
-            {creditSpans(s, fps).map(([a, b], k) => (
-              <Sequence key={`c${k}`} from={from + a} durationInFrames={b - a} layout="none">
-                <Credit text={s.credit as string} />
+            {s.credit_spans
+              ? s.credit_spans.map((c, k) => {
+                  const a = Math.round(c.t0 * fps);
+                  const b = Math.min(own, Math.round(c.t1 * fps));
+                  return b - a > 6 ? (
+                    <Sequence key={`cs${k}`} from={from + a} durationInFrames={b - a} layout="none">
+                      <Credit text={c.text} narrow={!!s.badge} />
+                    </Sequence>
+                  ) : null;
+                })
+              : creditSpans(s, fps).map(([a, b], k) => (
+                  <Sequence key={`c${k}`} from={from + a} durationInFrames={b - a} layout="none">
+                    <Credit text={s.credit as string} narrow={!!s.badge} />
+                  </Sequence>
+                ))}
+            {s.badge ? (
+              <Sequence
+                from={from + Math.round(s.badge.t0 * fps)}
+                durationInFrames={Math.max(1, Math.min(own, Math.round(s.badge.t1 * fps)) - Math.round(s.badge.t0 * fps))}
+                layout="none"
+              >
+                <Badge text={s.badge.text} />
               </Sequence>
-            ))}
+            ) : null}
             {(s.inserts ?? []).filter((i) => !i.same).map((ins, k) => {
               const a = from + Math.round(ins.t0 * fps);
               const b = from + Math.min(own, Math.round(ins.t1 * fps));

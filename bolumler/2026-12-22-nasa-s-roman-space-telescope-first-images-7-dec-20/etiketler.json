@@ -1,0 +1,380 @@
+{
+ "badges": {
+  "2": [
+   "ILLUSTRATION (our graphic)",
+   0,
+   999
+  ],
+  "8": [
+   "ILLUSTRATION (our graphic)",
+   0,
+   999
+  ],
+  "11": [
+   "ILLUSTRATION (our graphic)",
+   0,
+   999
+  ],
+  "16": [
+   "ILLUSTRATION (our graphic)",
+   0,
+   999
+  ],
+  "18": [
+   "ILLUSTRATION (our graphic)",
+   0,
+   999
+  ],
+  "19": [
+   "ILLUSTRATION (our graphic)",
+   0,
+   999
+  ],
+  "24": [
+   "ILLUSTRATION (our graphic)",
+   0,
+   999
+  ],
+  "27": [
+   "ILLUSTRATION (our graphic)",
+   0,
+   999
+  ],
+  "29": [
+   "ILLUSTRATION (our graphic)",
+   0,
+   999
+  ],
+  "31": [
+   "ILLUSTRATION (our graphic)",
+   0,
+   999
+  ],
+  "33": [
+   "ILLUSTRATION (our graphic)",
+   0,
+   999
+  ],
+  "37": [
+   "ILLUSTRATION (our graphic)",
+   0,
+   999
+  ],
+  "39": [
+   "ILLUSTRATION (our graphic)",
+   0,
+   999
+  ],
+  "42": [
+   "ILLUSTRATION (our graphic)",
+   0,
+   999
+  ],
+  "43": [
+   "ILLUSTRATION (our graphic)",
+   0,
+   999
+  ],
+  "46": [
+   "ILLUSTRATION (our graphic)",
+   0,
+   999
+  ],
+  "47": [
+   "ILLUSTRATION (our graphic)",
+   0,
+   999
+  ],
+  "50": [
+   "ILLUSTRATION (our graphic)",
+   0,
+   999
+  ],
+  "52": [
+   "ILLUSTRATION (our graphic)",
+   0,
+   999
+  ],
+  "57": [
+   "ILLUSTRATION (our graphic)",
+   0,
+   999
+  ],
+  "63": [
+   "ILLUSTRATION (our graphic)",
+   0,
+   999
+  ],
+  "67": [
+   "ILLUSTRATION (our graphic)",
+   0,
+   999
+  ],
+  "68": [
+   "ILLUSTRATION (our graphic)",
+   0,
+   999
+  ],
+  "73": [
+   "ILLUSTRATION (our graphic)",
+   0,
+   999
+  ],
+  "77": [
+   "ILLUSTRATION (our graphic)",
+   0,
+   999
+  ],
+  "80": [
+   "ILLUSTRATION (our graphic)",
+   0,
+   999
+  ],
+  "81": [
+   "ILLUSTRATION (our graphic)",
+   0,
+   999
+  ],
+  "28": [
+   "ILLUSTRATION (not real data)",
+   0,
+   999
+  ],
+  "35": [
+   "ILLUSTRATION (not real data)",
+   0,
+   8.0
+  ],
+  "40": [
+   "ILLUSTRATION (not real data)",
+   0,
+   999
+  ],
+  "45": [
+   "ILLUSTRATION (not real data)",
+   0,
+   999
+  ],
+  "55": [
+   "ILLUSTRATION (not real data)",
+   0,
+   999
+  ],
+  "56": [
+   "ILLUSTRATION (not real data)",
+   0,
+   999
+  ],
+  "58": [
+   "ILLUSTRATION (not real data)",
+   0,
+   999
+  ],
+  "60": [
+   "ILLUSTRATION (not real data)",
+   0,
+   999
+  ],
+  "62": [
+   "ILLUSTRATION (not real data)",
+   0,
+   999
+  ],
+  "64": [
+   "ILLUSTRATION (not real data)",
+   0,
+   999
+  ],
+  "66": [
+   "ILLUSTRATION (not real data)",
+   0,
+   999
+  ],
+  "82": [
+   "ILLUSTRATION (not real data)",
+   0,
+   999
+  ],
+  "10": [
+   "ILLUSTRATION (schematic, not to scale)",
+   0,
+   999
+  ],
+  "17": [
+   "ILLUSTRATION (schematic, not to scale)",
+   0,
+   999
+  ],
+  "48": [
+   "ILLUSTRATION (schematic, not to scale)",
+   0,
+   999
+  ],
+  "13": [
+   "ILLUSTRATION (not to scale)",
+   0,
+   999
+  ],
+  "76": [
+   "ILLUSTRATION (not to scale)",
+   0,
+   999
+  ],
+  "32": [
+   "ILLUSTRATION (not to scale)",
+   4,
+   999
+  ],
+  "4": [
+   "ILLUSTRATION (our marker on real image)",
+   4,
+   999
+  ],
+  "70": [
+   "ILLUSTRATION (our marker, not a detection)",
+   0,
+   999
+  ],
+  "71": [
+   "ILLUSTRATION (expected, not detected)",
+   0,
+   999
+  ],
+  "38": [
+   "ILLUSTRATION (our arrow on real data)",
+   0,
+   999
+  ],
+  "49": [
+   "ILLUSTRATION (simulation and schematic)",
+   0,
+   999
+  ],
+  "59": [
+   "ILLUSTRATION (analogy)",
+   0,
+   999
+  ],
+  "74": [
+   "ILLUSTRATION (our layout of real images)",
+   0,
+   999
+  ],
+  "79": [
+   "ILLUSTRATION (our icons on real image)",
+   0,
+   999
+  ],
+  "5": [
+   "ILLUSTRATION (artist animation)",
+   0,
+   3.0
+  ],
+  "7": [
+   "ILLUSTRATION (artist animation)",
+   0,
+   3.0
+  ],
+  "61": [
+   "ILLUSTRATION (artist animation)",
+   0,
+   3.0
+  ],
+  "65": [
+   "ILLUSTRATION (artist animation)",
+   0,
+   3.0
+  ],
+  "72": [
+   "ILLUSTRATION (artist animation)",
+   0,
+   3.0
+  ],
+  "84": [
+   "ILLUSTRATION (artist animation)",
+   0,
+   3.0
+  ]
+ },
+ "image_credit": [
+  2,
+  4,
+  8,
+  10,
+  11,
+  13,
+  16,
+  17,
+  18,
+  19,
+  24,
+  27,
+  28,
+  29,
+  32,
+  33,
+  35,
+  37,
+  38,
+  39,
+  40,
+  42,
+  43,
+  45,
+  46,
+  47,
+  48,
+  50,
+  52,
+  55,
+  56,
+  57,
+  58,
+  59,
+  60,
+  62,
+  63,
+  64,
+  66,
+  67,
+  68,
+  70,
+  71,
+  73,
+  74,
+  76,
+  77,
+  79,
+  80,
+  81,
+  82
+ ],
+ "credits": {
+  "31": [
+   [
+    0,
+    999,
+    "Image: NASA, STScI, Caltech/IPAC; Image Processing: A. Pagan, J. DePasquale, D. Fadda (STScI), R. Hurt (Caltech/IPAC), M. Rizzo (NASA Goddard)"
+   ]
+  ],
+  "29": [
+   [
+    0,
+    999,
+    "Image: NASA, STScI, Caltech/IPAC; Image Processing: A. Pagan, J. DePasquale, D. Fadda (STScI), R. Hurt (Caltech/IPAC), M. Rizzo (NASA Goddard)"
+   ]
+  ],
+  "35": [
+   [
+    0,
+    8.0,
+    "Image: NASA, STScI, Caltech/IPAC"
+   ],
+   [
+    8.0,
+    999,
+    "Video: NASA, JPL, Caltech/IPAC, STScI; Image Processing: Garreth Ruane (JPL), Joon Seo (JPL)"
+   ]
+  ]
+ }
+}

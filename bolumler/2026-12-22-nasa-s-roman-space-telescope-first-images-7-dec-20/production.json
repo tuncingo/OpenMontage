@@ -113,7 +113,7 @@
         "source": "nasa",
         "nasa_id": "STScI-01M91239P2E7R443PXVB8R7Y3H",
         "title": "Roman mw kırpım 2",
-        "credit": "NASA, STScI, Caltech/IPAC — STScI-01M91239P2E7R443PXVB8R7Y3H",
+        "credit": "NASA, STScI, Caltech/IPAC — STScI-01M9127D0NP9VQR3GVYXKY7AYM",
         "fit_score": 6,
         "reason": "Mavi, seyrek yıldızlı geniş alan; uzaklaşma (pull-out) için dengeli bir mozaik parçası.",
         "focus_x": 0.5
@@ -218,7 +218,7 @@
         "source": "nasa",
         "nasa_id": "STScI-01M91239P2E7R443PXVB8R7Y3H",
         "title": "Roman mw kırpım 7",
-        "credit": "NASA, STScI, Caltech/IPAC — STScI-01M91239P2E7R443PXVB8R7Y3H",
+        "credit": "NASA, STScI, Caltech/IPAC — STScI-01M912197P56F57W76FA1F75HH",
         "fit_score": 5,
         "reason": "Yoğun yıldız alanı içeren mavi kırpım; sahne 1 ve 2'den farklı, ancak sakin ve tek tonlu.",
         "focus_x": 0.5
@@ -323,7 +323,7 @@
         "source": "nasa",
         "nasa_id": "STScI-01M91239P2E7R443PXVB8R7Y3H",
         "title": "Roman mw kırpım 2",
-        "credit": "NASA, STScI, Caltech/IPAC — STScI-01M91239P2E7R443PXVB8R7Y3H",
+        "credit": "NASA, STScI, Caltech/IPAC — STScI-01M9127D0NP9VQR3GVYXKY7AYM",
         "fit_score": 7,
         "reason": "Parlak mozaik kırpımı.",
         "focus_x": 0.5
@@ -488,7 +488,7 @@
         "source": "nasa",
         "nasa_id": "STScI-01M91239P2E7R443PXVB8R7Y3H",
         "title": "Roman mw kırpım 6",
-        "credit": "NASA, STScI, Caltech/IPAC — STScI-01M91239P2E7R443PXVB8R7Y3H",
+        "credit": "NASA, STScI, Caltech/IPAC — STScI-01M9127D0NP9VQR3GVYXKY7AYM",
         "fit_score": 6,
         "reason": "Mavi üst kısım renk eşlemesi (mavi filtre) metnini destekler; ancak tek tonlu olduğu için sadece renk çipleri arka planı olarak uygun.",
         "focus_x": 0.5

@@ -3,6 +3,7 @@ import {
   AbsoluteFill,
   interpolate,
   spring,
+  getInputProps,
   useCurrentFrame,
   useVideoConfig,
 } from "remotion";
@@ -29,6 +30,12 @@ export const SAFE_X = 192;
 export const SAFE_Y = 108;
 
 const EXIT = 12; // frames
+
+/** Measurement renders (textOnly): no scrims, boxes or shadows, so the alpha channel holds the glyphs only. */
+const bare = () => Boolean((getInputProps() as { textOnly?: boolean }).textOnly);
+const bg = (v: string) => (bare() ? "transparent" : v);
+/** Every text stays inside this left/right margin of the 1920 px frame. */
+export const TEXT_MARGIN = 96;
 
 const useEnterExit = () => {
   const frame = useCurrentFrame();
@@ -75,7 +82,7 @@ const Letters: React.FC<{
               opacity: Math.max(0, Math.min(p, 1 - exit)),
               transform: `translateY(${(1 - p) * 34 - exit * 26}px)`,
               filter: `blur(${(1 - p) * 7 + exit * 4}px)`,
-              textShadow: SOFT_SHADOW,
+              textShadow: bare() ? "none" : SOFT_SHADOW,
             }}
           >
             {ch === " " ? " " : ch}
@@ -94,42 +101,41 @@ const parseCount = (hero: string): { prefix: string; value: number; suffix: stri
   if (!m) return null;
   const value = parseFloat(m[2]);
   if (value >= 1900 && value <= 2100) return null; // years: no counting
+  if (/^,\d/.test(m[3])) return null; // "7,500": counting the "7" alone would show wrong numbers
   return { prefix: m[1], value, suffix: m[3] };
 };
 
 export const KineticNumber: React.FC<{ hero: string; caption?: string }> = ({ hero, caption }) => {
   const { frame, fps, exit } = useEnterExit();
-  const count = parseCount(hero);
-  let shown = hero;
+  const colon = !caption ? hero.indexOf(": ") : -1;
+  const kicker = colon > 0 ? hero.slice(0, colon) : null;
+  const main = colon > 0 ? hero.slice(colon + 2) : hero;
+  const count = parseCount(main);
+  let shown = main;
   if (count) {
     const t = interpolate(frame, [4, 4 + fps * 0.9], [0, 1], { extrapolateLeft: "clamp", extrapolateRight: "clamp" });
     const v = count.value * (1 - Math.pow(1 - t, 3));
     shown = count.prefix + (Number.isInteger(count.value) ? Math.round(v).toString() : v.toFixed(1)) + count.suffix;
   }
-  const size = hero.length <= 5 ? 220 : hero.length <= 8 ? 190 : 150;
+  const base = main.length <= 5 ? 220 : main.length <= 8 ? 190 : 150;
+  const size = Math.min(base, Math.floor(1380 / (main.length * 0.66)));
   const scrim = interpolate(frame, [0, 12], [0, 1], { extrapolateRight: "clamp" }) * (1 - exit);
   const rule = spring({ frame: frame - 8, fps, config: { damping: 22, stiffness: 90 } });
   const capP = spring({ frame: frame - 14, fps, config: { damping: 18, stiffness: 110 } });
   return (
     <AbsoluteFill>
-      {/* quiet left-weighted scrim keeps the numerals legible over photographs */}
-      <AbsoluteFill
-        style={{
-          opacity: scrim,
-          background: "linear-gradient(90deg, rgba(5,7,12,0.9) 0%, rgba(5,7,12,0.7) 48%, rgba(5,7,12,0) 80%)",
-        }}
-      />
-      <div style={{ position: "absolute", left: 0, top: 0, bottom: 0, display: "flex", alignItems: "center", paddingLeft: 230 }}>
+      <div style={{ position: "absolute", left: 0, top: 0, bottom: 0, display: "flex", alignItems: "center", paddingLeft: 150 }}>
       <div
         style={{
           display: "flex",
           flexDirection: "column",
           justifyContent: "center",
-          background: `rgba(5,7,12,${0.62 * scrim})`,
+          background: bg(`rgba(5,7,12,${0.72 * scrim})`),
           borderRadius: 10,
           padding: "26px 60px 32px 40px",
         }}
       >
+        {kicker ? <Letters text={kicker} size={64} weight={500} color={TEAL} stagger={1} tracking={4} /> : null}
         <Letters text={shown} size={size} weight={300} color={WHITE} stagger={2} tracking={-2} />
         <div
           style={{
@@ -151,7 +157,7 @@ export const KineticNumber: React.FC<{ hero: string; caption?: string }> = ({ he
               letterSpacing: 0.4,
               opacity: Math.min(capP, 1 - exit),
               transform: `translateY(${(1 - capP) * 22 - exit * 14}px)`,
-              textShadow: SOFT_SHADOW,
+              textShadow: bare() ? "none" : SOFT_SHADOW,
             }}
           >
             {caption}
@@ -192,7 +198,7 @@ export const KineticHeadline: React.FC<{
           gap: 26,
           padding: "14px 40px 14px 28px",
           borderRadius: 4,
-          background: `linear-gradient(90deg, rgba(5,7,12,${0.84 * scrimIn}), rgba(5,7,12,${0.64 * scrimIn}))`,
+          background: bg(`linear-gradient(90deg, rgba(5,7,12,${0.84 * scrimIn}), rgba(5,7,12,${0.64 * scrimIn}))`),
         }}
       >
         <div style={{ width: 3, background: TEAL, transform: `scaleY(${Math.min(1, bar) * (1 - exit)})`, transformOrigin: "center" }} />
@@ -239,7 +245,7 @@ export const LowerThird: React.FC<{ text: string; bottom?: number; fontPx?: numb
       <div
         style={{
           clipPath: `inset(0 ${(1 - open) * 100}% 0 0)`,
-          background: "linear-gradient(90deg, rgba(5,7,12,0.86), rgba(5,7,12,0.58))",
+          background: bg("linear-gradient(90deg, rgba(5,7,12,0.86), rgba(5,7,12,0.58))"),
           padding: "12px 90px 12px 26px",
         }}
       >
@@ -254,7 +260,7 @@ export const LowerThird: React.FC<{ text: string; bottom?: number; fontPx?: numb
             whiteSpace: "nowrap",
             transform: `translateX(${(1 - txt) * -60 - exit * 30}px)`,
             opacity: Math.min(txt, 1 - exit),
-            textShadow: SOFT_SHADOW,
+            textShadow: bare() ? "none" : SOFT_SHADOW,
           }}
         >
           {text}
@@ -283,7 +289,7 @@ export const CornerLabel: React.FC<{ text: string; sizePx: number }> = ({ text, 
         fontSize: sizePx,
         letterSpacing: 5,
         color: "#C9D0E0",
-        background: "rgba(5,7,12,0.72)",
+        background: bg("rgba(5,7,12,0.72)"),
         padding: "6px 16px",
         borderRadius: 4,
         textTransform: "uppercase",
@@ -297,12 +303,11 @@ export const CornerLabel: React.FC<{ text: string; sizePx: number }> = ({ text, 
 // ---------------------------------------------------------------------------
 // Source credit, bottom-right, small and grey, like the paper credits in earlier episodes.
 // ---------------------------------------------------------------------------
-export const Credit: React.FC<{ text: string }> = ({ text }) => {
+export const Credit: React.FC<{ text: string; narrow?: boolean }> = ({ text, narrow }) => {
   const { frame, durationInFrames } = useEnterExit();
-  // fully opaque for the whole middle: short fade in (6 f) and a short fade out (8 f) only
-  const fi = Math.min(6, Math.floor(durationInFrames / 3));
+  // opaque from the first frame; short fade out only
   const fo = Math.min(8, Math.floor(durationInFrames / 3));
-  const o = interpolate(frame, [0, fi, durationInFrames - fo, durationInFrames], [0, 1, 1, 0], {
+  const o = interpolate(frame, [durationInFrames - fo, durationInFrames], [1, 0], {
     extrapolateLeft: "clamp",
     extrapolateRight: "clamp",
   });
@@ -313,8 +318,8 @@ export const Credit: React.FC<{ text: string }> = ({ text }) => {
         right: 0,
         bottom: 0,
         opacity: o,
-        padding: "16px 64px 34px 120px",
-        background: "linear-gradient(90deg, rgba(5,7,12,0), rgba(5,7,12,0.78) 28%)",
+        padding: `14px ${TEXT_MARGIN}px 30px 60px`,
+        background: bg("linear-gradient(90deg, rgba(5,7,12,0), rgba(5,7,12,0.78) 12%)"),
       }}
     >
       <div
@@ -322,10 +327,12 @@ export const Credit: React.FC<{ text: string }> = ({ text }) => {
           fontFamily: "Inter, sans-serif",
           fontWeight: 500,
           fontSize: 24,
+          lineHeight: 1.3,
           letterSpacing: 1,
           color: "#FFFFFF",
-          textShadow: SOFT_SHADOW,
-          whiteSpace: "nowrap",
+          textShadow: bare() ? "none" : SOFT_SHADOW,
+          maxWidth: narrow ? 940 : 1500,
+          textAlign: "right",
         }}
       >
         {text}
@@ -333,6 +340,29 @@ export const Credit: React.FC<{ text: string }> = ({ text }) => {
     </div>
   );
 };
+
+/** "ILLUSTRATION ..." badge on everything we drew: lower left, fully opaque from its first frame. */
+export const Badge: React.FC<{ text: string }> = ({ text }) => (
+  <div
+    style={{
+      position: "absolute",
+      left: TEXT_MARGIN,
+      bottom: 28,
+      padding: "8px 18px",
+      borderRadius: 4,
+      borderLeft: bare() ? "none" : `4px solid ${AMBER}`,
+      background: bg("rgba(5,7,12,0.86)"),
+      fontFamily: "Inter, sans-serif",
+      fontWeight: 600,
+      fontSize: 28,
+      letterSpacing: 0.6,
+      color: WHITE,
+      whiteSpace: "nowrap",
+    }}
+  >
+    {text}
+  </div>
+);
 
 // ---------------------------------------------------------------------------
 // Evidence tracker: outlined counter circle, a hairline draws out, caps label types in.

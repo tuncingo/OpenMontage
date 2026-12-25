@@ -324,6 +324,10 @@ def main() -> None:
     if a.first_backdrop and timeline:
         BACKDROP_MAP[int(timeline[0]["scene"]["id"])] = int(a.first_backdrop)
 
+    # per-episode "ILLUSTRATION" badges, "Image:" credit prefix and credits that change inside a scene
+    ep_lab = os.path.join(ep, "etiketler.json")
+    labels = json.load(open(ep_lab, encoding="utf-8")) if os.path.exists(ep_lab) else {}
+
     # 3) scenes + images
     scenes_out = []
     missing = []
@@ -385,6 +389,16 @@ def main() -> None:
             o2["out_s"] = min(float(o2["out_s"]), x["dur"])
             o2.pop("scene_id", None)
             overlays.append(o2)
+        lab = labels.get("badges", {}).get(str(sid))
+        badge = None
+        if lab:
+            badge = {"text": lab[0], "t0": float(lab[1]), "t1": min(float(lab[2]), x["dur"])}
+            overlays = [o for o in overlays if not str(o.get("text", "")).startswith("ILLUSTRATION")]
+        if sid in labels.get("image_credit", []):
+            credit = credit.replace("Video: ", "Image: ", 1)
+        spans = labels.get("credits", {}).get(str(sid))
+        if spans:
+            spans = [{"t0": float(a0), "t1": min(float(b0), x["dur"]), "text": t0} for a0, b0, t0 in spans]
         tr = s.get("evidence_tracker")
         backdrop = None
         if (full_gfx or proc) and not a.no_backdrop:
@@ -412,6 +426,7 @@ def main() -> None:
         scenes_out.append({
             "id": sid, "start_s": round(x["start"], 3), "duration_s": round(x["dur"], 3),
             "src": src, "video": video, "procedural": proc,
+            "badge": badge, "credit_spans": spans,
             "w": size[0] if size else None, "h": size[1] if size else None, "focus_x": round(focus, 3), "backdrop": backdrop, "purpose": s.get("purpose", ""), "credit": credit, "graphic": gfx, "fit": "contain" if sid in FIT_CONTAIN else "cover", "dim": DIM.get(sid, 0), "motion": s.get("motion", ""), "transition": TRANSITION_OVERRIDES.get(sid, s.get("transition", "cut")),
             "overlays": overlays,
             "evidence_tracker": {"count": tr["count"], "label": tr["label"]} if tr else None,
