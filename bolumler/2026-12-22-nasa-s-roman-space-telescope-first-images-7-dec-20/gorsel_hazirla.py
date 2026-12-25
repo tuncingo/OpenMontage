@@ -254,3 +254,9 @@ def kur():
 
 if __name__ == "__main__":
     {"adaylar": adaylar, "assets": assets, "kur": kur}[sys.argv[1]]()
+
+# 05:55-06:55 ara görüntüleri (etiketler.json "inserts"): gerçek NASA mozaiklerinin kullanılmamış bölgeleri
+for _ad, _k, _cx, _cy, _w in (("ara_a", "car", .24, .166, .3), ("ara_b", "lmc", .76, .663, .26), ("ara_c", "ori", .54, .681, .3)):
+    _im = __import__("PIL.Image").Image.open(f"{__import__('os').path.dirname(__import__('os').path.abspath(__file__))}/kaynak/{_k}.jpg").convert("RGB")
+    _cw = _im.width * _w; _ch = _cw * 9 / 16
+    _im.crop((int(_im.width * _cx - _cw / 2), int(_im.height * _cy - _ch / 2), int(_im.width * _cx + _cw / 2), int(_im.height * _cy + _ch / 2))).resize((2304, 1296), 1).save(f"{__import__('os').path.dirname(__import__('os').path.abspath(__file__))}/assets/{_ad}.jpg", quality=92)

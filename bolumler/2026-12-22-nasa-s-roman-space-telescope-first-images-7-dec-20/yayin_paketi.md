@@ -28,19 +28,19 @@ Subscribe for real space mysteries: NASA pictures, the evidence, and what's stil
 
 CHAPTERS
 00:00 What the picture does not show
-00:53 The center of the Milky Way
-02:06 Roman and Hubble
-03:08 Carina and Orion
-03:47 Blinking stars and a distant cluster
-04:41 Blocking a star's glare
-05:22 Fornax A
-05:54 Watching the galactic center
-07:05 Transits
-07:44 Microlensing
-08:31 Rogue planets
-09:05 Black holes near the center
-09:29 Where the mission stands
-10:00 The open question
+00:48 The center of the Milky Way
+01:23 Roman and Hubble
+02:06 Carina and Orion
+02:38 Blinking stars and a distant cluster
+03:23 Blocking a star's glare
+04:17 Fornax A
+04:45 Watching the galactic center
+05:52 Transits
+06:26 Microlensing
+07:29 Rogue planets
+07:59 Black holes near the center
+08:23 Where the mission stands
+08:55 The open question
 
 IMAGE CREDITS
 Milky Way center, Carina Nebula Complex, Orion Nebula, Large Magellanic Cloud, Fornax A: NASA, STScI, Caltech/IPAC

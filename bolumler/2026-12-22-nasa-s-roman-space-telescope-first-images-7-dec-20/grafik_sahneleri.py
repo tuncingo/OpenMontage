@@ -11,6 +11,7 @@ W, H, FPS = 1920, 1080, 30
 TEAL, AMBER, WHITE, INK = (98, 214, 230), (255, 184, 92), (246, 248, 255), (8, 16, 34)
 PLAN = {int(s["id"]): s for s in json.load(open(D + "/sahne_plani.json"))["scenes"]}
 _F = {}
+KAYNAK11 = "Source: science.nasa.gov/mission/roman-space-telescope/rogue-planets/"  # script.md S11
 KUTU = []  # yazı kutuları (kenar boşluğu ve sayaç çakışması denetimi)
 # sayaç (sol üst, x 192-760, y 100-200) diyagram yazılarının üstüne binmesin: çizim katmanı küçültülüp aşağı alınır
 KUCULT = {16: (.84, 154, 150), 35: (.84, 154, 150), 55: (.84, 154, 150), 60: (.84, 154, 150)}
@@ -180,7 +181,7 @@ def egri(tur, x0=360, x1=1560, taban=850, n=120):
 
 def parlaklik_cercevesi(c, a=1.0):
     c.panel((300, 640, 1620, 940), a, al=165)
-    c.text(330, 675, "BRIGHTNESS", 36, TEAL, a, anchor="lm")
+    c.text(330, 680, "BRIGHTNESS", 46, TEAL, a, anchor="lm")
 
 
 def mercek_halka(c, x, y, t, a):
@@ -220,10 +221,10 @@ def ciz(sid, t, T, B):
             x = 372 + (i % 7) * 168; y = 250 + (i // 7) * 150
             c.rect((x, y, x + 158, y + 140), WHITE if i < n - 1 else AMBER, 7)
         a = p(t, 2.5)
-        c.panel((620, 880, 1300, 1000), a); c.text(960, 940, f"{n} of 28 fields", 64, AMBER, a, "Bold")
+        c.panel((620, 880, 1300, 1000), a); c.text(960, 940, "28 fields", 64, AMBER, a, "Bold")
     elif sid == 11:
-        out = z(); n = 26000 * p(t, .3, 3.5)
-        buyuk(c, t, "DISTANCE TO THE GALACTIC CENTER", sig(round(n, -2)), "light-years (about)", y=420)
+        out = z()
+        buyuk(c, t, "DISTANCE TO THE GALACTIC CENTER", "26,000", "light-years (about)", y=420)
         c.circle(330, 850, 26, fill=TEAL); c.line([(330, 850), (1590, 850)], AMBER, 10, 1, p(t, .5, 3.5)); c.circle(1590, 850, 30, fill=AMBER, a=p(t, 3.8))
         c.panel((230, 895, 440, 965), 1); c.text(335, 930, "US", 40); c.panel((1460, 895, 1720, 965), 1); c.text(1590, 930, "CENTER", 40)
     elif sid == 13:
@@ -273,7 +274,7 @@ def ciz(sid, t, T, B):
                 c.rect((x + 3, y + 3, x + cw - 3, y + ch - 3), WHITE, 2, .45)
                 if i < n:
                     c.rect((x + 3, y + 3, x + cw - 3, y + ch - 3), TEAL, 1, 1, TEAL)
-            c.ust((610, 440, 1310, 660), p(t, 2.6)); c.text(960, 520, sig(n), 150, AMBER, p(t, 2.6), "Bold"); c.text(960, 625, "Hubble pointings", 46, WHITE, p(t, 2.6))
+            c.ust((610, 440, 1310, 660), p(t, 2.6)); c.text(960, 520, "432", 150, AMBER, p(t, 2.6), "Bold"); c.text(960, 625, "Hubble pointings", 46, WHITE, p(t, 2.6))
         else:
             for k, at in ((0, .2), (1, .9)):
                 c.rect((x0 + k * 648 + 8, y0 + 8, x0 + (k + 1) * 648 - 8, y0 + 712), AMBER, 14, p(t, at))
@@ -287,7 +288,7 @@ def ciz(sid, t, T, B):
         c.line([(280, floor), (280, floor - h15)], AMBER, 10, a, a); c.panel((110, 470, 260, 610), a); c.text(185, 515, "15", 80, AMBER, a, "Bold"); c.text(185, 578, "feet", 40, WHITE, a)
         c.person(1500, floor, int(h15 * 6 / 15), WHITE, p(t, 1.2)); c.panel((1390, 500, 1610, 575), p(t, 1.4)); c.text(1500, 537, "6 ft", 48, WHITE, p(t, 1.4))
     elif sid == 27:
-        out = z(.12); buyuk(c, t, "STARS IN THIS VIEW", "10,000,000+" if t > 2 else sig(round(10_000_000 * p(t, .2, 1.8), -5)) + "+", "Large Magellanic Cloud")
+        out = z(.12); buyuk(c, t, "STARS IN THIS VIEW", "10,000,000+", "Large Magellanic Cloud")
     elif sid in (28, 45):
         out = kayan(bg, t, T)
         if sid == 28:
@@ -295,7 +296,7 @@ def ciz(sid, t, T, B):
             c.star(960, 380, 100 + 55 * k)
             pts = [(360 + i * 10, 820 - 75 * math.sin(i * 10 / 1200 * math.tau * 2.4)) for i in range(121)]
             c.panel((300, 640, 1620, 930), 1, al=165); c.line(pts, TEAL, 10, 1, p(t, .2, T - .8))
-            c.text(330, 675, "BRIGHTNESS", 36, TEAL, anchor="lm"); c.text(960, 140, "A STAR THAT BLINKS", 66, WHITE, 1, "Bold")
+            c.text(330, 680, "BRIGHTNESS", 46, TEAL, anchor="lm"); c.text(960, 140, "A STAR THAT BLINKS", 66, WHITE, 1, "Bold")
         else:
             flare = p(t, .4, 1.6) * (1 - p(t, 3, 2.4))
             c.star(960, 340, 40 + 130 * flare, AMBER, .35 + .65 * flare)
@@ -322,7 +323,7 @@ def ciz(sid, t, T, B):
             c.circle(260, 620, 24, fill=TEAL, a=p(t, 4)); c.text(260, 700, "us", 44, WHITE, p(t, 4))
             c.circle(470, 620, 24, fill=AMBER, a=p(t, 4.5)); c.text(520, 520, "galactic center", 44, AMBER, p(t, 4.5)); c.text(520, 450, "26,000 ly", 56, WHITE, p(t, 4.5), "Bold")
             c.circle(1660, 620, 34, fill=TEAL, a=p(t, 5.5))
-            c.text(1470, 450, "about 800 million ly" if t > 7 else "about " + sig(round(800 * p(t, 5.5, 1.5))) + " million ly", 56, TEAL, p(t, 5.5), "Bold"); c.text(1500, 520, "Abell 3128", 44, WHITE, p(t, 5.5))
+            c.text(1470, 450, "about 800 million ly", 56, TEAL, p(t, 5.5), "Bold"); c.text(1500, 520, "Abell 3128", 44, WHITE, p(t, 5.5))
             c.text(960, 780, "NOT TO SCALE", 36, WHITE, p(t, 4.5))
     elif sid == 33:
         out = kayan(bg, t, T); c.panel((160, 250, 1760, 850), 1, al=160)
@@ -372,7 +373,7 @@ def ciz(sid, t, T, B):
         q = p(t, .5, 4.5)
         c.line([(260, 800), (1660, 800)], WHITE, 8); c.line([(260, 800), (1660, 800)], AMBER, 18, 1, q)
         c.circle(260 + 1400 * q, 800, 28, fill=AMBER)
-        c.text(960, 660, f"{3 * q:.1f} billion years" if q < 1 else "about 3 billion years", 110, AMBER, 1, "Bold")
+        c.text(960, 660, "about 3 billion years", 110, AMBER, 1, "Bold")
         c.text(960, 870, "a galaxy merger, still going on", 46, WHITE)
         r = int(190 + 60 * p(t, 6, 1))
         ins = ImageOps.fit(B["fnx"], (2 * r, 2 * r), Image.LANCZOS)
@@ -387,7 +388,7 @@ def ciz(sid, t, T, B):
             a = p(t, 3 + i * .7, .4); n += a > .5
             x = 510 + i * 300
             c.circle(x, 520, 80, outline=WHITE, width=4, a=.3); c.star(x, 520, 52, AMBER, a, 10)
-        c.text(960, 710, f"{n}", 120, AMBER, p(t, 3), "Bold")
+        c.text(960, 710, "4", 120, AMBER, p(t, 3), "Bold")
         c.text(960, 820, "a record four type Ia supernovae since 1980", 52, WHITE, p(t, .5))
     elif sid == 46:
         bg2 = B["bg2"] if t >= 6 else bg; out = zoom(bg2, 1 + .12 * t / T)
@@ -401,7 +402,7 @@ def ciz(sid, t, T, B):
         for i in range(5):
             c.rect((270 + i * 278, 420, 270 + i * 278 + 266, 520), WHITE, 6, p(t, .2 + i * .2))
             c.text(403 + i * 278, 470, f"year {i + 1}", 40, WHITE, p(t, .2 + i * .2))
-        c.text(960, 660, f"{int(438 * p(t, 3, 3))}", 200, AMBER, p(t, 3), "Bold")
+        c.text(960, 660, "438", 200, AMBER, p(t, 3), "Bold")
         c.text(960, 800, "days set for this survey", 50, WHITE, p(t, 3))
     elif sid == 48:
         out = z(.05)
@@ -425,11 +426,11 @@ def ciz(sid, t, T, B):
             x = 290 + k * 340
             pts += [(x, 380), (x + 120, 380), (x + 150, 480), (x + 210, 480), (x + 240, 380), (x + 340, 380)]
         c.line(pts, TEAL, 10, 1, p(t, .2, 2))
-        c.rect((1420, 340, 1560, 480), WHITE, 10, p(t, 2.2), r=18)
+        c.rect((1420, 340, 1560, 480), WHITE, 10, p(t, 2.2), r=18); c.text(1490, 410, "?", 96, AMBER, p(t, 2.2), "Bold")
         c.text(960, 640, "Repeating dip = strong evidence", 76, WHITE, p(t, .5), "Bold")
         c.text(960, 770, "Extra confirmation usually needed", 60, AMBER, p(t, 2.2))
     elif sid == 57:
-        out = z(.1); buyuk(c, t, "PLANETS FROM TRANSITS", sig(round(100_000 * p(t, .3, 4), -3)), "expected by NASA")
+        out = z(.1); buyuk(c, t, "PLANETS FROM TRANSITS", "100,000", "expected by NASA")
         a = p(t, 6, .3)
         c.panel((730, 830, 1190, 960), a, AMBER, 255); c.text(960, 895, "FORECAST", 72, WHITE, a, "Bold")
     elif sid in (55, 58, 60, 62, 64, 66, 82):
@@ -469,7 +470,7 @@ def ciz(sid, t, T, B):
             c.circle(gx, sy, 55, fill=INK, outline=WHITE, width=8); mercek_halka(c, gx, sy, t, .8)
             parlaklik_cercevesi(c)
             if sid == 60:
-                c.line(egri("transit"), TEAL, 6, .45); c.text(1430, 910, "transit, for contrast", 34, TEAL, .9)
+                c.line(egri("transit"), TEAL, 6, .45); c.text(1390, 905, "transit, for contrast", 46, TEAL, 1)
                 c.line(egri("mercek"), AMBER, 12, 1, p(t, .3, T * .75))
                 c.text(960, 580, "MICROLENSING", 72, WHITE, p(t, 4), "Bold")
             else:
@@ -518,7 +519,7 @@ def ciz(sid, t, T, B):
     elif sid == 63:
         out = z(.1) if t < 7 else zoom(B["bg2"], 1 + .1 * p(t, 9, 2))
         if t < 9:
-            buyuk(c, t, "PLANETS FROM MICROLENSING", sig(round(1000 * p(t, .3, 3), -1)) + "+", "expected by NASA")
+            buyuk(c, t, "PLANETS FROM MICROLENSING", "1,000+", "expected by NASA")
             a = p(t, 4, .3); c.panel((730, 830, 1190, 960), a, AMBER, 255); c.text(960, 895, "FORECAST", 72, WHITE, a, "Bold")
         else:
             a = p(t, 9); r = 70 + 70 * p(t, 9, 2)
@@ -530,8 +531,9 @@ def ciz(sid, t, T, B):
         for i in range(n):
             c.circle(260 + (i % 40) * 36, 430 + (i // 40) * 40, 12, fill=TEAL)
         c.text(960, 230, "ONE STUDY: ROMAN COULD FIND", 46, TEAL)
-        c.text(960, 340, str(n), 150, AMBER, 1, "Bold")
-        c.text(960, 890, "rogue planets with Earth-like masses", 48, WHITE)
+        c.text(960, 340, "400", 150, AMBER, 1, "Bold")
+        c.text(960, 845, "rogue planets with Earth-like masses", 48, WHITE)
+        c.text(960, 915, KAYNAK11, 36, TEAL)
     elif sid == 68:
         out = z(.05); c.panel((200, 190, 1720, 890), 1, al=205)
         c.text(960, 270, "HOW DO PLANETS FORM?", 60, WHITE, 1, "Bold"); c.text(960, 345, "NASA expects rogue planets to help narrow the models", 42, TEAL)
@@ -540,12 +542,14 @@ def ciz(sid, t, T, B):
             c.line([(500, y), (800, y), (1050, 610), (1300, 610)], AMBER if i == 1 else TEAL, 14, 1 - .75 * sil, p(t, .3, 2))
             c.text(380, y, f"model {ad}", 46, WHITE, 1 - .65 * sil)
         c.text(1480, 610, "EXPECTED", 48, AMBER, p(t, 3), "Bold")
+        c.text(960, 840, KAYNAK11, 36, TEAL)
     elif sid == 70:
         out = zoom(bg, 1 + .15 * t / T); a = p(t, .4)
         c.circle(960, 540, 150 + 8 * math.sin(t * 3), outline=WHITE, width=12, a=a)
         c.panel((560, 760, 1360, 940), a); c.text(960, 815, "GIANT BLACK HOLE", 60, AMBER, a, "Bold"); c.text(960, 890, "position marker, not a picture of it", 38, WHITE, a)
     elif sid == 71:
-        out = zoom(bg, 1.15 + .08 * t / T); c.circle(960, 540, 150 - 80 * p(t, .2, 1.2), outline=AMBER if t > .8 else WHITE, width=12)
+        out = kayan(bg, t, T); c.circle(960, 540, 150 - 80 * p(t, .2, 1.2), outline=AMBER if t > .8 else WHITE, width=12)
+        c.text(960, 170, "CENTER OF THE GALAXY", 56, WHITE, p(t, .2), "Bold")
         for i in range(90):
             a = p(t, 3 + i * .03, 1.2)
             q = i * 2.39996; r = 105 + 190 * ((i * 37) % 90) / 90; rr = r + (1 - a) * 500
@@ -574,9 +578,10 @@ def ciz(sid, t, T, B):
         for box, ad in zip(kutular, ("NEW PLANET", "DARK ENERGY|RESULT")):
             a = p(t, 3); cx = (box[0] + box[2]) / 2; cy = (box[1] + box[3]) / 2
             c.panel(box, a, al=215)
-            for i, s in enumerate(ad.split("|")):
-                c.text(cx, cy - 70 + i * 50, s, 36, WHITE, a, "Bold")
-            c.text(cx, cy + 90, "not yet", 40, AMBER, a)
+            satir = ad.replace(" ", "|").split("|")
+            for i, s in enumerate(satir):
+                c.text(cx, cy - 110 + i * 66, s, 54, WHITE, a, "Bold")
+            c.text(cx, cy + 130, "not yet", 54, AMBER, a)
     elif sid == 76:
         out = kayan(bg, t, T); c.panel((160, 260, 1760, 830), 1, al=185)
         c.star(360, 540, 80, AMBER); c.text(360, 720, "Sun", 46)

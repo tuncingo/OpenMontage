@@ -96,27 +96,12 @@ const Letters: React.FC<{
 // ---------------------------------------------------------------------------
 // Big number / date: Inter Light numerals, hairline rule, regular caption.
 // ---------------------------------------------------------------------------
-const parseCount = (hero: string): { prefix: string; value: number; suffix: string } | null => {
-  const m = hero.match(/^([^\d]*)(\d+(?:\.\d+)?)(.*)$/);
-  if (!m) return null;
-  const value = parseFloat(m[2]);
-  if (value >= 1900 && value <= 2100) return null; // years: no counting
-  if (/^,\d/.test(m[3])) return null; // "7,500": counting the "7" alone would show wrong numbers
-  return { prefix: m[1], value, suffix: m[3] };
-};
-
 export const KineticNumber: React.FC<{ hero: string; caption?: string }> = ({ hero, caption }) => {
   const { frame, fps, exit } = useEnterExit();
   const colon = !caption ? hero.indexOf(": ") : -1;
   const kicker = colon > 0 ? hero.slice(0, colon) : null;
   const main = colon > 0 ? hero.slice(colon + 2) : hero;
-  const count = parseCount(main);
-  let shown = main;
-  if (count) {
-    const t = interpolate(frame, [4, 4 + fps * 0.9], [0, 1], { extrapolateLeft: "clamp", extrapolateRight: "clamp" });
-    const v = count.value * (1 - Math.pow(1 - t, 3));
-    shown = count.prefix + (Number.isInteger(count.value) ? Math.round(v).toString() : v.toFixed(1)) + count.suffix;
-  }
+  const shown = main; // the final value only: no counting through intermediate numbers
   const base = main.length <= 5 ? 220 : main.length <= 8 ? 190 : 150;
   const size = Math.min(base, Math.floor(1380 / (main.length * 0.66)));
   const scrim = interpolate(frame, [0, 12], [0, 1], { extrapolateRight: "clamp" }) * (1 - exit);

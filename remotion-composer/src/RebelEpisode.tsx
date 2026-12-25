@@ -162,7 +162,7 @@ const InsertLayer: React.FC<{ ins: EpisodeInsert }> = ({ ins }) => {
   const frame = useCurrentFrame();
   const { durationInFrames, fps } = useVideoConfig();
   const fade = Math.min(ins.same ? 10 : 9, Math.floor(durationInFrames / 4));
-  const o = interpolate(frame, [0, fade, durationInFrames - fade, durationInFrames], [0, 1, 1, 0], {
+  const o = interpolate(frame, [0, fade, durationInFrames - fade, durationInFrames], [ins.t0 === 0 ? 1 : 0, 1, 1, 0], {
     extrapolateLeft: "clamp",
     extrapolateRight: "clamp",
   });
@@ -365,6 +365,21 @@ const creditSpans = (s: EpisodeScene, fps: number): [number, number][] => {
   return spans.filter(([x, y]) => y - x >= 20);
 };
 
+/** The illustration badge never sits on an inserted real picture. */
+const badgeSpans = (s: EpisodeScene, fps: number): [number, number][] => {
+  if (!s.badge) return [];
+  const own = Math.max(1, Math.round(s.duration_s * fps));
+  let spans: [number, number][] = [[Math.round(s.badge.t0 * fps), Math.min(own, Math.round(s.badge.t1 * fps))]];
+  for (const ins of (s.inserts ?? []).filter((i) => !i.same)) {
+    const a = Math.round(ins.t0 * fps);
+    const b = Math.round(ins.t1 * fps) - 9; // back as the insert fades out
+    spans = spans.flatMap(([x, y]): [number, number][] =>
+      b <= x || a >= y ? [[x, y]] : ([[x, a], [b, y]] as [number, number][]).filter(([p, q]) => q > p),
+    );
+  }
+  return spans.filter(([x, y]) => y > x);
+};
+
 export const RebelEpisode: React.FC<EpisodeProps> = ({ fps, scenes, narration, textOnly }) => {
   loadInterFamily();
 
@@ -423,22 +438,18 @@ export const RebelEpisode: React.FC<EpisodeProps> = ({ fps, scenes, narration, t
                     <Credit text={s.credit as string} narrow={!!s.badge} />
                   </Sequence>
                 ))}
-            {s.badge ? (
-              <Sequence
-                from={from + Math.round(s.badge.t0 * fps)}
-                durationInFrames={Math.max(1, Math.min(own, Math.round(s.badge.t1 * fps)) - Math.round(s.badge.t0 * fps))}
-                layout="none"
-              >
-                <Badge text={s.badge.text} />
+            {badgeSpans(s, fps).map(([a, b], k) => (
+              <Sequence key={`b${k}`} from={from + a} durationInFrames={b - a} layout="none">
+                <Badge text={(s.badge as { text: string }).text} />
               </Sequence>
-            ) : null}
+            ))}
             {(s.inserts ?? []).filter((i) => !i.same).map((ins, k) => {
               const a = from + Math.round(ins.t0 * fps);
               const b = from + Math.min(own, Math.round(ins.t1 * fps));
               if (b - a < 12) return null;
               return (
                 <React.Fragment key={`i${k}`}>
-                  <Sequence from={a + 4} durationInFrames={b - a - 8} layout="none">
+                  <Sequence from={a} durationInFrames={b - a} layout="none">
                     <Credit text={ins.credit} />
                   </Sequence>
                   {ins.label ? (

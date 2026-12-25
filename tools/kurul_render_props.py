@@ -399,6 +399,11 @@ def main() -> None:
         spans = labels.get("credits", {}).get(str(sid))
         if spans:
             spans = [{"t0": float(a0), "t1": min(float(b0), x["dur"]), "text": t0} for a0, b0, t0 in spans]
+        inserts = []
+        for k, (a0, b0, dosya, kredi, hareket) in enumerate(labels.get("inserts", {}).get(str(sid), [])):
+            ad = f"ara_{sid:03d}_{k}{os.path.splitext(dosya)[1]}"
+            shutil.copy(os.path.join(ep, dosya), os.path.join(pub, "images", ad))
+            inserts.append({"t0": float(a0), "t1": min(float(b0), x["dur"]), "kind": "image", "src": f"images/{ad}", "motion": hareket, "credit": kredi})
         tr = s.get("evidence_tracker")
         backdrop = None
         if (full_gfx or proc) and not a.no_backdrop:
@@ -426,7 +431,7 @@ def main() -> None:
         scenes_out.append({
             "id": sid, "start_s": round(x["start"], 3), "duration_s": round(x["dur"], 3),
             "src": src, "video": video, "procedural": proc,
-            "badge": badge, "credit_spans": spans,
+            "badge": badge, "credit_spans": spans, "inserts": inserts or None,
             "w": size[0] if size else None, "h": size[1] if size else None, "focus_x": round(focus, 3), "backdrop": backdrop, "purpose": s.get("purpose", ""), "credit": credit, "graphic": gfx, "fit": "contain" if sid in FIT_CONTAIN else "cover", "dim": DIM.get(sid, 0), "motion": s.get("motion", ""), "transition": TRANSITION_OVERRIDES.get(sid, s.get("transition", "cut")),
             "overlays": overlays,
             "evidence_tracker": {"count": tr["count"], "label": tr["label"]} if tr else None,

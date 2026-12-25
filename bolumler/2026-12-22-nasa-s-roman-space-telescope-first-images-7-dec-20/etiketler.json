@@ -376,5 +376,34 @@
     "Video: NASA, JPL, Caltech/IPAC, STScI; Image Processing: Garreth Ruane (JPL), Joon Seo (JPL)"
    ]
   ]
+ },
+ "inserts": {
+  "56": [
+   [
+    0,
+    6.1,
+    "assets/ara_a.jpg",
+    "Image: NASA, STScI, Caltech/IPAC",
+    "slow push in"
+   ]
+  ],
+  "58": [
+   [
+    8,
+    13,
+    "assets/ara_b.jpg",
+    "Image: NASA, STScI, Caltech/IPAC",
+    "slow pan right"
+   ]
+  ],
+  "59": [
+   [
+    3.5,
+    8.5,
+    "assets/ara_c.jpg",
+    "Image: NASA, STScI, Caltech/IPAC",
+    "slow push in"
+   ]
+  ]
  }
 }
