@@ -38,6 +38,15 @@ export interface ShortCaption {
   to_s: number;
   /** Already broken into at most 2 lines with "\n". */
   text: string;
+  /** Word timings (seconds on the Short's timeline) for word-highlighted captions; `line` is 0 or 1. */
+  words?: { w: string; from_s: number; to_s: number; line: number; key?: boolean }[];
+}
+
+/** Opt-in trial elements (shorts_plani.json `experiment`); Shorts without it are unchanged. */
+export interface ShortExperiment {
+  steps?: { from_s: number; label: string }[];
+  captionY?: number;
+  creditBottomY?: number;
 }
 
 export type ShortProps = EpisodeProps & {
@@ -46,6 +55,7 @@ export type ShortProps = EpisodeProps & {
   endCard?: string;
   hookSeconds?: number;
   endSeconds?: number;
+  experiment?: ShortExperiment | null;
 };
 
 const W = 1080;
@@ -137,8 +147,8 @@ const Backdrop: React.FC<{ b: NonNullable<EpisodeScene["backdrop"]>; t: number; 
 };
 
 /** Source label ("REAL FOOTAGE · ..."): bright pill from the beat's first frame; sits between the hook block and the captions. */
-const BeatLabel: React.FC<{ text: string }> = ({ text }) => (
-  <div style={{ position: "absolute", left: SAFE_L, width: SAFE_W, top: 770, display: "flex", justifyContent: "center" }}>
+const BeatLabel: React.FC<{ text: string; top?: number }> = ({ text, top = 770 }) => (
+  <div style={{ position: "absolute", left: SAFE_L, width: SAFE_W, top, display: "flex", justifyContent: "center" }}>
     <div style={{ display: "inline-flex", gap: 18, alignItems: "stretch", padding: "12px 26px 12px 18px", borderRadius: 10, background: "rgba(8,12,24,0.82)", boxShadow: "0 2px 18px rgba(0,0,0,0.5)" }}>
       <div style={{ width: 7, background: AMBER, borderRadius: 3 }} />
       <div style={{ fontFamily: "Inter, sans-serif", fontWeight: 700, fontSize: 38, lineHeight: 1.18, letterSpacing: 2, textTransform: "uppercase", color: "#FFFFFF", textAlign: "left" }}>{text}</div>
@@ -219,8 +229,10 @@ const BeatStack: React.FC<{ beats: NonNullable<EpisodeScene["beats"]>; durationI
   );
 };
 
-const BeatOverlays: React.FC<{ beats: NonNullable<EpisodeScene["beats"]>; durationInFrames: number }> = ({ beats, durationInFrames }) => {
+const BeatOverlays: React.FC<{ beats: NonNullable<EpisodeScene["beats"]>; durationInFrames: number; endAt?: number }> = ({ beats, durationInFrames, endAt }) => {
   const { fps } = useVideoConfig();
+  const frame = useCurrentFrame();
+  if (endAt !== undefined && frame >= endAt) return null; // nothing under the "Full episode" end card
   return (
     <>
       {beats.map((b, i) => {
@@ -230,7 +242,7 @@ const BeatOverlays: React.FC<{ beats: NonNullable<EpisodeScene["beats"]>; durati
         const to = last ? durationInFrames : Math.round(b.t1 * fps) + (i < beats.length - 1 ? BEAT_XFADE : 0);
         return (
           <Sequence key={i} from={from} durationInFrames={Math.max(1, to - from)} layout="none">
-            {b.label ? <BeatLabel text={b.label} /> : null}
+            {b.label ? <BeatLabel text={b.label} top={b.card ? 545 : (b as { label_top?: number }).label_top ?? 770} /> : null}
             {b.card ? <BeatCard card={b.card} /> : null}
           </Sequence>
         );
@@ -314,7 +326,7 @@ const ShortVisual: React.FC<{ scene: EpisodeScene; durationInFrames: number; fir
   return (
     <AbsoluteFill style={{ backgroundColor: NAVY, overflow: "hidden" }}>
       {body}
-      {hasBeats ? <BeatOverlays beats={scene.beats!} durationInFrames={durationInFrames} /> : null}
+      {hasBeats ? <BeatOverlays beats={scene.beats!} durationInFrames={durationInFrames} endAt={(scene as { overlays_until?: number }).overlays_until} /> : null}
       {scene.dim ? <AbsoluteFill style={{ backgroundColor: `rgba(5,7,12,${scene.dim})` }} /> : null}
       {scene.graphic && scene.graphic.kind === "thermal_inset" ? <SchematicVerticalOverlay spec={scene.graphic as SchematicSpec} /> : null}
       <VStarDust seed={scene.id} count={cosmic ? 90 : 40} opacity={cosmic ? 0.9 : 0.5} />
@@ -418,13 +430,13 @@ const VTracker: React.FC<{ count: number; label: string; dur: number }> = ({ cou
 };
 
 // ------------------------------------------------------------------ hook, captions, end card, credit
-const Hook: React.FC<{ text: string; sub?: string; durationInFrames: number }> = ({ text, sub, durationInFrames }) => {
+const Hook: React.FC<{ text: string; sub?: string; durationInFrames: number; sizePx?: number }> = ({ text, sub, durationInFrames, sizePx }) => {
   const frame = useCurrentFrame();
   // Frame 0 shows the hook fully opaque and sharp (no fade-in, blur or slide): viewers decide on the first frame
   // (kanal/ogrenilenler.md, section C-a). Only the exit fades.
   const outP = interpolate(frame, [durationInFrames - 8, durationInFrames], [1, 0], CL);
   const compact = text.length <= 8; // a number or one very short word
-  const size = text.length <= 5 ? 300 : text.length <= 8 ? 190 : text.length <= 16 ? 120 : 96;
+  const size = sizePx ?? (text.length <= 5 ? 300 : text.length <= 8 ? 190 : text.length <= 16 ? 120 : 96);
   const glow = "0 3px 26px rgba(5,7,12,0.95), 0 0 6px rgba(5,7,12,0.9)";
   return (
     <AbsoluteFill style={{ opacity: outP }}>
@@ -446,6 +458,51 @@ const Hook: React.FC<{ text: string; sub?: string; durationInFrames: number }> =
         ) : null}
       </div>
     </AbsoluteFill>
+  );
+};
+
+const ORANGE = "#FF6A00";
+
+/** Word-highlighted caption: the spoken word sits in a white box, key words stay orange. */
+const WordCaption: React.FC<{ c: ShortCaption; y: number }> = ({ c, y }) => {
+  const frame = useCurrentFrame();
+  const { fps } = useVideoConfig();
+  const now = c.from_s + frame / fps;
+  const words = c.words ?? [];
+  let active = 0;
+  words.forEach((w, i) => { if (now >= w.from_s - 0.02) active = i; });
+  return (
+    <div style={{ position: "absolute", left: SAFE_L, width: SAFE_W, top: y - 100, height: 200, display: "flex", alignItems: "center", justifyContent: "center" }}>
+      <div style={{ padding: "12px 20px", borderRadius: 14, background: "rgba(5,7,12,0.62)", fontFamily: "Inter, sans-serif", fontWeight: 700, fontSize: 56, lineHeight: 1.3, textAlign: "center", textShadow: "0 2px 12px rgba(5,7,12,0.9)" }}>
+        {[0, 1].map((line) => (
+          <div key={line} style={{ display: "flex", justifyContent: "center", whiteSpace: "nowrap" }}>
+            {words.map((w, i) => w.line !== line ? null : (
+              <span key={i} style={{ padding: "0 8px", borderRadius: 8, background: i === active ? "#FFFFFF" : "transparent", color: i === active ? "#0A0E18" : w.key ? ORANGE : "#FFFFFF", textShadow: i === active ? "none" : undefined }}>{w.w}</span>
+            ))}
+          </div>
+        ))}
+      </div>
+    </div>
+  );
+};
+
+/** Thin progress bar in the top safe area: elapsed / total on the left, the current step on the right. */
+const ProgressBar: React.FC<{ steps: { from_s: number; label: string }[] }> = ({ steps }) => {
+  const frame = useCurrentFrame();
+  const { fps, durationInFrames } = useVideoConfig();
+  const now = frame / fps;
+  const mmss = (s: number) => `${Math.floor(s / 60)}:${String(Math.floor(s % 60)).padStart(2, "0")}`;
+  let step = steps[0]?.label ?? "";
+  steps.forEach((s) => { if (now >= s.from_s) step = s.label; });
+  const txt: React.CSSProperties = { fontFamily: "Inter, sans-serif", fontWeight: 700, fontSize: 30, color: "#FFFFFF", whiteSpace: "nowrap", textShadow: "0 0 8px rgba(5,7,12,1), 0 2px 10px rgba(5,7,12,0.95)", fontVariantNumeric: "tabular-nums" };
+  return (
+    <div style={{ position: "absolute", left: SAFE_L, width: SAFE_W, top: 168, display: "flex", alignItems: "center", gap: 18 }}>
+      <div style={txt}>{`${mmss(now)} / ${mmss(durationInFrames / fps)}`}</div>
+      <div style={{ flex: 1, height: 8, borderRadius: 4, background: "rgba(255,255,255,0.55)", boxShadow: "0 0 10px rgba(5,7,12,0.8)" }}>
+        <div style={{ width: `${(100 * (frame + 1)) / durationInFrames}%`, height: 8, borderRadius: 4, background: ORANGE }} />
+      </div>
+      <div style={txt}>{step}</div>
+    </div>
   );
 };
 
@@ -476,11 +533,11 @@ const EndCard: React.FC<{ text: string; durationInFrames: number }> = ({ text, d
 };
 
 /** Source credit: small grey line just above the caption zone (nothing sits below y 1320). */
-const CreditLine: React.FC<{ text: string }> = ({ text }) => (
-  <div style={{ position: "absolute", left: SAFE_L, top: 1158, fontFamily: "Inter, sans-serif", fontWeight: 400, fontSize: 24, color: GREY, textShadow: "0 1px 8px rgba(5,7,12,0.95)" }}>{text}</div>
+const CreditLine: React.FC<{ text: string; bottomY?: number }> = ({ text, bottomY = 1186 }) => (
+  <div style={{ position: "absolute", left: SAFE_L, width: SAFE_W, bottom: H - bottomY, lineHeight: 1.2, fontFamily: "Inter, sans-serif", fontWeight: 400, fontSize: 24, color: GREY, textShadow: "0 1px 8px rgba(5,7,12,0.95)" }}>{text}</div>
 );
 
-export const RebelShort: React.FC<ShortProps> = ({ fps, scenes, narration, hook, captions, endCard = "Full episode on the channel", hookSeconds = 2, endSeconds = 2 }) => {
+export const RebelShort: React.FC<ShortProps> = ({ fps, scenes, narration, hook, captions, endCard = "Full episode on the channel", hookSeconds = 2, endSeconds = 2, experiment }) => {
   loadInterFamily();
   const { durationInFrames } = useVideoConfig();
   const hookF = Math.round(hookSeconds * fps);
@@ -516,7 +573,7 @@ export const RebelShort: React.FC<ShortProps> = ({ fps, scenes, narration, hook,
             })() : null}
             {s.credit ? (
               <Sequence from={from + Math.round(0.4 * fps)} durationInFrames={Math.max(12, own - Math.round(0.6 * fps))} layout="none">
-                <CreditLine text={s.credit} />
+                <CreditLine text={s.credit} bottomY={experiment?.creditBottomY} />
               </Sequence>
             ) : null}
           </React.Fragment>
@@ -530,17 +587,19 @@ export const RebelShort: React.FC<ShortProps> = ({ fps, scenes, narration, hook,
         if (b - a < 6) return null;
         return (
           <Sequence key={`k${i}`} from={a} durationInFrames={b - a} layout="none">
-            <Caption text={c.text} durationInFrames={b - a} />
+            {c.words ? <WordCaption c={c} y={experiment?.captionY ?? CAPTION_CENTER_Y} /> : <Caption text={c.text} durationInFrames={b - a} />}
           </Sequence>
         );
       })}
 
       <Sequence from={0} durationInFrames={hookF} layout="none">
-        <Hook text={hook.text} sub={hook.sub} durationInFrames={hookF} />
+        <Hook text={hook.text} sub={hook.sub} sizePx={(hook as { size?: number }).size} durationInFrames={hookF} />
       </Sequence>
       <Sequence from={Math.max(0, durationInFrames - endF)} durationInFrames={endF} layout="none">
         <EndCard text={endCard} durationInFrames={endF} />
       </Sequence>
+
+      {experiment?.steps?.length ? <ProgressBar steps={experiment.steps} /> : null}
 
       {narration ? <Audio src={staticFile(narration)} /> : null}
     </AbsoluteFill>

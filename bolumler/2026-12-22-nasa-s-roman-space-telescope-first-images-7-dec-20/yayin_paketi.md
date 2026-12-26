@@ -5,12 +5,11 @@ Bölüm kodu: `2026-12-22-nasa-s-roman-space-telescope-first-images-7-dec-20`. K
 ## 1. Ana video
 
 ### Yayın takvimi
-- **Ana video:** Salı 29 Aralık 2026, 22:00 TR (14:00 ET, 11:00 PT, 19:00 UK)
-- Short 1: Çarşamba 30 Aralık, 20:00 TR (12:00 ET, 09:00 PT, 17:00 UK)
-- Short 2: Cumartesi 2 Ocak 2027, 20:00 TR (12:00 ET, 09:00 PT, 17:00 UK)
-- Short 3: Salı 5 Ocak, 22:00 TR (14:00 ET, 11:00 PT, 19:00 UK)
-- Short 4: Perşembe 7 Ocak, 22:00 TR (14:00 ET, 11:00 PT, 19:00 UK)
-_UTC farkları: TR +3, ET -5, PT -8, UK +0. Saatler genel uygulamaya dayalı varsayımdır, kanal verisiyle ölçülmedi._
+- **Ana video:** Pazar 27 Aralık 2026, 22:00 TR
+- Short 1: Pazartesi 28 Aralık, 20:00 TR (**deneme sürümü**)
+- Short 2: Çarşamba 30 Aralık, 20:00 TR
+- Short 3: Cumartesi 2 Ocak 2027, 20:00 TR
+- Short 4: Pazartesi 4 Ocak 2027, 20:00 TR
 
 ### Başlık
 ```
@@ -142,7 +141,163 @@ _Bilimsel doğruluk notu:_ Senaryo ve S4: yedi ilk görüntüden biri Roman'ın 
 
 ## 2. Shorts
 
-## Eksikler ve uyarılar
+**Studio karşılaştırması:** Short 1 **deneme sürümü**dür. Yeni öğeler: (1) üstte süreli ilerleme çubuğu ve adım etiketi, (2) ilk 1,5 sn büyük rakamla açılış ("300M+"), (3) kelime vurgulu altyazı. Short 2-4 standart şablondur. Tek sürüm vardır; karşılaştırma Short 2-4'e karşı yapılır (konular ve günler farklı olduğu için kesin bir A/B testi değildir).
 
-- ⚠️ EKSİK: shorts_plani.json yok (/shorts çalıştırılmadı)
+**Yüklemeden önce:** açıklama ve sabit yorumlardaki `VIDEO_ID` yerine ana videonun kimliğini yaz.
+
+### Short 1
+Dosya: `bolumler/2026-12-22-nasa-s-roman-space-telescope-first-images-7-dec-20/shorts/short_1.mp4` · hazır kapak: `shorts/kapak_1.jpg` (anahtar kelime turuncu italik) · sahneler 1-9
+
+Kanca (ilk 2 sn): **300M+**
+
+_Neden bu kesim:_ Bölümün en güçlü rakamı ve kara delik/yıldızsız gezegen merakı tek kesimde; son soru açılış cümlesine döner (deneme sürümü).
+
+**Başlık:**
+```
+This One Image Holds More Than 300 Million Stars
+```
+**Açıklama (kredilerle):**
+```
+NASA's Roman Space Telescope is a new observatory, and this is its view toward the center of our galaxy, with more than 300 million stars.
+Source: NASA, https://science.nasa.gov/missions/roman-space-telescope/nasas-roman-reveals-milky-way-heart-home-of-monster-black-hole/
+Full episode on the channel: https://www.youtube.com/watch?v=VIDEO_ID #Shorts
+Image colors are assigned to filters. Tour footage producer: Scott Wiessinger (NASA Goddard).
+
+Credits: NASA, STScI, Caltech/IPAC; NASA's Goddard Space Flight Center/CI Lab; still: NASA, STScI, Caltech/IPAC
+Music: Sir Cubworth - The Long Voyage to Outer Space (YouTube Audio Library)
+```
+**Sabitlenmiş yorum:**
+```
+This is a view toward the center of the Milky Way from NASA's Roman Space Telescope, holding more than 300 million stars. Which would you want it to find there first, a planet with no star or a black hole nobody has picked out?
+Source: NASA (link in the description). Full episode on the channel: https://www.youtube.com/watch?v=VIDEO_ID
+```
+**Etiketler:**
+```
+Roman Space Telescope, NASA, Milky Way center, 300 million stars, rogue planets, black holes
+```
+**Dikey kapak (1080×1920) başlığı:**
+```
+COUNT THE STARS
+```
+**Canva görsel tarifi:**
+```
+Make a 1080x1920 portrait cover and upload s_mw_cekirdek.jpg, the real Roman view toward the center of the Milky Way, filling the whole frame with the bright yellow core near the middle. Keep the picture at full brightness, with at most a +15% brightness and contrast grade and no full-frame darkening. Set COUNT THE on one line and STARS larger below it, centred in the upper-middle band (about y 420-760, x 80-880), in upper-case Inter Medium, ice white #F2F5FF. Make only STARS italic with a soft teal #22D3EE glow so it stands apart from the orange picture. Put a soft near-black #05070C shade only behind the letters, and keep the headline readable at phone size. Keep the bottom 600 px and the right 180 px free of text; the mood is vast and inviting; no extra text, no logos, no faces.
+```
+
+### Short 2
+Dosya: `bolumler/2026-12-22-nasa-s-roman-space-telescope-first-images-7-dec-20/shorts/short_2.mp4` · hazır kapak: `shorts/kapak_2.jpg` (anahtar kelime turuncu italik) · sahneler 61-67
+
+Kanca (ilk 2 sn): **GRAVITY REVEALS A PLANET**
+
+_Neden bu kesim:_ Yıldızsız gezegen ve mikromercek. Short'a özel açılış cümlesi kütleçekimini ve gezegeni ilk 2 sn'de söyler.
+
+**Başlık:**
+```
+Gravity Can Reveal a Planet With No Star
+```
+**Açıklama (kredilerle):**
+```
+Microlensing is when a passing object's gravity bends and magnifies the light of a star behind it, and NASA's Roman Space Telescope is set to watch for it.
+Source: NASA, https://science.nasa.gov/mission/roman-space-telescope/rogue-planets/
+Full episode on the channel: https://www.youtube.com/watch?v=VIDEO_ID #Shorts
+Image colors are assigned to filters. Tour footage producer: Scott Wiessinger (NASA Goddard).
+
+Credits: NASA's Goddard Space Flight Center/CI Lab; still: NASA, STScI, Caltech/IPAC; NASA, STScI, Caltech/IPAC
+Music: Sir Cubworth - The Long Voyage to Outer Space (YouTube Audio Library)
+```
+**Sabitlenmiş yorum:**
+```
+Rogue planets are planets that belong to no star, and NASA describes them as essentially invisible. What would you most want to know about one?
+Source: NASA (link in the description). Full episode on the channel: https://www.youtube.com/watch?v=VIDEO_ID
+```
+**Etiketler:**
+```
+rogue planets, microlensing, Roman Space Telescope, NASA, exoplanets
+```
+**Dikey kapak (1080×1920) başlığı:**
+```
+BEND THE LIGHT
+```
+**Canva görsel tarifi:**
+```
+Make a 1080x1920 portrait cover and upload s_car_mavi.jpg, a real Roman image of the Carina region, filling the whole frame with its blue clouds and warm stars. Keep the picture bright and sharp, with at most a +15% grade and no full-frame darkening. Set BEND THE on one line and LIGHT larger below it, centred in the upper-middle band (about y 520-860, x 80-880), in upper-case Inter Medium, ice white #F2F5FF. Make only LIGHT italic with a soft orange #FF6A00 glow. Put a soft near-black #05070C shade only behind the letters, and keep the headline readable at phone size. Do not draw a planet, ring or lens on the photo; keep the bottom 600 px and the right 180 px free of text; no extra text, no logos, no faces.
+```
+
+### Short 3
+Dosya: `bolumler/2026-12-22-nasa-s-roman-space-telescope-first-images-7-dec-20/shorts/short_3.mp4` · hazır kapak: `shorts/kapak_3.jpg` (anahtar kelime turuncu italik) · sahneler 15-19
+
+Kanca (ilk 2 sn): **HUBBLE: 432. ROMAN: 2.**
+
+_Neden bu kesim:_ Somut ölçek karşılaştırması (2,4 m ayna, en az 100 kat alan, 432'ye 2). Short'a özel açılış cümlesi rakamı ilk sözde verir.
+
+**Başlık:**
+```
+Roman Could Match 432 Hubble Aims With Two
+```
+**Açıklama (kredilerle):**
+```
+NASA's Roman Space Telescope has a mirror about the same size as Hubble's, but at the same sharpness its field of view is at least 100 times larger.
+Source: NASA, https://science.nasa.gov/roman-and-hubble/
+Full episode on the channel: https://www.youtube.com/watch?v=VIDEO_ID #Shorts
+Image colors are assigned to filters. Tour footage producer: Scott Wiessinger (NASA Goddard).
+
+Credits: NASA, STScI, Caltech/IPAC; Producer: Scott Wiessinger (NASA Goddard); NASA, STScI, Caltech/IPAC
+Music: Sir Cubworth - The Long Voyage to Outer Space (YouTube Audio Library)
+```
+**Sabitlenmiş yorum:**
+```
+NASA's Roman Space Telescope could cover in two aims roughly the area that took Hubble 432 in one NASA example. What would you point such a wide view at?
+Source: NASA (link in the description). Full episode on the channel: https://www.youtube.com/watch?v=VIDEO_ID
+```
+**Etiketler:**
+```
+Roman Space Telescope, Hubble, Roman vs Hubble, NASA, telescopes
+```
+**Dikey kapak (1080×1920) başlığı:**
+```
+SEE FAR WIDER
+```
+**Canva görsel tarifi:**
+```
+Make a 1080x1920 portrait cover and upload s_ori_merkez.jpg, a real Roman image of the Orion region, filling the whole frame with the bright blue-white nebula in the middle. Keep the picture at full brightness, with at most a +15% grade and no full-frame darkening. Set SEE FAR on one line and WIDER larger below it, centred in the upper band (about y 320-660, x 80-880) so the bright core stays visible below, in upper-case Inter Medium, ice white #F2F5FF. Make only WIDER italic with a soft orange #FF6A00 glow. Put a soft near-black #05070C shade only behind the letters, and keep the headline readable at phone size. Keep the bottom 600 px and the right 180 px free of text; the mood is wide and open; no extra text, no logos, no faces.
+```
+
+### Short 4
+Dosya: `bolumler/2026-12-22-nasa-s-roman-space-telescope-first-images-7-dec-20/shorts/short_4.mp4` · hazır kapak: `shorts/kapak_4.jpg` (anahtar kelime turuncu italik) · sahneler 25-31
+
+Kanca (ilk 2 sn): **THESE STARS BLINK**
+
+_Neden bu kesim:_ LMC'de kırpışan yıldızlar. Açılış gerçek veri animasyonundaki kırpışan yıldız; 25. sahne çıkarıldı.
+
+**Başlık:**
+```
+Roman Caught Stars Blinking in Another Galaxy
+```
+**Açıklama (kredilerle):**
+```
+NASA's Roman Space Telescope imaged the central bar of the Large Magellanic Cloud, a neighboring galaxy, again and again and caught several stars changing.
+Source: NASA, https://science.nasa.gov/missions/roman-space-telescope/nasas-roman-captures-oddball-stars-blinking-in-large-magellanic-cloud/
+Full episode on the channel: https://www.youtube.com/watch?v=VIDEO_ID #Shorts
+Image colors are assigned to filters.
+
+Credits: NASA, STScI, Caltech/IPAC; NASA, STScI, Caltech/IPAC; Image Processing: Alyssa Pagan (STScI), Joseph DePasquale (STScI), Robert Hurt (Caltech/IPAC), Dario Fadda (STScI), Maxime Rizzo (NASA Goddard)
+Music: Sir Cubworth - The Long Voyage to Outer Space (YouTube Audio Library)
+```
+**Sabitlenmiş yorum:**
+```
+The Large Magellanic Cloud is a neighboring galaxy, and NASA's Roman Space Telescope caught some of its stars blinking. Did you notice the change on your first watch?
+Source: NASA (link in the description). Full episode on the channel: https://www.youtube.com/watch?v=VIDEO_ID
+```
+**Etiketler:**
+```
+Large Magellanic Cloud, variable stars, Roman Space Telescope, NASA, first images
+```
+**Dikey kapak (1080×1920) başlığı:**
+```
+SPOT THE BLINK
+```
+**Canva görsel tarifi:**
+```
+Make a 1080x1920 portrait cover and upload s_lmc_bulut.jpg, a real Roman image of the Large Magellanic Cloud, filling the whole frame with the purple cloud just below the middle. Raise brightness and contrast by no more than +15% and do not darken the picture, because this star field is the darkest of the four backgrounds. Set SPOT THE on one line and BLINK much larger below it, centred in the upper-middle band (about y 440-800, x 80-880), in upper-case Inter Medium, ice white #F2F5FF. Make only BLINK italic with a strong soft orange #FF6A00 glow. Put a tight near-black #05070C shade only behind the letters so the busy stars do not break them up, and keep the headline readable at phone size. Do not add a fake flash or circle any star; keep the bottom 600 px and the right 180 px free of text; no extra text, no logos, no faces.
+```
 

@@ -171,3 +171,16 @@ https://science.nasa.gov/mission/roman-space-telescope/core-community-surveys/
 ## Görsel plan denetimi (E)
 
 Eksik yok; plan onaylanabilir.
+
+## Shorts planı ve görsel denetimi (E)
+
+| Short | İlk cümle / başlık | İlk 2 sn kanca | Sahneler | En güçlü iddia | Kapanış/döngü | Süre |
+|---|---|---|---|---|---|---|
+| 1 | This one image holds more than three hundred million stars. / This One Image Holds More Than 300 Million Stars | 300M+ —  | 1-9 | This one image holds more than three hundred million stars. | So what is hiding among all those stars? | ~43.0 sn |
+| 2 | Gravity can reveal a planet with no star. / Gravity Can Reveal a Planet With No Star | GRAVITY REVEALS A PLANET —  | 61-67 | The object doing the bending does not need to shine at all. | One study suggests Roman could find four hundred rogue planets with masses similar to Earth's. | ~41.7 sn |
+| 3 | Roman could match 432 Hubble aims with two. / Roman Could Match 432 Hubble Aims With Two | HUBBLE: 432. ROMAN: 2. —  | 15-19 | Roman could cover roughly the same area by aiming just twice. | Roman could cover roughly the same area by aiming just twice. | ~38.0 sn |
+| 4 | Roman caught stars blinking in another galaxy. / Roman Caught Stars Blinking in Another Galaxy | THESE STARS BLINK —  | 25-31 | Roman caught several of them winking, and NASA released a clip. | A single picture would freeze it. | ~35.9 sn |
+
+Sahne/adım tabloları: `shorts_gorsel_plan_tablosu.md`.
+
+Eksik yok; Shorts planı onaylanabilir.

@@ -150,6 +150,8 @@ def gorsel_adimlari_uygula(props, sh, kod, ek):
             elif sh.get("real_photo_label") and any(g_.get("scene") == spec["scene"] and g_.get("asset") == b["asset"] and str(g_.get("etiket", "")).startswith("REAL PHOTO")
                                                     for g_ in sh.get("gorsel_plan") or []):  # short readable "REAL PHOTO" tag on tile photos (plans of 2026-12-12 and later)
                 item["label"] = "REAL PHOTO"
+            if b.get("label_top"):
+                item["label_top"] = b["label_top"]
             if b.get("card"):   # our own graphic card (evidence / number / list / flow) drawn over the picture
                 item["card"] = b["card"]
             if ext == ".mp4":
@@ -172,6 +174,42 @@ def gorsel_adimlari_uygula(props, sh, kod, ek):
         if kredi:
             sc["credit"] = " · ".join(kredi)
     return n
+
+
+def kelimeli_altyazi(props, deney, kod):
+    """Word timings from faster-whisper on the clean per-scene narration, aligned onto the script words (the text shown is the script's)."""
+    import difflib
+    from faster_whisper import WhisperModel
+    model = WhisperModel(os.environ.get("KURUL_WHISPER", "base.en"), device="cpu", compute_type="int8")
+    d = os.path.join(ROOT, "projects", kod, "assets", "audio", "scenes")
+    duy = []  # (normalised word, start, end) on the Short timeline
+    norm = lambda w: re.sub(r"[^a-z0-9]", "", w.lower())
+    for sc in props["scenes"]:
+        seg, _ = model.transcribe(os.path.join(d, f"scene_{int(sc['id']):03d}.wav"), word_timestamps=True, language="en")
+        for s in seg:
+            duy += [(norm(w.word), sc["start_s"] + w.start, sc["start_s"] + w.end) for w in s.words]
+    anahtar = {norm(k) for k in deney.get("keywords", [])}
+    kel = []  # every caption word in order: [caption index, line, word, t0, t1]
+    for ci, c in enumerate(props["captions"]):
+        for li, satir in enumerate(c["text"].split("\n")):
+            kel += [[ci, li, w, None, None] for w in satir.split()]
+    sm = difflib.SequenceMatcher(a=[norm(k[2]) for k in kel], b=[x[0] for x in duy], autojunk=False)
+    for i, j, n in sm.get_matching_blocks():
+        for k in range(n):
+            kel[i + k][3], kel[i + k][4] = duy[j + k][1], duy[j + k][2]
+    eslesen = sum(1 for k in kel if k[3] is not None)
+    for i, k in enumerate(kel):  # words the recogniser spelled differently: spread between their neighbours
+        if k[3] is None:
+            c = props["captions"][k[0]]
+            once = kel[i - 1][4] if i and kel[i - 1][4] is not None else c["from_s"]
+            sonra = next((x[3] for x in kel[i + 1:] if x[3] is not None), c["to_s"])
+            kalan = next((m for m, x in enumerate(kel[i:]) if x[3] is not None), len(kel) - i)
+            adim = max(0.05, (sonra - once) / max(1, kalan))
+            k[3], k[4] = once, once + adim
+    for ci, c in enumerate(props["captions"]):
+        ws = [k for k in kel if k[0] == ci]
+        c["words"] = [{"w": k[2], "from_s": round(k[3], 3), "to_s": round(k[4], 3), "line": k[1], "key": norm(k[2]) in anahtar} for k in ws]
+    print(f"KELİME ZAMANI: {eslesen}/{len(kel)} kelime sesten eşlendi, kalanı komşularına göre dağıtıldı")
 
 
 def srt_yaz(captions, path):
@@ -295,10 +333,22 @@ def cmd(kod, n, sh, prod, ar, props_only, concurrency, narration_file=None):
     if not cues:
         cues, kaynak_adi = sahne_metninden(props, prod), "sahne metni"
     hook = dict(sh.get("hook") or {})
-    props.update({"hook": {"text": hook.get("text", ""), **({"sub": hook["sub"]} if hook.get("sub") else {})},
+    props.update({"hook": {"text": hook.get("text", ""), **({"sub": hook["sub"]} if hook.get("sub") else {}), **({"size": hook["size"]} if hook.get("size") else {})},
                   "captions": altyazilar(cues, toplam), "endCard": sh.get("end_card") or "Full episode on the channel",
                   "hookSeconds": 2, "endSeconds": 2})
+    if sh.get("no_episode_overlays"):  # the episode's 16:9 text does not belong on a Short that has its own pictures and cards
+        for sc_ in props["scenes"]:
+            sc_["overlays"], sc_["evidence_tracker"] = [], None
     gorsel_adimlari_uygula(props, sh, kod, ek)
+    son = props["scenes"][-1]  # kapanış kartının altında etiket/kart kalmasın
+    son["overlays_until"] = max(0, round(son["duration_s"] * props["fps"]) - round(float(props.get("endSeconds", 2)) * props["fps"]))
+    deney = sh.get("experiment")
+    if deney:  # trial elements, only where the plan asks for them
+        kelimeli_altyazi(props, deney, kod)
+        props["hookSeconds"] = float(deney.get("hook_seconds", 2))
+        baslar = {int(s["id"]): s["start_s"] for s in props["scenes"]}
+        props["experiment"] = {"steps": [{"from_s": baslar[int(a["scene"])], "label": a["label"]} for a in deney.get("steps", [])],
+                               "captionY": deney.get("caption_y", 1150), "creditBottomY": deney.get("credit_bottom_y", 1310)}
     for sc_ in props["scenes"]:  # beats with our own labels/cards replace the episode's overlays of that scene (no double text)
         if any(b_.get("card") or b_.get("label") for b_ in sc_.get("beats") or []):
             sc_["overlays"], sc_["evidence_tracker"] = [], None

@@ -909,7 +909,8 @@ def ilk_sahne_parlakligi(d, sh, ilk):
 
     kaynak, carpan = None, 1.0
     for spec in sh.get("visual_beats") or []:  # sahnenin ilk görsel adımı (shorts_plani `visual_beats`) açılış karesinin görselidir
-        if int(spec.get("scene", -1)) == int(ilk) and spec.get("beats") and spec["beats"][0].get("asset"):
+        acilis = (sh.get("synth_scene") or {}).get("id", ilk)  # hook_line'lı Short açılışı birleşik sahneden yapar
+        if int(spec.get("scene", -1)) == int(acilis) and spec.get("beats") and spec["beats"][0].get("asset"):
             yol = os.path.join(d, "assets", spec["beats"][0]["asset"])
             kaynak = yol if os.path.exists(yol) else None
             break
