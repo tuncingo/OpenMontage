@@ -53,6 +53,7 @@ def main():
         for t, font, italik, x, yy in yazi:
             d.text((x, yy), t, font=font, fill=ORANGE if italik else (255, 255, 255), stroke_width=3, stroke_fill=(5, 7, 12))
         im.convert("RGB").save(f"{D}/shorts/kapak_{c['n']}.jpg", quality=92)
+        im.convert("RGB").save(f"{D}/shorts/kapak_{c['n']}.png")
         print("kapak", c["n"], c["text"], "luma", round(ImageStat.Stat(im.convert("L")).mean[0], 1))
 
 
