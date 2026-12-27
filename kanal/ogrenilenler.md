@@ -176,3 +176,31 @@ Enforcement (who does what):
 - `/son-kontrol` (and `son-kontrol-yonetmeni`) after rendering: (1) a label on every CGI/animation/AI frame, (2) `credits.txt` agrees with the sources and licences shown on screen, (3) one-tone share, longest one-tone run, mean and first-frame luma (warnings), (4) the same picture for more than 4 s and consecutive scenes of the same type, (5) the AI share of the running time. Results go into `son_kontrol_raporu.md`.
 - Agents: `yonetmen` (type assignment, no consecutive same type), `grafiker` (diagram language, evidence card, number animation), `gorsel-secici` (licence field, ESA/JAXA conditional note), `hikaye-editoru` (progressive build for mechanisms), `youtube-stratejisti` (attribution and AI NOTES in the description), `son-kontrol-yonetmeni` (the checks above).
 
+## F) Hareket ve görsel öncelik (27 Aralık 2026'dan itibaren; uzun video ve Shorts)
+
+Yeni bölümler için geçerlidir; yayınlanmış videolar ve hazır Roman Short'ları yeniden yapılmaz. Bu bölüm D ve E ile çelişirse bu bölüm geçerlidir.
+
+a) **Öncelik sırası:** (1) gerçek NASA/ESA/ESO fotoğraf ve videosu; (2) NASA'nın resmi animasyonları (SVS, JPL Eyes); (3) kendi 3B görselleştirmemiz (gerçek veriye dayalı); (4) AI üretim video, yalnızca 1-3 bulunamazsa (E-j şartlarıyla). "Gerçek önce" ilkesi "hareket önce" ilkesiyle birlikte geçerlidir: fotoğraf + kaydırma tek başına yetmez. ESA/ESO malzemesinde E-i ve F-g lisans şartları uygulanır; D-8 ara sahneleri NASA/STScI/SVS kamu malı kalır.
+
+b) **Kendi 3B görselleştirmelerimizde dürüstlük:**
+- Ekranda 0. saniyeden itibaren tam opak "3D VISUALIZATION (based on NASA data)" ya da "ILLUSTRATION" etiketi.
+- Şekil, ölçü ve yörünge gerçek kaynaktan gelir (NASA 3D Resources modelleri, yörünge verisi). Bizim eklediğimiz temsili ayrıntı (ör. küçük kayalar, doku) ekranda ya da açıklamada belirtilir. Temsili ayrıntı varsa etiket ILLUSTRATION sözünü de taşıyabilir.
+- Açıklamaya şu satır girer: "visuals include our own 3D visualizations based on NASA data".
+- Sahne gerçekçi görünüyorsa yayın paketine not: YouTube "değiştirilmiş veya sentetik içerik" sorusu = **Evet**.
+
+c) **Hareket oranı.** "Hareketli" = gerçek video, NASA animasyonu ya da kendi 3B sahnemiz. Fotoğraf + kaydırma/zoom, kart ve çizgi grafik **sabit** sayılır.
+- Uzun bölümde sürenin en az %45'i hareketli.
+- İlk 30 saniye yalnızca hareketli.
+- Shorts'ta ilk 3 saniye hareketli.
+- Hiçbir klip tek başına 8 saniyeden uzun kullanılmaz.
+Ölçüm: `python3 tools/kurul.py gorsel-denetim <kod>` (şimdilik yalnızca UYARI).
+
+d) **Parlaklık 3B sahnelerde de geçerli:** Shorts ilk kare luma >= 52, uzun videoda ortalama >= 60 (eşikler değişmedi). Tek ışık kaynaklı karanlık sahne yetmez; kadrajın odağı parlak olur.
+
+e) **AI payı (<= 0.25, `method_ai_max_share`) yalnızca AI üretim video ve görsel içindir.** Kendi 3B sahnelerimiz AI sayılmaz; planda `uc_boyut: true` alanıyla işaretlenir ve payı ayrı raporlanır.
+
+f) **Konu onayından önce malzeme kapısı:** araştırmacı kullanılabilir hareketli malzemeyi listeler (başlık, URL, süre, çözünürlük, lisans/kredi). Gerçek hareketli malzeme yetmiyorsa konu "3B ile tamamlanabilir mi?" diye işaretlenir.
+
+g) **Klip lisansı ve çözünürlüğü:** ESA/ESO kredi satırındaki lisansa uyulur (CC BY ya da CC BY-SA ise kredi şarttır). Lisansı belirsiz klip kullanılmaz. 720p altı klip tam ekranda kullanılmaz.
+
+**3B araç notu (27 Aralık 2026 denemesi, GPU yok):** Three.js + Chromium (SwiftShader) 1080p'de 2 çekirdekte kare başı yaklaşık 1,5 sn; `tools/3d/klip.sh` örnek sahnedir. Blender (bpy, Cycles CPU, 16 örnek) kare başı yaklaşık 53 sn: yalnızca kısa, özel sahneler için.

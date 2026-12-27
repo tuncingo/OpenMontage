@@ -1,0 +1,50 @@
+<!doctype html><meta charset="utf-8"><body style="margin:0;background:#000">
+<script type="importmap">{"imports":{"three":"./node_modules/three/build/three.module.js"}}</script>
+<script type="module">
+import * as THREE from "three";
+const S = await (await fetch("sahne.json")).json();
+const d = new Float32Array(await (await fetch("mesh.bin")).arrayBuffer());
+const r = new THREE.WebGLRenderer({antialias: true, preserveDrawingBuffer: true});
+r.setSize(1920, 1080); r.shadowMap.enabled = true; r.shadowMap.type = THREE.PCFSoftShadowMap;
+r.toneMapping = THREE.ACESFilmicToneMapping; r.toneMappingExposure = 0.95;
+document.body.appendChild(r.domElement);
+const sc = new THREE.Scene(), cam = new THREE.PerspectiveCamera(S.fov_dikey, 16 / 9, 0.01, 50);
+const n = d.length / 7, renk = new Float32Array(n * 3);
+for (let i = 0; i < n; i++) { const c = d[i * 7 + 6]; renk.set([c * 1.04, c * 0.98, c * 0.90], i * 3); }
+const g = new THREE.BufferGeometry(), ib = new THREE.InterleavedBuffer(d, 7);
+g.setAttribute("position", new THREE.InterleavedBufferAttribute(ib, 3, 0));
+g.setAttribute("normal", new THREE.InterleavedBufferAttribute(ib, 3, 3));
+g.setAttribute("color", new THREE.BufferAttribute(renk, 3));
+const mat = new THREE.MeshStandardMaterial({vertexColors: true, roughness: 0.95, metalness: 0});
+mat.onBeforeCompile = (sh) => {  // piksel düzeyinde kaya tanesi: renk ve normal (temsili ayrıntı)
+  sh.vertexShader = sh.vertexShader.replace("#include <common>", "#include <common>\nvarying vec3 vP;").replace("#include <begin_vertex>", "#include <begin_vertex>\nvP = position;");
+  sh.fragmentShader = sh.fragmentShader.replace("#include <common>", `#include <common>
+varying vec3 vP;
+float hsh(vec3 p){ p = fract(p*0.3183099+0.1); p *= 17.0; return fract(p.x*p.y*p.z*(p.x+p.y+p.z)); }
+float vn(vec3 x){ vec3 i=floor(x), f=fract(x); f=f*f*(3.0-2.0*f);
+  return mix(mix(mix(hsh(i),hsh(i+vec3(1,0,0)),f.x),mix(hsh(i+vec3(0,1,0)),hsh(i+vec3(1,1,0)),f.x),f.y),
+             mix(mix(hsh(i+vec3(0,0,1)),hsh(i+vec3(1,0,1)),f.x),mix(hsh(i+vec3(0,1,1)),hsh(i+vec3(1,1,1)),f.x),f.y),f.z); }
+float tane(vec3 p){ return 0.55*vn(p*90.0)+0.30*vn(p*240.0)+0.15*vn(p*600.0); }`)
+  .replace("#include <color_fragment>", "#include <color_fragment>\ndiffuseColor.rgb *= 0.25 + 1.5*tane(vP);")
+  .replace("#include <normal_fragment_maps>", `#include <normal_fragment_maps>
+{ float e = 0.0015; float h0 = tane(vP); vec3 gr = vec3(tane(vP+vec3(e,0,0))-h0, tane(vP+vec3(0,e,0))-h0, tane(vP+vec3(0,0,e))-h0)/e;
+  normal = normalize(normal - 0.004 * (mat3(viewMatrix) * gr)); }`);
+};
+const m = new THREE.Mesh(g, mat);
+m.castShadow = m.receiveShadow = true; sc.add(m);
+const sun = new THREE.DirectionalLight(0xfff3e0, 5.0);
+sun.position.set(...S.gunes).multiplyScalar(5); sun.castShadow = true; sun.shadow.mapSize.set(4096, 4096);
+Object.assign(sun.shadow.camera, {left: -1.3, right: 1.3, top: 1.3, bottom: -1.3, near: 2, far: 8});
+sun.shadow.bias = -0.0004; sun.shadow.normalBias = 0.004; sc.add(sun);
+sc.add(new THREE.HemisphereLight(0x8899bb, 0x221a14, 0.25));
+let t = 12345; const rnd = () => (t = (t * 16807) % 2147483647) / 2147483647;
+const yp = [], yc = [];
+for (let i = 0; i < 2600; i++) { const z = rnd() * 2 - 1, a = rnd() * 6.2832, s = Math.sqrt(1 - z * z), k = 0.25 + 0.75 * rnd() ** 3;
+  yp.push(20 * s * Math.cos(a), 20 * s * Math.sin(a), 20 * z); yc.push(k, k, k); }
+const sg = new THREE.BufferGeometry();
+sg.setAttribute("position", new THREE.Float32BufferAttribute(yp, 3)); sg.setAttribute("color", new THREE.Float32BufferAttribute(yc, 3));
+sc.add(new THREE.Points(sg, new THREE.PointsMaterial({size: 2, sizeAttenuation: false, vertexColors: true})));
+window.kare = (i) => { const k = S.kareler[i]; cam.position.set(...k.kam); cam.up.set(...k.yukari); cam.lookAt(...k.hedef);
+  r.render(sc, cam); return r.domElement.toDataURL("image/jpeg", 0.95); };
+window.hazir = true;
+</script>

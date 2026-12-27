@@ -1004,6 +1004,15 @@ def blok(metin, dil=""):
     return f"```{dil}\n{(metin or '').strip()}\n```"
 
 
+UC_BOYUT_SATIRI = "Visuals include our own 3D visualizations based on NASA data."
+UC_BOYUT_NOTU = "**YouTube \"değiştirilmiş veya sentetik içerik\" sorusu: Evet** (kendi 3B sahnemiz gerçekçi görünüyorsa; kanal/ogrenilenler.md F-b)."
+
+
+def uc_boyut_var(adimlar) -> bool:
+    """Planda kendi 3B görselleştirmemiz var mı (bölüm F-b)."""
+    return any(a.get("uc_boyut") or "3d visualization" in str(a.get("etiket", "")).lower() for a in adimlar or [])
+
+
 def cmd_yayin(kod):
     d = bolum(kod)
     konu = oku_json(os.path.join(d, "konu.json"), {}).get("topic", kod)
@@ -1043,9 +1052,13 @@ def cmd_yayin(kod):
         if h:
             uyari.append(f"Ana video başlığında abartılı ifade: {h}")
         desc = st.get("description", "").rstrip()
+        if uc_boyut_var(plan.get("scenes")):
+            desc += "\n\n" + UC_BOYUT_SATIRI
         if kredi:
             desc += "\n\n" + kredi
         md += ["### Açıklama (kredilerle birlikte)", blok(desc), ""]
+        if uc_boyut_var(plan.get("scenes")):
+            md += [UC_BOYUT_NOTU, ""]
         md += ["### Etiketler", blok(", ".join(st.get("tags", []))), ""]
         if st.get("pinned_comment"):
             md += ["### Sabitlenmiş yorum", blok(st["pinned_comment"]), ""]
@@ -1113,6 +1126,9 @@ def cmd_yayin(kod):
             mk = ayarlar().get("default_music_credit", "")
             if mk:
                 desc_s += "\n" + mk
+        if uc_boyut_var(sh.get("gorsel_plan")):
+            desc_s += "\n" + UC_BOYUT_SATIRI
+            md += [UC_BOYUT_NOTU, ""]
         md += ["**Başlık:**", blok(t), "**Açıklama (kredilerle):**", blok(desc_s),
                "**Sabitlenmiş yorum:**", blok(sh.get("pinned_comment"))]
         if sh.get("tags"):

@@ -22,7 +22,10 @@ Write the result to the output path in English markdown, with exactly these sect
 ## Numbers & scale comparisons (make big numbers intuitive)
 ## Common misconceptions to avoid
 ## Real imagery that exists (NASA/ESA/ESO missions, instruments, image names)
+## Usable moving material
 ## Source list
+
+**Usable moving material (material gate, `kanal/ogrenilenler.md` F-f and F-g).** A table of real footage and official animations you actually opened a page for: title | page URL | duration | resolution | licence and exact credit line. NASA SVS, NASA image and video library, JPL, ESA, ESO. Rules: follow the licence in the ESA/ESO credit line (CC BY / CC BY-SA means the credit is mandatory); do not list a clip whose licence is unclear; mark clips below 720p as "not for full screen". Never guess a duration or resolution: write "unknown". End the section with the total usable seconds, and the line `3B ile tamamlanabilir mi?` with a short answer if the real material is too thin.
 
 Reply with one line: how many sources you used and the single most surprising finding.
 

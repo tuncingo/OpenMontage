@@ -23,6 +23,11 @@ The channel's look is quiet and precise: a near-black ground, hairline line grap
 - Prefer real imagery (NASA/ESA/ESO) when the narration refers to a real mission, object or instrument. Where no honest image exists, use a generic cosmic cutaway (below) instead of a look-alike photo of a different vehicle or mission; never present a stand-in as the real thing.
 - Anything drawn rather than photographed that stands in for a real mission carries a small "Illustration" label.
 
+## Visual priority and movement (since 27 Dec 2026; binding rule: `kanal/ogrenilenler.md` section F)
+- Görsel öncelik sırası: (a) gerçek NASA/ESA/ESO fotoğraf ve videosu, (b) NASA'nın resmi animasyonları (SVS, JPL Eyes), (c) kendi 3B görselleştirmemiz (gerçek veriye dayalı), (d) AI üretim video yalnızca a-c bulunamazsa.
+- "Gerçek önce" ve "hareket önce" birlikte geçerlidir: fotoğraf + kaydırma tek başına yetmez.
+- (English: real archive photo/video first, then official NASA animations, then our own data-based 3D, AI video last. A still with a pan is not "movement".)
+
 ## Cosmic cutaways
 (Rule source: `kanal/ogrenilenler.md` D) item 8, "Cosmic interstitials".)
 Şematik çizgi grafikler yalnızca veri, rakam ve karşılaştırma için. Genel cümlelerde renkli, hareketli kozmik ara planlar (nebula, yıldız kümesi, gezegen) kullanılmaya devam eder; bunlar ilgisiz sayılmaz.

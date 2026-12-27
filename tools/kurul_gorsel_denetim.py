@@ -7,6 +7,7 @@ Girdi : bolumler/<kod>/sahne_plani.json  (+ varsa production.json: kaynak/kredi 
 Eksik varsa çıkış kodu 1 (onay verilmez); eski planlarda (hiçbir sahnede `tur` yok) denetim ATLANIR.
 
 Sahne alanları (Yönetmen yazar; hepsi isteğe bağlı eski planlar için):
+  uc_boyut   true → kendi 3B sahnemiz (AI sayılmaz; hareketli sayılır; etiket "3D VISUALIZATION (based on NASA data)" ya da ILLUSTRATION)
   tur        capa | misyon | gercek_veri | dunya_benzetmesi | diyagram | kanit_karti | olcek | sayi | metafor | renkli_ara
   kaynak     örn. "NASA Goddard CIL", "NASA SVS 14095", "kendi diyagramımız"
   lisans     "NASA kamu malı" | "koşullu: ESA ..." | "stok: Pexels (CC0 benzeri)" | "kendi"
@@ -42,6 +43,44 @@ def _ai_mi(s) -> bool:
 
 def _kosullu_mu(s) -> bool:
     return any(k in str(s.get("lisans", "")).lower() for k in KOSULLU_IPUCLARI) and "kamu malı" not in str(s.get("lisans", "")).lower()
+
+
+def _uc_boyut(s) -> bool:
+    return bool(s.get("uc_boyut")) or "3d visualization" in str(s.get("etiket", "")).lower()
+
+
+def _hareketli(s) -> bool:
+    """Bölüm F-c: gerçek video, NASA animasyonu ya da kendi 3B sahnemiz. Fotoğraf + kaydırma, kart ve çizim sabittir."""
+    if _ai_mi(s):
+        return False
+    if _uc_boyut(s) or str(s.get("asset", "")).lower().endswith((".mp4", ".webm", ".mov")):
+        return True
+    return str(s.get("media", "")).lower() == "video"
+
+
+def hareket(adimlar, uzun: bool, ayar: dict) -> tuple[str, list[str]]:
+    """(özet satırı, uyarılar). `adimlar`: sıralı sahne/görsel adımı listesi. Yalnızca UYARI üretir, engellemez."""
+    toplam = sum(_sure(s) for s in adimlar)
+    if not toplam:
+        return "", []
+    har = sum(_sure(s) for s in adimlar if _hareketli(s))
+    uc = sum(_sure(s) for s in adimlar if _uc_boyut(s))
+    ozet = f"hareketli {har:.0f} sn / sabit {toplam - har:.0f} sn (%{100 * har / toplam:.0f} hareketli; kendi 3B {uc:.0f} sn)"
+    uy = []
+    pay = float(ayar.get("method_motion_min_share", 0.45))
+    if uzun and har / toplam < pay:
+        uy.append(f"hareket payı %{100 * har / toplam:.0f} < %{100 * pay:.0f} (F-c)")
+    esik = float(ayar.get("method_motion_opening_long_s", 30) if uzun else ayar.get("method_motion_opening_short_s", 3))
+    t = 0.0
+    for s in adimlar:
+        if t < esik and not _hareketli(s):
+            uy.append(f"ilk {esik:g} sn yalnızca hareketli olmalı; {t:.1f}. saniyede sabit görüntü (sahne {s.get('scene', s.get('id'))}) (F-c)")
+            break
+        t += _sure(s)
+    for s in adimlar:
+        if _hareketli(s) and _sure(s) > float(ayar.get("method_clip_max_s", 8)):
+            uy.append(f"sahne {s.get('scene', s.get('id'))}: klip {_sure(s):g} sn > {ayar.get('method_clip_max_s', 8):g} sn (F-c)")
+    return ozet, uy
 
 
 def denetle(plan: dict, ayar: dict, gercek_arama: str | None, uretim: dict | None = None):
@@ -126,6 +165,9 @@ def denetle(plan: dict, ayar: dict, gercek_arama: str | None, uretim: dict | Non
     ai_sure = sum(_sure(s) for s in sahneler if _ai_mi(s))
     if ai_sure / toplam > float(ayar.get("method_ai_max_share", 0.25)):
         uyarilar.append(f"AI görsel payı %{100 * ai_sure / toplam:.0f} > %{100 * float(ayar.get('method_ai_max_share', 0.25)):.0f} (E-j; deneyerek ayarlanır)")
+    ozet, hu = hareket(sahneler, uzun, ayar)
+    if ozet:
+        uyarilar += [f"HAREKET: {ozet}"] + hu
     return satirlar, hatalar, uyarilar, False
 
 
