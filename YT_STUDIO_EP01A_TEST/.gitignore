@@ -1,0 +1,5 @@
+output/
+__pycache__/
+audio/sfx_bed.wav
+audio/*.part
+clips/*.mp4
