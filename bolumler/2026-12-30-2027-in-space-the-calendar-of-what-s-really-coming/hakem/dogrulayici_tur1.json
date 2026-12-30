@@ -1,0 +1,56 @@
+{
+  "score": 9,
+  "verdict": "pass",
+  "summary": "Tarihler, sayılar ve kesinlik etiketleri kontrol edilen kaynaklarla uyuşuyor; yanlış ya da kaynaksız bir iddia bulunmadı. Kalan sorunlar küçük ifade hassasiyetleri (BepiColombo yörüngesi, Roman kadansı, Queta boyutu, 1999 AN10'un dürbünle görülebilirliği, yayın tarihine bağlı ifadeler).",
+  "claims": {"verified": 58, "disputed": 0, "unsupported": 0},
+  "issues": [
+    {
+      "severity": "minor",
+      "quote": "A software glitch cut one engine burn short, leaving one orbit that takes seventy-five hours instead of fifty-eight. [S13]",
+      "problem": "'one orbit that takes' ifadesi yalnızca tek bir turun uzun sürdüğü izlenimini veriyor. ESA'ya göre araç, planlanan 58 saatlik yörünge yerine 75 saatlik bir yörüngeye girdi.",
+      "fix": "\"A software glitch cut the orbit-insertion burn short, so it entered a seventy-five-hour orbit instead of the planned fifty-eight-hour one. [S13]\""
+    },
+    {
+      "severity": "minor",
+      "quote": "One of its big surveys will return to six patches of sky toward the center of our galaxy every twelve minutes. [S39]",
+      "problem": "12 dakikalık tekrar sürekli değil; NASA sayfasına göre yalnızca ana gözlem mevsimlerinde (ilkbahar ve sonbaharda 72 günlük pencereler, toplam altı mevsim) geçerli. Cümle bunun yıl boyunca sürdüğü izlenimini veriyor.",
+      "fix": "\"During its main observing seasons, one of its big surveys will return to six patches of sky toward the center of our galaxy every twelve minutes. [S39]\""
+    },
+    {
+      "severity": "minor",
+      "quote": "along with its tiny moon Queta, less than two thirds of a mile across. [S38]",
+      "problem": "NASA kaynağı 'probably less than 1 km (0.6 miles)' diyor ve bu parlaklıktan çıkarılmış bir tahmin. Senaryo 'probably' kaydını düşürüyor.",
+      "fix": "\"along with its tiny moon Queta, probably well under a mile across. [S38]\""
+    },
+    {
+      "severity": "minor",
+      "quote": "Do not expect to spot it with your eyes alone. It is expected to peak around magnitude seven point six, which is too faint for that. [S4] We have not confirmed how well it can be seen from the United States, so we will not promise you a view.",
+      "problem": "Eksik bilgi: ESA NEOCC'nin Temmuz 2025 bülteni 1999 AN10'un orta derecede ışık kirliliği olan yerlerden bile dürbünle kolay bir hedef olacağını söylüyor (https://neo.ssa.esa.int/documents/d/guest/newsletter-july-2025). Amerikalı izleyici için en yararlı bilgi bu. ABD'den görünürlük ise gerçekten doğrulanmış değil (EarthSky arama özeti Kuzey Amerika diyor, sayfa açılamadı).",
+      "fix": "\"Your eyes alone will not do it, but the European Space Agency calls it an easy binocular target. [new ESA newsletter source] We have not confirmed the view from the United States, so check a current sky chart closer to the date.\" Add the newsletter URL to the source list."
+    },
+    {
+      "severity": "minor",
+      "quote": "If you want to stand inside the Moon's shadow, you will need to travel.",
+      "problem": "Teknik olarak kısmi tutulma görülen kuzey Maine de Ay'ın gölgesinin (yarı gölge) içinde. Kastedilen tam gölge.",
+      "fix": "\"If you want to stand inside the Moon's full shadow, you will need to travel.\""
+    },
+    {
+      "severity": "minor",
+      "quote": "That encounter is planned for August eleventh. [S12]",
+      "problem": "Tarih ABD Doğu saatine göre; Planetary Society takvimi 12 Ağustos ve 15 Eylül (Polymele) veriyor. Saat dilimi belirtilmezse izleyici çelişki sanabilir.",
+      "fix": "\"That encounter is planned for August eleventh, U.S. Eastern time. [S12]\" (or add an on-screen 'ET' tag to both Lucy dates)."
+    },
+    {
+      "severity": "minor",
+      "quote": "A later NASA page says only 2027, and the European Space Agency says summer. [S16][S15] So we will say summer.",
+      "problem": "S15'teki ESA ifadesi doğru ('next summer'), ancak ESA'nın 'MMX from launch to Phobos' infografiği de varışı Ağustos 2027 olarak gösteriyor (https://www.esa.int/ESA_Multimedia/Images/2026/10/MMX_from_launch_to_Phobos). Ağustos, anlatıldığından daha güçlü destekli. 'summer' yanlış değil.",
+      "fix": "\"A later NASA page says only 2027, while a European Space Agency timeline shows August. So we will say summer, with August as the month to watch.\" Add the ESA timeline URL to the source list."
+    },
+    {
+      "severity": "minor",
+      "quote": "We start with a date that is almost here.",
+      "problem": "Bugün (30 Aralık 2026) için doğru; 'next year's space calendar' da öyle. Video 1 Ocak 2027 veya sonrasında yayımlanırsa bu ifadeler ve Roman'ın 'is expected to begin by January first' cümlesi eskir.",
+      "fix": "If publishing on or after January 1: \"We start with a date that has just arrived,\" replace \"next year's space calendar\" with \"this year's space calendar\", and check NASA's Roman blog before rendering the Roman line."
+    }
+  ]
+}

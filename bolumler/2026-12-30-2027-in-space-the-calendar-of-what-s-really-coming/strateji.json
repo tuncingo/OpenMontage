@@ -1,0 +1,101 @@
+{
+  "titles": [
+    "2027 in Space: Which Dates Are Fixed, and Which May Slip",
+    "2027 Space Calendar: Fixed Dates vs. Official Targets",
+    "2027: A 6-Minute Eclipse, but Not Total in the US"
+  ],
+  "recommended_title": "2027 in Space: Which Dates Are Fixed, and Which May Slip",
+  "thumbnail": {
+    "headline": "2027 DATES MAY SLIP",
+    "concept": "Sol yarıda dev, kalın, beyaz '2027'; altında turuncu (#FF6A00) 'DATES MAY SLIP'. Sağda büyük ve parlak bir güneş koronası (NASA'nın 2024 tam tutulma fotoğrafı; 2027 görüntüsü olarak sunulmaz, açıklamada kredilenir). Zemin düz siyah değil, açık lacivertten teal'e (#22D3EE) geçiş; kırmızı yok. Altta ince teal takvim çizgisi ve bir işaret. İlk kare/kapak luma eşiği (en az 52) ölçülmeli.",
+    "image_prompt": "16:9 composition brief for compositing a real NASA photograph, not for AI generation: a large bright solar corona around the dark Moon disk on the right third, taken from NASA's 2024 total solar eclipse imagery, lifted deep-blue to teal background, a thin teal timeline with one marker along the bottom, generous clean space on the left for large bold lettering, crisp high contrast, no red cast, no text in image"
+  },
+  "cover_concepts": [
+    {
+      "type": "number",
+      "headline": "2027: 6:22 DARKNESS",
+      "idea": "Dev '6:22' beyaz rakam, üstünde büyük kalın '2027' (turuncu), arkada parlak korona (NASA 2024 tutulma fotoğrafı). Dürüstlük: 6 dakika 22 saniye, 2 Ağustos 2027 tutulmasının Luksor yakınındaki en uzun tam tutulma süresi [S3]; ABD'de tam tutulma olmadığı videonun ilk cümlelerinde ve açıklamada söylenir."
+    },
+    {
+      "type": "mystery",
+      "headline": "2027: WHICH SLIPS?",
+      "idea": "Büyük '2027' ve parlak Mars (Hubble, REAL) ile yanında üç kısa renkli takvim işareti (beyaz, turuncu, teal). Soru gerçek ve açık: hangi ajans hedefinin kayacağı bilinmiyor. Sahte tehdit ya da aciliyet yok."
+    },
+    {
+      "type": "clean",
+      "headline": "2027: MOON MEETS SUN",
+      "idea": "Tek özne: parlak tutulma halkası, çevresinde bol boşluk ve ince teal çizgi. '2027' en büyük öğe, kalın harf. Fotoğraf 2024 tutulmasındandır; açıklamada belirtilir."
+    }
+  ],
+  "short_hooks": [
+    {
+      "item": "2 August eclipse",
+      "sentence": "This 2027 eclipse is not total anywhere in the US.",
+      "on_screen": "NOT TOTAL IN THE US"
+    },
+    {
+      "item": "Artemis III",
+      "sentence": "NASA's Artemis III is not a Moon landing.",
+      "on_screen": "ARTEMIS III: NO LANDING"
+    },
+    {
+      "item": "Lucy",
+      "sentence": "NASA's Lucy is due at its first Jupiter Trojan in 2027.",
+      "on_screen": "LUCY MEETS A TROJAN?"
+    },
+    {
+      "item": "Roman",
+      "sentence": "NASA expects one Roman survey to find about 100,000 planets.",
+      "on_screen": "100,000 PLANETS EXPECTED"
+    },
+    {
+      "item": "Mars opposition 19 February",
+      "sentence": "Earth passes between Mars and the Sun on February 19.",
+      "on_screen": "MARS: FEBRUARY 19"
+    }
+  ],
+  "pinned_comment": "Which 2027 date do you expect to move first: Artemis III, BepiColombo's science phase, or something else, and why?\nSources for every date and label are listed in the description.",
+  "description": "On August 2, 2027, the Moon is due to hide the Sun for up to 6 minutes 22 seconds. It will not be total anywhere in the US.\nA 2027 space calendar with each date labelled: fixed date, official target, or earliest / may slip.\n\nRoman, Mars and Jupiter at opposition, BepiColombo, Artemis III (a docking test in Earth orbit, not a Moon landing), the August eclipse, asteroid 1999 AN10, Lucy, and the Mars arrivals. Dates are as published on December 30, 2026. Agency targets can change.\n\nCHAPTERS\n00:00 What is fixed in 2027, and what is not\n01:10 Roman Space Telescope\n02:05 Jupiter and Mars at opposition\n02:50 BepiColombo at Mercury\n03:35 Artemis III\n04:45 The August 2 total solar eclipse\n05:40 Asteroid 1999 AN10 passes Earth\n06:45 Lucy visits the Trojan asteroids\n07:40 Two missions bound for Mars\n08:25 Lightning round: dates to hold loosely\n\nSOURCES\nNASA eclipses\nhttps://science.nasa.gov/eclipses/future-eclipses/\nhttps://science.nasa.gov/moon/eclipses/\nPlanetary Society\nhttps://www.planetary.org/articles/20170920-guide-to-future-total-solar-eclipses\nhttps://www.planetary.org/articles/calendar-of-space-events-2027\nhttps://www.planetary.org/articles/tianwen-2-has-collected-asteroid-samples-from-kamooalewa\nESA asteroid 1999 AN10\nhttps://neo.ssa.esa.int/search-for-asteroids?sum=1&des=137108\nhttps://neo.ssa.esa.int/-/a-significant-number-of-large-near-earth-asteroids-will-have-close-approaches-over-the-next-few-years\nArtemis\nhttps://www.nasa.gov/missions/artemis/nasas-artemis-iii-mission-to-test-future-moon-lander-operations/\nhttps://www.nasa.gov/news-release/nasa-marches-toward-artemis-iii-mission-in-2027-names-crew-members/\nhttps://www.nasa.gov/directorates/esdmd/nasa-strengthens-artemis-adds-mission-refines-overall-architecture/\nhttps://www.nasa.gov/blogs/missions/2026/12/28/artemis-iii-sls-short-stack-arrives-at-pad-for-tanking-test/\nhttps://www.nasa.gov/news-release/nasa-sets-artemis-iii-short-stack-rollout-tanking-test-coverage/\nRoman\nhttps://www.nasa.gov/news-release/nasa-releases-first-images-from-nancy-grace-roman-space-telescope/\nhttps://science.nasa.gov/mission/roman-space-telescope/\nhttps://science.nasa.gov/mission/roman-space-telescope/galactic-bulge-time-domain-survey/\nLucy\nhttps://science.nasa.gov/mission/lucy/frequently-asked-questions/\nhttps://science.nasa.gov/blogs/lucy/2026/10/28/nasas-lucy-reaches-trojan-asteroid-region-5-years-after-launch/\nhttps://science.nasa.gov/blogs/lucy/2026/08/06/nasas-lucy-begins-camera-tests-ahead-of-2027-trojan-flybys/\nhttps://www.nasa.gov/missions/hide-and-seek-how-nasas-lucy-mission-team-discovered-eurybates-satellite/\nhttps://www.nasa.gov/wp-content/uploads/2020/11/lucy_press_kit_2.pdf\nhttps://www.nasa.gov/centers-and-facilities/goddard/nasas-lucy-team-discovers-moon-around-asteroid-polymele/\nBepiColombo, Hera, Plato, MMX, ESCAPADE\nhttps://www.esa.int/articles/about-us/directorates/science/bepicolombo/latest-updates-bepicolombo-s-arrival-at-mercury\nhttps://www.esa.int/articles/about-us/directorates/operations/space-safety/hera/hera-asteroid-mission-versus-boulders-what-next\nhttps://www.esa.int/missions/about-us/directorates/science/plato\nhttps://www.esa.int/ESA_Multimedia/Images/2026/10/MMX_lifts_off_to_Mars_s_moon_Phobos\nhttps://science.nasa.gov/directorates/smd/planetary-science-division/nasa-to-help-unlock-mysteries-of-mars-moons-in-upcoming-mission/\nhttps://www.nasa.gov/news-release/nasa-briefing-to-highlight-contributions-to-martian-moons-mission/\nhttps://science.nasa.gov/science-research/heliophysics/nasas-escapade-completes-powered-earth-flybys-now-en-route-to-mars/\n\nCREDITS\nOur visuals include our own 3D visualizations based on NASA data and ESA data.\nMusic: Sir Cubworth - The Long Voyage to Outer Space (YouTube Audio Library)",
+  "tags": [
+    "2027 in space",
+    "space calendar 2027",
+    "2027 solar eclipse",
+    "August 2 2027 eclipse",
+    "Artemis III",
+    "Artemis 3 docking test",
+    "Mars opposition 2027",
+    "Jupiter opposition 2027",
+    "Lucy Trojan asteroids",
+    "Roman Space Telescope",
+    "BepiColombo",
+    "asteroid 1999 AN10",
+    "MMX Phobos",
+    "ESCAPADE Mars",
+    "space missions 2027",
+    "astronomy 2027"
+  ],
+  "chapters": [
+    {"time_estimate": "00:00", "title": "What is fixed in 2027, and what is not"},
+    {"time_estimate": "01:10", "title": "Roman Space Telescope"},
+    {"time_estimate": "02:05", "title": "Jupiter and Mars at opposition"},
+    {"time_estimate": "02:50", "title": "BepiColombo at Mercury"},
+    {"time_estimate": "03:35", "title": "Artemis III"},
+    {"time_estimate": "04:45", "title": "The August 2 total solar eclipse"},
+    {"time_estimate": "05:40", "title": "Asteroid 1999 AN10 passes Earth"},
+    {"time_estimate": "06:45", "title": "Lucy visits the Trojan asteroids"},
+    {"time_estimate": "07:40", "title": "Two missions bound for Mars"},
+    {"time_estimate": "08:25", "title": "Lightning round: dates to hold loosely"}
+  ],
+  "originality": {
+    "score": 7,
+    "risk": "low",
+    "similar_to": [
+      "AP'nin 27-28 Aralık tarihli 2027 gök olayları haberi (ABC News, CTV ve yerel kanallar)",
+      "Planetary Society 'Calendar of space events 2027'",
+      "MIT Technology Review 'What's next in space for 2027'",
+      "Yıl başı 'gelecek yıl uzayda neler var' liste videoları (genel tür)"
+    ],
+    "notes": "Konu kalabalık: her yıl başında benzer listeler çıkıyor. Ayrışma noktası her maddede söylenen üç kesinlik etiketi, ABD'den görünürlük notları ve belirsizliklerin açıkça anlatılması. Etiketler ekranda her maddede aynı yerde ve okunur görünmeli; yine de her madde farklı görsel tiple işlenmeli ki şablon liste gibi durmasın. Kanalda yayınlanmış bölümlerle konu tekrarı yok; yalnızca Roman maddesi 22 Aralık klasörüyle kesişiyor, kısa tutuldu. YouTube'da 2027 önizleme videolarının sayısı ölçülmedi: tek web araması haber ve takvim sayfaları döndürdü."
+  },
+  "posting_notes": "ÖNCE DÜZELTİLMESİ GEREKEN (senaryo onayı gerekir): Video 1 Ocak'tan sonra yayınlanacaksa Roman cümlesi ve 'We start with a date that is almost here' bayatlar. Seslendirmeden önce önerilen metin: 'We start with a date that has just arrived.' ve 'NASA said it expected the Nancy Grace Roman Space Telescope to begin full science operations by January first.' Etiket OFFICIAL TARGET kalır. Render günü NASA sayfasından Roman'ın durumu kontrol edilmeli; kontrol edilmeden 'başladı' denmemeli. 6 Ocak tanking testi cümlesi yalnızca 6 Ocak'tan önce yayında doğrudur; yayın kayarsa o cümle güncellenmeli. BepiColombo için ESA güncellemesi ocak ortasında bekleniyor; çıkarsa sabit yorumda ya da açıklamada not edin.\n\nUZUN VİDEO: Salı 5 Ocak 2027, 19:00 TR = 11:00 ET = 08:00 PT = 16:00 İngiltere. Ofsetler: TR UTC+3, ET UTC-5, PT UTC-8, İngiltere UTC+0. Bu saat varsayımdır, kanal verisi değil; YouTube Studio'da zamanlayın ve veri oluşunca 'When your viewers are on YouTube' raporuna göre değiştirin. 31 Aralık ve 1 Ocak ABD/İngiltere tatili; 1 Ocak haftası için erken yayın önerilmez. 6 Ocak 15:00 TR (07:00 ET) NASA tanking testi yayını var (tarih değişebilir).\n\nSABİT YORUM (İngilizce): Which 2027 date do you expect to move first: Artemis III, BepiColombo's science phase, or something else, and why? Sources for every date and label are listed in the description.\n\nSHORTS KESİM FİKİRLERİ (zamanlar tahmin, kesin aralık sahne planından sonra; hedef 40-45 sn):\n1) Tutulma, yaklaşık 04:45-05:30. 'NOT TOTAL IN THE US'. Koyu tutulma karesiyle açılmamalı, parlak korona kullanılmalı.\n2) Artemis III, yaklaşık 03:35-04:15. 'ARTEMIS III: NO LANDING'. Tanking testi cümlesi kesime alınmamalı.\n3) Lucy, yaklaşık 06:45-07:30. Tarihler 'planned' diye kalmalı.\n4) Roman, yaklaşık 01:30-02:05. 'One of its big surveys' cümlesinden başlanmalı, 1 Ocak cümlesi dışarıda kalmalı.\n5) Mars karşıt konum, yaklaşık 02:05-02:50. Ring tutulması cümlesinden önce bitebilir; 40 sn altında kalabilir.\n\nSHORTS TAKVİMİ (hepsi 20:00 TR = 12:00 ET = 09:00 PT = 17:00 İngiltere): Tutulma Çarşamba 6 Ocak; Artemis III Cuma 8 Ocak (6 Ocak testinin sonucuna bakın, çelişen bir şey varsa erteleyin); Lucy Pazar 10 Ocak; Roman Salı 12 Ocak; Mars Salı 16 Şubat (karşıt konuma 3 gün kala; 15 Şubat ABD'de Presidents' Day).\n\nKREDİ VE LİSANS (yayın engeli): Açıklamadaki CREDITS bölümü eksiktir; /gorsel-kurul sonrası credits.txt'de gerçekten kullanılan her koşullu malzeme (ESA CC BY-SA 3.0 IGO için kredi ve lisans bağlantısı, ESA Standard, Rocket Lab, Advanced Space) eklenmeden video yayınlanmaz. Muhtemel satırlar: 'ESA', 'ESA/Proba-3/ASPIICS', 'ESA, acknowledgement ATG Europe', 'ESA/ATG Europe Medialab', 'James Rattray/Rocket Lab USA', 'Matt Bolliger/Advanced Space'. NASA ve Hubble kredileri kaynak sayfadaki gibi yazılır. Kullanılmayan malzemenin kredisi eklenmez.\n\nGÖRSEL DÜRÜSTLÜK: Gerçek görüntü REAL (2024 tutulması ve Artemis II görüntülerinde yıl yazılır), kendi grafiğimiz ILLUSTRATION ya da 3D VISUALIZATION (based on NASA data); ESA verisi kullanılan sahnede 'ESA data'. Yapay zeka görseli planlanmıyor, bu nedenle AI NOTES bölümü yok. Gerçekçi görünen 3B sahne kullanılırsa YouTube 'altered or synthetic content' ayarı Evet seçilmeli. 3B kullanılmazsa açıklamadaki 3D satırı silinmeli. Bölüm zamanları tahmindir; son renderdan sonra güncellenmeli."
+}

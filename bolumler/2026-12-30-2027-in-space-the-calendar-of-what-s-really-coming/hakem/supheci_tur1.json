@@ -1,0 +1,79 @@
+{
+  "score": 7,
+  "verdict": "revise",
+  "summary": "Metin ölçülü, abartısız ve kaynaklarına büyük ölçüde sadık; tarihlerin araştırma notlarıyla çeliştiği bir yer bulmadım. Ancak bölümün asıl vaadi olan kesinlik derecelendirmesi, 'official target' etiketi çok farklı güven düzeylerini aynı kefeye koyduğu için zayıf kalıyor; Artemis III, Maine ve Hera maddelerinde de izleyiciye gereken bağlam eksik.",
+  "issues": [
+    {
+      "severity": "major",
+      "quote": "An official target is a date or period an agency has announced, and it can still change.",
+      "problem": "Aynı etiket, Truvalı bölgesine ulaşmış ve rotasında giden Lucy'yi (belirli gün) ve henüz fırlatma günü bile olmayan insanlı Artemis III'ü (yalnızca yıl) kapsıyor. İzleyici ikisini eşit derecede güvenilir sanır. Bölümün vaadi tam da bu farkı göstermek; kapanıştaki 'machines' dates' genellemesi de farkı siliyor.",
+      "fix": "Keep the three labels but grade the middle one aloud. Add after the definition: \"Not all targets are equally firm. A spacecraft already on course, with a named day, is a safer bet than a rocket that has not launched and only has a year.\" Then echo it at Lucy (\"official target, and one of the firmer ones: Lucy is already on course\") and at Artemis III (\"official target, and one of the looser ones\")."
+    },
+    {
+      "severity": "major",
+      "quote": "There is no launch day yet, and a lot still has to go right.",
+      "problem": "Kayma riski muğlak bir klişeyle geçiştiriliyor. Araştırma notu asıl açık soruyu belirtiyor: iki iniş aracının da hazır olup olmayacağı. Ayrıca 'mid-2027' ve 'early 2028' Mart 2026 tarihli açıklamalar; 2028 hedefi güncel ve koşulsuzmuş gibi sunuluyor.",
+      "fix": "Replace with: \"There is no launch day yet. The rocket still has to pass its fueling test, and whether both commercial landers will be ready is an open question.\" And change the 2028 line to: \"In that same March update, NASA targeted early 2028 for the first Artemis landing. That is a target too, not a promise.\""
+    },
+    {
+      "severity": "major",
+      "quote": "NASA does list a partial phase reaching northern Maine. [S1]",
+      "problem": "'Honest version' denip partial evrenin ne kadar küçük olacağı konusunda beklenti yönetilmiyor. Notlarda örtülmenin yaklaşık sıfır olduğuna dair doğrulanmamış bir bulgu var; rakam kullanılamaz, ama belirsizliğin hiç söylenmemesi Maine'deki izleyiciyi yanıltabilir.",
+      "fix": "Add without using the unverified number: \"Northern Maine is the only US location NASA names, so it sits at the very edge of the eclipse. We could not confirm how much of the Sun would be covered there, so do not plan your morning around it.\" Drop \"morning\" if no clock time is verified."
+    },
+    {
+      "severity": "major",
+      "quote": "Official target, with hundreds of boulders to worry about. [S18]",
+      "problem": "Kaynağın yalnızca endişe verici yarısı aktarılıyor. Araştırma notuna göre Hera ekibi riski görece düşük değerlendiriyor; bunu atlamak seçici alıntıdır.",
+      "fix": "\"Official target. There are hundreds of boulders around those asteroids, but the Hera team rates the risk to the small satellites as relatively low. [S18]\""
+    },
+    {
+      "severity": "minor",
+      "quote": "Further analysis says it is still attached, the spacecraft is safe, and an update is due by mid-January.",
+      "problem": "Takvim için asıl soru cevapsız: bu durum Nisan başlangıcını etkiliyor mu? Sonraki cümle ('That is a question about a robot') hiç sorulmamış bir soruya gönderme yapıyor.",
+      "fix": "Add: \"Could that affect the April start? ESA still gives April, but the next update is the one to watch.\" Also replace \"had come loose\" with \"had separated\", which is what the telemetry suggested."
+    },
+    {
+      "severity": "minor",
+      "quote": "the Moon is due to hide the Sun for as long as six minutes and twenty-two seconds. [S2][S3]",
+      "problem": "Saniye hassasiyeti ikincil bir kaynağa (Planetary Society) dayanıyor; notlarda NASA'nın 6 dk 23 sn verdiğine dair açılamamış bir özet var. Tarihlerin kesinliği üzerine bir bölümün ilk cümlesinde tartışmalı bir saniye gereksiz risk.",
+      "fix": "In the hook say \"for more than six minutes\". In the eclipse section say \"about six minutes and twenty-two seconds, by the Planetary Society's figure\"."
+    },
+    {
+      "severity": "minor",
+      "quote": "Five days after the eclipse, an asteroid is set to pass Earth at about the Moon's distance.",
+      "problem": "Açılışta 'surprise' çerçevesiyle verilen asteroidin tehlikesiz olduğu ancak dakikalar sonra söyleniyor; erken ayrılan izleyicide gereksiz korku bırakır.",
+      "fix": "\"Five days after the eclipse, an asteroid is set to pass safely by Earth, at about the Moon's distance.\""
+    },
+    {
+      "severity": "minor",
+      "quote": "That encounter is planned for August eleventh. [S12]",
+      "problem": "Saat dilimi söylenmiyor. Planetary Society takvimi 12 Ağustos ve 15 Eylül veriyor; izleyici farkı hata ya da kayma sanabilir.",
+      "fix": "\"That encounter is planned for August eleventh, US Eastern time. Some calendars list the twelfth.\" Add \"also Eastern time\" to the Polymele date."
+    },
+    {
+      "severity": "minor",
+      "quote": "In February, two of our neighbors come to us, or at least closer.",
+      "problem": "Karşıt konumun ne kadar iyi olacağı söylenmiyor. Mars karşıt konumlarının uzaklığı yıldan yıla çok değişir; 2027 uzaklığı doğrulanamadığı halde izleyiciye bu boşluk belirtilmiyor.",
+      "fix": "Add after the Mars line: \"Not every Mars opposition is equally close, and we have not confirmed this one's distance, so we will not call it a special one.\""
+    },
+    {
+      "severity": "minor",
+      "quote": "And check the weather odds before you book, because clouds do not read calendars.",
+      "problem": "İzleyiciyi tutulmaya seyahate yönlendiriyor ama göz güvenliği uyarısı yok; sorumlu bir bilim kanalında bulunmalı.",
+      "fix": "Add: \"And use proper eclipse glasses for every partial phase. Only totality itself is safe to look at without them.\""
+    },
+    {
+      "severity": "minor",
+      "quote": "Several others on next year's space calendar are not, and here is which is which.",
+      "problem": "Bilginin hangi tarihe ait olduğu söylenmiyor. Roman (1 Ocak), yakıt testi (6 Ocak) ve BepiColombo güncellemesi günler içinde eskiyebilir; 'next year' da yayın Ocak'a kalırsa yanlış olur.",
+      "fix": "Use \"the 2027 space calendar\" and add to the label paragraph: \"Everything here is as of December thirtieth, 2026.\" Put the same date on screen."
+    },
+    {
+      "severity": "minor",
+      "quote": "Europe's planet hunter, Plato, is planned for April, but treat that as earliest, may slip. [S30][S6]",
+      "problem": "ESA sayfası 'planned for April' diyor; 'earliest' ifadesi Planetary Society'den geliyor. Etiketin neden daha zayıf olduğu açıklanmadığı için keyfi görünüyor.",
+      "fix": "\"ESA's mission page plans Plato's launch for April. The Planetary Society lists April as the earliest, so we label it earliest, may slip.\""
+    }
+  ]
+}

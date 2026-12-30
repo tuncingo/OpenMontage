@@ -1,0 +1,85 @@
+{
+  "score": 6.5,
+  "verdict": "revise",
+  "summary": "Açılış kancası ve üç kesinlik etiketi güçlü, ama 30-60 saniye bir kural anlatımına dönüşüyor, ardından en zayıf madde (Roman) geliyor ve orta bölüm basın bülteni ayrıntılarıyla ağırlaşıyor. İkinci kanca, sadeleştirme ve görüntüsü olmayan maddeler için görsel plan gerekli.",
+  "issues": [
+    {
+      "severity": "major",
+      "quote": "So every item today gets one of three labels. A fixed date is set by orbital mechanics. An official target is a date or period an agency has announced, and it can still change. Earliest, may slip, means no sooner than that, or simply no firm day. The first label covers the sky, not the weather.",
+      "problem": "Yaklaşık 45-65. saniyelere denk gelen ikinci kanca penceresi etiket sözlüğüne harcanıyor. Yeni bir bahis ya da yeni bir görsel ipucu yok. Sürprizler (yaklaşık 20-45 sn) arka arkaya söylenip bitiyor, ardından tempo sert biçimde düşüyor. İlk ciddi kopma burada.",
+      "fix": "Cut the legend to two short sentences and show it as three on-screen stamps: \"Three stamps today. Fixed: the sky decides. Target: an agency decides. May slip: nobody has decided yet.\" Then add a re-hook with a new visual inside 30-60 s, e.g. the asteroid beside the Moon's orbit: \"Only one of these comes with a timing error of under one second, and it is a rock half a mile wide.\""
+    },
+    {
+      "severity": "major",
+      "quote": "We start with a date that is almost here.\n\n[EVIDENCE: Roman science start]\n\nNASA's Nancy Grace Roman Space Telescope is expected to begin full science operations by January first. [S14] Label: official target.",
+      "problem": "Tutulma, Artemis ve asteroit vaadinden sonra en sakin madde geliyor: bir teleskobun bilime başlama tarihi. İzleyici 'Label: official target' cümlesinde çıkar. Video 1 Ocak'tan sonra yayımlanırsa madde ayrıca eskimiş olur.",
+      "fix": "Open the item with the payoff, not the administrative date: \"A new NASA telescope is about to start hunting planets, and it is expected to find them by the thousand.\" Then give the date and stamp. Keep the whole block under 60 words and word it so it still works if the episode goes out after January first."
+    },
+    {
+      "severity": "major",
+      "quote": "A software glitch cut one engine burn short, leaving one orbit that takes seventy-five hours instead of fifty-eight. [S13] Later, data suggested a sunshield had come loose. Further analysis says it is still attached, the spacecraft is safe, and an update is due by mid-January.",
+      "problem": "2027 takvimi vaat edilirken 2026'da yaşanmış arıza geçmişi anlatılıyor. 75/58 saat rakamlarının sonucu söylenmiyor, Nisan tarihinin etkilenip etkilenmediği de cevapsız kalıyor. Uzman olmayan izleyici burada kopar.",
+      "fix": "Compress to: \"Arrival was bumpy: one engine burn cut out early, and a sunshield scare followed. The spacecraft is safe, ESA still says April, and an update is due by mid-January.\" Drop the hour figures. Add one sentence on what BepiColombo will find out at Mercury (only if sourced) so April matters to the viewer."
+    },
+    {
+      "severity": "major",
+      "quote": "On December twenty-eighth, a partial stack of the Space Launch System rocket reached the pad for a fueling test of redesigned hydrogen connectors. [S19] NASA's coverage of that test is set for January sixth, subject to change. [S20]",
+      "problem": "Basın bülteni dili ('partial stack', 'redesigned hydrogen connectors', 'coverage ... subject to change'). İkinci kanca olması gereken Artemis bölümü soyadı listesi, Mart açıklaması ve yayın saatiyle sönüyor. Neden önemli olduğu söylenmiyor.",
+      "fix": "Replace with plain stakes: \"Two days ago, part of the rocket rolled to the pad. Early in January, engineers plan to fill it with fuel, to see whether redesigned hydrogen seals hold.\" Check that \"connectors\" versus \"seals\" matches S19 and keep the source's term if not. Delete the coverage sentence and \"In March, NASA said mid twenty twenty-seven\", and move the crew names to an on-screen card, saying only \"Four astronauts, one of them European.\""
+    },
+    {
+      "severity": "major",
+      "quote": "Its arrival is an official target, but read it carefully. An early October NASA release said August. [S34] A later NASA page says only 2027, and the European Space Agency says summer. [S16][S15] So we will say summer.",
+      "problem": "Araştırma masasının iç notu anlatıma girmiş. Hangi sayfanın ne dediği izleyiciyi ilgilendirmiyor. Öte yandan MMX'in ve ESCAPADE'in ne yapacağı hiç söylenmiyor, bu yüzden son üçte birde tutunacak merak kalmıyor.",
+      "fix": "Say: \"Japan's MMX probe is bound for Phobos, a small moon of Mars, to grab a piece of it and bring it home. Arrival is targeted for summer; even NASA's own pages no longer name a month.\" Verify the sample-return wording against S16 before using it, and add one sourced line on what ESCAPADE studies at Mars."
+    },
+    {
+      "severity": "major",
+      "quote": "On August seventh, at about three oh nine in the morning Eastern time, an asteroid called nineteen ninety-nine A N ten makes its pass. [S4]",
+      "problem": "Araştırmaya göre bu madde için hiç hareketli malzeme yok. Artemis III ve MMX de yetersiz. Metin görsele neyin taşıyacağını vermiyor. Yaklaşık bir dakika boyunca 6 saniyede bir görüntü değişimi ve taze bir görsel türü sağlanamaz. Tutulma yolu, karşıt konum ve alçak yörünge kenetlenmesi de adım adım kurulacak tek diyagramlara uygun.",
+      "fix": "Write narration that a single progressive diagram can follow for each mechanism: AN10 (Earth, then the Moon's orbit, then the rock's path, then size against a skyline); Artemis III (launch, low orbit, dock, return, then the later landing greyed out); opposition (Sun, Earth, planet lining up). Plan these as our own labelled 3D or diagram scenes, and intercut size and Earth-analogue shots."
+    },
+    {
+      "severity": "major",
+      "quote": "How big is it? The European Space Agency has quoted about half a mile. [S5] Its database gives a wider range, roughly two thousand to forty-six hundred feet, because the estimate depends on an assumption about how reflective the rock is. [S4]",
+      "problem": "Boyut sorusu güzel bir merak açıyor, ama cevap aralık ve yöntem açıklamasıyla dağılıyor. İnsan ölçeğinde karşılaştırma yok. TTS için uzun ve sayı yüklü.",
+      "fix": "\"How big is it? Roughly half a mile across. That is nearly two Empire State Buildings, end to end. It could be smaller or larger, depending on how shiny the rock is.\" Put the full range on screen."
+    },
+    {
+      "severity": "major",
+      "quote": "Europe's Hera mission aims to release its first small satellite at an asteroid on January sixteenth, and the second about two weeks later. [S18] Official target, with hundreds of boulders to worry about. [S18]",
+      "problem": "Sondaki hızlı tur bağlamsız bir liste. Hangi asteroit olduğu, kayaların neden sorun olduğu, Plato'da Nisan'ın fırlatma olduğu söylenmiyor. Eylülden sonra Ocak'a dönülüyor. Video sonuna doğru izleyici burada çıkar.",
+      "fix": "Open with a curiosity line: \"Last, the dates to hold loosely, and one that is only two weeks away.\" Say Hera is at the asteroid whose moon NASA deliberately hit, if a listed source supports it, and that loose boulders could damage the small satellites. Say \"Plato is planned to launch in April\" and \"a Starship test of passing fuel from one tank in orbit to another\". Order the group from firmest to loosest."
+    },
+    {
+      "severity": "minor",
+      "quote": "Label for both: fixed date.",
+      "problem": "'Label: ...' kalıbı yaklaşık sekiz kez tekrarlanıyor. TTS'te form okur gibi duyuluyor.",
+      "fix": "Keep the three stamps on screen every time, but vary the spoken form: \"Both are fixed.\" / \"That one is a target.\" / \"Hold this one loosely.\""
+    },
+    {
+      "severity": "minor",
+      "quote": "The path of totality crosses parts of Spain, Morocco, Algeria, Tunisia, Libya, Egypt, Sudan, Saudi Arabia, Yemen and Somalia.",
+      "problem": "On ülkelik liste sesli okunduğunda ilgi düşürüyor. Ardından 'ABD'de tam tutulma yok' bilgisi de yineleniyor.",
+      "fix": "\"The shadow sweeps from Spain across North Africa, over Arabia, to Somalia.\" Show the country names as the path draws on the map. Shorten the US paragraph to start at \"From the United States, you would have to travel.\""
+    },
+    {
+      "severity": "minor",
+      "quote": "Roman looks far out. In February, two of our neighbors come to us, or at least closer.",
+      "problem": "Zorlama ve kararsız bir geçiş cümlesi. Açık soru da bırakmıyor.",
+      "fix": "\"Roman needs a telescope's eyes. In February, you only need your own. But for what?\""
+    },
+    {
+      "severity": "minor",
+      "quote": "with an uncertainty in the timing of under one second. [S4]",
+      "problem": "Uzman olmayan izleyici için ağır ve kulağa bürokratik geliyor.",
+      "fix": "\"We know the moment to within one second.\""
+    },
+    {
+      "severity": "minor",
+      "quote": "So here is your 2027. The sky's dates you can plan around. The machines' dates you should check again. Which one on this list do you expect to move first? Tell us in the comments, and subscribe to see how the calendar holds up.",
+      "problem": "Kapanış iyi ama kısa bir geri dönüş yok, açılıştaki tutulma imgesine bağlanmıyor. İki ayrı çağrı da üst üste biniyor.",
+      "fix": "\"So here is your 2027. The sky will keep its dates. The machines may not. On August second, the Moon will arrive on time. Which date on this list do you think moves first?\""
+    }
+  ]
+}
