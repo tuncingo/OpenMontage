@@ -1,0 +1,72 @@
+{
+  "score": 7.5,
+  "verdict": "revise",
+  "summary": "Tarih, sayı ve görev bilgileri açılan kaynaklarla büyük ölçüde uyuşuyor; S66 dürbün ifadesi bültende aynen var ve gözlük uyarısı doğru. Yayından önce Şubat ay tutulmasının ABD batısındaki görünürlüğü ile 'Target / May slip' damga tanımındaki iç çelişki düzeltilmeli.",
+  "claims": {
+    "verified": 57,
+    "disputed": 2,
+    "unsupported": 2
+  },
+  "issues": [
+    {
+      "severity": "major",
+      "quote": "Two weeks later, a very faint lunar eclipse can be seen across the Americas. [S1]",
+      "problem": "ABD izleyicisi için yanıltıcı. S1 yalnızca kaba bir bölge listesi veriyor ('Americas'). Yarı gölge evresi 21 Şubat 01:13 UTC'de, yani 20 Şubat 17:13 PST'de bitiyor (https://en.wikipedia.org/wiki/February_2027_lunar_eclipse; Ay Amerika'da tutulma sırasında doğuyor). Kendi çıkarımım: Pasifik kıyısında dolunay gün batımı civarında, yaklaşık 17:30 sonrasında doğacağı için tutulma büyük olasılıkla hiç görülmeyecek. Yerel ay doğuşu tablosuyla doğrulayamadım (timeanddate engelli). Ayrıca 'very faint' ifadesinin kaynağı yok.",
+      "fix": "Replace with: 'Two weeks later, on February twentieth, comes a penumbral lunar eclipse, a subtle shading that is hard to notice. In the eastern United States, the Moon rises with it already under way. Far western viewers will likely miss it.' Add the contact-time source to the list."
+    },
+    {
+      "severity": "major",
+      "quote": "Target means an agency has named a time, and it can still change. May slip means there is no firm day, or only an earliest one.",
+      "problem": "Tanımlar çakışıyor ve metinle çelişiyor. Artemis III ('there is no launch day yet'), BepiColombo (Nisan), MMX (yaz) ve Tianwen-2 (2027 sonu) için kesin gün yok, ama hepsine 'Target' deniyor. Tanıma göre hepsi 'May slip' olmalı. 'Agency' ifadesi şirket tarihlerini de (Haven-1, Starship) dışarıda bırakıyor. Aynı tanım açılış tablosundaki damgalara da geçiyor.",
+      "fix": "Use: 'Target means an agency or company is aiming for a date or season, and it can still change. May slip means the date is only the earliest possible, or barely pinned down at all.' Then keep Artemis III as 'a loose target', and update the visual note rows 0:55-1:06 to match."
+    },
+    {
+      "severity": "minor",
+      "quote": "the Moon will hide the Sun for more than six minutes. [S3]",
+      "problem": "6 dk 22 sn yalnızca yol üzerindeki en uzun noktada (Luksor yakını). Cümle tüm şeritte bu süre varmış gibi okunuyor; açılış görsel notunun ilk satırında da aynı cümle var.",
+      "fix": "'...the Moon will hide the Sun, for more than six minutes at the best spot.'"
+    },
+    {
+      "severity": "minor",
+      "quote": "six minutes and twenty-two seconds, by the Planetary Society's figure. [S3]",
+      "problem": "S3 6 dk 22 sn diyor, ancak Planetary Society'nin daha yeni 2027 takvimi (S6) 'up to 6 min 23 s' yazıyor. Atıf izleyiciye tek bir Planetary Society rakamı varmış izlenimi veriyor.",
+      "fix": "Say 'about six minutes and twenty-two seconds' and drop 'by the Planetary Society's figure'; keep the S3 citation."
+    },
+    {
+      "severity": "minor",
+      "quote": "for those minutes the Moon stands exactly where the Sun was.",
+      "problem": "Kesin ifade yanlış bir imge veriyor: Güneş bir yere gitmiyor, Ay onun önünde duruyor.",
+      "fix": "'...and for those minutes the Moon sits squarely in front of the Sun.'"
+    },
+    {
+      "severity": "minor",
+      "quote": "And use proper eclipse glasses for every partial phase.",
+      "problem": "Bilgi doğru ama kaynaksız. NASA güvenlik sayfası bunu doğruluyor: kısmi ve halkalı tutulmada her an, tam tutulmada tam evre dışında koruma gerekir. 6 Şubat halkalı tutulması için de geçerli.",
+      "fix": "Add source https://science.nasa.gov/eclipses/safety/ and cite it. Optionally say 'certified eclipse glasses whenever any bright part of the Sun is showing.'"
+    },
+    {
+      "severity": "minor",
+      "quote": "We have not confirmed the distance for this one, so we will not call it special.",
+      "problem": "Yanlış değil, ama araştırma notu dili ve doğrulanabilir bir bilgiyi eksik bırakıyor. ALPO'ya göre Şubat 2027 karşıtlığı günötesi (aphelic) türünden, yaklaşık 101,4 milyon km ile uzak olanlardan (https://alpo-astronomy.org/jbeish/2027_MARS.htm; arama özetiyle görüldü).",
+      "fix": "After opening the ALPO page, say: 'And this one is on the distant side, about sixty-three million miles away, so do not expect a record show.' Otherwise cut the sentence."
+    },
+    {
+      "severity": "minor",
+      "quote": "Stamp it a target, for 2027, and one of the looser ones. [S9] ... And whether both landers will be ready is an open question.",
+      "problem": "S9 'daha gevşek hedef' değerlendirmesini desteklemiyor. İki iniş aracının hazır olacağına dair soru da kaynaksız. S11 yalnızca 'one or both providers' diyor.",
+      "fix": "Move the [S9] marker to the 2027 year only and add: 'NASA's own March plan spoke of testing with one or both landers.' [S11]"
+    },
+    {
+      "severity": "minor",
+      "quote": "In March 2026, NASA targeted early 2028 for the first Artemis landing. [S11]",
+      "problem": "Geçmiş zaman hedefin sonradan değiştiği izlenimini veriyor. 22 Aralık tarihli NASA duyurusu (S20) Artemis IV inişini hâlâ 2028'de gösteriyor.",
+      "fix": "'NASA is still pointing to 2028 for the first Artemis landing.' [S11][S20]"
+    },
+    {
+      "severity": "minor",
+      "quote": "REAL (ARTIFICIAL ECLIPSE, PROBA-3, 2026)",
+      "problem": "Açılış görsel notu, 0:50-0:55: S41 klibi 12 Ağustos 2026 'çifte tutulma'sı; yapay tutulma sürerken Ay da görüş alanından geçiyor. Yalnızca 'artificial eclipse' etiketi eksik; izleyici görülen Ay'ı yapay diskle karıştırabilir.",
+      "fix": "Label it 'REAL: PROBA-3 ARTIFICIAL ECLIPSE, WITH THE MOON CROSSING, 12 AUG 2026'."
+    }
+  ]
+}

@@ -238,9 +238,224 @@
           ]
         }
       ]
+    },
+    {
+      "round": 2,
+      "avg": 7.27,
+      "min": 6.8,
+      "critical": 0,
+      "decision": "needs_human",
+      "reviews": [
+        {
+          "role": "dogrulayici",
+          "name": "Doğrulayıcı",
+          "score": 7.5,
+          "verdict": "revise",
+          "summary": "Tarih, sayı ve görev bilgileri açılan kaynaklarla büyük ölçüde uyuşuyor; S66 dürbün ifadesi bültende aynen var ve gözlük uyarısı doğru. Yayından önce Şubat ay tutulmasının ABD batısındaki görünürlüğü ile 'Target / May slip' damga tanımındaki iç çelişki düzeltilmeli.",
+          "claims": {
+            "verified": 57,
+            "disputed": 2,
+            "unsupported": 2
+          },
+          "issues": [
+            {
+              "severity": "major",
+              "quote": "Two weeks later, a very faint lunar eclipse can be seen across the Americas. [S1]",
+              "problem": "ABD izleyicisi için yanıltıcı. S1 yalnızca kaba bir bölge listesi veriyor ('Americas'). Yarı gölge evresi 21 Şubat 01:13 UTC'de, yani 20 Şubat 17:13 PST'de bitiyor (https://en.wikipedia.org/wiki/February_2027_lunar_eclipse; Ay Amerika'da tutulma sırasında doğuyor). Kendi çıkarımım: Pasifik kıyısında dolunay gün batımı civarında, yaklaşık 17:30 sonrasında doğacağı için tutulma büyük olasılıkla hiç görülmeyecek. Yerel ay doğuşu tablosuyla doğrulayamadım (timeanddate engelli). Ayrıca 'very faint' ifadesinin kaynağı yok.",
+              "fix": "Replace with: 'Two weeks later, on February twentieth, comes a penumbral lunar eclipse, a subtle shading that is hard to notice. In the eastern United States, the Moon rises with it already under way. Far western viewers will likely miss it.' Add the contact-time source to the list."
+            },
+            {
+              "severity": "major",
+              "quote": "Target means an agency has named a time, and it can still change. May slip means there is no firm day, or only an earliest one.",
+              "problem": "Tanımlar çakışıyor ve metinle çelişiyor. Artemis III ('there is no launch day yet'), BepiColombo (Nisan), MMX (yaz) ve Tianwen-2 (2027 sonu) için kesin gün yok, ama hepsine 'Target' deniyor. Tanıma göre hepsi 'May slip' olmalı. 'Agency' ifadesi şirket tarihlerini de (Haven-1, Starship) dışarıda bırakıyor. Aynı tanım açılış tablosundaki damgalara da geçiyor.",
+              "fix": "Use: 'Target means an agency or company is aiming for a date or season, and it can still change. May slip means the date is only the earliest possible, or barely pinned down at all.' Then keep Artemis III as 'a loose target', and update the visual note rows 0:55-1:06 to match."
+            },
+            {
+              "severity": "minor",
+              "quote": "the Moon will hide the Sun for more than six minutes. [S3]",
+              "problem": "6 dk 22 sn yalnızca yol üzerindeki en uzun noktada (Luksor yakını). Cümle tüm şeritte bu süre varmış gibi okunuyor; açılış görsel notunun ilk satırında da aynı cümle var.",
+              "fix": "'...the Moon will hide the Sun, for more than six minutes at the best spot.'"
+            },
+            {
+              "severity": "minor",
+              "quote": "six minutes and twenty-two seconds, by the Planetary Society's figure. [S3]",
+              "problem": "S3 6 dk 22 sn diyor, ancak Planetary Society'nin daha yeni 2027 takvimi (S6) 'up to 6 min 23 s' yazıyor. Atıf izleyiciye tek bir Planetary Society rakamı varmış izlenimi veriyor.",
+              "fix": "Say 'about six minutes and twenty-two seconds' and drop 'by the Planetary Society's figure'; keep the S3 citation."
+            },
+            {
+              "severity": "minor",
+              "quote": "for those minutes the Moon stands exactly where the Sun was.",
+              "problem": "Kesin ifade yanlış bir imge veriyor: Güneş bir yere gitmiyor, Ay onun önünde duruyor.",
+              "fix": "'...and for those minutes the Moon sits squarely in front of the Sun.'"
+            },
+            {
+              "severity": "minor",
+              "quote": "And use proper eclipse glasses for every partial phase.",
+              "problem": "Bilgi doğru ama kaynaksız. NASA güvenlik sayfası bunu doğruluyor: kısmi ve halkalı tutulmada her an, tam tutulmada tam evre dışında koruma gerekir. 6 Şubat halkalı tutulması için de geçerli.",
+              "fix": "Add source https://science.nasa.gov/eclipses/safety/ and cite it. Optionally say 'certified eclipse glasses whenever any bright part of the Sun is showing.'"
+            },
+            {
+              "severity": "minor",
+              "quote": "We have not confirmed the distance for this one, so we will not call it special.",
+              "problem": "Yanlış değil, ama araştırma notu dili ve doğrulanabilir bir bilgiyi eksik bırakıyor. ALPO'ya göre Şubat 2027 karşıtlığı günötesi (aphelic) türünden, yaklaşık 101,4 milyon km ile uzak olanlardan (https://alpo-astronomy.org/jbeish/2027_MARS.htm; arama özetiyle görüldü).",
+              "fix": "After opening the ALPO page, say: 'And this one is on the distant side, about sixty-three million miles away, so do not expect a record show.' Otherwise cut the sentence."
+            },
+            {
+              "severity": "minor",
+              "quote": "Stamp it a target, for 2027, and one of the looser ones. [S9] ... And whether both landers will be ready is an open question.",
+              "problem": "S9 'daha gevşek hedef' değerlendirmesini desteklemiyor. İki iniş aracının hazır olacağına dair soru da kaynaksız. S11 yalnızca 'one or both providers' diyor.",
+              "fix": "Move the [S9] marker to the 2027 year only and add: 'NASA's own March plan spoke of testing with one or both landers.' [S11]"
+            },
+            {
+              "severity": "minor",
+              "quote": "In March 2026, NASA targeted early 2028 for the first Artemis landing. [S11]",
+              "problem": "Geçmiş zaman hedefin sonradan değiştiği izlenimini veriyor. 22 Aralık tarihli NASA duyurusu (S20) Artemis IV inişini hâlâ 2028'de gösteriyor.",
+              "fix": "'NASA is still pointing to 2028 for the first Artemis landing.' [S11][S20]"
+            },
+            {
+              "severity": "minor",
+              "quote": "REAL (ARTIFICIAL ECLIPSE, PROBA-3, 2026)",
+              "problem": "Açılış görsel notu, 0:50-0:55: S41 klibi 12 Ağustos 2026 'çifte tutulma'sı; yapay tutulma sürerken Ay da görüş alanından geçiyor. Yalnızca 'artificial eclipse' etiketi eksik; izleyici görülen Ay'ı yapay diskle karıştırabilir.",
+              "fix": "Label it 'REAL: PROBA-3 ARTIFICIAL ECLIPSE, WITH THE MOON CROSSING, 12 AUG 2026'."
+            }
+          ]
+        },
+        {
+          "role": "supheci",
+          "name": "Şüpheci Hakem",
+          "score": 7.5,
+          "verdict": "revise",
+          "summary": "Dürüst, ölçülü ve abartısız bir metin; belirsizlikler çoğunlukla açıkça söyleniyor. Ancak üç damganın tanımı kendi içinde çelişiyor (Artemis III tanıma göre 'may slip' olmalı) ve dürbün iddiası araştırma notlarında bulunmayan, yazarın açamadığı bir kaynağa dayanıyor.",
+          "issues": [
+            {
+              "severity": "major",
+              "quote": "May slip means there is no firm day, or only an earliest one.",
+              "problem": "Bölümün ana kanıt ölçeği kendi tanımıyla çelişiyor. Artemis III için 'there is no launch day yet' deniyor, yani tanıma göre 'may slip' olmalı; ama 'Stamp it a target' deniyor. BepiColombo (Nisan) ve MMX (yaz) için de kesin gün yok, onlar da 'target'. İzleyici hangi tarihin ne kadar sağlam olduğunu bu ölçekle ayıramaz.",
+              "fix": "Redefine the stamps so they do not overlap: \"Target means an agency has named a time, even if only a month or a year, and it can still change. May slip means the date is only an earliest one, or just a possibility.\" Then keep Artemis III as \"a target, for 2027, and one of the looser ones\". Alternatively keep the definition and stamp Artemis III \"may slip\"."
+            },
+            {
+              "severity": "major",
+              "quote": "But the European Space Agency has called it an easy target for binoculars. [S66]",
+              "problem": "S66 araştırma notlarında yok; revizyon notuna göre yazar kaynağı açamamış. Araştırma dosyası açılmamış kaynağın metne girmesini yasaklıyor ve dürbün iddiasını 'Not verified - do not use' listesinde tutuyor. ESA'ya atfedilen bir ifade doğrulanmadan yayımlanamaz. (Ben de kaynağı açamadım; iddianın yanlış olduğunu söylemiyorum.)",
+              "fix": "Open S66, confirm the wording and that it refers to the August 2027 pass, and add it to research.md. If that cannot be done, replace with: \"At its brightest it is listed at magnitude seven point six, a little too faint for your eyes alone. [S4]\" and drop S66."
+            },
+            {
+              "severity": "minor",
+              "quote": "It could be smaller or larger, depending on how shiny the rock is. [S4]",
+              "problem": "Belirsizliğin büyüklüğü söylenmiyor. Kaynak 600-1.400 m veriyor; 800 m bu aralığın alt tarafında. 'Yarım mil' olduğundan daha kesin duyuluyor.",
+              "fix": "\"That is an estimate from its brightness. The real size could be anywhere from about four tenths to nine tenths of a mile. [S4]\""
+            },
+            {
+              "severity": "minor",
+              "quote": "The main science phase is still set to begin in April. [S13] That is a target.",
+              "problem": "Açık soru söylenmiyor: kalkanın hâlâ bağlı olmasının Nisan başlangıcını etkileyip etkilemeyeceği bilinmiyor. Hemen sonraki 'That is a question about a robot' cümlesi de sorulmamış bir soruya gönderme yapıyor.",
+              "fix": "\"ESA still lists April for the main science phase. [S13] That is a target. Whether the sunshield will affect it is the open question, and another update is due by mid-January. [S13]\""
+            },
+            {
+              "severity": "minor",
+              "quote": "They circle Earth for about two weeks, practicing with the landers meant to carry later crews down to the Moon. [S9]",
+              "problem": "İki haftanın tamamı iniş araçlarıyla geçecekmiş izlenimi veriyor. Araştırmadaki kenetlenme süreleri çok daha kısa (yaklaşık iki saat ile bir gün arasında, kaynaklar çelişkili).",
+              "fix": "\"They circle Earth for about two weeks. During that time, they practice docking with landers of the kind meant to carry later crews down to the Moon. [S9]\""
+            },
+            {
+              "severity": "minor",
+              "quote": "It is due to arrive in the summer of 2027. [S15]",
+              "problem": "Kaynaklar arasındaki fark gizleniyor: NASA 8 Ekim'de 'Ağustos' demiş, sonraki sayfasında yalnızca '2027' yazıyor. Tarihlerin sağlamlığını konu alan bir bölümde bu bilgi önemli.",
+              "fix": "\"ESA says it should arrive in the summer of 2027. [S15] NASA's latest page says only 2027. [S16]\" Restore S16 to the source list."
+            },
+            {
+              "severity": "minor",
+              "quote": "The same goes for a private space station called Haven-1, and a possible Starship test of moving fuel from one tank to another in orbit. [S6]",
+              "problem": "'The same goes', bu ikisinin de Plato gibi Nisan ya da 'en erken' tarihli olduğunu düşündürüyor. Kaynak Haven-1 için ay vermiyor, Starship testi içinse yalnızca 'possibly' diyor.",
+              "fix": "\"Two more get the same stamp, with no month at all: a private space station called Haven-1, and a possible Starship test of moving fuel between ships in orbit. [S6]\""
+            },
+            {
+              "severity": "minor",
+              "quote": "NASA said it expected full science operations to begin by January first, 2027. [S14] That was a target.",
+              "problem": "Video 1 Ocak sonrasında yayımlanacak; izleyici hedefin tutup tutmadığını bilemiyor ve geçmiş zaman belirsizlik yaratıyor.",
+              "fix": "Check NASA's status just before publishing, or say: \"That was the target when we wrote this on December thirtieth. We had not yet seen NASA confirm it.\""
+            }
+          ]
+        },
+        {
+          "role": "hikaye",
+          "name": "Hikâye Editörü",
+          "score": 6.8,
+          "verdict": "revise",
+          "summary": "İlk 50 saniye güçlü ve ikinci kanca yerinde, ancak 50-80. saniyedeki damga açıklaması ile sonuçsuz kalan Roman bölümü ilk iki dakikada ciddi izleyici kaybı riski yaratıyor. Tekrarlanan \"target\" ve \"doğrulayamadık\" kalıpları, zayıf sona doğru sıralama ve ilk karenin karanlık kalma riski de düzeltilmeli.",
+          "issues": [
+            {
+              "severity": "major",
+              "quote": "So watch for three stamps. Fixed means the sky decides. Target means an agency has named a time, and it can still change. May slip means there is no firm day, or only an earliest one. Targets are not all equal.",
+              "problem": "En olası ilk kopma noktası burası. İki güçlü kancadan sonra 0:50-1:19 arasında yaklaşık 30 saniye kural anlatılıyor; yeni bir olay, merak sorusu ya da gerçek görüntü yok. 'Targets are not all equal' henüz hiçbir örnek görülmeden soyut kalıyor.",
+              "fix": "Cut the legend to about 10 seconds, for example: \"So each date gets a stamp. Fixed: the sky decides. Target: an agency hopes. May slip: nobody will promise a day.\" Move the 'Targets are not all equal' idea to the Lucy segment, where it has an example. Move the 'as of December thirtieth' line to an on-screen tag or to the close. End the legend with a forward pull to the first item."
+            },
+            {
+              "severity": "major",
+              "quote": "NASA said it expected full science operations to begin by January first, 2027. [S14] That was a target.",
+              "problem": "Video 1 Ocak'tan sonra yayınlanacak; izleyici 'başladı mı?' diye soruyor ve cevap alamıyor. Takvim videosunun ilk maddesi sonuçsuz ve geçmiş bir tarihle, düşük enerjiyle bitiyor (yaklaşık 1:40-1:48). Ayrıca bölüm sonunda bir sonraki bölüme açık soru yok.",
+              "fix": "Check Roman's status on the publish day and state it. If that is not possible, drop the January line and end on the payoff plus a bridge, for example: \"Roman will hunt where your eyes cannot. In February, though, two planets come out for you.\" Alternatively open the body with the February oppositions and mention Roman in one later sentence."
+            },
+            {
+              "severity": "major",
+              "quote": "On August second, 2027, the Moon will hide the Sun for more than six minutes.",
+              "problem": "Açılış görsel notunda ilk kare korona ve Güneş kenarı olarak 'parlak' tanımlanmış. Tam tutulma karesi büyük oranda siyah gökyüzü ve siyah disktir; uzun videoda ilk kare ortalama luma 52 eşiğinin altında kalma ve telefonda karanlık görünme riski yüksek.",
+              "fix": "Make frame 0 a large bright picture: a sunlit Earth filling the frame with the Moon's shadow already moving over North Africa, or a huge bright solar crescent that closes into totality within 2 to 3 seconds. Add this to acilis_gorsel_notu.md and measure frame 0 luma before the full render."
+            },
+            {
+              "severity": "major",
+              "quote": "Other dates for 2027 are far less certain. NASA's crewed Artemis mission planned for that year is not going to the Moon.",
+              "problem": "Cümleler güçlü, ama görsel planda 0:00-1:19 arasının neredeyse tamamı kendi basit 3B/illüstrasyon sahneleri (takvim halkası, sade kapsül, sade araç, damgalar, bölünmüş ekran). Tek gerçek görüntü 5 saniyelik Proba-3. Pürüzsüz, oyuncak görünümlü ve aynı türde ardışık sahneler, ilk dakikalarda gerçek ve keskin görüntü beklentisini karşılamıyor. 0:19-0:29 aynı sahnede 10 saniye kalıyor.",
+              "fix": "Break up the CGI run with real or high-detail NASA material: the 28 December 2026 SLS rollout photos for the Artemis re-hook (labelled REAL PHOTO, with a push-in), Artemis II launch footage labelled 'ARTEMIS II, APRIL 2026', textured Blue Marble Earth and LRO Moon maps inside the 3D scenes, and colourful NASA interstitials under the stamp sentences (following an anchor frame in the first 50 seconds). Add a clear cut or new element at about 0:23 so no shot holds longer than 6 seconds."
+            },
+            {
+              "severity": "major",
+              "quote": "That is a target too, not a promise.",
+              "problem": "'Target' yargısı neredeyse her bölümün sonunda aynı kalıpla söyleniyor: 'That was a target', 'That is a target', 'Stamp it a target', 'These are targets', 'All of these are targets'. Ritim tekdüzeleşiyor, bölümler kapanmış hissi veriyor ve izleyici orada ayrılıyor.",
+              "fix": "Let the on-screen stamp carry the label and say it aloud only where it adds information (Artemis III loose, Lucy firm, Plato may slip). Replace the other closing labels with a consequence or an open question that the next segment answers."
+            },
+            {
+              "severity": "major",
+              "quote": "We could not confirm how much of the Sun will be covered there, so do not plan around it.",
+              "problem": "Araştırma notu dili üç kez tekrar ediyor (Mars mesafesi, Maine, asteroit görünürlüğü). Her biri merak açıp 'bilmiyoruz' diye kapatıyor; tutulma bölümünün doruk anında enerji düşüyor.",
+              "fix": "Delete the Mars distance sentences ('And not every Mars opposition... call it special'). For Maine say only: \"At home, NASA names just northern Maine, and only for a partial eclipse.\" Keep a single caveat for the asteroid: \"Check a sky chart in early August.\""
+            },
+            {
+              "severity": "major",
+              "quote": "Last, a quick round, from the firmer dates to the looser ones.",
+              "problem": "Videonun sonu en zayıf ve en yabancı adlarla dolu maddelere (Hera, Tianwen-2, Plato, Haven-1) bırakılmış; üstelik giderek belirsizleşeceği baştan ilan ediliyor. İzleyici burada videodan çıkar.",
+              "fix": "Cut the round to about 30 seconds and give it a stake, for example: \"Three dates that nobody will promise.\" Drop Tianwen-2 or Haven-1, keep one vivid image per item (boulders around the Hera CubeSats), and place the round before the August eclipse or asteroid so the video ends on its strongest material."
+            },
+            {
+              "severity": "minor",
+              "quote": "That is a question about a robot. The next one has people on board.",
+              "problem": "Önceki cümlede soru yok ('Another update is due... so watch that one'); geçiş havada kalıyor.",
+              "fix": "\"That one carries only instruments. The next schedule carries four people.\""
+            },
+            {
+              "severity": "minor",
+              "quote": "We know the moment to within one second.",
+              "problem": "Hangi anın kastedildiği kulakta net değil; 'kesin tarih' karşıtlığı daha güçlü kurulabilir.",
+              "fix": "\"And we already know when, to within one second.\""
+            },
+            {
+              "severity": "minor",
+              "quote": "Late in December, part of the giant rocket reached the launch pad for a fueling test of redesigned hydrogen connectors. [S19] As of December thirtieth, that test was still ahead.",
+              "problem": "Teknik ayrıntı uzman olmayan izleyiciyi yoruyor; test 6 Ocak'ta olduğu için cümle çok kısa sürede eskiyor.",
+              "fix": "\"Part of the giant rocket is already at the pad, for a fueling test.\" Check the test result before publishing."
+            },
+            {
+              "severity": "minor",
+              "quote": "The flyby is planned for August eleventh, US Eastern time. [S12] Some calendars list the twelfth. [S6]",
+              "problem": "Takvim farkı ayrıntısı bilgi değeri katmadan tempoyu kesiyor.",
+              "fix": "Delete 'Some calendars list the twelfth' and put the note in the description."
+            }
+          ]
+        }
+      ]
     }
   ],
-  "round": 1,
-  "decision": "approved",
-  "avg": 7.5
+  "round": 2,
+  "decision": "needs_human",
+  "avg": 7.27
 }

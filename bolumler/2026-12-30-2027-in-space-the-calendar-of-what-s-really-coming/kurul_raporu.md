@@ -1,128 +1,113 @@
 # Kurul Raporu — 2027 in Space: the calendar of what's really coming (fixed dates vs. official targets vs. "may slip")
 
-**Durum:** ✅ ONAYLANDI — kurul yayına hazır buldu
+**Durum:** ⚠️ SENİN KARARIN GEREKİYOR — 2 turda eşik aşılamadı
 **Bölüm kodu:** `2026-12-30-2027-in-space-the-calendar-of-what-s-really-coming`
-**Taslak turu:** 1 · **Son ortalama:** 7.5/10
+**Taslak turu:** 2 · **Son ortalama:** 7.27/10
 
 ## Tur geçmişi
 | Tur | Ortalama | En düşük | Kritik sorun | Karar |
 |---|---|---|---|---|
 | 1 | 7.5 | 6.5 | 0 | approved |
+| 2 | 7.27 | 6.8 | 0 | needs_human |
 
 ## Son tur hakem notları
-### Doğrulayıcı — 9.0/10
-Tarihler, sayılar ve kesinlik etiketleri kontrol edilen kaynaklarla uyuşuyor; yanlış ya da kaynaksız bir iddia bulunmadı. Kalan sorunlar küçük ifade hassasiyetleri (BepiColombo yörüngesi, Roman kadansı, Queta boyutu, 1999 AN10'un dürbünle görülebilirliği, yayın tarihine bağlı ifadeler).
+### Doğrulayıcı — 7.5/10
+Tarih, sayı ve görev bilgileri açılan kaynaklarla büyük ölçüde uyuşuyor; S66 dürbün ifadesi bültende aynen var ve gözlük uyarısı doğru. Yayından önce Şubat ay tutulmasının ABD batısındaki görünürlüğü ile 'Target / May slip' damga tanımındaki iç çelişki düzeltilmeli.
 
-İddialar: 58 doğrulandı · 0 tartışmalı · 0 kaynaksız
-- **minor** — "A software glitch cut one engine burn short, leaving one orbit that takes seventy-five hours instead of fifty-eight. [S13]"
-  - Sorun: 'one orbit that takes' ifadesi yalnızca tek bir turun uzun sürdüğü izlenimini veriyor. ESA'ya göre araç, planlanan 58 saatlik yörünge yerine 75 saatlik bir yörüngeye girdi.
-  - Öneri: "A software glitch cut the orbit-insertion burn short, so it entered a seventy-five-hour orbit instead of the planned fifty-eight-hour one. [S13]"
-- **minor** — "One of its big surveys will return to six patches of sky toward the center of our galaxy every twelve minutes. [S39]"
-  - Sorun: 12 dakikalık tekrar sürekli değil; NASA sayfasına göre yalnızca ana gözlem mevsimlerinde (ilkbahar ve sonbaharda 72 günlük pencereler, toplam altı mevsim) geçerli. Cümle bunun yıl boyunca sürdüğü izlenimini veriyor.
-  - Öneri: "During its main observing seasons, one of its big surveys will return to six patches of sky toward the center of our galaxy every twelve minutes. [S39]"
-- **minor** — "along with its tiny moon Queta, less than two thirds of a mile across. [S38]"
-  - Sorun: NASA kaynağı 'probably less than 1 km (0.6 miles)' diyor ve bu parlaklıktan çıkarılmış bir tahmin. Senaryo 'probably' kaydını düşürüyor.
-  - Öneri: "along with its tiny moon Queta, probably well under a mile across. [S38]"
-- **minor** — "Do not expect to spot it with your eyes alone. It is expected to peak around magnitude seven point six, which is too faint for that. [S4] We have not confirmed how well it can be seen from the United States, so we will not promise you a view."
-  - Sorun: Eksik bilgi: ESA NEOCC'nin Temmuz 2025 bülteni 1999 AN10'un orta derecede ışık kirliliği olan yerlerden bile dürbünle kolay bir hedef olacağını söylüyor (https://neo.ssa.esa.int/documents/d/guest/newsletter-july-2025). Amerikalı izleyici için en yararlı bilgi bu. ABD'den görünürlük ise gerçekten doğrulanmış değil (EarthSky arama özeti Kuzey Amerika diyor, sayfa açılamadı).
-  - Öneri: "Your eyes alone will not do it, but the European Space Agency calls it an easy binocular target. [new ESA newsletter source] We have not confirmed the view from the United States, so check a current sky chart closer to the date." Add the newsletter URL to the source list.
-- **minor** — "If you want to stand inside the Moon's shadow, you will need to travel."
-  - Sorun: Teknik olarak kısmi tutulma görülen kuzey Maine de Ay'ın gölgesinin (yarı gölge) içinde. Kastedilen tam gölge.
-  - Öneri: "If you want to stand inside the Moon's full shadow, you will need to travel."
-- **minor** — "That encounter is planned for August eleventh. [S12]"
-  - Sorun: Tarih ABD Doğu saatine göre; Planetary Society takvimi 12 Ağustos ve 15 Eylül (Polymele) veriyor. Saat dilimi belirtilmezse izleyici çelişki sanabilir.
-  - Öneri: "That encounter is planned for August eleventh, U.S. Eastern time. [S12]" (or add an on-screen 'ET' tag to both Lucy dates).
-- **minor** — "A later NASA page says only 2027, and the European Space Agency says summer. [S16][S15] So we will say summer."
-  - Sorun: S15'teki ESA ifadesi doğru ('next summer'), ancak ESA'nın 'MMX from launch to Phobos' infografiği de varışı Ağustos 2027 olarak gösteriyor (https://www.esa.int/ESA_Multimedia/Images/2026/10/MMX_from_launch_to_Phobos). Ağustos, anlatıldığından daha güçlü destekli. 'summer' yanlış değil.
-  - Öneri: "A later NASA page says only 2027, while a European Space Agency timeline shows August. So we will say summer, with August as the month to watch." Add the ESA timeline URL to the source list.
-- **minor** — "We start with a date that is almost here."
-  - Sorun: Bugün (30 Aralık 2026) için doğru; 'next year's space calendar' da öyle. Video 1 Ocak 2027 veya sonrasında yayımlanırsa bu ifadeler ve Roman'ın 'is expected to begin by January first' cümlesi eskir.
-  - Öneri: If publishing on or after January 1: "We start with a date that has just arrived," replace "next year's space calendar" with "this year's space calendar", and check NASA's Roman blog before rendering the Roman line.
+İddialar: 57 doğrulandı · 2 tartışmalı · 2 kaynaksız
+- **major** — "Two weeks later, a very faint lunar eclipse can be seen across the Americas. [S1]"
+  - Sorun: ABD izleyicisi için yanıltıcı. S1 yalnızca kaba bir bölge listesi veriyor ('Americas'). Yarı gölge evresi 21 Şubat 01:13 UTC'de, yani 20 Şubat 17:13 PST'de bitiyor (https://en.wikipedia.org/wiki/February_2027_lunar_eclipse; Ay Amerika'da tutulma sırasında doğuyor). Kendi çıkarımım: Pasifik kıyısında dolunay gün batımı civarında, yaklaşık 17:30 sonrasında doğacağı için tutulma büyük olasılıkla hiç görülmeyecek. Yerel ay doğuşu tablosuyla doğrulayamadım (timeanddate engelli). Ayrıca 'very faint' ifadesinin kaynağı yok.
+  - Öneri: Replace with: 'Two weeks later, on February twentieth, comes a penumbral lunar eclipse, a subtle shading that is hard to notice. In the eastern United States, the Moon rises with it already under way. Far western viewers will likely miss it.' Add the contact-time source to the list.
+- **major** — "Target means an agency has named a time, and it can still change. May slip means there is no firm day, or only an earliest one."
+  - Sorun: Tanımlar çakışıyor ve metinle çelişiyor. Artemis III ('there is no launch day yet'), BepiColombo (Nisan), MMX (yaz) ve Tianwen-2 (2027 sonu) için kesin gün yok, ama hepsine 'Target' deniyor. Tanıma göre hepsi 'May slip' olmalı. 'Agency' ifadesi şirket tarihlerini de (Haven-1, Starship) dışarıda bırakıyor. Aynı tanım açılış tablosundaki damgalara da geçiyor.
+  - Öneri: Use: 'Target means an agency or company is aiming for a date or season, and it can still change. May slip means the date is only the earliest possible, or barely pinned down at all.' Then keep Artemis III as 'a loose target', and update the visual note rows 0:55-1:06 to match.
+- **minor** — "the Moon will hide the Sun for more than six minutes. [S3]"
+  - Sorun: 6 dk 22 sn yalnızca yol üzerindeki en uzun noktada (Luksor yakını). Cümle tüm şeritte bu süre varmış gibi okunuyor; açılış görsel notunun ilk satırında da aynı cümle var.
+  - Öneri: '...the Moon will hide the Sun, for more than six minutes at the best spot.'
+- **minor** — "six minutes and twenty-two seconds, by the Planetary Society's figure. [S3]"
+  - Sorun: S3 6 dk 22 sn diyor, ancak Planetary Society'nin daha yeni 2027 takvimi (S6) 'up to 6 min 23 s' yazıyor. Atıf izleyiciye tek bir Planetary Society rakamı varmış izlenimi veriyor.
+  - Öneri: Say 'about six minutes and twenty-two seconds' and drop 'by the Planetary Society's figure'; keep the S3 citation.
+- **minor** — "for those minutes the Moon stands exactly where the Sun was."
+  - Sorun: Kesin ifade yanlış bir imge veriyor: Güneş bir yere gitmiyor, Ay onun önünde duruyor.
+  - Öneri: '...and for those minutes the Moon sits squarely in front of the Sun.'
+- **minor** — "And use proper eclipse glasses for every partial phase."
+  - Sorun: Bilgi doğru ama kaynaksız. NASA güvenlik sayfası bunu doğruluyor: kısmi ve halkalı tutulmada her an, tam tutulmada tam evre dışında koruma gerekir. 6 Şubat halkalı tutulması için de geçerli.
+  - Öneri: Add source https://science.nasa.gov/eclipses/safety/ and cite it. Optionally say 'certified eclipse glasses whenever any bright part of the Sun is showing.'
+- **minor** — "We have not confirmed the distance for this one, so we will not call it special."
+  - Sorun: Yanlış değil, ama araştırma notu dili ve doğrulanabilir bir bilgiyi eksik bırakıyor. ALPO'ya göre Şubat 2027 karşıtlığı günötesi (aphelic) türünden, yaklaşık 101,4 milyon km ile uzak olanlardan (https://alpo-astronomy.org/jbeish/2027_MARS.htm; arama özetiyle görüldü).
+  - Öneri: After opening the ALPO page, say: 'And this one is on the distant side, about sixty-three million miles away, so do not expect a record show.' Otherwise cut the sentence.
+- **minor** — "Stamp it a target, for 2027, and one of the looser ones. [S9] ... And whether both landers will be ready is an open question."
+  - Sorun: S9 'daha gevşek hedef' değerlendirmesini desteklemiyor. İki iniş aracının hazır olacağına dair soru da kaynaksız. S11 yalnızca 'one or both providers' diyor.
+  - Öneri: Move the [S9] marker to the 2027 year only and add: 'NASA's own March plan spoke of testing with one or both landers.' [S11]
+- **minor** — "In March 2026, NASA targeted early 2028 for the first Artemis landing. [S11]"
+  - Sorun: Geçmiş zaman hedefin sonradan değiştiği izlenimini veriyor. 22 Aralık tarihli NASA duyurusu (S20) Artemis IV inişini hâlâ 2028'de gösteriyor.
+  - Öneri: 'NASA is still pointing to 2028 for the first Artemis landing.' [S11][S20]
+- **minor** — "REAL (ARTIFICIAL ECLIPSE, PROBA-3, 2026)"
+  - Sorun: Açılış görsel notu, 0:50-0:55: S41 klibi 12 Ağustos 2026 'çifte tutulma'sı; yapay tutulma sürerken Ay da görüş alanından geçiyor. Yalnızca 'artificial eclipse' etiketi eksik; izleyici görülen Ay'ı yapay diskle karıştırabilir.
+  - Öneri: Label it 'REAL: PROBA-3 ARTIFICIAL ECLIPSE, WITH THE MOON CROSSING, 12 AUG 2026'.
 
-### Şüpheci Hakem — 7.0/10
-Metin ölçülü, abartısız ve kaynaklarına büyük ölçüde sadık; tarihlerin araştırma notlarıyla çeliştiği bir yer bulmadım. Ancak bölümün asıl vaadi olan kesinlik derecelendirmesi, 'official target' etiketi çok farklı güven düzeylerini aynı kefeye koyduğu için zayıf kalıyor; Artemis III, Maine ve Hera maddelerinde de izleyiciye gereken bağlam eksik.
-- **major** — "An official target is a date or period an agency has announced, and it can still change."
-  - Sorun: Aynı etiket, Truvalı bölgesine ulaşmış ve rotasında giden Lucy'yi (belirli gün) ve henüz fırlatma günü bile olmayan insanlı Artemis III'ü (yalnızca yıl) kapsıyor. İzleyici ikisini eşit derecede güvenilir sanır. Bölümün vaadi tam da bu farkı göstermek; kapanıştaki 'machines' dates' genellemesi de farkı siliyor.
-  - Öneri: Keep the three labels but grade the middle one aloud. Add after the definition: "Not all targets are equally firm. A spacecraft already on course, with a named day, is a safer bet than a rocket that has not launched and only has a year." Then echo it at Lucy ("official target, and one of the firmer ones: Lucy is already on course") and at Artemis III ("official target, and one of the looser ones").
-- **major** — "There is no launch day yet, and a lot still has to go right."
-  - Sorun: Kayma riski muğlak bir klişeyle geçiştiriliyor. Araştırma notu asıl açık soruyu belirtiyor: iki iniş aracının da hazır olup olmayacağı. Ayrıca 'mid-2027' ve 'early 2028' Mart 2026 tarihli açıklamalar; 2028 hedefi güncel ve koşulsuzmuş gibi sunuluyor.
-  - Öneri: Replace with: "There is no launch day yet. The rocket still has to pass its fueling test, and whether both commercial landers will be ready is an open question." And change the 2028 line to: "In that same March update, NASA targeted early 2028 for the first Artemis landing. That is a target too, not a promise."
-- **major** — "NASA does list a partial phase reaching northern Maine. [S1]"
-  - Sorun: 'Honest version' denip partial evrenin ne kadar küçük olacağı konusunda beklenti yönetilmiyor. Notlarda örtülmenin yaklaşık sıfır olduğuna dair doğrulanmamış bir bulgu var; rakam kullanılamaz, ama belirsizliğin hiç söylenmemesi Maine'deki izleyiciyi yanıltabilir.
-  - Öneri: Add without using the unverified number: "Northern Maine is the only US location NASA names, so it sits at the very edge of the eclipse. We could not confirm how much of the Sun would be covered there, so do not plan your morning around it." Drop "morning" if no clock time is verified.
-- **major** — "Official target, with hundreds of boulders to worry about. [S18]"
-  - Sorun: Kaynağın yalnızca endişe verici yarısı aktarılıyor. Araştırma notuna göre Hera ekibi riski görece düşük değerlendiriyor; bunu atlamak seçici alıntıdır.
-  - Öneri: "Official target. There are hundreds of boulders around those asteroids, but the Hera team rates the risk to the small satellites as relatively low. [S18]"
-- **minor** — "Further analysis says it is still attached, the spacecraft is safe, and an update is due by mid-January."
-  - Sorun: Takvim için asıl soru cevapsız: bu durum Nisan başlangıcını etkiliyor mu? Sonraki cümle ('That is a question about a robot') hiç sorulmamış bir soruya gönderme yapıyor.
-  - Öneri: Add: "Could that affect the April start? ESA still gives April, but the next update is the one to watch." Also replace "had come loose" with "had separated", which is what the telemetry suggested.
-- **minor** — "the Moon is due to hide the Sun for as long as six minutes and twenty-two seconds. [S2][S3]"
-  - Sorun: Saniye hassasiyeti ikincil bir kaynağa (Planetary Society) dayanıyor; notlarda NASA'nın 6 dk 23 sn verdiğine dair açılamamış bir özet var. Tarihlerin kesinliği üzerine bir bölümün ilk cümlesinde tartışmalı bir saniye gereksiz risk.
-  - Öneri: In the hook say "for more than six minutes". In the eclipse section say "about six minutes and twenty-two seconds, by the Planetary Society's figure".
-- **minor** — "Five days after the eclipse, an asteroid is set to pass Earth at about the Moon's distance."
-  - Sorun: Açılışta 'surprise' çerçevesiyle verilen asteroidin tehlikesiz olduğu ancak dakikalar sonra söyleniyor; erken ayrılan izleyicide gereksiz korku bırakır.
-  - Öneri: "Five days after the eclipse, an asteroid is set to pass safely by Earth, at about the Moon's distance."
-- **minor** — "That encounter is planned for August eleventh. [S12]"
-  - Sorun: Saat dilimi söylenmiyor. Planetary Society takvimi 12 Ağustos ve 15 Eylül veriyor; izleyici farkı hata ya da kayma sanabilir.
-  - Öneri: "That encounter is planned for August eleventh, US Eastern time. Some calendars list the twelfth." Add "also Eastern time" to the Polymele date.
-- **minor** — "In February, two of our neighbors come to us, or at least closer."
-  - Sorun: Karşıt konumun ne kadar iyi olacağı söylenmiyor. Mars karşıt konumlarının uzaklığı yıldan yıla çok değişir; 2027 uzaklığı doğrulanamadığı halde izleyiciye bu boşluk belirtilmiyor.
-  - Öneri: Add after the Mars line: "Not every Mars opposition is equally close, and we have not confirmed this one's distance, so we will not call it a special one."
-- **minor** — "And check the weather odds before you book, because clouds do not read calendars."
-  - Sorun: İzleyiciyi tutulmaya seyahate yönlendiriyor ama göz güvenliği uyarısı yok; sorumlu bir bilim kanalında bulunmalı.
-  - Öneri: Add: "And use proper eclipse glasses for every partial phase. Only totality itself is safe to look at without them."
-- **minor** — "Several others on next year's space calendar are not, and here is which is which."
-  - Sorun: Bilginin hangi tarihe ait olduğu söylenmiyor. Roman (1 Ocak), yakıt testi (6 Ocak) ve BepiColombo güncellemesi günler içinde eskiyebilir; 'next year' da yayın Ocak'a kalırsa yanlış olur.
-  - Öneri: Use "the 2027 space calendar" and add to the label paragraph: "Everything here is as of December thirtieth, 2026." Put the same date on screen.
-- **minor** — "Europe's planet hunter, Plato, is planned for April, but treat that as earliest, may slip. [S30][S6]"
-  - Sorun: ESA sayfası 'planned for April' diyor; 'earliest' ifadesi Planetary Society'den geliyor. Etiketin neden daha zayıf olduğu açıklanmadığı için keyfi görünüyor.
-  - Öneri: "ESA's mission page plans Plato's launch for April. The Planetary Society lists April as the earliest, so we label it earliest, may slip."
+### Şüpheci Hakem — 7.5/10
+Dürüst, ölçülü ve abartısız bir metin; belirsizlikler çoğunlukla açıkça söyleniyor. Ancak üç damganın tanımı kendi içinde çelişiyor (Artemis III tanıma göre 'may slip' olmalı) ve dürbün iddiası araştırma notlarında bulunmayan, yazarın açamadığı bir kaynağa dayanıyor.
+- **major** — "May slip means there is no firm day, or only an earliest one."
+  - Sorun: Bölümün ana kanıt ölçeği kendi tanımıyla çelişiyor. Artemis III için 'there is no launch day yet' deniyor, yani tanıma göre 'may slip' olmalı; ama 'Stamp it a target' deniyor. BepiColombo (Nisan) ve MMX (yaz) için de kesin gün yok, onlar da 'target'. İzleyici hangi tarihin ne kadar sağlam olduğunu bu ölçekle ayıramaz.
+  - Öneri: Redefine the stamps so they do not overlap: "Target means an agency has named a time, even if only a month or a year, and it can still change. May slip means the date is only an earliest one, or just a possibility." Then keep Artemis III as "a target, for 2027, and one of the looser ones". Alternatively keep the definition and stamp Artemis III "may slip".
+- **major** — "But the European Space Agency has called it an easy target for binoculars. [S66]"
+  - Sorun: S66 araştırma notlarında yok; revizyon notuna göre yazar kaynağı açamamış. Araştırma dosyası açılmamış kaynağın metne girmesini yasaklıyor ve dürbün iddiasını 'Not verified - do not use' listesinde tutuyor. ESA'ya atfedilen bir ifade doğrulanmadan yayımlanamaz. (Ben de kaynağı açamadım; iddianın yanlış olduğunu söylemiyorum.)
+  - Öneri: Open S66, confirm the wording and that it refers to the August 2027 pass, and add it to research.md. If that cannot be done, replace with: "At its brightest it is listed at magnitude seven point six, a little too faint for your eyes alone. [S4]" and drop S66.
+- **minor** — "It could be smaller or larger, depending on how shiny the rock is. [S4]"
+  - Sorun: Belirsizliğin büyüklüğü söylenmiyor. Kaynak 600-1.400 m veriyor; 800 m bu aralığın alt tarafında. 'Yarım mil' olduğundan daha kesin duyuluyor.
+  - Öneri: "That is an estimate from its brightness. The real size could be anywhere from about four tenths to nine tenths of a mile. [S4]"
+- **minor** — "The main science phase is still set to begin in April. [S13] That is a target."
+  - Sorun: Açık soru söylenmiyor: kalkanın hâlâ bağlı olmasının Nisan başlangıcını etkileyip etkilemeyeceği bilinmiyor. Hemen sonraki 'That is a question about a robot' cümlesi de sorulmamış bir soruya gönderme yapıyor.
+  - Öneri: "ESA still lists April for the main science phase. [S13] That is a target. Whether the sunshield will affect it is the open question, and another update is due by mid-January. [S13]"
+- **minor** — "They circle Earth for about two weeks, practicing with the landers meant to carry later crews down to the Moon. [S9]"
+  - Sorun: İki haftanın tamamı iniş araçlarıyla geçecekmiş izlenimi veriyor. Araştırmadaki kenetlenme süreleri çok daha kısa (yaklaşık iki saat ile bir gün arasında, kaynaklar çelişkili).
+  - Öneri: "They circle Earth for about two weeks. During that time, they practice docking with landers of the kind meant to carry later crews down to the Moon. [S9]"
+- **minor** — "It is due to arrive in the summer of 2027. [S15]"
+  - Sorun: Kaynaklar arasındaki fark gizleniyor: NASA 8 Ekim'de 'Ağustos' demiş, sonraki sayfasında yalnızca '2027' yazıyor. Tarihlerin sağlamlığını konu alan bir bölümde bu bilgi önemli.
+  - Öneri: "ESA says it should arrive in the summer of 2027. [S15] NASA's latest page says only 2027. [S16]" Restore S16 to the source list.
+- **minor** — "The same goes for a private space station called Haven-1, and a possible Starship test of moving fuel from one tank to another in orbit. [S6]"
+  - Sorun: 'The same goes', bu ikisinin de Plato gibi Nisan ya da 'en erken' tarihli olduğunu düşündürüyor. Kaynak Haven-1 için ay vermiyor, Starship testi içinse yalnızca 'possibly' diyor.
+  - Öneri: "Two more get the same stamp, with no month at all: a private space station called Haven-1, and a possible Starship test of moving fuel between ships in orbit. [S6]"
+- **minor** — "NASA said it expected full science operations to begin by January first, 2027. [S14] That was a target."
+  - Sorun: Video 1 Ocak sonrasında yayımlanacak; izleyici hedefin tutup tutmadığını bilemiyor ve geçmiş zaman belirsizlik yaratıyor.
+  - Öneri: Check NASA's status just before publishing, or say: "That was the target when we wrote this on December thirtieth. We had not yet seen NASA confirm it."
 
-### Hikâye Editörü — 6.5/10
-Açılış kancası ve üç kesinlik etiketi güçlü, ama 30-60 saniye bir kural anlatımına dönüşüyor, ardından en zayıf madde (Roman) geliyor ve orta bölüm basın bülteni ayrıntılarıyla ağırlaşıyor. İkinci kanca, sadeleştirme ve görüntüsü olmayan maddeler için görsel plan gerekli.
-- **major** — "So every item today gets one of three labels. A fixed date is set by orbital mechanics. An official target is a date or period an agency has announced, and it can still change. Earliest, may slip, means no sooner than that, or simply no firm day. The first label covers the sky, not the weather."
-  - Sorun: Yaklaşık 45-65. saniyelere denk gelen ikinci kanca penceresi etiket sözlüğüne harcanıyor. Yeni bir bahis ya da yeni bir görsel ipucu yok. Sürprizler (yaklaşık 20-45 sn) arka arkaya söylenip bitiyor, ardından tempo sert biçimde düşüyor. İlk ciddi kopma burada.
-  - Öneri: Cut the legend to two short sentences and show it as three on-screen stamps: "Three stamps today. Fixed: the sky decides. Target: an agency decides. May slip: nobody has decided yet." Then add a re-hook with a new visual inside 30-60 s, e.g. the asteroid beside the Moon's orbit: "Only one of these comes with a timing error of under one second, and it is a rock half a mile wide."
-- **major** — "We start with a date that is almost here.
-
-[EVIDENCE: Roman science start]
-
-NASA's Nancy Grace Roman Space Telescope is expected to begin full science operations by January first. [S14] Label: official target."
-  - Sorun: Tutulma, Artemis ve asteroit vaadinden sonra en sakin madde geliyor: bir teleskobun bilime başlama tarihi. İzleyici 'Label: official target' cümlesinde çıkar. Video 1 Ocak'tan sonra yayımlanırsa madde ayrıca eskimiş olur.
-  - Öneri: Open the item with the payoff, not the administrative date: "A new NASA telescope is about to start hunting planets, and it is expected to find them by the thousand." Then give the date and stamp. Keep the whole block under 60 words and word it so it still works if the episode goes out after January first.
-- **major** — "A software glitch cut one engine burn short, leaving one orbit that takes seventy-five hours instead of fifty-eight. [S13] Later, data suggested a sunshield had come loose. Further analysis says it is still attached, the spacecraft is safe, and an update is due by mid-January."
-  - Sorun: 2027 takvimi vaat edilirken 2026'da yaşanmış arıza geçmişi anlatılıyor. 75/58 saat rakamlarının sonucu söylenmiyor, Nisan tarihinin etkilenip etkilenmediği de cevapsız kalıyor. Uzman olmayan izleyici burada kopar.
-  - Öneri: Compress to: "Arrival was bumpy: one engine burn cut out early, and a sunshield scare followed. The spacecraft is safe, ESA still says April, and an update is due by mid-January." Drop the hour figures. Add one sentence on what BepiColombo will find out at Mercury (only if sourced) so April matters to the viewer.
-- **major** — "On December twenty-eighth, a partial stack of the Space Launch System rocket reached the pad for a fueling test of redesigned hydrogen connectors. [S19] NASA's coverage of that test is set for January sixth, subject to change. [S20]"
-  - Sorun: Basın bülteni dili ('partial stack', 'redesigned hydrogen connectors', 'coverage ... subject to change'). İkinci kanca olması gereken Artemis bölümü soyadı listesi, Mart açıklaması ve yayın saatiyle sönüyor. Neden önemli olduğu söylenmiyor.
-  - Öneri: Replace with plain stakes: "Two days ago, part of the rocket rolled to the pad. Early in January, engineers plan to fill it with fuel, to see whether redesigned hydrogen seals hold." Check that "connectors" versus "seals" matches S19 and keep the source's term if not. Delete the coverage sentence and "In March, NASA said mid twenty twenty-seven", and move the crew names to an on-screen card, saying only "Four astronauts, one of them European."
-- **major** — "Its arrival is an official target, but read it carefully. An early October NASA release said August. [S34] A later NASA page says only 2027, and the European Space Agency says summer. [S16][S15] So we will say summer."
-  - Sorun: Araştırma masasının iç notu anlatıma girmiş. Hangi sayfanın ne dediği izleyiciyi ilgilendirmiyor. Öte yandan MMX'in ve ESCAPADE'in ne yapacağı hiç söylenmiyor, bu yüzden son üçte birde tutunacak merak kalmıyor.
-  - Öneri: Say: "Japan's MMX probe is bound for Phobos, a small moon of Mars, to grab a piece of it and bring it home. Arrival is targeted for summer; even NASA's own pages no longer name a month." Verify the sample-return wording against S16 before using it, and add one sourced line on what ESCAPADE studies at Mars.
-- **major** — "On August seventh, at about three oh nine in the morning Eastern time, an asteroid called nineteen ninety-nine A N ten makes its pass. [S4]"
-  - Sorun: Araştırmaya göre bu madde için hiç hareketli malzeme yok. Artemis III ve MMX de yetersiz. Metin görsele neyin taşıyacağını vermiyor. Yaklaşık bir dakika boyunca 6 saniyede bir görüntü değişimi ve taze bir görsel türü sağlanamaz. Tutulma yolu, karşıt konum ve alçak yörünge kenetlenmesi de adım adım kurulacak tek diyagramlara uygun.
-  - Öneri: Write narration that a single progressive diagram can follow for each mechanism: AN10 (Earth, then the Moon's orbit, then the rock's path, then size against a skyline); Artemis III (launch, low orbit, dock, return, then the later landing greyed out); opposition (Sun, Earth, planet lining up). Plan these as our own labelled 3D or diagram scenes, and intercut size and Earth-analogue shots.
-- **major** — "How big is it? The European Space Agency has quoted about half a mile. [S5] Its database gives a wider range, roughly two thousand to forty-six hundred feet, because the estimate depends on an assumption about how reflective the rock is. [S4]"
-  - Sorun: Boyut sorusu güzel bir merak açıyor, ama cevap aralık ve yöntem açıklamasıyla dağılıyor. İnsan ölçeğinde karşılaştırma yok. TTS için uzun ve sayı yüklü.
-  - Öneri: "How big is it? Roughly half a mile across. That is nearly two Empire State Buildings, end to end. It could be smaller or larger, depending on how shiny the rock is." Put the full range on screen.
-- **major** — "Europe's Hera mission aims to release its first small satellite at an asteroid on January sixteenth, and the second about two weeks later. [S18] Official target, with hundreds of boulders to worry about. [S18]"
-  - Sorun: Sondaki hızlı tur bağlamsız bir liste. Hangi asteroit olduğu, kayaların neden sorun olduğu, Plato'da Nisan'ın fırlatma olduğu söylenmiyor. Eylülden sonra Ocak'a dönülüyor. Video sonuna doğru izleyici burada çıkar.
-  - Öneri: Open with a curiosity line: "Last, the dates to hold loosely, and one that is only two weeks away." Say Hera is at the asteroid whose moon NASA deliberately hit, if a listed source supports it, and that loose boulders could damage the small satellites. Say "Plato is planned to launch in April" and "a Starship test of passing fuel from one tank in orbit to another". Order the group from firmest to loosest.
-- **minor** — "Label for both: fixed date."
-  - Sorun: 'Label: ...' kalıbı yaklaşık sekiz kez tekrarlanıyor. TTS'te form okur gibi duyuluyor.
-  - Öneri: Keep the three stamps on screen every time, but vary the spoken form: "Both are fixed." / "That one is a target." / "Hold this one loosely."
-- **minor** — "The path of totality crosses parts of Spain, Morocco, Algeria, Tunisia, Libya, Egypt, Sudan, Saudi Arabia, Yemen and Somalia."
-  - Sorun: On ülkelik liste sesli okunduğunda ilgi düşürüyor. Ardından 'ABD'de tam tutulma yok' bilgisi de yineleniyor.
-  - Öneri: "The shadow sweeps from Spain across North Africa, over Arabia, to Somalia." Show the country names as the path draws on the map. Shorten the US paragraph to start at "From the United States, you would have to travel."
-- **minor** — "Roman looks far out. In February, two of our neighbors come to us, or at least closer."
-  - Sorun: Zorlama ve kararsız bir geçiş cümlesi. Açık soru da bırakmıyor.
-  - Öneri: "Roman needs a telescope's eyes. In February, you only need your own. But for what?"
-- **minor** — "with an uncertainty in the timing of under one second. [S4]"
-  - Sorun: Uzman olmayan izleyici için ağır ve kulağa bürokratik geliyor.
-  - Öneri: "We know the moment to within one second."
-- **minor** — "So here is your 2027. The sky's dates you can plan around. The machines' dates you should check again. Which one on this list do you expect to move first? Tell us in the comments, and subscribe to see how the calendar holds up."
-  - Sorun: Kapanış iyi ama kısa bir geri dönüş yok, açılıştaki tutulma imgesine bağlanmıyor. İki ayrı çağrı da üst üste biniyor.
-  - Öneri: "So here is your 2027. The sky will keep its dates. The machines may not. On August second, the Moon will arrive on time. Which date on this list do you think moves first?"
+### Hikâye Editörü — 6.8/10
+İlk 50 saniye güçlü ve ikinci kanca yerinde, ancak 50-80. saniyedeki damga açıklaması ile sonuçsuz kalan Roman bölümü ilk iki dakikada ciddi izleyici kaybı riski yaratıyor. Tekrarlanan "target" ve "doğrulayamadık" kalıpları, zayıf sona doğru sıralama ve ilk karenin karanlık kalma riski de düzeltilmeli.
+- **major** — "So watch for three stamps. Fixed means the sky decides. Target means an agency has named a time, and it can still change. May slip means there is no firm day, or only an earliest one. Targets are not all equal."
+  - Sorun: En olası ilk kopma noktası burası. İki güçlü kancadan sonra 0:50-1:19 arasında yaklaşık 30 saniye kural anlatılıyor; yeni bir olay, merak sorusu ya da gerçek görüntü yok. 'Targets are not all equal' henüz hiçbir örnek görülmeden soyut kalıyor.
+  - Öneri: Cut the legend to about 10 seconds, for example: "So each date gets a stamp. Fixed: the sky decides. Target: an agency hopes. May slip: nobody will promise a day." Move the 'Targets are not all equal' idea to the Lucy segment, where it has an example. Move the 'as of December thirtieth' line to an on-screen tag or to the close. End the legend with a forward pull to the first item.
+- **major** — "NASA said it expected full science operations to begin by January first, 2027. [S14] That was a target."
+  - Sorun: Video 1 Ocak'tan sonra yayınlanacak; izleyici 'başladı mı?' diye soruyor ve cevap alamıyor. Takvim videosunun ilk maddesi sonuçsuz ve geçmiş bir tarihle, düşük enerjiyle bitiyor (yaklaşık 1:40-1:48). Ayrıca bölüm sonunda bir sonraki bölüme açık soru yok.
+  - Öneri: Check Roman's status on the publish day and state it. If that is not possible, drop the January line and end on the payoff plus a bridge, for example: "Roman will hunt where your eyes cannot. In February, though, two planets come out for you." Alternatively open the body with the February oppositions and mention Roman in one later sentence.
+- **major** — "On August second, 2027, the Moon will hide the Sun for more than six minutes."
+  - Sorun: Açılış görsel notunda ilk kare korona ve Güneş kenarı olarak 'parlak' tanımlanmış. Tam tutulma karesi büyük oranda siyah gökyüzü ve siyah disktir; uzun videoda ilk kare ortalama luma 52 eşiğinin altında kalma ve telefonda karanlık görünme riski yüksek.
+  - Öneri: Make frame 0 a large bright picture: a sunlit Earth filling the frame with the Moon's shadow already moving over North Africa, or a huge bright solar crescent that closes into totality within 2 to 3 seconds. Add this to acilis_gorsel_notu.md and measure frame 0 luma before the full render.
+- **major** — "Other dates for 2027 are far less certain. NASA's crewed Artemis mission planned for that year is not going to the Moon."
+  - Sorun: Cümleler güçlü, ama görsel planda 0:00-1:19 arasının neredeyse tamamı kendi basit 3B/illüstrasyon sahneleri (takvim halkası, sade kapsül, sade araç, damgalar, bölünmüş ekran). Tek gerçek görüntü 5 saniyelik Proba-3. Pürüzsüz, oyuncak görünümlü ve aynı türde ardışık sahneler, ilk dakikalarda gerçek ve keskin görüntü beklentisini karşılamıyor. 0:19-0:29 aynı sahnede 10 saniye kalıyor.
+  - Öneri: Break up the CGI run with real or high-detail NASA material: the 28 December 2026 SLS rollout photos for the Artemis re-hook (labelled REAL PHOTO, with a push-in), Artemis II launch footage labelled 'ARTEMIS II, APRIL 2026', textured Blue Marble Earth and LRO Moon maps inside the 3D scenes, and colourful NASA interstitials under the stamp sentences (following an anchor frame in the first 50 seconds). Add a clear cut or new element at about 0:23 so no shot holds longer than 6 seconds.
+- **major** — "That is a target too, not a promise."
+  - Sorun: 'Target' yargısı neredeyse her bölümün sonunda aynı kalıpla söyleniyor: 'That was a target', 'That is a target', 'Stamp it a target', 'These are targets', 'All of these are targets'. Ritim tekdüzeleşiyor, bölümler kapanmış hissi veriyor ve izleyici orada ayrılıyor.
+  - Öneri: Let the on-screen stamp carry the label and say it aloud only where it adds information (Artemis III loose, Lucy firm, Plato may slip). Replace the other closing labels with a consequence or an open question that the next segment answers.
+- **major** — "We could not confirm how much of the Sun will be covered there, so do not plan around it."
+  - Sorun: Araştırma notu dili üç kez tekrar ediyor (Mars mesafesi, Maine, asteroit görünürlüğü). Her biri merak açıp 'bilmiyoruz' diye kapatıyor; tutulma bölümünün doruk anında enerji düşüyor.
+  - Öneri: Delete the Mars distance sentences ('And not every Mars opposition... call it special'). For Maine say only: "At home, NASA names just northern Maine, and only for a partial eclipse." Keep a single caveat for the asteroid: "Check a sky chart in early August."
+- **major** — "Last, a quick round, from the firmer dates to the looser ones."
+  - Sorun: Videonun sonu en zayıf ve en yabancı adlarla dolu maddelere (Hera, Tianwen-2, Plato, Haven-1) bırakılmış; üstelik giderek belirsizleşeceği baştan ilan ediliyor. İzleyici burada videodan çıkar.
+  - Öneri: Cut the round to about 30 seconds and give it a stake, for example: "Three dates that nobody will promise." Drop Tianwen-2 or Haven-1, keep one vivid image per item (boulders around the Hera CubeSats), and place the round before the August eclipse or asteroid so the video ends on its strongest material.
+- **minor** — "That is a question about a robot. The next one has people on board."
+  - Sorun: Önceki cümlede soru yok ('Another update is due... so watch that one'); geçiş havada kalıyor.
+  - Öneri: "That one carries only instruments. The next schedule carries four people."
+- **minor** — "We know the moment to within one second."
+  - Sorun: Hangi anın kastedildiği kulakta net değil; 'kesin tarih' karşıtlığı daha güçlü kurulabilir.
+  - Öneri: "And we already know when, to within one second."
+- **minor** — "Late in December, part of the giant rocket reached the launch pad for a fueling test of redesigned hydrogen connectors. [S19] As of December thirtieth, that test was still ahead."
+  - Sorun: Teknik ayrıntı uzman olmayan izleyiciyi yoruyor; test 6 Ocak'ta olduğu için cümle çok kısa sürede eskiyor.
+  - Öneri: "Part of the giant rocket is already at the pad, for a fueling test." Check the test result before publishing.
+- **minor** — "The flyby is planned for August eleventh, US Eastern time. [S12] Some calendars list the twelfth. [S6]"
+  - Sorun: Takvim farkı ayrıntısı bilgi değeri katmadan tempoyu kesiyor.
+  - Öneri: Delete 'Some calendars list the twelfth' and put the note in the description.
 
 ## Stratejist
 **Önerilen başlık:** 2027 in Space: Which Dates Are Fixed, and Which May Slip
@@ -135,69 +120,81 @@ NASA's Nancy Grace Roman Space Telescope is expected to begin full science opera
 **Thumbnail:** "2027 DATES MAY SLIP" — Sol yarıda dev, kalın, beyaz '2027'; altında turuncu (#FF6A00) 'DATES MAY SLIP'. Sağda büyük ve parlak bir güneş koronası (NASA'nın 2024 tam tutulma fotoğrafı; 2027 görüntüsü olarak sunulmaz, açıklamada kredilenir). Zemin düz siyah değil, açık lacivertten teal'e (#22D3EE) geçiş; kırmızı yok. Altta ince teal takvim çizgisi ve bir işaret. İlk kare/kapak luma eşiği (en az 52) ölçülmeli.
 
 **Özgünlük:** 7/10 · risk: **low**
-Konu kalabalık: her yıl başında benzer listeler çıkıyor. Ayrışma noktası her maddede söylenen üç kesinlik etiketi, ABD'den görünürlük notları ve belirsizliklerin açıkça anlatılması. Etiketler ekranda her maddede aynı yerde ve okunur görünmeli; yine de her madde farklı görsel tiple işlenmeli ki şablon liste gibi durmasın. Kanalda yayınlanmış bölümlerle konu tekrarı yok; yalnızca Roman maddesi 22 Aralık klasörüyle kesişiyor, kısa tutuldu. YouTube'da 2027 önizleme videolarının sayısı ölçülmedi: tek web araması haber ve takvim sayfaları döndürdü.
+Konu kalabalık: her yıl başında benzer listeler çıkıyor. Ayrışma noktası kesinlik ayrımı (Fixed / Target / May slip), ABD'den görünürlük notları, belirsizliklerin açıkça anlatılması ve tutulmayla açılıp tutulmayla kapanan yapı. Senaryo etiketleri her maddede sesli söylemiyor; bu yüzden etiketler ekranda her maddede aynı yerde ve okunur görünmeli, yine de her madde farklı görsel tiple işlenmeli ki şablon liste gibi durmasın. Kanalda yayınlanmış bölümlerle konu tekrarı yok; yalnızca Roman maddesi 22 Aralık klasörüyle kesişiyor, kısa tutuldu. YouTube'da 2027 önizleme videolarının sayısı ölçülmedi: önceki tek web araması haber ve takvim sayfaları döndürdü.
 
 Benzediği: AP'nin 27-28 Aralık tarihli 2027 gök olayları haberi (ABC News, CTV ve yerel kanallar), Planetary Society 'Calendar of space events 2027', MIT Technology Review 'What's next in space for 2027', Yıl başı 'gelecek yıl uzayda neler var' liste videoları (genel tür)
 
-**Yayın notları:** ÖNCE DÜZELTİLMESİ GEREKEN (senaryo onayı gerekir): Video 1 Ocak'tan sonra yayınlanacaksa Roman cümlesi ve 'We start with a date that is almost here' bayatlar. Seslendirmeden önce önerilen metin: 'We start with a date that has just arrived.' ve 'NASA said it expected the Nancy Grace Roman Space Telescope to begin full science operations by January first.' Etiket OFFICIAL TARGET kalır. Render günü NASA sayfasından Roman'ın durumu kontrol edilmeli; kontrol edilmeden 'başladı' denmemeli. 6 Ocak tanking testi cümlesi yalnızca 6 Ocak'tan önce yayında doğrudur; yayın kayarsa o cümle güncellenmeli. BepiColombo için ESA güncellemesi ocak ortasında bekleniyor; çıkarsa sabit yorumda ya da açıklamada not edin.
+**Yayın notları:** UZUN VİDEO: Salı 5 Ocak 2027, 19:00 TR = 11:00 ET = 08:00 PT = 16:00 İngiltere. Ofsetler: TR UTC+3, ET UTC-5, PT UTC-8, İngiltere UTC+0. Bu saat varsayımdır, kanal verisi değil; YouTube Studio'da zamanlayın ve veri oluşunca 'When your viewers are on YouTube' raporuna göre değiştirin. 31 Aralık ve 1 Ocak ABD/İngiltere tatili; o hafta yayın önerilmez. Senaryo 'ESA güncellemesi ocak ortasına kadar bekleniyor' dediği için yayın ocak ortasından sonraya kaymamalı; kayarsa BepiColombo bölümü güncellenmeli. NASA'nın Artemis III tanking testi yayını 6 Ocak 15:00 TR = 07:00 ET = 04:00 PT = 12:00 İngiltere olarak duyurulmuştu (tarih değişebilir; yayından önce kontrol edin). Senaryo testin sonucuna dair bir şey söylemiyor; önemli bir gelişme olursa sabit yorumda not edin.
 
-UZUN VİDEO: Salı 5 Ocak 2027, 19:00 TR = 11:00 ET = 08:00 PT = 16:00 İngiltere. Ofsetler: TR UTC+3, ET UTC-5, PT UTC-8, İngiltere UTC+0. Bu saat varsayımdır, kanal verisi değil; YouTube Studio'da zamanlayın ve veri oluşunca 'When your viewers are on YouTube' raporuna göre değiştirin. 31 Aralık ve 1 Ocak ABD/İngiltere tatili; 1 Ocak haftası için erken yayın önerilmez. 6 Ocak 15:00 TR (07:00 ET) NASA tanking testi yayını var (tarih değişebilir).
+SABİT YORUM (İngilizce): Which 2027 date do you expect to move first: Artemis III, BepiColombo's science phase, or something else, and why? Sources for the dates in this video are listed in the description.
 
-SABİT YORUM (İngilizce): Which 2027 date do you expect to move first: Artemis III, BepiColombo's science phase, or something else, and why? Sources for every date and label are listed in the description.
+SHORTS KESİM FİKİRLERİ (zamanlar kelime sayısından tahmin; kesin aralık sahne planından sonra; hedef 40-45 sn):
+1) Tutulma, yaklaşık 00:00-00:25 (açılış; en güçlü iddia ilk cümlelerde, ama 40 sn altında) ya da 05:17-06:00 ('This one is fixed.' cümlesinden). 'NOT TOTAL IN THE US'. Koyu tutulma karesiyle değil parlak koronayla açılmalı.
+2) Artemis III, yaklaşık 04:15-05:00 ('Here is the plan for Artemis III.' cümlesinden). 'ARTEMIS III: NO LANDING'.
+3) Lucy, yaklaşık 07:12-07:55 ('NASA's Lucy has reached...' cümlesinden). Tarihler 'planned' olarak kalmalı.
+4) Roman, yaklaşık 01:10-01:40. 'PLANETS BY THE THOUSAND'. Kısa kalır (yaklaşık 30 sn); 'Roman does its looking for us' köprüsü alınmamalı.
+5) Mars ve Jüpiter karşıt konumu, yaklaşık 01:45-02:20 ('In February, you can look for yourself.' cümlesinden).
 
-SHORTS KESİM FİKİRLERİ (zamanlar tahmin, kesin aralık sahne planından sonra; hedef 40-45 sn):
-1) Tutulma, yaklaşık 04:45-05:30. 'NOT TOTAL IN THE US'. Koyu tutulma karesiyle açılmamalı, parlak korona kullanılmalı.
-2) Artemis III, yaklaşık 03:35-04:15. 'ARTEMIS III: NO LANDING'. Tanking testi cümlesi kesime alınmamalı.
-3) Lucy, yaklaşık 06:45-07:30. Tarihler 'planned' diye kalmalı.
-4) Roman, yaklaşık 01:30-02:05. 'One of its big surveys' cümlesinden başlanmalı, 1 Ocak cümlesi dışarıda kalmalı.
-5) Mars karşıt konum, yaklaşık 02:05-02:50. Ring tutulması cümlesinden önce bitebilir; 40 sn altında kalabilir.
+SHORTS TAKVİMİ (hepsi 20:00 TR = 12:00 ET = 09:00 PT = 17:00 İngiltere, varsayım): Tutulma Çarşamba 6 Ocak; Artemis III Cuma 8 Ocak (6 Ocak testinin sonucuna bakın, çelişen bir şey varsa erteleyin); Lucy Pazar 10 Ocak; Roman Salı 12 Ocak; Mars Salı 9 Şubat (Jüpiter karşıt konumundan 1, Mars'ınkinden 10 gün önce; Short iki tarihi de söylüyor).
 
-SHORTS TAKVİMİ (hepsi 20:00 TR = 12:00 ET = 09:00 PT = 17:00 İngiltere): Tutulma Çarşamba 6 Ocak; Artemis III Cuma 8 Ocak (6 Ocak testinin sonucuna bakın, çelişen bir şey varsa erteleyin); Lucy Pazar 10 Ocak; Roman Salı 12 Ocak; Mars Salı 16 Şubat (karşıt konuma 3 gün kala; 15 Şubat ABD'de Presidents' Day).
+İLK DAKİKALAR (kanal sahibinin isteği ve ogrenilenler F-c): açılış video ya da hareketli illüstrasyonla desteklenmeli; ilk 30 saniye yalnızca hareketli, 30-60 sn arasında yeni bir görsel olay (ikinci kanca) olmalı. Temsili her sahne ILLUSTRATION ya da 3D VISUALIZATION etiketi taşır.
 
-KREDİ VE LİSANS (yayın engeli): Açıklamadaki CREDITS bölümü eksiktir; /gorsel-kurul sonrası credits.txt'de gerçekten kullanılan her koşullu malzeme (ESA CC BY-SA 3.0 IGO için kredi ve lisans bağlantısı, ESA Standard, Rocket Lab, Advanced Space) eklenmeden video yayınlanmaz. Muhtemel satırlar: 'ESA', 'ESA/Proba-3/ASPIICS', 'ESA, acknowledgement ATG Europe', 'ESA/ATG Europe Medialab', 'James Rattray/Rocket Lab USA', 'Matt Bolliger/Advanced Space'. NASA ve Hubble kredileri kaynak sayfadaki gibi yazılır. Kullanılmayan malzemenin kredisi eklenmez.
+KREDİ VE LİSANS (yayın engeli): Açıklamadaki CREDITS bölümü eksiktir; /gorsel-kurul sonrası credits.txt'de gerçekten kullanılan her koşullu malzeme (ESA CC BY-SA 3.0 IGO için kredi ve lisans bağlantısı, ESA Standard, JAXA, Rocket Lab, Advanced Space, Wikimedia, stok) eklenmeden video yayınlanmaz. Muhtemel satırlar: 'ESA', 'ESA/Proba-3/ASPIICS', 'ESA, acknowledgement ATG Europe', 'ESA/ATG Europe Medialab', 'James Rattray/Rocket Lab USA', 'Matt Bolliger/Advanced Space'. NASA ve Hubble kredileri kaynak sayfadaki gibi yazılır. Kullanılmayan malzemenin kredisi eklenmez. Açıklamadaki Wikipedia bağlantısı yalnızca metin kaynağıdır.
 
-GÖRSEL DÜRÜSTLÜK: Gerçek görüntü REAL (2024 tutulması ve Artemis II görüntülerinde yıl yazılır), kendi grafiğimiz ILLUSTRATION ya da 3D VISUALIZATION (based on NASA data); ESA verisi kullanılan sahnede 'ESA data'. Yapay zeka görseli planlanmıyor, bu nedenle AI NOTES bölümü yok. Gerçekçi görünen 3B sahne kullanılırsa YouTube 'altered or synthetic content' ayarı Evet seçilmeli. 3B kullanılmazsa açıklamadaki 3D satırı silinmeli. Bölüm zamanları tahmindir; son renderdan sonra güncellenmeli.
+YAYINDAN ÖNCE: 'Far western viewers will likely miss it' (20 Şubat yarı gölge tutulması) senaryo notuna göre yerel ay doğuşu tablosuyla teyit edilmedi; teyit edilmesi iyi olur.
+
+GÖRSEL DÜRÜSTLÜK: Gerçek görüntü REAL (2024 tutulması ve Artemis II görüntülerinde yıl yazılır), kendi grafiğimiz ILLUSTRATION ya da 3D VISUALIZATION (based on NASA data); ESA verisi kullanılan sahnede 'ESA data'. Yapay zeka görseli planlanmıyor, bu nedenle AI NOTES bölümü yok; AI görsel eklenirse AI NOTES eklenmeli. Gerçekçi görünen 3B ya da AI sahne kullanılırsa YouTube 'altered or synthetic content' ayarı Evet seçilmeli. 3B kullanılmazsa açıklamadaki 3D satırı silinmeli. Bölüm zamanları tahmindir; son renderdan sonra güncellenmeli.
 
 ### Açıklama
 
-On August 2, 2027, the Moon is due to hide the Sun for up to 6 minutes 22 seconds. It will not be total anywhere in the US.
-A 2027 space calendar with each date labelled: fixed date, official target, or earliest / may slip.
+On August 2, 2027, the Moon is due to hide the Sun for more than 6 minutes at the best spot. It will not be total anywhere in the US.
+A 2027 space calendar that separates fixed dates from agency targets and dates that may slip.
 
-Roman, Mars and Jupiter at opposition, BepiColombo, Artemis III (a docking test in Earth orbit, not a Moon landing), the August eclipse, asteroid 1999 AN10, Lucy, and the Mars arrivals. Dates are as published on December 30, 2026. Agency targets can change.
+Roman, Jupiter and Mars at opposition, February's eclipses, Hera, Plato, BepiColombo, Artemis III (a docking test in Earth orbit, not a Moon landing), the August eclipse, asteroid 1999 AN10, Lucy, and the Mars arrivals. Dates are as published on December 30, 2026. Agency targets can change.
+
+Eclipse safety: wear certified eclipse glasses whenever any bright part of the Sun is showing.
 
 CHAPTERS
 00:00 What is fixed in 2027, and what is not
-01:10 Roman Space Telescope
-02:05 Jupiter and Mars at opposition
-02:50 BepiColombo at Mercury
-03:35 Artemis III
-04:45 The August 2 total solar eclipse
-05:40 Asteroid 1999 AN10 passes Earth
-06:45 Lucy visits the Trojan asteroids
-07:40 Two missions bound for Mars
-08:25 Lightning round: dates to hold loosely
+01:10 Roman's planet hunt
+01:40 February: Jupiter, Mars and two eclipses
+02:45 Lightning round: Hera, Plato, Haven-1, Starship
+03:25 BepiColombo at Mercury
+04:15 Artemis III
+05:15 The August 2 total solar eclipse
+06:00 Asteroid 1999 AN10 passes Earth
+07:10 Lucy visits the Trojan asteroids
+08:15 Two missions bound for Mars
+08:55 Your 2027, and the one date that will not move
 
 SOURCES
-NASA eclipses
+Eclipses and eclipse safety
 https://science.nasa.gov/eclipses/future-eclipses/
 https://science.nasa.gov/moon/eclipses/
-Planetary Society
 https://www.planetary.org/articles/20170920-guide-to-future-total-solar-eclipses
+https://en.wikipedia.org/wiki/February_2027_lunar_eclipse
+https://science.nasa.gov/eclipses/safety/
+2027 calendar
 https://www.planetary.org/articles/calendar-of-space-events-2027
-https://www.planetary.org/articles/tianwen-2-has-collected-asteroid-samples-from-kamooalewa
-ESA asteroid 1999 AN10
-https://neo.ssa.esa.int/search-for-asteroids?sum=1&des=137108
-https://neo.ssa.esa.int/-/a-significant-number-of-large-near-earth-asteroids-will-have-close-approaches-over-the-next-few-years
+Roman
+https://www.nasa.gov/news-release/nasa-releases-first-images-from-nancy-grace-roman-space-telescope/
+https://science.nasa.gov/mission/roman-space-telescope/galactic-bulge-time-domain-survey/
+Hera and Plato
+https://www.esa.int/articles/about-us/directorates/operations/space-safety/hera/hera-asteroid-mission-versus-boulders-what-next
+https://www.esa.int/articles/about-us/directorates/operations/space-safety/hera/dimorphos-asteroid-casts-shade-on-its-didymos-parent
+https://www.esa.int/missions/about-us/directorates/science/plato
+BepiColombo
+https://www.esa.int/articles/about-us/directorates/science/bepicolombo/latest-updates-bepicolombo-s-arrival-at-mercury
 Artemis
 https://www.nasa.gov/missions/artemis/nasas-artemis-iii-mission-to-test-future-moon-lander-operations/
 https://www.nasa.gov/news-release/nasa-marches-toward-artemis-iii-mission-in-2027-names-crew-members/
 https://www.nasa.gov/directorates/esdmd/nasa-strengthens-artemis-adds-mission-refines-overall-architecture/
 https://www.nasa.gov/blogs/missions/2026/12/28/artemis-iii-sls-short-stack-arrives-at-pad-for-tanking-test/
 https://www.nasa.gov/news-release/nasa-sets-artemis-iii-short-stack-rollout-tanking-test-coverage/
-Roman
-https://www.nasa.gov/news-release/nasa-releases-first-images-from-nancy-grace-roman-space-telescope/
-https://science.nasa.gov/mission/roman-space-telescope/
-https://science.nasa.gov/mission/roman-space-telescope/galactic-bulge-time-domain-survey/
+Asteroid 1999 AN10
+https://neo.ssa.esa.int/search-for-asteroids?sum=1&des=137108
+https://neo.ssa.esa.int/-/a-significant-number-of-large-near-earth-asteroids-will-have-close-approaches-over-the-next-few-years
+https://neo.ssa.esa.int/documents/d/guest/newsletter-july-2025
 Lucy
 https://science.nasa.gov/mission/lucy/frequently-asked-questions/
 https://science.nasa.gov/blogs/lucy/2026/10/28/nasas-lucy-reaches-trojan-asteroid-region-5-years-after-launch/
@@ -205,13 +202,9 @@ https://science.nasa.gov/blogs/lucy/2026/08/06/nasas-lucy-begins-camera-tests-ah
 https://www.nasa.gov/missions/hide-and-seek-how-nasas-lucy-mission-team-discovered-eurybates-satellite/
 https://www.nasa.gov/wp-content/uploads/2020/11/lucy_press_kit_2.pdf
 https://www.nasa.gov/centers-and-facilities/goddard/nasas-lucy-team-discovers-moon-around-asteroid-polymele/
-BepiColombo, Hera, Plato, MMX, ESCAPADE
-https://www.esa.int/articles/about-us/directorates/science/bepicolombo/latest-updates-bepicolombo-s-arrival-at-mercury
-https://www.esa.int/articles/about-us/directorates/operations/space-safety/hera/hera-asteroid-mission-versus-boulders-what-next
-https://www.esa.int/missions/about-us/directorates/science/plato
+MMX and ESCAPADE
 https://www.esa.int/ESA_Multimedia/Images/2026/10/MMX_lifts_off_to_Mars_s_moon_Phobos
 https://science.nasa.gov/directorates/smd/planetary-science-division/nasa-to-help-unlock-mysteries-of-mars-moons-in-upcoming-mission/
-https://www.nasa.gov/news-release/nasa-briefing-to-highlight-contributions-to-martian-moons-mission/
 https://science.nasa.gov/science-research/heliophysics/nasas-escapade-completes-powered-earth-flybys-now-en-route-to-mars/
 
 CREDITS
@@ -242,11 +235,12 @@ Music: Sir Cubworth - The Long Voyage to Outer Space (YouTube Audio Library)
 
 **Malzeme kapısı:** doğrulanmış 53 sn (29 sn NASA/CC BY-SA), gereken en az ~270 sn (%45). Süresi bilinmeyen ~30 klip en iyi durumda ~240 sn daha verir (ölçülmedi). **3B ile tamamlanabilir mi? Evet (tahmin: 90-150 sn kendi 3B/diyagram):** tutulma gölgesinin yolu, AN10'un Ay yörüngesi yanından geçişi, sade araçlarla Artemis III kenetlenmesi, karşıt konum geometrisi, MMX/ESCAPADE varışı. Tutulma yolu ve AN10 yörünge verisi için `eclipse.gsfc.nasa.gov` ve `ssd.jpl.nasa.gov` ağ izni gerekebilir (ilki engelli, ikincisi denenmedi).
 
-## Açık kalan önemli notlar (onaydan önce düzeltilmesi önerilir)
-- "Official target" etiketi Lucy (yolda, günü belli) ile Artemis III'ü (yalnızca yıl) aynı güvende gösteriyor.
-- 30-60 sn ikinci kanca zayıf; orta bölümde basın bülteni dili (Artemis, MMX).
-- Artemis III kayma riski muğlak; Hera'da "risk görece düşük" bilgisi eksik; Maine'deki kısmi evre için beklenti yönetimi yok; göz güvenliği uyarısı yok.
-- Yayın 1 Ocak sonrasına kalırsa "a date that is almost here" ve Roman cümlesi eskir; yakıt testi cümlesi (6 Ocak) yalnızca daha önce yayında geçerli. Stratejistin önerdiği yayın günü 5 Ocak.
+## 2. turdan sonra (needs_human) yapılanlar ve açık noktalar
+- Yukarıdaki puan ve sorun listesi **2. taslağa** aittir. Ardından hedefli bir düzeltme (3. taslak, `script_tur2.md` bir önceki) ve yalnızca doğrulayıcı kontrolü yapıldı (`hakem/dogrulayici_tur3.json`: 7.5; 1 major + 6 minor). Bu yedi madde de düzeltildi; son hali yeniden hakemden geçmedi. Şüpheci ve hikâye hakemi 3. taslağı görmedi.
+- İlk 2 dakikanın sahne sahne görüntü planı: `acilis_gorsel_notu.md`. Büyük bölümü henüz yapılmamış kendi 3B/animasyonumuza dayanıyor; süreler tahmin.
+- "Uzak batıda ay tutulması büyük olasılıkla kaçar" temas saatlerinden çıkarımdır. Dürbün ifadesi ESA bültenidir; ABD'den görünürlük doğrulanmadı.
+- Hızlı tur BepiColombo'dan önceye alındı, Tianwen-2 çıkarıldı (yukarıdaki tablodaki Tianwen-2 satırı artık geçersiz).
+- BepiColombo güncellemesi beklendiği için ocak ortasından önce yayınlamak gerekiyor.
 
 ## Başlık ve kapak
 1. 2027 in Space: Which Dates Are Fixed, and Which May Slip (önerilen)
@@ -256,11 +250,11 @@ Music: Sir Cubworth - The Long Voyage to Outer Space (YouTube Audio Library)
 Kapaklar: (a) dev "2027" + "6:22 DARKNESS", parlak korona; (b) "2027: WHICH SLIPS?", parlak Mars + üç renkli işaret; (c) "2027: MOON MEETS SUN", tutulma halkası, bol boşluk. Korona fotoğrafı 2024'ten; açıklamada belirtilir.
 
 ## Short kancaları
-- Tutulma: "This 2027 eclipse is not total anywhere in the US."
+- 2 August eclipse: "This 2027 eclipse is not total anywhere in the US."
 - Artemis III: "NASA's Artemis III is not a Moon landing."
 - Lucy: "NASA's Lucy is due at its first Jupiter Trojan in 2027."
-- Roman: "NASA expects one Roman survey to find about 100,000 planets."
-- Mars: "Earth passes between Mars and the Sun on February 19."
+- Roman: "NASA's Roman telescope is expected to find planets by the thousand."
+- Mars opposition 19 February: "Earth passes between Mars and the Sun on February 19."
 
 ## Görsel dürüstlük planı
 - Gerçek foto/video: **REAL** (2024 tutulması ve Artemis II görüntülerinde yıl ekranda; 2027 görüntüsü gibi sunulmaz).

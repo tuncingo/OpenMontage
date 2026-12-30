@@ -1,0 +1,73 @@
+{
+  "score": 6.8,
+  "verdict": "revise",
+  "summary": "İlk 50 saniye güçlü ve ikinci kanca yerinde, ancak 50-80. saniyedeki damga açıklaması ile sonuçsuz kalan Roman bölümü ilk iki dakikada ciddi izleyici kaybı riski yaratıyor. Tekrarlanan \"target\" ve \"doğrulayamadık\" kalıpları, zayıf sona doğru sıralama ve ilk karenin karanlık kalma riski de düzeltilmeli.",
+  "issues": [
+    {
+      "severity": "major",
+      "quote": "So watch for three stamps. Fixed means the sky decides. Target means an agency has named a time, and it can still change. May slip means there is no firm day, or only an earliest one. Targets are not all equal.",
+      "problem": "En olası ilk kopma noktası burası. İki güçlü kancadan sonra 0:50-1:19 arasında yaklaşık 30 saniye kural anlatılıyor; yeni bir olay, merak sorusu ya da gerçek görüntü yok. 'Targets are not all equal' henüz hiçbir örnek görülmeden soyut kalıyor.",
+      "fix": "Cut the legend to about 10 seconds, for example: \"So each date gets a stamp. Fixed: the sky decides. Target: an agency hopes. May slip: nobody will promise a day.\" Move the 'Targets are not all equal' idea to the Lucy segment, where it has an example. Move the 'as of December thirtieth' line to an on-screen tag or to the close. End the legend with a forward pull to the first item."
+    },
+    {
+      "severity": "major",
+      "quote": "NASA said it expected full science operations to begin by January first, 2027. [S14] That was a target.",
+      "problem": "Video 1 Ocak'tan sonra yayınlanacak; izleyici 'başladı mı?' diye soruyor ve cevap alamıyor. Takvim videosunun ilk maddesi sonuçsuz ve geçmiş bir tarihle, düşük enerjiyle bitiyor (yaklaşık 1:40-1:48). Ayrıca bölüm sonunda bir sonraki bölüme açık soru yok.",
+      "fix": "Check Roman's status on the publish day and state it. If that is not possible, drop the January line and end on the payoff plus a bridge, for example: \"Roman will hunt where your eyes cannot. In February, though, two planets come out for you.\" Alternatively open the body with the February oppositions and mention Roman in one later sentence."
+    },
+    {
+      "severity": "major",
+      "quote": "On August second, 2027, the Moon will hide the Sun for more than six minutes.",
+      "problem": "Açılış görsel notunda ilk kare korona ve Güneş kenarı olarak 'parlak' tanımlanmış. Tam tutulma karesi büyük oranda siyah gökyüzü ve siyah disktir; uzun videoda ilk kare ortalama luma 52 eşiğinin altında kalma ve telefonda karanlık görünme riski yüksek.",
+      "fix": "Make frame 0 a large bright picture: a sunlit Earth filling the frame with the Moon's shadow already moving over North Africa, or a huge bright solar crescent that closes into totality within 2 to 3 seconds. Add this to acilis_gorsel_notu.md and measure frame 0 luma before the full render."
+    },
+    {
+      "severity": "major",
+      "quote": "Other dates for 2027 are far less certain. NASA's crewed Artemis mission planned for that year is not going to the Moon.",
+      "problem": "Cümleler güçlü, ama görsel planda 0:00-1:19 arasının neredeyse tamamı kendi basit 3B/illüstrasyon sahneleri (takvim halkası, sade kapsül, sade araç, damgalar, bölünmüş ekran). Tek gerçek görüntü 5 saniyelik Proba-3. Pürüzsüz, oyuncak görünümlü ve aynı türde ardışık sahneler, ilk dakikalarda gerçek ve keskin görüntü beklentisini karşılamıyor. 0:19-0:29 aynı sahnede 10 saniye kalıyor.",
+      "fix": "Break up the CGI run with real or high-detail NASA material: the 28 December 2026 SLS rollout photos for the Artemis re-hook (labelled REAL PHOTO, with a push-in), Artemis II launch footage labelled 'ARTEMIS II, APRIL 2026', textured Blue Marble Earth and LRO Moon maps inside the 3D scenes, and colourful NASA interstitials under the stamp sentences (following an anchor frame in the first 50 seconds). Add a clear cut or new element at about 0:23 so no shot holds longer than 6 seconds."
+    },
+    {
+      "severity": "major",
+      "quote": "That is a target too, not a promise.",
+      "problem": "'Target' yargısı neredeyse her bölümün sonunda aynı kalıpla söyleniyor: 'That was a target', 'That is a target', 'Stamp it a target', 'These are targets', 'All of these are targets'. Ritim tekdüzeleşiyor, bölümler kapanmış hissi veriyor ve izleyici orada ayrılıyor.",
+      "fix": "Let the on-screen stamp carry the label and say it aloud only where it adds information (Artemis III loose, Lucy firm, Plato may slip). Replace the other closing labels with a consequence or an open question that the next segment answers."
+    },
+    {
+      "severity": "major",
+      "quote": "We could not confirm how much of the Sun will be covered there, so do not plan around it.",
+      "problem": "Araştırma notu dili üç kez tekrar ediyor (Mars mesafesi, Maine, asteroit görünürlüğü). Her biri merak açıp 'bilmiyoruz' diye kapatıyor; tutulma bölümünün doruk anında enerji düşüyor.",
+      "fix": "Delete the Mars distance sentences ('And not every Mars opposition... call it special'). For Maine say only: \"At home, NASA names just northern Maine, and only for a partial eclipse.\" Keep a single caveat for the asteroid: \"Check a sky chart in early August.\""
+    },
+    {
+      "severity": "major",
+      "quote": "Last, a quick round, from the firmer dates to the looser ones.",
+      "problem": "Videonun sonu en zayıf ve en yabancı adlarla dolu maddelere (Hera, Tianwen-2, Plato, Haven-1) bırakılmış; üstelik giderek belirsizleşeceği baştan ilan ediliyor. İzleyici burada videodan çıkar.",
+      "fix": "Cut the round to about 30 seconds and give it a stake, for example: \"Three dates that nobody will promise.\" Drop Tianwen-2 or Haven-1, keep one vivid image per item (boulders around the Hera CubeSats), and place the round before the August eclipse or asteroid so the video ends on its strongest material."
+    },
+    {
+      "severity": "minor",
+      "quote": "That is a question about a robot. The next one has people on board.",
+      "problem": "Önceki cümlede soru yok ('Another update is due... so watch that one'); geçiş havada kalıyor.",
+      "fix": "\"That one carries only instruments. The next schedule carries four people.\""
+    },
+    {
+      "severity": "minor",
+      "quote": "We know the moment to within one second.",
+      "problem": "Hangi anın kastedildiği kulakta net değil; 'kesin tarih' karşıtlığı daha güçlü kurulabilir.",
+      "fix": "\"And we already know when, to within one second.\""
+    },
+    {
+      "severity": "minor",
+      "quote": "Late in December, part of the giant rocket reached the launch pad for a fueling test of redesigned hydrogen connectors. [S19] As of December thirtieth, that test was still ahead.",
+      "problem": "Teknik ayrıntı uzman olmayan izleyiciyi yoruyor; test 6 Ocak'ta olduğu için cümle çok kısa sürede eskiyor.",
+      "fix": "\"Part of the giant rocket is already at the pad, for a fueling test.\" Check the test result before publishing."
+    },
+    {
+      "severity": "minor",
+      "quote": "The flyby is planned for August eleventh, US Eastern time. [S12] Some calendars list the twelfth. [S6]",
+      "problem": "Takvim farkı ayrıntısı bilgi değeri katmadan tempoyu kesiyor.",
+      "fix": "Delete 'Some calendars list the twelfth' and put the note in the description."
+    }
+  ]
+}

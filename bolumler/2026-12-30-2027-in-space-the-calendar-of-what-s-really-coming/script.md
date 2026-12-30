@@ -2,93 +2,77 @@
 
 ## Script
 
-On August second, 2027, the Moon is due to hide the Sun for as long as six minutes and twenty-two seconds. [S2][S3] That date is fixed. Several others on next year's space calendar are not, and here is which is which.
+On August second, 2027, the Moon will hide the Sun, for more than six minutes at the best spot. [S3] Its shadow will sweep from Spain, across North Africa and Arabia, to Somalia. [S2] But nowhere in the United States will that eclipse be total. [S1][S2] Five days later, an asteroid will pass safely by Earth, about as far away as the Moon. [S4][S5] And we already know when, to within one second. [S4]
 
-Nowhere in the United States will that eclipse be total. [S1][S2] And it is not the only surprise. NASA's big crewed Artemis mission of the year is not going to the Moon. [S9] Five days after the eclipse, an asteroid is set to pass Earth at about the Moon's distance. [S4][S5]
+Other dates for 2027 are far less certain. NASA's crewed Artemis mission planned for that year is not going to the Moon. [S9] Four astronauts are due to stay close to home and practice docking in low Earth orbit. [S9][S10] And there is no launch day yet. [S9][S19]
 
-So every item today gets one of three labels. A fixed date is set by orbital mechanics. An official target is a date or period an agency has announced, and it can still change. Earliest, may slip, means no sooner than that, or simply no firm day. The first label covers the sky, not the weather.
+Three stamps will help. Fixed: the sky decides. Target: an agency or company has named a time, even just a season or a year. It can change. May slip: earliest possible, or barely pinned down.
 
-We start with a date that is almost here.
+[EVIDENCE: Roman planet hunt]
 
-[EVIDENCE: Roman science start]
-
-NASA's Nancy Grace Roman Space Telescope is expected to begin full science operations by January first. [S14] Label: official target. Roman released its first images on December seventh, and it has reached its orbit around a point called L two. [S14][S23]
-
-One of its big surveys will return to six patches of sky toward the center of our galaxy every twelve minutes. [S39] Together they cover about as much sky as eight full Moons. NASA expects that survey to find more than a thousand planets on wide orbits, and around one hundred thousand that cross in front of their stars. [S39] Those are expectations, not discoveries.
-
-Roman looks far out. In February, two of our neighbors come to us, or at least closer.
+First, a hunt for new worlds. NASA's Nancy Grace Roman Space Telescope is expected to find planets by the thousand. [S39] During its main observing seasons, it will revisit six patches of sky toward the center of our galaxy every twelve minutes. [S39] It sent home its first images in early December. [S14]
 
 [EVIDENCE: February oppositions]
 
-Jupiter reaches opposition on February tenth, and Mars follows on February nineteenth. [S6] Label for both: fixed date. Opposition means Earth is passing between the Sun and that planet. So the planet rises around sunset and stays up most of the night, and people all across the United States can look. To your eyes, Mars will still be a point of light, not a second Moon.
+Roman does its looking for us. In February, you can look for yourself. Picture the Sun, then Earth, then Jupiter, lined up in a row. That is opposition, and Jupiter reaches it on February tenth. [S6] Mars follows on February nineteenth. [S6] Both dates are fixed. Each planet rises around sunset and stays up most of the night, for skywatchers all across the United States. To your eyes, Mars will still be a point of light, not a second Moon.
 
-There is also a ring eclipse on February sixth, another fixed date, over parts of South America and Africa. NASA lists no US location for it. [S1]
+February also brings a ring eclipse on the sixth, over parts of South America and Africa. [S1] Two weeks later, on February twentieth, comes a penumbral lunar eclipse, a subtle shading that is hard to notice. [S1][S67] In the eastern United States, the Moon rises with it already under way. Far western viewers will likely miss it. [S67]
 
-Planets keep their appointments. Spacecraft sometimes have other ideas.
+[EVIDENCE: Lightning round]
+
+Now a quick round of other dates to watch. In January, Europe's Hera spacecraft aims to release two small satellites around an asteroid and its little moon, among hundreds of boulders. [S18][S22] Europe's planet hunter, Plato, is planned for April, but that may be only the earliest date. [S30][S6] And a private space station called Haven-1, plus a possible Starship test of moving fuel between tanks in orbit, have no month at all. [S6]
+
+So what happened at Mercury?
 
 [EVIDENCE: BepiColombo at Mercury]
 
-BepiColombo, a mission from Europe and Japan, is already at Mercury. It entered orbit in November, and its two orbiters separated in December. [S13] The main science phase is set to begin in April. [S13] Label: official target.
+BepiColombo, a mission from Europe and Japan, is already there. It entered orbit in November, and its two orbiters separated in December. [S13] Arrival was bumpy. A software glitch cut one engine burn short, leaving the spacecraft in a longer orbit than planned. [S13] Then came a sunshield scare. Data suggested the shield had separated. Later analysis says it is still attached, and the spacecraft is safe. [S13]
 
-It has not been a perfectly smooth arrival. A software glitch cut one engine burn short, leaving one orbit that takes seventy-five hours instead of fifty-eight. [S13] Later, data suggested a sunshield had come loose. Further analysis says it is still attached, the spacecraft is safe, and an update is due by mid-January. [S13]
+ESA still lists April for the main science phase. [S13] Will that scare touch the date? Another update is due by mid-January. [S13]
 
-That is a question about a robot. The next one has four people on board.
+That mission carries instruments. The next schedule carries four people.
 
 [EVIDENCE: Artemis III flight plan]
 
-Artemis III is now a docking test in low Earth orbit, not a Moon landing. [S9] The plan is a flight of about two weeks, launching from Florida and returning off California, to practice operations with the landers meant to carry later crews down to the surface. [S9] The crew is Bresnik, Parmitano of the European Space Agency, Douglas and Rubio. [S10]
+Here is the plan for Artemis III. Four astronauts, one of them from the European Space Agency, launch from Florida. [S9][S10] They circle Earth for about two weeks. During that time, they practice docking with landers of the kind meant to carry later crews down to the Moon. [S9] Then they splash down off California. [S9]
 
-Label: official target, for 2027. [S9] In March, NASA said mid twenty twenty-seven. [S11] There is no launch day yet, and a lot still has to go right.
+Stamp it a target, for 2027, [S9] and a loose one, because there is no launch day yet, and the landers have to be ready too. At the end of December, part of the giant rocket reached the launch pad for a fueling test. [S19]
 
-[EVIDENCE: Tanking test at the pad]
+So when do boots reach the Moon? NASA was still pointing to 2028 for the first Artemis landing. [S11][S20]
 
-On December twenty-eighth, a partial stack of the Space Launch System rocket reached the pad for a fueling test of redesigned hydrogen connectors. [S19] NASA's coverage of that test is set for January sixth, subject to change. [S20] NASA's target for the first Artemis landing is early 2028. [S11]
-
-Artemis depends on schedules. Our next event does not care about anyone's schedule.
+Schedules can move. Our next event will not.
 
 [EVIDENCE: August second eclipse]
 
-Here is the August second eclipse. Label: fixed date. The path of totality crosses parts of Spain, Morocco, Algeria, Tunisia, Libya, Egypt, Sudan, Saudi Arabia, Yemen and Somalia. [S2] The longest darkness, six minutes and twenty-two seconds, falls near Luxor, in Egypt. [S3]
+Back to August second. This one is fixed. The longest darkness falls near Luxor, in Egypt: about six minutes and twenty-two seconds. [S3] Daylight drains away, and for those minutes the Moon sits squarely in front of the Sun.
 
-For viewers in the United States, this is the honest version. There is no totality here. NASA does list a partial phase reaching northern Maine. [S1] If you want to stand inside the Moon's shadow, you will need to travel. And check the weather odds before you book, because clouds do not read calendars.
+From the United States, you would have to travel to see that. At home, NASA names just northern Maine, and only for a partial eclipse. [S1] If you do travel, check the weather odds first, because clouds do not read calendars. And wear certified eclipse glasses whenever any bright part of the Sun is showing. [S68]
 
 The sky is not finished that week.
 
 [EVIDENCE: Asteroid 1999 AN10 flyby]
 
-On August seventh, at about three oh nine in the morning Eastern time, an asteroid called nineteen ninety-nine A N ten makes its pass. [S4] Label: fixed date, with an uncertainty in the timing of under one second. [S4] It should come within about two hundred and forty-two thousand miles of Earth, roughly the distance of the Moon. [S4][S5] It is a miss.
+On August seventh, at about three oh nine in the morning Eastern time, comes asteroid nineteen ninety-nine A N ten. [S4] Picture Earth, and around it, the path of the Moon. The rock slides past at roughly that distance, about two hundred and forty-two thousand miles out. [S4][S5] It is a miss, and the date is fixed.
 
-How big is it? The European Space Agency has quoted about half a mile. [S5] Its database gives a wider range, roughly two thousand to forty-six hundred feet, because the estimate depends on an assumption about how reflective the rock is. [S4]
+How big is it? Roughly half a mile across. [S5] Walking from one side to the other would take about ten minutes. That depends on how shiny the rock is assumed to be. The range runs from about four tenths to nine tenths of a mile. [S4]
 
-Do not expect to spot it with your eyes alone. It is expected to peak around magnitude seven point six, which is too faint for that. [S4] We have not confirmed how well it can be seen from the United States, so we will not promise you a view.
+Can you see it? Not with your eyes alone. [S4] But the European Space Agency has called it an easy target for binoculars. [S66] Whether you can catch it depends on where you are, so check a current sky chart in early August.
 
-That rock comes to us. Four days later, a spacecraft goes to visit some others.
+That rock comes to us. Four days later, a spacecraft goes visiting.
 
 [EVIDENCE: Lucy Trojan flybys]
 
-NASA's Lucy has reached the region of the Trojan asteroids, which share Jupiter's orbit. [S25][S62] Its first Trojan target is Eurybates, about forty miles wide, along with its tiny moon Queta, less than two thirds of a mile across. [S38] That encounter is planned for August eleventh. [S12]
+NASA's Lucy has reached the Trojan asteroids, a population that shares Jupiter's orbit. [S25][S62] Its first Trojan target is Eurybates, about forty miles wide, with a tiny moon called Queta, probably well under a mile across. [S38] The flyby is planned for August eleventh, US Eastern time. [S12]
 
-On September fourteenth comes Polymele, about seventeen miles across at its widest, with its own small moon. [S12][S63] Lucy is designed to pass these targets at a distance of a few hundred miles. [S37] Label: official target. You will not see any of this from your backyard. The view has to come from Lucy.
+On September fourteenth comes Polymele, about seventeen miles across at its widest, with its own small moon. [S12][S63] Lucy is designed to pass these two a few hundred miles away. [S37] Not every target date is equally firm. Lucy is already on course, so these two are among the firmer ones. [S25] You will not see any of this from your backyard. The view has to come from Lucy.
 
 And while Lucy is out there, Mars is expecting company.
 
 [EVIDENCE: Mars arrivals]
 
-Japan's MMX probe launched in October, bound for the Martian moon Phobos. [S15] Its arrival is an official target, but read it carefully. An early October NASA release said August. [S34] A later NASA page says only 2027, and the European Space Agency says summer. [S16][S15] So we will say summer.
+Japan's MMX probe launched in October, bound for Phobos, a small moon of Mars. [S15] ESA says it should arrive in the summer of 2027. [S15] An updated NASA page says only 2027. [S16] NASA's twin ESCAPADE probes are also on the way. [S17] Their engine burns to enter orbit around Mars are planned for September seventh and ninth. [S17] The machines are flying, but each still has to arrive.
 
-NASA's twin ESCAPADE probes are also on the way, with burns to enter Mars orbit planned for September seventh and ninth. [S17] Official target again. Neither arrival is something you can watch from the ground.
-
-Finally, a lightning round, including the dates to hold loosely.
-
-[EVIDENCE: Lightning round]
-
-Europe's Hera mission aims to release its first small satellite at an asteroid on January sixteenth, and the second about two weeks later. [S18] Official target, with hundreds of boulders to worry about. [S18]
-
-China's Tianwen-2, which has collected an asteroid sample, is expected to bring it home by the end of 2027. [S24] Official target.
-
-Europe's planet hunter, Plato, is planned for April, but treat that as earliest, may slip. [S30][S6] The private space station Haven-1, and a possible Starship test moving propellant in orbit, get the same label. [S6]
-
-So here is your 2027. The sky's dates you can plan around. The machines' dates you should check again. Which one on this list do you expect to move first? Tell us in the comments, and subscribe to see how the calendar holds up.
+So here is your 2027, as it stood on December thirtieth, 2026. Which date do you think moves first? Tell us in the comments, and subscribe to see how the calendar holds up. One date will not move. On August second, along a narrow path from Spain to Somalia, the Moon will turn day to darkness, right on time. [S2]
 
 ## Sources
 S1. https://science.nasa.gov/eclipses/future-eclipses/
@@ -109,13 +93,26 @@ S17. https://science.nasa.gov/science-research/heliophysics/nasas-escapade-compl
 S18. https://www.esa.int/articles/about-us/directorates/operations/space-safety/hera/hera-asteroid-mission-versus-boulders-what-next
 S19. https://www.nasa.gov/blogs/missions/2026/12/28/artemis-iii-sls-short-stack-arrives-at-pad-for-tanking-test/
 S20. https://www.nasa.gov/news-release/nasa-sets-artemis-iii-short-stack-rollout-tanking-test-coverage/
-S23. https://science.nasa.gov/mission/roman-space-telescope/
-S24. https://www.planetary.org/articles/tianwen-2-has-collected-asteroid-samples-from-kamooalewa
+S22. https://www.esa.int/articles/about-us/directorates/operations/space-safety/hera/dimorphos-asteroid-casts-shade-on-its-didymos-parent
 S25. https://science.nasa.gov/blogs/lucy/2026/10/28/nasas-lucy-reaches-trojan-asteroid-region-5-years-after-launch/
 S30. https://www.esa.int/missions/about-us/directorates/science/plato
-S34. https://www.nasa.gov/news-release/nasa-briefing-to-highlight-contributions-to-martian-moons-mission/
 S37. https://science.nasa.gov/blogs/lucy/2026/08/06/nasas-lucy-begins-camera-tests-ahead-of-2027-trojan-flybys/
 S38. https://www.nasa.gov/missions/hide-and-seek-how-nasas-lucy-mission-team-discovered-eurybates-satellite/
 S39. https://science.nasa.gov/mission/roman-space-telescope/galactic-bulge-time-domain-survey/
 S62. https://www.nasa.gov/wp-content/uploads/2020/11/lucy_press_kit_2.pdf
 S63. https://www.nasa.gov/centers-and-facilities/goddard/nasas-lucy-team-discovers-moon-around-asteroid-polymele/
+S66. https://neo.ssa.esa.int/documents/d/guest/newsletter-july-2025
+S67. https://en.wikipedia.org/wiki/February_2027_lunar_eclipse
+S68. https://science.nasa.gov/eclipses/safety/
+
+## Revision notes
+- Damga tanımları kullanımla uyumlu hale getirildi: "Target" artık mevsim ya da yılı da, şirketleri de kapsıyor; "May slip" yalnızca "en erken" ya da neredeyse sabitlenmemiş tarih. Seslendirilen biçim sıkıştırıldı (yaklaşık 13 saniye). "Targets are not all equal" Lucy bölümüne taşındı.
+- Şubat yarı gölge ay tutulması ABD için doğru anlatıldı; S67 eklendi. "Uzak batı büyük olasılıkla kaçırır" ifadesi doğrulayıcının çıkarımıdır, yerel ay doğuşu tablosuyla teyit edilmedi.
+- Olgusal düzeltmeler: 6:22 yalnızca en iyi noktada; "Planetary Society rakamı" atfı çıkarıldı; Ay Güneş'in "önünde"; gözlük uyarısına S68; 2028 cümlesi S11 ve S20 ile (S20'nin 2028'i gösterdiği bilgisi doğrulayıcıdan; yazarın web aracı yok, S67 ve S68'i de açmadı).
+- Mars uzaklığı uyarısı ve S65 silindi; ALPO rakamı eklenmedi. S66 korundu.
+- Asteroit boyut aralığı söylendi; Artemis III iki hafta/kenetlenme ayrımı yapıldı; MMX için NASA'nın "2027" ifadesi (S16) eklendi.
+- "Target" tekrarları ve "doğrulayamadık" cümleleri azaltıldı; "bazı takvimler on ikisini yazar" silindi (açıklamaya konabilir).
+- Roman artık 1 Ocak tarihiyle değil ilk görüntüler ve Şubat köprüsüyle bitiyor.
+- Hızlı tur kısaltıldı (Tianwen-2 çıkarıldı, S24 artık yok) ve BepiColombo'dan önceye alındı; video Ağustos bloğu, Lucy, Mars ve tutulma geri dönüşüyle bitiyor.
+- Doğrulayıcı 3. tur (7 düzeltme): hızlı tur girişi, asteroit görünürlüğü uyarısı, NASA'nın "güncellenmiş sayfa" ifadesi, Artemis III gevşek hedef gerekçesi (Mart planı cümlesi çıkarıldı), Lucy'de "target date" netliği, tamlığın dar şeritte olduğu, kaynak listesindeki iç notların buraya taşınması.
+- Kaynak notları: S66'daki dürbün ifadesi doğrulayıcı tarafından aynen teyit edildi. S67 temas saatleri için doğrulayıcının kullandığı kaynaktır.

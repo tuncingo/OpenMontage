@@ -1,0 +1,50 @@
+{
+  "score": 7.5,
+  "verdict": "revise",
+  "summary": "Tarih, sayı ve görev bilgileri, yeni asteroit ve ay tutulması cümleleri dahil, kaynaklarla uyuşuyor. Yayından önce hızlı turun \"yılın başından\" girişi düzeltilmeli, çünkü Haven-1 ve Starship kaynakta tarihsiz listeleniyor; kalan sorunlar küçük.",
+  "claims": {"verified": 62, "disputed": 1, "unsupported": 0},
+  "issues": [
+    {
+      "severity": "major",
+      "quote": "Now three quick ones from early in the year.",
+      "problem": "Yanlış çerçeve. S6 aylara göre düzenli; Haven-1 ve Starship yakıt aktarımı ay başlıklarında değil, tarihsiz \"And more…\" bölümünde. Cümlenin devamı da \"have no month at all\" diyerek girişle çelişiyor. Plato ise Nisan. Ayrıca \"üç\" denip dört şey sayılıyor (Hera, Plato, Haven-1, Starship).",
+      "fix": "Replace with: \"Now a quick round of other dates to watch.\""
+    },
+    {
+      "severity": "minor",
+      "quote": "But the European Space Agency has called it an easy target for binoculars. [S66] Check a current sky chart in early August.",
+      "problem": "S66 ifadeyi doğruluyor (\"easy binocular targets even from moderately light-polluted areas\"), ama ABD'den görünürlük hakkında bir şey söylemiyor; araştırma da bunu doğrulanmamış sayıyor. Önceki taslaktaki uyarı kaldırılınca izleyici ABD'den kesin görüleceğini sanabilir.",
+      "fix": "Change the last sentence to: \"Whether you can catch it depends on where you are, so check a current sky chart in early August.\""
+    },
+    {
+      "severity": "minor",
+      "quote": "NASA's latest page says only 2027. [S16]",
+      "problem": "S16 (15 Ekim, güncelleme 20 Ekim) \"2027\" diyor; bunun NASA'nın en son sayfası olduğu doğrulanmadı.",
+      "fix": "\"An updated NASA page says only 2027.\""
+    },
+    {
+      "severity": "minor",
+      "quote": "Stamp it a target, for 2027, [S9] and a loose one. NASA's own March plan spoke of testing with one or both landers. [S11]",
+      "problem": "S11 alıntısı doğru, ama \"bir veya iki iniş aracı\" görev kapsamını anlatır, tarihin gevşekliğini kendi başına göstermez. Ekim tarihli uçuş planı (S9) iki araçla kenetlenmeyi anlatıyor.",
+      "fix": "Tie the reason to the date: \"and a loose one, because there is no launch day yet, and the landers have to be ready too.\" Or drop the March sentence."
+    },
+    {
+      "severity": "minor",
+      "quote": "Lucy is designed to pass these targets a few hundred miles away. [S37] Targets are not all equal.",
+      "problem": "\"Targets\" bir cümlede asteroitleri, hemen ardından tarih damgasını anlatıyor; dinleyici asteroitlerin eşit olmadığını anlayabilir.",
+      "fix": "\"Lucy is designed to pass these two a few hundred miles away. [S37] Not every target date is equally firm.\""
+    },
+    {
+      "severity": "minor",
+      "quote": "On August second, from Spain to Somalia, the Moon will turn day to darkness, right on time. [S2]",
+      "problem": "Karanlık yalnızca dar tamlık şeridinde olur; cümle İspanya'dan Somali'ye her yerin kararacağını düşündürebilir.",
+      "fix": "\"On August second, along a narrow path from Spain to Somalia, the Moon will turn day to darkness, right on time.\""
+    },
+    {
+      "severity": "minor",
+      "quote": "(binocular wording confirmed verbatim by the fact-check reviewer) ... (contact times, used by the fact-check reviewer)",
+      "problem": "İç editör notları kaynak listesinde duruyor; açıklamaya aynen kopyalanırsa izleyiciye görünür. S67 Vikipedi sayfası temas saatlerini ve \"Kuzey Amerika'da Ay doğarken görülür\" bilgisini destekliyor; uzak batı cümlesi bu saatlerden yapılan bir çıkarım.",
+      "fix": "Delete both parenthetical notes from the Sources list and keep them in the revision notes."
+    }
+  ]
+}
