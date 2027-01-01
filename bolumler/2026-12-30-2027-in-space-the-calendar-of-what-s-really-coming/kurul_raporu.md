@@ -177,4 +177,17 @@ Music: Sir Cubworth - The Long Voyage to Outer Space (YouTube Audio Library)
 Eksik yok; plan onaylanabilir.
 
 Uyarılar:
-- ⚠️ HAREKET: hareketli 430 sn / sabit 86 sn (%83 hareketli; kendi 3B 292 sn)
+- ⚠️ sahne 75: çapa 7.2 sn; 4-6 sn olmalı (E-a)
+- ⚠️ HAREKET: hareketli 426 sn / sabit 81 sn (%84 hareketli; kendi 3B 288 sn)
+- ⚠️ sahne 1: klip 8.2 sn > 8 sn (F-c)
+- ⚠️ sahne 5: klip 8.1 sn > 8 sn (F-c)
+- ⚠️ sahne 12: klip 9.17 sn > 8 sn (F-c)
+- ⚠️ sahne 20: klip 8.03 sn > 8 sn (F-c)
+- ⚠️ sahne 23: klip 8.07 sn > 8 sn (F-c)
+- ⚠️ sahne 36: klip 9.17 sn > 8 sn (F-c)
+- ⚠️ sahne 37: klip 9.43 sn > 8 sn (F-c)
+- ⚠️ sahne 39: klip 8.23 sn > 8 sn (F-c)
+- ⚠️ sahne 42: klip 8.47 sn > 8 sn (F-c)
+- ⚠️ sahne 63: klip 8.17 sn > 8 sn (F-c)
+- ⚠️ sahne 69: klip 10.27 sn > 8 sn (F-c)
+- ⚠️ sahne 72: klip 9.8 sn > 8 sn (F-c)

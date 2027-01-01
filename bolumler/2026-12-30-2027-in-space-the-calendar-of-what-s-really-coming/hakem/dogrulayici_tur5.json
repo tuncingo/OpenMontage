@@ -1,0 +1,30 @@
+{
+  "score": 9,
+  "verdict": "pass",
+  "summary": "Değişen paragraf NASA'nın gelecek tutulmalar sayfasıyla uyumlu: 2 Ağustos 2027 tutulması için ABD'den yalnızca kuzey Maine, o da parçalı olarak sayılıyor. Senaryonun geri kalanıyla çelişki yok ve yeniden yazım gerekmiyor.",
+  "claims": {"verified": 3, "disputed": 0, "unsupported": 0},
+  "claims_scope": "Yalnızca 4. turdan sonra değişen paragraf (5. tur). Senaryonun geri kalanı yalnızca bu paragrafla tutarlılık açısından kontrol edildi.",
+  "claim_checks": [
+    {
+      "claim": "From the United States, you would have to travel to see that (totality)",
+      "status": "verified",
+      "url": "https://science.nasa.gov/eclipses/future-eclipses/",
+      "words": "A total solar eclipse will be visible in southern Spain, North Africa (including Morocco, Algeria, Tunisia, Libya, and Egypt), Saudi Arabia, and Yemen."
+    },
+    {
+      "claim": "At home, nearly the whole country sees nothing",
+      "status": "verified",
+      "url": "https://science.nasa.gov/eclipses/future-eclipses/",
+      "words": "A partial eclipse will be visible in most of Europe, much of Africa, the Middle East, Southeast Asia, eastern Canada, northern Maine in the U.S., as well as the Atlantic and Indian oceans.",
+      "note": "NASA bu cümleyi birebir kurmuyor; sonuç, ABD'den yalnızca kuzey Maine'in listelenmesinden çıkıyor. Arama özetleri (timeanddate, Nacionale) de yalnızca Maine'i gösteriyor. timeanddate, eclipse.gsfc.nasa.gov ve nacionale sayfaları bu oturumun ağ ayarlarında izinli olmadığı için açılamadı."
+    },
+    {
+      "claim": "NASA names just northern Maine, and only for a partial eclipse",
+      "status": "verified",
+      "url": "https://science.nasa.gov/eclipses/future-eclipses/",
+      "words": "eastern Canada, northern Maine in the U.S."
+    }
+  ],
+  "contradiction_check": "Çelişki yok. \"nowhere in the United States will that eclipse be total\" (giriş), \"along a narrow path from Spain to Somalia\" (kapanış) ve araştırma notundaki \"Partial phase reaches northern Maine\" ile uyumlu. Gözlük uyarısı [S68] Maine'deki parçalı evre için de geçerli.",
+  "issues": []
+}

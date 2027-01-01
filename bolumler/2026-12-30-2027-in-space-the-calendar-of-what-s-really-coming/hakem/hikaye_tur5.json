@@ -1,0 +1,19 @@
+{
+  "score": 8.2,
+  "verdict": "pass",
+  "summary": "Değişen tutulma paragrafı akıcı ve seslendirmeye uygun; kısa 'sees nothing' cümlesi net bir vurgu yapıyor, Maine istisnası ve seyahat tavsiyesi doğal biçimde bağlanıyor. Kritik ya da büyük sorun yok, yeniden yazım gerekmiyor.",
+  "issues": [
+    {
+      "severity": "minor",
+      "quote": "From the United States, you would have to travel to see that. At home, nearly the whole country sees nothing.",
+      "problem": "'see' ve 'sees' art arda geliyor. Kulakta küçük bir yankı; anlamı ya da izlenmeyi etkilemiyor.",
+      "fix": "Optional, no change required. If the line is touched again: \"At home, nearly the whole country gets nothing.\""
+    },
+    {
+      "severity": "minor",
+      "quote": "[COLD OPEN: 0-4.2 s, real launch audio, no narration]",
+      "problem": "Önceki turdan kalan üretim notu: ilk karelerde 2027 videosu olduğu ekranda belli olmalı. Senaryo metninden doğrulanamıyor; sahne planında zaten varsa işlem gerekmez.",
+      "fix": "No script change. Confirm the scene plan puts a large, fully opaque line such as \"2027: FIXED OR SLIPPING?\" on frame 0."
+    }
+  ]
+}

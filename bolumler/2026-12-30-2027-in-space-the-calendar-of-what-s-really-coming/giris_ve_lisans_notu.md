@@ -14,3 +14,15 @@ Kullanılan bölümlerde haber kuruluşu görüntüsü, müzik ya da tanınabili
 - Video sayfası "CC BY-SA 3.0 IGO or ESA Standard Licence" der: https://www.esa.int/ESA_Multimedia/Videos/2026/08/A_double_eclipse_for_Proba-3
 - ESA kullanım koşulları madde (v): ticari kullanım için ESA'nın ayrı yazılı izni gerekir; ESA logosunun her kullanımı da önceden yazılı izin ister (klipte logo gömülü): https://www.esa.int/terms-and-conditions/terms-and-conditions-for-images-and-videos
 - CC BY-SA 3.0 IGO ticari kullanıma izin verir, ama "benzer paylaşım" şartı kurgulanmış videoya da uzanabilir. Gelir getiren kanal için net izin sayılmadı.
+
+## Seslendirmeden sonra eklenen gerçek klipler (NASA Image Library)
+
+| Sahne | Kayıt | Başlangıç |
+|---|---|---|
+| 6 | KSC_12282026_Artemis III_Short Stack_Rollout | 512 sn |
+| 40 | aynı kayıt; SLS_KSC_12282026_Artemis III Short Stack Rollout to Pad 39b broll | 193 sn; 452 sn |
+| 41 | KSC-20261228-MH-JLS01-Artemis_III_Short_Stack_Rollout_VAB_To_LC39B-WON-M28755_1 | 62 sn |
+| 36 (2. yarı) | SLS_KSC_12282026_Artemis III Short Stack Rollout to Pad 39b | 100 sn |
+| 29 | jsc2022m000172_Earth_in_4K_Expedition_65_Edition | 820 sn |
+
+Sahne 64 ve 66 ara kare üretilerek (ffmpeg minterpolate) yavaşlatıldı; 66'nın ikinci yarısı klipten tek karedir.

@@ -1,4 +1,11 @@
 Image & video credits:
+3D background: NASA/JPL-Caltech — PIA13932 (Spitzer, galactic centre)
+3D data: NASA/JPL — DE421 ephemeris (Sun and Moon positions); ESA NEOCC (asteroid 1999 AN10)
+3D textures: NASA 3D Resources — Mars
+3D textures: NASA Earth Observatory (Blue Marble) — land_shallow_topo
+3D textures: NASA's Scientific Visualization Studio (CGI Moon Kit, LRO) — svs.gsfc.nasa.gov/4720
+3D textures: NASA/JPL/Space Science Institute — PIA07782 (Jupiter, Cassini)
+3D textures: NASA/Johns Hopkins APL/Carnegie Institution of Washington — MESSENGER enhanced-colour Mercury map
 NASA — KSC-20260401-MH-JMB01-0001-Artemis_II_Launch_UAS_4K-M19183
 NASA — KSC-20260830-MH-AJN01-0001-Roman_Space_Telescope_Isolated_Launch_and_Landing_Views-M26246
 NASA — KSC-ART-II-Causeway-low-40s
@@ -21,20 +28,18 @@ NASA, ESA, STScI — Westerlund2-flight-1080
 NASA, ESA, STScI, Joseph DePasquale (STScI), Leah Hustak (STScI); Acknowledgement: Amy Simon (GSFC) — STScI-01JQ6NVC0ADF4DHTSFB9YVRZ7R.mp4
 NASA, STScI, Caltech/IPAC; Producer: Scott Wiessinger (NASA Goddard) — Roman-tour-gc
 NASA/GSFC — GSFC_20171208_Archive_e001425
-NASA/GSFC — GSFC_20171208_Archive_e002131
 NASA/Goddard/SwRI/Johns Hopkins APL — SVS-14596-Dinkinesh
 NASA/Goddard/University of Arizona — bennu_spin_light_03_print-5337_print.jpg
 NASA/HQ — NHQ201907160022
-NASA/JPL-Caltech — rotating_mars_1080p.mp4
 NASA/JSC Earth Science and Remote Sensing Unit — iss029_aurora_20110917_2304p.mp4
 NASA/JSC — ISS-Exp65-4K-1348s
 NASA/JSC — ISS-Exp65-4K-448s
 NASA/JSC — iss063e058409
-NASA/JSC — iss071e439624
+NASA/JSC — jsc2022m000172_Earth_in_4K_Expedition_65_Edition
 NASA/Johns Hopkins University Applied Physics Laboratory/Carnegie Institution of Washington — MESSENGER_falsecolor_Mercury_globe_spin_big.mov
-NASA/KSC — KSC-04012026-Artemis II_Launch-1
-NASA/MSFC — SLS_KSC_Artemis III Short Stack Rollout_2
-NASA/MSFC — SLS_KSC_Artemis III Short Stack Rollout_3
+NASA/KSC — KSC-20261228-MH-JLS01-Artemis_III_Short_Stack_Rollout_VAB_To_LC39B-WON-M28755_1
+NASA/KSC — KSC_12282026_Artemis III_Short Stack_Rollout
+NASA/MSFC — SLS_KSC_12282026_Artemis III Short Stack Rollout to Pad 39b (timelapse and b-roll)
 NASA/NOAA — EPICEarthMoonVideo
 
 Music: Sir Cubworth - The Long Voyage to Outer Space (YouTube Audio Library)

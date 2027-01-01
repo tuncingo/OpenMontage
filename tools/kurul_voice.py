@@ -42,7 +42,7 @@ def script_paragraphs(path: str) -> list[str]:
     txt = open(path, encoding="utf-8").read()
     m = re.search(r"##\s*Script\s*\n(.*?)(?=\n##\s|\Z)", txt, re.S)
     body = m.group(1) if m else txt
-    body = "\n".join(ln for ln in body.splitlines() if not ln.strip().startswith("[EVIDENCE"))
+    body = "\n".join(ln for ln in body.splitlines() if not ln.strip().startswith(("[EVIDENCE", "[COLD OPEN")))
     body = re.sub(r"\s*\[S\d+\]", "", body)
     return [norm(p) for p in re.split(r"\n\s*\n", body) if norm(p)]
 
@@ -103,7 +103,9 @@ def main() -> None:
     bound = []
     for i, t in enumerate(texts):
         nxt = texts[i + 1] if i + 1 < len(texts) else None
-        if not ends_sentence(t):
+        if not t:  # a scene without narration (e.g. a cold open with real launch audio) stands alone
+            bound.append("sent")
+        elif not ends_sentence(t):
             bound.append("mid")
         elif nxt is None or any(nxt.startswith(st) for st in starts):
             bound.append("par")
@@ -137,6 +139,9 @@ def main() -> None:
         if want is not None and not (set(ids) & want):
             continue
         text = " ".join(texts[i] for i in unit)
+        if not text:
+            print(f"ANLATIMSIZ sahne: {ids}")
+            continue
         audio, sr, segs = synth_sentences(kokoro, text, cfg)
         # cut a multi-scene unit at the quietest point near the proportional position
         cuts = [0]

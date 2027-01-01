@@ -1,7 +1,7 @@
 <!doctype html><meta charset="utf-8"><body style="margin:0;background:#000">
 <script type="importmap">{"imports":{"three":"./node_modules/three/build/three.module.js"}}</script>
 <script type="module">
-import * as THREE from "three";
+import * as THREE from "three"; import { sablonlar } from "./sablonlar.js";
 const V = await (await fetch("veri.json")).json(), W = 1920, H = 1080, D2R = Math.PI / 180;
 const r = new THREE.WebGLRenderer({antialias: true, preserveDrawingBuffer: true}); r.setSize(W, H);
 r.toneMapping = THREE.NoToneMapping;
@@ -15,23 +15,23 @@ const yer = (lat, lon, h = 0) => { const f = lat * D2R, l = lon * D2R, N = 1 / M
 // --- Dünya: konum elipsoit, gölge her pikselde gerçek Güneş/Ay konumundan
 const geo = new THREE.SphereGeometry(1, 360, 180), pa = geo.attributes.position, uv = geo.attributes.uv;
 for (let i = 0; i < pa.count; i++) { const p = yer(uv.getY(i) * 180 - 90, uv.getX(i) * 360 - 180); pa.setXYZ(i, p.x, p.y, p.z); }
-const U = {eT: {value: earthT}, dT: {value: detT}, sun: {value: new THREE.Vector3()}, moon: {value: new THREE.Vector3()}, rs: {value: V.rsun}, rm: {value: V.rmoon}, golge: {value: 1}, kam: {value: new THREE.Vector3()}};
+const U = {eT: {value: earthT}, dT: {value: detT}, sun: {value: new THREE.Vector3()}, moon: {value: new THREE.Vector3()}, rs: {value: V.rsun}, rm: {value: V.rmoon}, golge: {value: 1}, gece: {value: 1}, kam: {value: new THREE.Vector3()}};
 const vs = `varying vec3 P; varying vec2 vU; void main(){ P = position; vU = uv; gl_Position = projectionMatrix*modelViewMatrix*vec4(position,1.); }`;
 const yerMat = new THREE.ShaderMaterial({uniforms: U, vertexShader: vs, fragmentShader: `
-precision highp float; varying vec3 P; varying vec2 vU; uniform sampler2D eT, dT; uniform vec3 sun, moon, kam; uniform float rs, rm, golge;
+precision highp float; varying vec3 P; varying vec2 vU; uniform sampler2D eT, dT; uniform vec3 sun, moon, kam; uniform float rs, rm, golge, gece;
 void main(){ vec3 n = normalize(P), sv = sun-P, mv = moon-P; vec3 s = normalize(sv), m = normalize(mv);
   vec2 ll = vec2(vU.x*360.-180., vU.y*180.-90.); vec3 c = texture2D(eT, vU).rgb;
   vec2 q = vec2((ll.x+25.)/100., (ll.y+15.)/75.); vec3 dc = texture2D(dT, q).rgb;
   float k = smoothstep(0.,.03,q.x)*smoothstep(1.,.97,q.x)*smoothstep(0.,.03,q.y)*smoothstep(1.,.97,q.y); c = mix(c, dc, k);
-  float su = smoothstep(.01,.06,c.b-c.r)*smoothstep(.35,.12,c.r);
-  c = mix(c*1.25, c*1.7+vec3(.006,.045,.10), su);
+  float su = max(smoothstep(.01,.06,c.b-c.r), smoothstep(-.001,.008,c.b-max(c.r,c.g*.9)))*smoothstep(.35,.12,c.r);
+  c = mix(c*1.25, c*1.5+vec3(.014,.075,.17), su);
   float nd = dot(n,s), isik = smoothstep(-.06,.25,nd)*(.45+.75*max(nd,0.));
   float a = asin(rs/length(sv)), b = asin(rm/length(mv)), d = length(cross(s,m));
   float ort = clamp((a+b-d)/(2.*a), 0., 1.); if (dot(s,m) < 0.) ort = 0.;
   float gun = 1.-golge*(ort < 1. ? .80*pow(ort,1.6) : 1.); gun = max(gun, .025); 
   if (golge > 0. && d < b-a) gun = .012;
-  vec3 v = normalize(kam-P), h = normalize(v+s); float sp = su*pow(max(dot(n,h),0.),60.)*.45;
-  vec3 o = (c*1.55*isik + sp*vec3(1.,.95,.85)*isik)*gun + c*.02;
+  vec3 v = normalize(kam-P), h = normalize(v+s); float sp = su*pow(max(dot(n,h),0.),60.)*.10;
+  vec3 o = (c*1.55*isik + sp*vec3(1.,.95,.85)*isik)*gun + gece*(c*.55+vec3(.012,.026,.055))*(1.-isik*gun*.9);
   float fr = pow(1.-max(dot(n,v),0.),3.); o += fr*vec3(.25,.55,1.)*.75*smoothstep(-.1,.4,nd)*mix(1.,gun,.7);
   gl_FragColor = vec4(o,1.); 
   #include <colorspace_fragment>
@@ -43,7 +43,10 @@ const gok = new THREE.Group(); { let t = 777; const rn = () => (t = t * 16807 % 
   for (let i = 0; i < 3500; i++) { const z = rn() * 2 - 1, a = rn() * 6.2832, s = Math.sqrt(1 - z * z), k = .3 + .7 * rn() ** 3; p.push(40 * s * Math.cos(a), 40 * z, 40 * s * Math.sin(a)); c.push(k * .9, k * .95, k); }
   const q = new THREE.BufferGeometry(); q.setAttribute("position", new THREE.Float32BufferAttribute(p, 3)); q.setAttribute("color", new THREE.Float32BufferAttribute(c, 3));
   gok.add(new THREE.Points(q, new THREE.PointsMaterial({size: 2.2, sizeAttenuation: false, vertexColors: true}))); }
-const sc = new THREE.Scene(); sc.background = new THREE.Color(0x071226); sc.add(yerM, atm, gok);
+const sc = new THREE.Scene(); 
+// açık mavi gökyüzü (kanal eşikleri: ortalama >=60, p10 >=25; koyu lacivert yok)
+const fon = (ust, alt) => { const c = document.createElement("canvas"); c.width = 16; c.height = 512; const x = c.getContext("2d"), q = x.createLinearGradient(0, 0, 0, 512); q.addColorStop(0, ust); q.addColorStop(1, alt); x.fillStyle = q; x.fillRect(0, 0, 16, 512); const t = new THREE.CanvasTexture(c); t.colorSpace = THREE.SRGBColorSpace; return t; };
+const MAVI = fon("#1f56a0", "#4a8fd2"); sc.background = MAVI; sc.add(yerM, atm, gok);
 const cam = new THREE.PerspectiveCamera(35, W / H, .01, 100);
 const bak = (lat, lon, uz, hl, hn, yan = 0) => { const k = yer(lat, lon).normalize().multiplyScalar(uz); cam.up.set(0, 1, 0); cam.position.copy(k); cam.lookAt(yer(hl, hn).multiplyScalar(1 - yan)); cam.updateMatrixWorld(); U.kam.value.copy(cam.position); };
 const ara = (A, m) => { const i = Math.min(Math.floor(m), A.length - 2), f = m - i; return new THREE.Vector3(...A[i]).lerp(new THREE.Vector3(...A[i + 1]), f); };
@@ -69,20 +72,20 @@ const hal = new THREE.Group(); sc.add(hal); const AY = ["JAN","FEB","MAR","APR",
 const gun = (n) => n / 365 * 2 * Math.PI;  // yılın günü -> açı
 const igne = (renk) => { const q = new THREE.Group(), m = new THREE.MeshStandardMaterial({color: renk, emissive: renk, emissiveIntensity: .35, roughness: .35});
   const k = new THREE.Mesh(new THREE.CylinderGeometry(.008, .008, .26, 16), m), b = new THREE.Mesh(new THREE.SphereGeometry(.045, 32, 24), m); k.position.y = .13; b.position.y = .29; q.add(k, b); return q; };
-const sabit = [[41, "10 FEB"], [214, "2 AUG"], [50, ""], [219, ""]].map(([d, y]) => { const q = igne(0x7ff0ff); q.userData = {d, y}; hal.add(q); return q; });
-const kayar = [100, 134, 172].map((d, i) => { const q = igne(0xffb04a); q.userData = {d, i}; hal.add(q); const t = new THREE.Mesh(new THREE.BufferGeometry(), new THREE.MeshBasicMaterial({color: 0xffb04a, side: THREE.DoubleSide, transparent: true, opacity: .9})); hal.add(t); q.userData.t = t; return q; });
+const kayarIz = []; const sabit = [[41, "10 FEB"], [214, "2 AUG"], [50, ""], [219, ""]].map(([d, y]) => { const q = igne(0x7ff0ff); q.userData = {d, y}; hal.add(q); return q; });
+const kayar = [100, 134, 172].map((d, i) => { const q = igne(0xffb04a); q.userData = {d, i}; hal.add(q); const t = new THREE.Mesh(new THREE.BufferGeometry(), new THREE.MeshBasicMaterial({color: 0xffb04a, side: THREE.DoubleSide, transparent: true, opacity: .9})); hal.add(t); kayarIz.push(t); q.userData.t = t; return q; });
 sc.add(new THREE.AmbientLight(0xffffff, .9)); const gi = new THREE.DirectionalLight(0xffffff, 2.5); gi.position.set(3, 4, 5); sc.add(gi);
 // --- tutulma yakın planı
-const tU = {ay: {value: new THREE.Vector2()}, t: {value: 0}, oran: {value: 1.079}, rs: {value: .30}};
+const tU = {ay: {value: new THREE.Vector2()}, t: {value: 0}, oran: {value: 1.079}, rs: {value: .30}, halka: {value: 0}, kay: {value: new THREE.Vector2()}};
 const tSc = new THREE.Scene(), tCam = new THREE.OrthographicCamera(-16 / 9, 16 / 9, 1, -1, -1, 1);
-tSc.add(new THREE.Mesh(new THREE.PlaneGeometry(32 / 9, 2), new THREE.ShaderMaterial({uniforms: tU, vertexShader: `varying vec2 p; void main(){ p = position.xy; gl_Position = projectionMatrix*modelViewMatrix*vec4(position,1.); }`, fragmentShader: `
-precision highp float; varying vec2 p; uniform vec2 ay; uniform float t, oran, rs;
+tSc.add(new THREE.Mesh(new THREE.PlaneGeometry(32 / 9, 2), new THREE.ShaderMaterial({uniforms: tU, vertexShader: `varying vec2 p0; void main(){ p0 = position.xy; gl_Position = projectionMatrix*modelViewMatrix*vec4(position,1.); }`, fragmentShader: `
+precision highp float; varying vec2 p0; uniform vec2 ay, kay; uniform float t, oran, rs, halka;
 float hs(vec2 x){ return fract(sin(dot(x,vec2(127.1,311.7)))*43758.5453); }
 float vn(vec2 x){ vec2 i=floor(x), f=fract(x); f=f*f*(3.-2.*f); return mix(mix(hs(i),hs(i+vec2(1,0)),f.x),mix(hs(i+vec2(0,1)),hs(i+vec2(1,1)),f.x),f.y); }
 float fb(vec2 x){ float a=.5,s=0.; for(int i=0;i<6;i++){ s+=a*vn(x); x=x*2.03+7.; a*=.5; } return s; }
-void main(){ float d = length(p), dm = length(p-ay), rm = rs*oran; vec2 u = p/max(d,1e-4);
-  float sep = length(ay), acik = clamp((sep-(rm-rs))/(2.*rs), 0., 1.), tam = smoothstep(.05, 0., acik);
-  vec3 sky = mix(vec3(.10,.24,.50), vec3(.06,.14,.31), tam) * (1.1-.25*length(p));
+void main(){ vec2 p = p0-kay; float d = length(p), dm = length(p-ay), rm = rs*oran; vec2 u = p/max(d,1e-4);
+  float sep = length(ay), acik = clamp((sep-(rm-rs))/(2.*rs), 0., 1.), tam = smoothstep(.05, 0., acik)*(1.-halka);
+  vec3 sky = mix(vec3(.18,.42,.76), vec3(.12,.29,.58), tam) * (1.1-.25*length(p));
   float x = (d-rs)/rs, ang = atan(u.y,u.x);
   float isn = .55*fb(u*5.+vec2(3.,t*.03)) + .45*fb(u*16.+vec2(9.,x*.5)); float uz = .75+.9*abs(cos(ang-.35))*fb(u*2.5+2.);
   float kor = exp(-max(x,0.)/(uz*.70))*(.35+1.15*isn) + .55*exp(-max(x,0.)*7.);
@@ -91,10 +94,10 @@ void main(){ float d = length(p), dm = length(p-ay), rm = rs*oran; vec2 u = p/ma
   vec3 gunes = mix(vec3(1.,.62,.20), vec3(1.,.93,.70), mu)*(.92+.16*fb(p*40.))*1.05;
   col = mix(col, gunes, ic);
   float pro = smoothstep(.030,.0,abs(d-rs))*smoothstep(.60,.75,fb(u*9.+4.)); col += pro*vec3(1.,.25,.35)*tam;
-  float ays = smoothstep(rm+.002, rm-.002, dm); vec3 ayR = mix(sky*.55, vec3(.045,.06,.09)*(.7+.7*fb(p*14.)), .6*tam+.2); col = mix(col, ayR, ays);
+  float ays = smoothstep(rm+.002, rm-.002, dm); vec3 ayR = mix(sky*.55, vec3(.11,.15,.23)*(.75+.5*fb(p*14.)), .6*tam+.2); col = mix(col, ayR, ays);
   // hilal parıltısı
-  vec2 yon = -ay/max(sep,1e-4); vec2 hp = yon*rs; float par = exp(-length(p-hp)*mix(3.2,7.,tam))*pow(acik,.35)*(acik>0.?1.:0.); col += par*vec3(1.,.80,.50)*1.15;
-  float elmas = smoothstep(.10,.01,acik)*step(.0005,acik); col += elmas*vec3(1.,.95,.85)*(.02/(length(p-hp)+.008));
+  vec2 yon = -ay/max(sep,1e-4); vec2 hp = yon*rs; float par = exp(-length(p-hp)*mix(3.2,7.,tam))*pow(acik,.35)*(acik>0.?1.:0.)*(1.-halka*.75); col += par*vec3(1.,.80,.50)*1.15;
+  float elmas = smoothstep(.10,.01,acik)*step(.0005,acik); col += (1.-halka)*elmas*vec3(1.,.95,.85)*(.02/(length(p-hp)+.008));
   gl_FragColor = vec4(pow(clamp(col,0.,1.), vec3(.92)),1.); }`})));
 // --- ekran yazıları
 const TEAL = "#62C2CF", AMB = "#FFB65C", BUZ = "#F2F5FF"; for (const w of ["300", "500", "600"]) await document.fonts.load(w + " 60px Inter");
@@ -102,45 +105,51 @@ const yaz = (s, x, y, b, {w = "600", r = BUZ, al = "left", kutu = 0, a = 1, ls =
   if (kutu) { const x0 = al === "left" ? x : al === "right" ? x - m : x - m / 2; g.fillStyle = `rgba(5,7,12,${kutu})`; g.beginPath(); g.roundRect(x0 - 18, y - b * .95, m + 36, b * 1.32, 8); g.fill(); }
   else { g.shadowColor = "rgba(0,10,25,.85)"; g.shadowBlur = b * .28; } g.fillStyle = r; g.fillText(s, x, y); g.restore(); return m; };
 const ac = (t, a, b) => Math.max(0, Math.min(1, (t - a) / .25, (b - t) / .25));
-const etiket = (e, k) => { yaz(e, 78, 100, 38, {kutu: .72}); yaz(k, 1850, 1046, 25, {w: "500", al: "right", kutu: .6, r: "#DCE3F0"}); };
-const altyazi = (s) => s && yaz(s, 960, 962, 42, {w: "500", al: "center", kutu: .6});
+const etiket = (e, k) => { yaz(e, 78, 100, 38, {kutu: .72}); yaz(k, 1842, 1046, 25, {w: "500", al: "right", kutu: .6, r: "#DCE3F0"}); };
+const altyazi = (s) => s && yaz(s, 960, 975, 42, {w: "500", al: "center", kutu: .66});
 const damga = (tip, x, y, a) => { g.save(); g.globalAlpha = a; g.font = "600 74px Inter"; const m = g.measureText(tip).width + 76; g.translate(x, y);
-  if (tip === "FIXED") { g.fillStyle = TEAL; g.fillRect(0, -84, m, 116); g.strokeStyle = BUZ; g.lineWidth = 5; g.strokeRect(9, -75, m - 18, 98); g.fillStyle = "#05070C"; }
-  else { g.transform(1, 0, -.18, 1, 0, 0); g.fillStyle = "rgba(5,7,12,.78)"; g.fillRect(0, -84, m, 116); g.strokeStyle = BUZ; g.lineWidth = 6; g.setLineDash([20, 13]); g.strokeRect(0, -84, m, 116); g.fillStyle = BUZ; }
+  if (tip === "FIXED") { g.fillStyle = "#05070C"; g.fillRect(-7, -91, m + 14, 130); g.fillStyle = "#F7FAFF"; g.fillRect(0, -84, m, 116); g.strokeStyle = "#0B7F92"; g.lineWidth = 6; g.strokeRect(10, -74, m - 20, 96); g.fillStyle = "#05070C"; }
+  else { g.transform(1, 0, -.18, 1, 0, 0); g.fillStyle = "rgba(5,7,12,.94)"; g.fillRect(0, -84, m, 116); g.strokeStyle = BUZ; g.lineWidth = 6; g.setLineDash([20, 13]); g.strokeRect(0, -84, m, 116); g.fillStyle = BUZ; }
   g.fillText(tip, 38, 0); g.restore(); };
 const nokta = (v) => { const q = v.clone().project(cam); return [(q.x + 1) * W / 2, (1 - q.y) * H / 2, q.z]; };
 const resim = async (u) => { const i = new Image(); i.src = u; await i.decode(); g.drawImage(i, 0, 0, W, H); };
 const no = (i) => String(i + 1).padStart(4, "0"), yum = (x) => x * x * (3 - 2 * x);
-const B = "Source: NASA, STS-135 launch broadcast, 8 July 2011";
 const ciz3 = () => { r.render(sc, cam); g.drawImage(r.domElement, 0, 0); };
-const KB = "Blue Marble: NASA Earth Observatory · Sun and Moon positions: NASA/JPL DE421";
-window.kare = async (i) => { const t = i / 30; g.clearRect(0, 0, W, H);
-  if (i < 180) { await resim(`a/${no(i)}.jpg`); etiket("REAL – NASA archive, 2011", B);
-    if (t < 3.6) yaz("2027: FIXED OR SLIPPING?", 78, 250, 92, {a: t < .1 ? 1 : ac(t, -1, 3.6)}); if (t > 4.2) altyazi("Five shuttles flew a hundred and thirty-five missions…"); }
-  else if (i < 324) { const s = t - 6; await resim(`b/${no(i - 180)}.jpg`); etiket("REAL – NASA archive, 2011", B); const k = yum(Math.min(1, s / 1.1));
-    g.fillStyle = "rgba(5,12,24,.58)"; g.beginPath(); g.roundRect(50, 215, 470, 560, 14); g.fill(); g.beginPath(); g.roundRect(1330, 300, 540, 400, 14); g.fill(); yaz("5", 78, 400, 190, {w: "500"}); yaz("SHUTTLES", 78, 462, 44, {r: "#9BEAF4", ls: 3}); yaz(String(Math.round(135 * k)), 78, 680, 190, {w: "500"}); yaz("MISSIONS", 78, 742, 44, {r: "#9BEAF4", ls: 3});
-    const a = 1; yaz("12 APR 1981", 1842, 400, 76, {al: "right", a}); yaz("FIRST FLIGHT", 1842, 458, 38, {al: "right", a, r: "#9BEAF4", ls: 2}); yaz("21 JUL 2011", 1842, 610, 76, {al: "right", a}); yaz("LAST LANDING", 1842, 668, 38, {al: "right", a, r: "#9BEAF4", ls: 2});
-    yaz("INTERNATIONAL SPACE STATION", 78, 860, 46, {a: ac(s, 2.0, 9), ls: 1, kutu: .58}); altyazi(s < 2.1 ? "…a hundred and thirty-five missions" : "and helped build the space station."); }
-  else if (i < 438) { const s = t - 10.8; await resim(`c/${no(i - 324)}.jpg`); etiket("REAL FOOTAGE · ARTEMIS II, APRIL 2026", "Video: NASA/KSC, drone, 1 April 2026"); yaz("ARTEMIS II", 78, 760, 100, {a: ac(s, 0, 9)}); yaz("APRIL 2026 · NEARLY 10 DAYS", 78, 835, 50, {a: ac(s, .3, 9), r: "#9BEAF4", ls: 2}); altyazi("Then Artemis Two flew people around the Moon."); }
-  else if (i < 630) { const s = t - 14.6, k = s / 6.4; serit.visible = false; hal.visible = true; gok.visible = true; U.golge.value = 0; sc.background.set(0x0d2447);
+const B3 = await (await fetch("bolum.json")).json(), S3 = B3.sahneler, {T, pr, ara: oran1, ler, sik} = await sablonlar({W, H, r, g, U, V, sc, cam, yerM, atm, serit, hal, gok, MAVI, fon, yer, bak, zaman, yaz, ac, yum, tSc, tCam, tU, tex, igne, gun, earthT, resim, kayarIz});
+const no4 = (i) => String(Math.floor(i) + 1).padStart(4, "0");
+// --- açılış sahneleri (onaylanan kurgu; süreler gerçek sesten)
+const A = {101: async (s) => { await resim(`a/${no4(Math.min(179, s * 30))}.jpg`); if (s < 3.6) yaz("2027: FIXED OR SLIPPING?", 78, 250, 92, {a: s < .1 ? 1 : ac(s, -1, 3.6)}); },
+  102: async (s, d) => { await resim(`b/${no4(Math.min(143, s * 30))}.jpg`); const k = yum(Math.min(1, s / .9)); g.fillStyle = "rgba(5,12,24,.58)"; g.beginPath(); g.roundRect(50, 215, 470, 560, 14); g.fill(); g.beginPath(); g.roundRect(1330, 300, 540, 400, 14); g.fill(); yaz("5", 78, 400, 190, {w: "500"}); yaz("SHUTTLES", 78, 462, 44, {r: "#9BEAF4", ls: 3}); yaz(String(Math.round(135 * k)), 78, 680, 190, {w: "500"}); yaz("MISSIONS", 78, 742, 44, {r: "#9BEAF4", ls: 3});
+    for (const [x, y, b, c] of [["12 APR 1981", 400, 76], ["FIRST FLIGHT", 458, 38, 1], ["21 JUL 2011", 610, 76], ["LAST LANDING", 668, 38, 1]]) yaz(x, 1842, y, b, {al: "right", ...(c ? {r: "#9BEAF4", ls: 2} : {})}); yaz("INTERNATIONAL SPACE STATION", 78, 860, 46, {a: ac(s, 1.9, 99), ls: 1, kutu: .58}); },
+  103: async (s) => { await resim(`c/${no4(Math.min(113, s * 30))}.jpg`); yaz("ARTEMIS II", 78, 760, 100, {a: ac(s, 0, 9)}); yaz("APRIL 2026 · NEARLY 10 DAYS", 78, 835, 50, {a: ac(s, .3, 9), r: "#9BEAF4", ls: 2}); },
+  104: async (s, d) => { const k = s / d, tF = .36 * d, tM = .66 * d; serit.visible = false; hal.visible = true; gok.visible = true; U.golge.value = 0; sc.background = MAVI; for (const o of hal.children) o.visible = true; for (const o of kayarIz) o.visible = true;
     cam.up.set(0, 1, 0); cam.position.set(0, 1.75 - .25 * k, 4.15 - .35 * k).applyAxisAngle(new THREE.Vector3(0, 1, 0), 0); cam.lookAt(0, .02, 0); cam.updateMatrixWorld();
     const don = -1.75 + .16 * k; yerM.rotation.y = don; atm.rotation.y = 0; const G = new THREE.Vector3(1.6, 1.7, 3.4).multiplyScalar(6000); U.sun.value.copy(G).applyAxisAngle(new THREE.Vector3(0, 1, 0), -don); U.kam.value.copy(cam.position).applyAxisAngle(new THREE.Vector3(0, 1, 0), -don);
     U.moon.value.set(0, 60, 0); hal.rotation.y = -gun(128) - .12 + .24 * k; hal.rotation.z = .05;
     for (const q of sabit) { const a = gun(q.userData.d); q.position.set(1.42 * Math.sin(a), 0, 1.42 * Math.cos(a)); }
-    for (const q of kayar) { const u = yum(Math.max(0, Math.min(1, (s - 3.4 - .15 * q.userData.i) / 1.8))), sal = s < 3.4 ? .012 * Math.sin(s * 9 + q.userData.i * 2) : 0, a0 = gun(q.userData.d), a = a0 + sal + u * .34; q.position.set(1.42 * Math.sin(a), 0, 1.42 * Math.cos(a));
+    for (const q of kayar) { const u = yum(Math.max(0, Math.min(1, (s - tM + .2 - .12 * q.userData.i) / 1.3))), sal = s < tM ? .012 * Math.sin(s * 9 + q.userData.i * 2) : 0, a0 = gun(q.userData.d), a = a0 + sal + u * .34; q.position.set(1.42 * Math.sin(a), 0, 1.42 * Math.cos(a));
       const v = [], ix = []; let n = 0; for (let b = a0; b < a - .02; b += .05) { const e = Math.min(b + .028, a); for (const [aa, R] of [[b, 1.405], [b, 1.435], [e, 1.405], [e, 1.435]]) v.push(R * Math.sin(aa), .006, R * Math.cos(aa)); ix.push(n, n + 1, n + 2, n + 1, n + 3, n + 2); n += 4; }
       q.userData.t.geometry.dispose(); const qg = new THREE.BufferGeometry(); qg.setAttribute("position", new THREE.Float32BufferAttribute(v, 3)); qg.setIndex(ix); q.userData.t.geometry = qg; }
     ciz3(); for (const q of sabit) if (q.userData.y) { const p = q.getWorldPosition(new THREE.Vector3()); p.y += .40; const [x, y] = nokta(p); yaz(q.userData.y, x, y, 44, {al: "center", r: "#9BEAF4"}); }
-    etiket("3D VISUALIZATION (based on NASA data)", "Earth: NASA Blue Marble · Calendar ring and amber pins: illustrative"); yaz("2027", 1842, 190, 150, {w: "500", al: "right"});
-    if (s > 2.4) damga("FIXED", 78, 905, ac(s, 2.35, 99)); if (s > 4.3) damga("MAY SLIP", 1400 + Math.min(40, (s - 4.3) * 20), 905, ac(s, 4.25, 99)); altyazi(s < .2 ? "" : s < 3.6 ? "So which dates in twenty twenty-seven are fixed," : "and which may slip?"); }
-  else if (i < 750) { const s = t - 21, k = yum(s / 4); hal.visible = false; serit.visible = false; yerM.rotation.y = 0; U.golge.value = 1; sc.background.set(0x0a1a35); zaman(67 + 58 * s / 4); bak(14 + 4 * k, 12 + 9 * k, 2.55 - .42 * k, 22 + 2 * k, 11 + 12 * k); ciz3();
-    etiket("3D VISUALIZATION (based on NASA data)", KB); yaz("2 AUG 2027", 78, 850, 110); altyazi("On August second, 2027, the Moon will hide the Sun,"); }
-  else if (i < 870) { const s = t - 25, k = s / 4; const sep = .19 * (1 - Math.min(1, s / 2.1)) ** 1.15; tU.t.value = s; tU.rs.value = .41 + .035 * k; const f = tU.rs.value / .33; tU.ay.value.set(.86, .5).multiplyScalar((sep + .004) * f * 1.02); r.render(tSc, tCam); g.drawImage(r.domElement, 0, 0);
-    etiket("3D VISUALIZATION (based on NASA data)", "Moon/Sun size ratio: NASA/JPL DE421 · Corona: illustrative"); yaz("MORE THAN", 78, 760, 54, {r: "#9BEAF4", ls: 2}); yaz("6 MINUTES", 78, 860, 110); altyazi("for more than six minutes at the best spot."); }
-  else { const s = t - 29, k = s / 6, m = 44 + 156 * yum(Math.min(1, s / 5.5)); hal.visible = false; serit.visible = true; yerM.rotation.y = 0; U.golge.value = 1; sc.background.set(0x0a1a35); zaman(m); const n = V.iz.filter((q) => q[0] <= m).length; serit.geometry.setDrawRange(0, Math.max(0, n - 1) * 6);
-    bak(10, 24 + 5 * k, 2.72 - .12 * k, 18, 24 + 3 * k); ciz3();
-    for (const [ad, la, lo, dk, dx, dy] of [["SPAIN", 40, -4, 45, -20, -14], ["NORTH AFRICA", 27.5, 11, 82, 0, 70], ["ARABIA", 23.5, 45, 140, 40, -20], ["SOMALIA", 6, 47, 168, 60, 20]]) { const a = Math.max(0, Math.min(1, (m - dk) / 6)); if (!a) continue; const [x, y] = nokta(yer(la, lo)); yaz(ad, x + dx, y + dy, 50, {al: "center", a, ls: 1}); }
-    etiket("3D VISUALIZATION (based on NASA data)", KB + " · Path approximate"); altyazi(s < 2.2 ? "Its shadow will sweep from Spain," : s < 4.6 ? "across North Africa and Arabia," : "to Somalia."); }
-  return c2.toDataURL("image/jpeg", .95); };
+    yaz("2027", 1842, 190, 150, {w: "500", al: "right"}); if (s > tF) damga("FIXED", 78, 890); if (s > tM) damga("MAY SLIP", 1400 + Math.min(40, (s - tM) * 20), 890); },
+  1: async (s, d) => { const D1 = d * .5; if (s < D1) { const k = yum(s / D1); hal.visible = serit.visible = false; yerM.rotation.y = atm.rotation.y = 0; U.golge.value = 1; sc.background = MAVI; zaman(67 + 58 * s / D1); bak(14 + 4 * k, 12 + 9 * k, 2.55 - .42 * k, 22 + 2 * k, 11 + 12 * k); ciz3(); yaz("2 AUG 2027", 78, 850, 110); }
+    else { s -= D1; const k = s / D1; tU.halka.value = 0; tU.kay.value.set(0, 0); tU.oran.value = 1.079; const sep = .19 * (1 - Math.min(1, s / 2.1)) ** 1.15; tU.t.value = s; tU.rs.value = .41 + .035 * k; tU.ay.value.set(.86, .5).multiplyScalar((sep + .004) * tU.rs.value / .33 * 1.02); r.render(tSc, tCam); g.drawImage(r.domElement, 0, 0); yaz("MORE THAN", 78, 760, 54, {r: "#9BEAF4", ls: 2}); yaz("6 MINUTES", 78, 860, 110); } },
+  2: async (s, d) => { const k = s / d, m = 44 + 156 * yum(Math.min(1, s / (d * .92))); hal.visible = false; serit.visible = true; serit.material.opacity = .78; yerM.rotation.y = atm.rotation.y = 0; U.golge.value = 1; sc.background = MAVI; zaman(m); const n = V.iz.filter((q) => q[0] <= m).length; serit.geometry.setDrawRange(0, Math.max(0, n - 1) * 6); bak(10, 24 + 5 * k, 2.72 - .12 * k, 18, 24 + 3 * k); ciz3();
+    for (const [ad, la, lo, dk, dx, dy] of [["SPAIN", 40, -4, 45, -20, -14], ["NORTH AFRICA", 27.5, 11, 82, 0, 70], ["ARABIA", 23.5, 45, 140, 40, -20], ["SOMALIA", 6, 47, 168, 60, 20]]) { const a = Math.max(0, Math.min(1, (m - dk) / 6)); if (!a) continue; const [x, y] = nokta(yer(la, lo)); yaz(ad, x + dx, y + dy, 50, {al: "center", a, ls: 1, kutu: .5}); } }};
+// --- ortak ekran yazıları: damga + metin (grafik.json'dan)
+const SIG = (t, b, en) => { g.font = `600 ${b}px Inter`; const m = g.measureText(t).width; return m > en ? Math.floor(b * en / m) : b; };
+const mini = (tip, x, y) => { g.save(); g.font = "600 46px Inter"; const m = g.measureText(tip).width + 52; if (tip === "MAY SLIP") { g.translate(x + 8, 0); g.transform(1, 0, -.18, 1, .18 * y, 0); } else g.translate(x, 0);
+  g.beginPath(); if (tip === "TARGET") g.roundRect(0, y - 54, m, 72, 36); else g.rect(0, y - 54, m, 72); g.fillStyle = tip === "FIXED" ? "#F7FAFF" : "#05070C"; g.fill(); g.lineWidth = 6; g.strokeStyle = {FIXED: "#0B7F92", TARGET: "#FFB65C", "MAY SLIP": "#F2F5FF"}[tip]; if (tip === "MAY SLIP") g.setLineDash([16, 10]); g.stroke(); g.fillStyle = {FIXED: "#05070C", TARGET: "#FFC98A", "MAY SLIP": "#F2F5FF"}[tip]; g.fillText(tip, 26, y - 2); g.restore(); };
+const yazilar = (L, s) => { const Y = {"top-left": 240, "top": 240, "lower-third": 880, "center": 560}, say = {}; for (const o of L) { const a = s < o.a || s > o.b + .25 ? 0 : o.a ? Math.min(1, (s - o.a) / .2, (o.b + .25 - s) / .25) : Math.min(1, (o.b + .25 - s) / .25); if (a <= 0) continue;
+    const pk = o.p.startsWith("top") ? "top" : o.p.startsWith("cent") ? "center" : "lower-third"; let t = o.t, b = {number: 104, headline: 84, label: 58}[o.s] || 58; if (o.m) t = t.replace(new RegExp("^" + o.m + "\\s*·\\s*"), ""); if (t === o.m) t = ""; b = SIG(t, b, 1720); const say0 = say[pk] || 0; let y = Y[pk] + (pk === "lower-third" ? -say0 : say0); if (o.y) y = o.y;
+    if (t) yaz(t, 78 + (o.x || 0), y, b, {a, kutu: .64}); if (o.m) mini(o.m, pk === "lower-third" ? 60 : 60, pk === "lower-third" ? y - b * 1.0 - 46 : y + b * .5 + 56); say[pk] = say0 + b * 1.5 + (o.m ? 96 : 0); } };
+window.kare = async (i) => { U.gece.value = 1; const S = S3.find((x) => i >= x.f0 && i < x.f1); const s = (i - S.f0) / 30, t = i / 30, d = S.d; g.clearRect(0, 0, W, H); let et = S.etiket;
+  const C = S.cekim; let b = 0, j = 0; while (j < C.length - 1 && s >= C[j].son * d - 1e-6) b = C[j++].son * d; const c = C[j], dd = c.son * d - b, ss = s - b; if (j && S.et2) et = S.et2;
+  if (c.s === "acilis") await A[S.id](s, d); else await T[c.s](c, ss, dd, ss / dd, S.id + "_" + j);
+  if (S.gozluk) T.gozluk(s); if (c.soru) yaz("?", 1690, 660, 380, {al: "center", kutu: .55, a: oran1(ss, .1, .4)});
+  if (S.sayac) { const u = yum(oran1(s, ...S.sayac)), n = Math.round(382 * u); yaz(Math.floor(n / 60) + ":" + String(n % 60).padStart(2, "0"), 78, 560, 230, {w: "500"}); }
+  if (S.koltuk) { const u = oran1(s, S.koltuk[0], S.koltuk[0] + .3); if (u) { g.save(); g.globalAlpha = u; g.fillStyle = "rgba(5,12,24,.66)"; g.beginPath(); g.roundRect(1180, 190, 662, 250, 16); g.fill(); for (let q = 0; q < 4; q++) { const w = q === 3 && s > S.koltuk[1], x = 1262 + q * 165, v = oran1(s, S.koltuk[0] + .2 * q, S.koltuk[0] + .2 * q + .25); g.globalAlpha = u * v; g.fillStyle = w ? "#FFC46B" : "#DCEBFA"; g.beginPath(); g.arc(x, 270, 36, 0, 7); g.fill(); g.beginPath(); g.roundRect(x - 56, 314, 112, 72, [44, 44, 8, 8]); g.fill(); } g.restore(); if (s > S.koltuk[1]) yaz("ONE FROM ESA", 1842, 500, 46, {al: "right", r: "#FFC98A", kutu: .66}); } }
+  yazilar(S.yazi, s); etiket(et, S.kaynak); if (S.iz && s < 4.5) yaz(`${S.iz.count} / 9 · ${S.iz.label.toUpperCase()}`, 1842, 100, 38, {al: "right", kutu: .72, r: "#9BEAF4", a: Math.min(1, (4.5 - s) / .3)});
+  const q = B3.altyazi.find((x) => t >= x[0] && t < x[1]); if (q) altyazi(q[2]); return c2.toDataURL("image/jpeg", .95); };
 window.hazir = true;
 </script>

@@ -49,7 +49,7 @@ Schedules can move. Our next event will not.
 
 Back to August second. This one is fixed. The longest darkness falls near Luxor, in Egypt: about six minutes and twenty-two seconds. [S3] Daylight drains away, and for those minutes the Moon sits squarely in front of the Sun.
 
-From the United States, you would have to travel to see that. At home, NASA names just northern Maine, and only for a partial eclipse. [S1] If you do travel, check the weather odds first, because clouds do not read calendars. And wear certified eclipse glasses whenever any bright part of the Sun is showing. [S68]
+From the United States, you would have to travel to see that. At home, nearly the whole country sees nothing. NASA names just northern Maine, and only for a partial eclipse. [S1] If you do travel, check the weather odds first, because clouds do not read calendars. And wear certified eclipse glasses whenever any bright part of the Sun is showing. [S68]
 
 The sky is not finished that week.
 

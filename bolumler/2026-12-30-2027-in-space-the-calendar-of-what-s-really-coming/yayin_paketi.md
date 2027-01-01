@@ -13,7 +13,7 @@ Alternatifler: `2027 Space Calendar: Fixed Dates vs. Official Targets` · `2027:
 
 ### Açıklama (kredilerle birlikte)
 ```
-On August 2, 2027, the Moon is due to hide the Sun for more than 6 minutes at the best spot. It will not be total anywhere in the US.
+On August 2, 2027, the Moon is due to hide the Sun for more than 6 minutes at the best spot. It will not be total anywhere in the US: NASA names only northern Maine, for a partial eclipse.
 A 2027 space calendar that separates fixed dates from agency targets and dates that may slip.
 
 Roman, Jupiter and Mars at opposition, February's eclipses, Hera, Plato, BepiColombo, Artemis III (a docking test in Earth orbit, not a Moon landing), the August eclipse, asteroid 1999 AN10, Lucy, and the Mars arrivals. Dates are as published on December 30, 2026. Agency targets can change.
@@ -22,16 +22,16 @@ Eclipse safety: wear certified eclipse glasses whenever any bright part of the S
 
 CHAPTERS
 00:00 What is fixed in 2027, and what is not
-01:10 Roman's planet hunt
-01:40 February: Jupiter, Mars and two eclipses
-02:45 Lightning round: Hera, Plato, Haven-1, Starship
-03:25 BepiColombo at Mercury
-04:15 Artemis III
-05:15 The August 2 total solar eclipse
-06:00 Asteroid 1999 AN10 passes Earth
-07:10 Lucy visits the Trojan asteroids
-08:15 Two missions bound for Mars
-08:55 Your 2027, and the one date that will not move
+01:22 Roman's planet hunt
+01:44 February: Jupiter, Mars and two eclipses
+02:40 Quick round: Hera, Plato, Haven-1, Starship
+03:10 BepiColombo at Mercury
+03:59 Artemis III
+04:50 The August 2 total solar eclipse
+05:33 Asteroid 1999 AN10 passes Earth
+06:29 Lucy visits the Trojan asteroids
+07:22 Missions bound for Mars
+07:58 Your 2027, and the one date that will not move
 
 SOURCES
 Eclipses and eclipse safety
@@ -73,13 +73,16 @@ https://www.esa.int/ESA_Multimedia/Images/2026/10/MMX_lifts_off_to_Mars_s_moon_P
 https://science.nasa.gov/directorates/smd/planetary-science-division/nasa-to-help-unlock-mysteries-of-mars-moons-in-upcoming-mission/
 https://science.nasa.gov/science-research/heliophysics/nasas-escapade-completes-powered-earth-flybys-now-en-route-to-mars/
 
-CREDITS
-Our visuals include our own 3D visualizations based on NASA data and ESA data.
-Music: Sir Cubworth - The Long Voyage to Outer Space (YouTube Audio Library)
-
 Visuals include our own 3D visualizations based on NASA data.
 
 Image & video credits:
+3D background: NASA/JPL-Caltech — PIA13932 (Spitzer, galactic centre)
+3D data: NASA/JPL — DE421 ephemeris (Sun and Moon positions); ESA NEOCC (asteroid 1999 AN10)
+3D textures: NASA 3D Resources — Mars
+3D textures: NASA Earth Observatory (Blue Marble) — land_shallow_topo
+3D textures: NASA's Scientific Visualization Studio (CGI Moon Kit, LRO) — svs.gsfc.nasa.gov/4720
+3D textures: NASA/JPL/Space Science Institute — PIA07782 (Jupiter, Cassini)
+3D textures: NASA/Johns Hopkins APL/Carnegie Institution of Washington — MESSENGER enhanced-colour Mercury map
 NASA — KSC-20260401-MH-JMB01-0001-Artemis_II_Launch_UAS_4K-M19183
 NASA — KSC-20260830-MH-AJN01-0001-Roman_Space_Telescope_Isolated_Launch_and_Landing_Views-M26246
 NASA — KSC-ART-II-Causeway-low-40s
@@ -102,26 +105,26 @@ NASA, ESA, STScI — Westerlund2-flight-1080
 NASA, ESA, STScI, Joseph DePasquale (STScI), Leah Hustak (STScI); Acknowledgement: Amy Simon (GSFC) — STScI-01JQ6NVC0ADF4DHTSFB9YVRZ7R.mp4
 NASA, STScI, Caltech/IPAC; Producer: Scott Wiessinger (NASA Goddard) — Roman-tour-gc
 NASA/GSFC — GSFC_20171208_Archive_e001425
-NASA/GSFC — GSFC_20171208_Archive_e002131
 NASA/Goddard/SwRI/Johns Hopkins APL — SVS-14596-Dinkinesh
 NASA/Goddard/University of Arizona — bennu_spin_light_03_print-5337_print.jpg
 NASA/HQ — NHQ201907160022
-NASA/JPL-Caltech — rotating_mars_1080p.mp4
 NASA/JSC Earth Science and Remote Sensing Unit — iss029_aurora_20110917_2304p.mp4
 NASA/JSC — ISS-Exp65-4K-1348s
 NASA/JSC — ISS-Exp65-4K-448s
 NASA/JSC — iss063e058409
-NASA/JSC — iss071e439624
+NASA/JSC — jsc2022m000172_Earth_in_4K_Expedition_65_Edition
 NASA/Johns Hopkins University Applied Physics Laboratory/Carnegie Institution of Washington — MESSENGER_falsecolor_Mercury_globe_spin_big.mov
-NASA/KSC — KSC-04012026-Artemis II_Launch-1
-NASA/MSFC — SLS_KSC_Artemis III Short Stack Rollout_2
-NASA/MSFC — SLS_KSC_Artemis III Short Stack Rollout_3
+NASA/KSC — KSC-20261228-MH-JLS01-Artemis_III_Short_Stack_Rollout_VAB_To_LC39B-WON-M28755_1
+NASA/KSC — KSC_12282026_Artemis III_Short Stack_Rollout
+NASA/MSFC — SLS_KSC_12282026_Artemis III Short Stack Rollout to Pad 39b (timelapse and b-roll)
 NASA/NOAA — EPICEarthMoonVideo
 
 Music: Sir Cubworth - The Long Voyage to Outer Space (YouTube Audio Library)
 ```
 
-**YouTube "değiştirilmiş veya sentetik içerik" sorusu: Evet** (kendi 3B sahnemiz gerçekçi görünüyorsa; kanal/ogrenilenler.md F-b).
+**YouTube "değiştirilmiş veya sentetik içerik" sorusu: Evet**
+Gerekçe: 44 sahne kendi 3B canlandırmamız (NASA/ESA verisi), anlatım yapay ses (Kokoro). Yapay zekâ görseli yok; gerçek görüntülerde yalnızca kırpma, hız ve en fazla %15 parlaklık ayarı var; sahne 64 ve 66 ara kare üretilerek yavaşlatıldı. Her 3B sahnede "3D VISUALIZATION" etiketi var.
+
 
 ### Etiketler
 ```
