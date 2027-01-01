@@ -1,0 +1,73 @@
+{
+  "batch_score": 7.5,
+  "range": "05:00-07:25",
+  "problems": [
+    {
+      "time": "05:50",
+      "type": "okunabilirlik",
+      "detail": "Sahne 53 (346,3-353,2 sn; t_0345 ve t_0350): 'THE MOON'S PATH' etiketi ekranın sol kenarına yapışık (kutu x=0-13'ten başlıyor), güvenli alanın dışında. t_0350'de büyük 'ABOUT 242,000 MILES' başlığı Ay yörüngesi halkasının üst kısmını da kapatıyor.",
+      "fix": "'THE MOON'S PATH' etiketini en az %5 (1080p'de yaklaşık 100 px) içeri al. Yörünge ve Dünya grubunu biraz aşağı indir ya da başlığı küçült."
+    },
+    {
+      "time": "05:55",
+      "type": "tekrar",
+      "detail": "Sahne 54-55 (yaklaşık 355-364,5 sn; t_0355, t_0360): aynı bej kaya modeli, benzer kadrajla yaklaşık 9 sn tam ekranda kalıyor. Yalnızca üstündeki yazı, çubuk ve sayaç değişiyor.",
+      "fix": "Sahne 55'in başında kamera açısını ve ölçeğini belirgin biçimde değiştir (ör. yandan yakın plan, yüzeyde yürüyen nokta)."
+    },
+    {
+      "time": "06:05",
+      "type": "tempo",
+      "detail": "Sahne 56 (364,5-372,9 sn; t_0365, t_0370): aynı sabit Bennu fotoğrafı yaklaşık 8 sn neredeyse hiç değişmeden duruyor (iki karede kadraj aynı). Bu, uzun videodaki 6 sn sınırını aşıyor. Plandaki 0,4-0,9 mil aralık çubuğu da görünmüyor, yalnızca yazı var.",
+      "fix": "Belirgin bir yakınlaştırma ve kaydırma ekle ya da dönen Bennu videosu kullan. 0,4'ten 0,9 mile uzanan aralık çubuğunu adım adım çizdir."
+    },
+    {
+      "time": "06:40",
+      "type": "okunabilirlik",
+      "detail": "Sahne 61 (401,5-408,5 sn; t_0400, t_0405): anlatım Eurybates'i ve 40 mili söylerken ekranda 'EURYBATES' adı ve boyutu hiç yok. Yalnızca uydu için 'QUETA' ile 'TINY MOON: QUETA' iki kez yazıyor; izleyici büyük cismi Queta sanabilir.",
+      "fix": "Büyük kayaya sahnenin başından 'EURYBATES · ABOUT 40 MILES' etiketi koy. Alttaki yinelenen 'TINY MOON: QUETA' başlığını kaldır."
+    },
+    {
+      "time": "06:40",
+      "type": "tekrar",
+      "detail": "Sahne 61-62 (401,5-416 sn; t_0400, t_0405, t_0410): aynı gri-mavi Eurybates modeli yaklaşık 14 sn ekranda. t_0400 ile t_0405 neredeyse aynı. Model, 05:55'teki 1999 AN10 kayasının renk değiştirmiş hali gibi görünüyor.",
+      "fix": "Sahne 61'in ortasında açıyı ve uzaklığı değiştir (geniş plan ve Queta'ya yakın plan). Eurybates için 1999 AN10'dan farklı biçimde bir model üret."
+    },
+    {
+      "time": "07:00",
+      "type": "teknik",
+      "detail": "Sahne 63 (416,1-424,3 sn; t_0420): '17 MILES' ölçek çubuğu (yaklaşık 254 px) ölçtüğü Polymele modelinden (yaklaşık 203 px) belirgin biçimde uzun. Kesikli 40 mil dairesi gövde genişliğine göre çizilmiş, çubukla tutmuyor.",
+      "fix": "Çubuğun uçlarını Polymele'nin en geniş iki noktasına hizala ve 40 mil dairesini aynı ölçekle (çap = çubuk x 40/17) çiz."
+    },
+    {
+      "time": "07:00",
+      "type": "okunabilirlik",
+      "detail": "Sahne 63 (t_0420): ekran kalabalık. 'EURYBATES, ABOUT 40 MILES' kutusu altyazıya neredeyse değiyor, kesikli daire altyazının ve üstteki etiketin içinden geçiyor. '17 miles' bilgisi de iki kez yazılı.",
+      "fix": "Diyagramı küçültüp yukarıda ortala, Eurybates etiketini dairenin yan tarafına al. Üstteki 'ABOUT 17 MILES WIDE' başlığını kaldır."
+    },
+    {
+      "time": "07:05",
+      "type": "kredi",
+      "detail": "Sahne 59 ve 64 (06:30 ve 07:05; t_0390, t_0425): ekranda 'NASA Scientific Visualization Studio, Lucy mission animation' yazıyor. credits.txt ise Lucy_Flyby_main ve Lucy_black_BG_TT dosyalarını 'NASA's Goddard Space Flight Center Conceptual Image Lab (J. North, M. Lentz)' olarak gösteriyor.",
+      "fix": "Ekran kaynağını credits.txt ile aynı yap: 'NASA's Goddard Space Flight Center Conceptual Image Lab'."
+    },
+    {
+      "time": "07:10",
+      "type": "okunabilirlik",
+      "detail": "Sahne 65 (432,1-436,8 sn; t_0430): anlatımın konusu olan Lucy aracı alt kenarda yarı kesik ve altyazı ile kaynak satırının arkasında kalıyor.",
+      "fix": "Kamerayı ya da aracın yolunu yukarı kaydır; Lucy altyazı bandının üstünde (y yaklaşık %80'in üstünde) tam görünsün."
+    },
+    {
+      "time": "07:20",
+      "type": "teknik",
+      "detail": "Sahne 66 (t_0440): yakınlaştırma Dinkinesh'in uydusunu sağ alt köşede kadraj dışına itiyor; yalnızca küçük bir parça görünüyor ve leke gibi duruyor.",
+      "fix": "Yakınlaştırmayı azalt ya da odağı iki cisim birlikte görünecek şekilde ayarla."
+    },
+    {
+      "time": "07:25",
+      "type": "okunabilirlik",
+      "detail": "Sahne 68'in girişi (447,3 sn; t_0445): 'MMX' etiketi sol üstteki '3D VISUALIZATION' etiketinin arkasına biniyor. t_0450'de düzelmiş.",
+      "fix": "Aracın giriş konumunu aşağı al ya da 'MMX' etiketini araç güvenli alana girdikten sonra göster."
+    }
+  ],
+  "notes": "Görülen 30 karede (t_0300-t_0445; ayrıca kontrol için t_0450) siyah/boş kare, sahte yazı ya da filigran yok. Konuyla ilgisiz görsel yok. Zaman notu: altyazıyla karşılaştırınca kareler dosya adındaki saniyeden yaklaşık 2-2,5 sn sonrasını gösteriyor (ör. t_0300 karesinde 301,8 sn'de başlayan altyazı var). 'time' alanı dosya adına yakın verildi; kesin aralıklar ayrıntıdaki sahne saniyeleridir.\n(1) Etiketler: bu gruptaki bütün CGI, animasyon ve 3B karelerde etiket ve kaynak satırı var. 2024 tutulması karesinde (05:00) 'REAL FOOTAGE · 2024, NOT 2027' görünüyor. Bennu, ISS ve Dinkinesh arşiv etiketleri doğru. Orion sahnesi (05:30) NASA/ESA/STScI görselleştirmesi olduğu halde bizim 3B sahnelerle aynı '3D VISUALIZATION' etiketini taşıyor; engel değil.\n(2) credits.txt: Bennu, ISS (iss029, iss063e058409), Dinkinesh, Orion ve Mars dokusu kayıtlı ve ekranla uyumlu. Tek uyumsuzluk Lucy animasyonlarının kurum adı. Güneş sahnesindeki klibin (05:25) hangi credits satırı olduğu kareden kesin anlaşılmıyor; görünen küçük siyah nokta 2016 Merkür geçişi klibiyle uyumlu.\n(3) Renk dengesi: iyi. luma.txt (tüm video): ilk kare 150,6, ortalama 106,3, tek tonlu pay 0,11, en uzun dizi 6 sn. Bu grupta 3B zeminler açık/orta mavi, koyu lacivert yok. Polymele zemini (07:00) öbürlerinden daha morumsu. Arka arkaya ikiden fazla turuncu/kahverengi kare yok.\n(4) 4 sn'den uzun aynı görüntü: 05:55, 06:05 ve 06:40 maddeleri. Plandaki 'tur' alanında bu aralıkta ardışık aynı tür yok. Sahne 57'deki ISS fotoğrafı (yaklaşık 373-382 sn) tek karede görüldü; planlanan dürbün dairesi o anda yoktu, yaklaşık 9 sn durağan kalıyorsa videoda ayrıca bakılmalı.\n(5) AI görsel payı: sıfır (planda tüm sahneler ai_gorsel=false, karelerde de AI görüntüsü yok).\nTek kareyle doğrulanamayanlar: sahne 55 sayacı t_0360'ta 5:35; sahne bitmeden 10:00'a ulaştığını videoda kontrol edin. Sahne 60'ta (t_0395) anlatım Lucy'nin Truvalılara ulaştığını söylerken araç henüz iç yörüngede; sahne sonunda sürüye vardığını kontrol edin. t_0415'teki tek dikey çizgi ölçek çubuğunun çizilmeye başlaması, hata sayılmadı."
+}

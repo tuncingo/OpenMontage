@@ -603,7 +603,7 @@
       "ai_prompt": null,
       "uc_boyut": false,
       "brief_3d": null,
-      "etiket": "3D VISUALIZATION (based on NASA data)",
+      "etiket": "ILLUSTRATION (NASA DATA VISUALIZATION)",
       "kaynak": "NASA SVS, Hubble Maps Jupiter in 4K",
       "overlays": [
         {
@@ -1120,7 +1120,7 @@
       "ai_prompt": null,
       "uc_boyut": false,
       "brief_3d": null,
-      "etiket": "3D VISUALIZATION (based on NASA data)",
+      "etiket": "ILLUSTRATION (NASA DATA VISUALIZATION)",
       "kaynak": "NASA, ESA, CSA, STScI, Webb Carina (video)",
       "overlays": [],
       "evidence_tracker": {
@@ -2065,7 +2065,7 @@
       "ai_prompt": null,
       "uc_boyut": false,
       "brief_3d": null,
-      "etiket": "3D VISUALIZATION (based on NASA data)",
+      "etiket": "ILLUSTRATION (NASA DATA VISUALIZATION)",
       "kaynak": "NASA, ESA, STScI, Orion Nebula visualization",
       "overlays": [],
       "evidence_tracker": null
@@ -2868,7 +2868,7 @@
       "ai_prompt": null,
       "uc_boyut": false,
       "brief_3d": null,
-      "etiket": "3D VISUALIZATION (based on NASA data)",
+      "etiket": "ILLUSTRATION (NASA DATA VISUALIZATION)",
       "kaynak": "NASA, ESA, STScI star cluster visualization",
       "overlays": [
         {

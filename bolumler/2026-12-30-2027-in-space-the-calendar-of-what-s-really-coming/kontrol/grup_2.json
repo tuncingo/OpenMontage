@@ -1,0 +1,67 @@
+{
+  "batch_score": 7,
+  "range": "02:30-04:55",
+  "problems": [
+    {
+      "time": "02:32",
+      "type": "tempo",
+      "detail": "Sahne 24'te (02:32-02:41, yaklaşık 8,6 sn) tek bir ay doğumu fotoğrafı duruyor; yalnızca yaklaştırma ve kaydırma var (t_0150, t_0155). Kare büyük oranda boş, loş lacivert gökyüzü. 4 sn aynı görsel ve uzun videoda 6 sn durağanlık sınırları aşılıyor.",
+      "fix": "02:37 civarında ('Far western viewers' cümlesi) ikinci bir görsele kesme yap: ABD doğu-batı ay doğumu haritası ya da farklı, daha parlak bir gerçek NASA ay doğumu klibi. 'ARCHIVE PHOTO (NOT THE 2027 ECLIPSE)' etiketi korunsun."
+    },
+    {
+      "time": "02:32",
+      "type": "kredi",
+      "detail": "Ekranda yalnızca 'Photo: NASA Image Library, moonrise (archive)' yazıyor. credits.txt içinde bu adla bir kayıt yok; fotoğrafın hangi kayda karşılık geldiği (muhtemelen 'NASA/HQ — NHQ201907160022') ekrandan anlaşılmıyor.",
+      "fix": "Kullanılan dosyayı doğrula; kaynak satırını credits.txt ile aynı yap (ör. 'Photo: NASA/HQ, NHQ201907160022 (archive)', fotoğrafçı adı kaynak sayfasında varsa ekle)."
+    },
+    {
+      "time": "02:41",
+      "type": "kredi",
+      "detail": "Carina karesinde (t_0160) ekrandaki kaynak 'NASA, ESA, CSA, STScI · Webb, Carina Nebula'. credits.txt'deki STScI-01JSZ3G2... kaydında ayrıca 'Caltech/IPAC (AstroViz, NASA's Universe of Learning)' var. Etiket '3D VISUALIZATION (based on NASA data)' ise başkasının görselleştirmesini bizim 3B sahnemiz gibi gösterebilir.",
+      "fix": "Kaynak satırını 'NASA, ESA, CSA, STScI, Caltech/IPAC · AstroViz' yap; etiketi 'ILLUSTRATION (DATA VISUALIZATION, WEBB CARINA)' olarak değiştir."
+    },
+    {
+      "time": "02:49",
+      "type": "artefakt",
+      "detail": "'HUNDREDS OF BOULDERS' karesinde (t_0170) küçük ay, ana asteroidin üstüne biniyor ve gövdeye yapışık bir çıkıntı gibi görünüyor; izleyici 'its little moon' nesnesini ayırt edemiyor.",
+      "fix": "Dimorphos'u Didymos'tan ekranda açık bir boşlukla ayır (yörünge yarıçapını ya da kamera açısını değiştir, sahne boyunca hiç örtüşmesin); 'ITS LITTLE MOON' etiketini ince bir çizgiyle aya bağla."
+    },
+    {
+      "time": "02:54",
+      "type": "artefakt",
+      "detail": "Plato sahnesinde (t_0175) açık mavi yörünge çizgisi Dünya küresinin önünden geçip kürenin ortasında noktayla bitiyor; çizim hatası gibi duruyor. Dünya'nın görünen yüzü de neredeyse tamamen gece tarafı, koyu bir disk.",
+      "fix": "Bu çizgiyi kaldır ya da kürenin arkasından geçir (derinlik testi, uç noktayı kürede bitirme). Işığı çevirerek Dünya'nın gündüz yüzünü kameraya getir."
+    },
+    {
+      "time": "03:10",
+      "type": "tekrar",
+      "detail": "03:10-03:50 arasında (yaklaşık 40 sn, t_0190-t_0225) her karede aynı geliştirilmiş renkli Merkür dokusu var. 03:13-03:32 arasında kompozisyon da neredeyse aynı: solda küre, sağda araç, mavi zemin (t_0195, t_0200, t_0205).",
+      "fix": "Araya farklı bir görsel dil ekle: 03:18-03:23 için yörüngeye giriş/ayrılma şeması ya da yakın plan araç sahnesi, 03:25-03:28 için yalnızca motor ve alev yakın planı; en az bir kesmede gerçek BepiColombo izleme kamerası görüntüsü (yalnızca lisansı CC BY-SA olarak doğrulanırsa, kredisiyle)."
+    },
+    {
+      "time": "03:33",
+      "type": "tempo",
+      "detail": "Güneş kalkanı kanıt kartı yaklaşık 11 sn aynı Merkür haritası üzerinde duruyor (t_0215, t_0220); yalnızca yavaş zoom ve yazı değişimi var. İlk satır üstü çizilmek yerine kayboluyor ve üstte boşluk kalıyor.",
+      "fix": "03:38'de ('Later analysis') zemini farklı bir görsele (araç/kalkan 3B sahnesi, 'ILLUSTRATION' etiketiyle) kes. İlk satırı üstü çizili olarak ekranda tut, yeni satırı hemen altına getir."
+    },
+    {
+      "time": "03:47",
+      "type": "okunabilirlik",
+      "detail": "Dev soru işareti kutusu Merkür küresinin sağ kenarına biniyor (t_0225); 'APRIL 2027' yazısından kopuk, yerinden kaymış bir panel gibi görünüyor.",
+      "fix": "Soru işaretini 'APRIL 2027' kutusunun hemen sağına al ('APRIL 2027 ?'); küreyle örtüşmesin."
+    },
+    {
+      "time": "03:50",
+      "type": "kredi",
+      "detail": "Güneş geçişi karesindeki kaynak satırı 'NASA/GSFC SDO, 9 May 2016 · NASA/KSC, 28 December 2026', roket karesinde de aynı satır duruyor (t_0230, t_0235). Her iki görselde de diğerine ait kredi görünüyor.",
+      "fix": "Kaynak satırını kesme anında değiştir: SDO bölümünde yalnızca 'NASA/GSFC SDO, 9 May 2016', roket bölümünde yalnızca 'NASA/KSC, 28 December 2026'."
+    },
+    {
+      "time": "04:22",
+      "type": "tekrar",
+      "detail": "04:22-04:38 arasında (yaklaşık 16 sn; sahne 40 ve 41 art arda) yalnızca Artemis III roket yığını görüntüleri var (t_0260-t_0275). t_0265'teki bulutlu önden çekim, 03:56 civarındaki çekime (t_0235) çok benziyor. Art arda iki sahne fiilen aynı görsel türünde.",
+      "fix": "Sahne 40'ın 'launch day: --' / iniş araçları adımında farklı bir görsele geç: genel iniş aracı 3B kartı (şirket tasarımı olmadan, 'ILLUSTRATION' etiketiyle) ya da takvim halkası. t_0235 ile t_0265 aynı klipse birini başka bir çekimle değiştir."
+    }
+  ],
+  "notes": "Zaman notu: altyazı eşleşmesine göre kareler dosya adındaki saniyeden yaklaşık 2,5 sn sonraki anı gösteriyor (ör. t_0150 = 02:32 'In the eastern United States'). Yukarıdaki zamanlar altyazı/sahne planına göredir. (1) Etiket: bu grupta incelenen tüm CGI, animasyon ve 3B karelerde etiket ve kaynak satırı var; 2024 tutulması 'REAL FOOTAGE · 2024, NOT 2027' etiketli. Tek öneri Carina etiketi. (2) Kredi: Mercury, SDO, ISS, Moon SVS, tutulma ve 3B doku kaynakları credits.txt ile genel olarak uyumlu; sorunlar ay doğumu fotoğrafı, Carina ve karışık SDO/KSC satırı. Lisanslar ekranda yazmıyor; dosya adından eşlenemeyen klipler (ISS, Artemis yığını) tek tek doğrulanamadı. (3) Renk dengesi: iyi. 3B zeminler açık/orta mavi, koyu lacivert 3B zemin yok. Turuncu tek ton yalnızca SDO karesinde ve kısa. kontrol/luma.txt: ilk kare 150,6, ortalama 106,3, p10 60,9, tek ton payı 0,11, en uzun dizi 6 sn, cam gibi kare 0. En loş yer gerçek ay doğumu fotoğrafı. (4) 4 sn üstü aynı görsel: ay doğumu (02:32-02:41), Merkür bloğu (03:10-03:50), kanıt kartı (03:33-03:43), Artemis yığını (04:22-04:38). (5) AI görsel payı: 0; bu grupta AI artefaktı, sahte yazı ya da filigran görülmedi. Grup 3 için kontrol: 04:57'de sayaç '0:00' ile başlıyor, anlatım ise o sırada '6 dakika 22' diyor; sayacın cümle bitmeden 6:22'ye ulaştığı doğrulanmalı. Yazılar telefonda okunuyor; altyazı ile kaynak satırı ya da büyük kutular arasında örtüşme yok."
+}

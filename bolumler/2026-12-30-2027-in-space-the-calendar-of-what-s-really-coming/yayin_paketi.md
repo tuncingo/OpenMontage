@@ -83,6 +83,7 @@ Image & video credits:
 3D textures: NASA's Scientific Visualization Studio (CGI Moon Kit, LRO) — svs.gsfc.nasa.gov/4720
 3D textures: NASA/JPL/Space Science Institute — PIA07782 (Jupiter, Cassini)
 3D textures: NASA/Johns Hopkins APL/Carnegie Institution of Washington — MESSENGER enhanced-colour Mercury map
+Jupiter map in Jupiter01: NASA, ESA (Hubble); animation NASA's Goddard Space Flight Center Scientific Visualization Studio
 NASA — KSC-20260401-MH-JMB01-0001-Artemis_II_Launch_UAS_4K-M19183
 NASA — KSC-20260830-MH-AJN01-0001-Roman_Space_Telescope_Isolated_Launch_and_Landing_Views-M26246
 NASA — KSC-ART-II-Causeway-low-40s
@@ -123,7 +124,7 @@ Music: Sir Cubworth - The Long Voyage to Outer Space (YouTube Audio Library)
 ```
 
 **YouTube "değiştirilmiş veya sentetik içerik" sorusu: Evet**
-Gerekçe: 44 sahne kendi 3B canlandırmamız (NASA/ESA verisi), anlatım yapay ses (Kokoro). Yapay zekâ görseli yok; gerçek görüntülerde yalnızca kırpma, hız ve en fazla %15 parlaklık ayarı var; sahne 64 ve 66 ara kare üretilerek yavaşlatıldı. Her 3B sahnede "3D VISUALIZATION" etiketi var.
+Gerekçe: 44 sahnenin tamamı ve 3 sahnenin (24, 34, 40) bir bölümü kendi 3B canlandırmamız (NASA/ESA verisi), anlatım yapay ses (Kokoro). Yapay zekâ görseli yok; gerçek görüntülerde yalnızca kırpma, hız ve en fazla %15 parlaklık ayarı var; sahne 64 ve 66 ara kare üretilerek yavaşlatıldı. Her 3B sahnede "3D VISUALIZATION" etiketi var.
 
 
 ### Etiketler

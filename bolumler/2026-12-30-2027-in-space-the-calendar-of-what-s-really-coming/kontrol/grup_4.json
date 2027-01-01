@@ -1,0 +1,43 @@
+{
+  "batch_score": 7.5,
+  "range": "07:30-08:20",
+  "problems": [
+    {
+      "time": "08:00",
+      "type": "okunabilirlik",
+      "detail": "Takvim halkasında etiketler çakışıyor: '2 AUG' kutusu ile 'LUCY' kutusu üst üste ('2 AUGLUCY' gibi okunuyor), altlarındaki Ağustos iğneleri de kutuların arkasında kalıyor. 08:05 karesinde de aynı küme sıkışık; '2 AUG' kutusu iğneleri örtüyor. Sahne 72, kapanış özeti.",
+      "fix": "Ağustos etiketlerini (2 AUG, 7 AUG, LUCY, ESCAPADE) farklı yüksekliklere sabit aralıklarla (en az 12 px boşluk) dizip ince kılavuz çizgiyle iğneye bağla; halka dönerken çakışma denetimi (etiket itme) uygula ve sahneyi yeniden render et."
+    },
+    {
+      "time": "08:00",
+      "type": "okunabilirlik",
+      "detail": "Halkanın arka yarısındaki ay adları (NOV, OCT, SEP, DEC) baş aşağı duruyor ve telefonda zor okunuyor. Ayrıca 'PLATO' etiketi 08:00 karesinde iğnesinden kopuk/iğnesi örtülü görünüyor; Şubat'taki dört iğneden yalnızca '6 FEB' etiketli.",
+      "fix": "Ay adlarını kameraya göre dik kalacak şekilde çevir; PLATO etiketini iğne başının hemen üstüne bağla; Şubat kümesinin etiketini '6-20 FEB' yap."
+    },
+    {
+      "time": "07:40",
+      "type": "okunabilirlik",
+      "detail": "MMX modeli kadraja fazla yaklaşıyor: çanak anteni ve panelin bir kısmı sol üstteki '3D VISUALIZATION' etiketinin arkasında kalıyor, paneller sol ve üst kenardan kesiliyor (sahne 69, '2027 (NASA)' anı).",
+      "fix": "Sahne 69'da kamera yaklaşmasını azalt veya sondayı aşağı ve sağa kaydır; model etiket bölgesine (üstte yaklaşık ilk 70 px, 960x540 karede) girmesin."
+    },
+    {
+      "time": "07:45",
+      "type": "okunabilirlik",
+      "detail": "ESCAPADE 'TWIN 1' sondasının üst güneş paneli üst kenardan taşıyor ve '3D VISUALIZATION' etiketinin arkasından geçiyor (sahne 70).",
+      "fix": "İki sondayı birlikte yaklaşık 80 px (960x540 karede) aşağı al veya ölçeğini küçült; 'TWIN 2' paneli ile TARGET damgası arasında boşluk kalsın."
+    },
+    {
+      "time": "07:30",
+      "type": "tekrar",
+      "detail": "07:27-07:59 arasında (sahne 68-71, yaklaşık 31 sn) aynı düzen sürüyor: düz mavi zemin, turuncu Mars küresi, basit sonda ve sol altta TARGET damgası. Hareket var ama görsel olarak birbirine çok benziyor.",
+      "fix": "İsteğe bağlı: sahne 70'te (07:44) 3-4 sn gerçek bir NASA Mars görüntüsü veya Mars'ın gece/kutup tarafından belirgin bir kamera açısı kesmesi ekle; anlatım ve süre değişmesin."
+    },
+    {
+      "time": "07:50",
+      "type": "artefakt",
+      "detail": "ESCAPADE yörünge elipsleri çok ince ve uzun çizildiği için kesikli çizgiler Mars diskinin üzerinde bitiyor; gezegenin çevresinde dönen yörünge yerine yüzeye çarpan rota gibi okunabiliyor (07:50-07:55).",
+      "fix": "Elipsleri Mars'ı açıkça saracak şekilde genişlet (yakın nokta diskin dışında görünsün) ve gezegenin arkasında kalan kısımları gizle."
+    }
+  ],
+  "notes": "Görülen kareler: t_0450-t_0500 (11 kare). (1) Etiket: tüm 3B/CGI karelerde '3D VISUALIZATION' etiketi ve kaynak satırı var; 2024 tutulma çekiminde (08:20) 'REAL FOOTAGE · 2024, NOT 2027' doğru. Eksik etiket yok. (2) Kredi: ekrandaki kaynaklar credits.txt ile çelişmiyor (Mars dokusu NASA 3D Resources, Blue Marble, DE421, Westerlund2 NASA/ESA/STScI, Mazatlán 2024). 07:35 ve 07:40'ta kaynak satırı 07:30'daki 'JAXA/ESA MMX' atfını tekrarlamıyor; sorun sayılmadı. (3) Renk dengesi: 3B zeminler açık/orta mavi, koyu lacivert değil (07:45-07:55 karelerinde üst kısım çivit mavisine kayıyor, kabul edilebilir). Art arda tek tonlu turuncu kare sorunu yok. 08:20 karesi büyük oranda siyah, bu gerçek tam tutulma görüntüsünün doğası; karartma değil. (4) Ardışık sahne türleri farklı (diyagram, sayi, misyon, sayi, diyagram, renkli_ara, diyagram, capa). Sahne 72 (9,8 sn) ve 75 (7,2 sn) uzun; 72'de halka dönüyor, 75'te tek kare görüldüğü için itme hareketinin yeterliliği doğrulanamadı. (5) Yapay zekâ görseli payı: 0. Ekran dili İngilizce, altyazılar okunaklı ve üst üste binmiyor. Sol etiketler ve kaynak satırı kenara yaklaşık yüzde 3 mesafede; stil rehberindeki yüzde 10 güvenli alanın altında, ancak videoda tutarlı. 08:15 karesinde 2 Ağustos küresinde yalnızca yol şeridi görünüyor, sahne planındaki hareketli Ay gölgesi seçilemiyor; videoda kontrol edilmesi iyi olur."
+}

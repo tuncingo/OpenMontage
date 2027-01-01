@@ -248,6 +248,9 @@ None of these may appear in narration or on screen unless someone opens a source
 - [S62] NASA, Lucy press kit (Sep 2021): https://www.nasa.gov/wp-content/uploads/2020/11/lucy_press_kit_2.pdf
 - [S63] NASA, Polymele's moon: https://www.nasa.gov/centers-and-facilities/goddard/nasas-lucy-team-discovers-moon-around-asteroid-polymele/
 - [S65] NASA Science, Mars closest encounter (2003): https://science.nasa.gov/missions/hubble/mars-closest-encounter/
+- [S66] ESA NEOCC newsletter, July 2025 (opened and confirmed by the fact-checker, board round 2: "easy binocular targets even from moderately light-polluted areas"; says nothing about US visibility): https://neo.ssa.esa.int/documents/d/guest/newsletter-july-2025
+- [S67] Wikipedia, February 2027 lunar eclipse (contact times; "visible at moonrise over North America"; the far-west line in the script is an inference from these times): https://en.wikipedia.org/wiki/February_2027_lunar_eclipse
+- [S68] NASA Science, eclipse safety: https://science.nasa.gov/eclipses/safety/
 
 ## Cold-open sources (added 1 Jan 2027, for the new intro)
 
