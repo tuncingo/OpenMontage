@@ -125,3 +125,6 @@ pytest-of-*/
 
 # GFPGAN/facexlib download face-detection weights to ./gfpgan/weights at runtime
 gfpgan/
+
+# Visual board candidate previews (re-created by tools/kurul.py adaylar / kurul_ekle.py)
+bolumler/*/adaylar/*/aday_*.jpg
