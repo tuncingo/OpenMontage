@@ -1,0 +1,26 @@
+{
+  "scene_id": 101,
+  "candidates": [
+    {
+      "index": 0,
+      "file": "bolumler/2026-12-30-2027-in-space-the-calendar-of-what-s-really-coming/adaylar/scene_101/aday_0.jpg",
+      "nasa_id": "NHQ_2021_0708-STS135-pad",
+      "title": "STS-135 Atlantis liftoff, pad wide",
+      "center": "NASA",
+      "date": "",
+      "description": "",
+      "links": [],
+      "video_url": "https://images-assets.nasa.gov/video/NHQ_2021_0708_NASA%27s%20Final%20Space%20Shuttle%20Launch%2010th%20Anniversary%20Replay/NHQ_2021_0708_NASA%27s%20Final%20Space%20Shuttle%20Launch%2010th%20Anniversary%20Replay~orig.mp4",
+      "media": "video",
+      "source": "hand-added",
+      "duration_s": 2947.2,
+      "width": 1280,
+      "height": 720,
+      "start_s": 1147.5,
+      "credit_line": "NASA",
+      "page": "https://images.nasa.gov/details/NHQ_2021_0708_NASA's%20Final%20Space%20Shuttle%20Launch%2010th%20Anniversary%20Replay",
+      "label": null,
+      "license": "public domain (NASA)"
+    }
+  ]
+}

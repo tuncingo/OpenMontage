@@ -1,7 +1,7 @@
 # Görsel Kurulu Raporu — 2026-12-30-2027-in-space-the-calendar-of-what-s-really-coming
 
-**Sahne:** 75 · **Tahmini süre:** 8 dk 15 sn
-**Görsel kaynağı:** 35 NASA/SVS arşivi (26 video klibi, 9 fotoğraf) · 40 kendi 3B sahnemiz (render edilecek) · 0 sahne şematik grafikle çizilecek · 0 sahne AI promptlu (eski) · 0 sahne BOŞ
+**Sahne:** 79 · **Tahmini süre:** 8 dk 36 sn
+**Görsel kaynağı:** 37 NASA/SVS arşivi (28 video klibi, 9 fotoğraf) · 42 kendi 3B sahnemiz (render edilecek) · 0 sahne şematik grafikle çizilecek · 0 sahne AI promptlu (eski) · 0 sahne BOŞ
 **Müzik:** kanal/muzik/long_voyage_to_outer_space.mp3
 
 ## Yönetmen notu
@@ -16,6 +16,7 @@ Damga sistemi: FIXED = teal düz dikdörtgen (hareketsiz); TARGET = amber yuvarl
 Arka plan promptu: Compositing brief for a real NASA photograph, not for AI generation: a large bright solar corona around the dark Moon disk on the right third, taken from NASA's 2024 total solar eclipse imagery, lifted deep-blue to teal background, a thin teal timeline with one marker along the bottom, generous clean space on the left for large bold lettering, crisp high contrast, no red cast, no text in image.
 
 ## Kendi 3B sahnelerimiz (render edilecek; AI görsel değil)
+- Sahne 104 (6.4 sn) · 3D VISUALIZATION (based on NASA data): [SET: calendar-ring] Bright sunlit Earth with a 3D ring of the twelve months of 2027; teal pins stay locked, amber pins slide along the ring.
 - Sahne 1 (8 sn) · ILLUSTRATION (ECLIPSE SHADOW): [SET: Earth-shadow] Frame 0: bright sunlit Blue Marble Earth fills the frame, the Moon's shadow already moving over North Africa, camera pushing in, black sky only in a small corner. At 4 s cut to a huge bright solar crescent closing to totality, corona opening. No shot over 4 s.
 - Sahne 2 (6 sn) · ILLUSTRATION (APPROXIMATE ECLIPSE PATH): [SET: Earth-shadow] Wide view of the same globe: the shadow runs from Spain to Somalia, the track draws behind it, names appear as the shadow passes.
 - Sahne 3 (5 sn) · ILLUSTRATION (EARTH VIEW): [SET: Earth-shadow] The sunlit globe rotates to the United States; the totality band stays beyond the horizon.
@@ -47,6 +48,7 @@ Arka plan promptu: Compositing brief for a real NASA photograph, not for AI gene
 - Sahne 54 (5.5 sn) · ILLUSTRATION (ORBIT BASED ON ESA DATA): [SET: Earth-Moon-asteroid] Step 3: the asteroid's path continues safely away from Earth; camera then swings in on the rock.
 - Sahne 55 (7.5 sn) · ILLUSTRATION (SHAPE REPRESENTATIVE): [SET: Earth-Moon-asteroid] Rock turning, a half-mile bar across it; a dot 'walks' the bar while a timer runs to ten minutes.
 - Sahne 60 (6 sn) · ILLUSTRATION (NOT TO SCALE): [SET: Trojan-cloud] Top view: Jupiter's orbit with the Trojan swarms; Lucy's path arrives in the leading swarm.
+- Sahne 61 (7 sn) · 3D VISUALIZATION (based on NASA data) · ILLUSTRATIVE SHAPE: [SET: asteroid] Our own 3D Eurybates, brightly lit three-quarter light, slow turn, tiny moon Queta marked. Shape and surface are representative (never seen up close).
 - Sahne 62 (7 sn) · ILLUSTRATION (SHAPES REPRESENTATIVE): [SET: Trojan-cloud] Close view of the tiny moon beside its parent, then a big 11 AUG counts in as the probe passes.
 - Sahne 63 (7.5 sn) · ILLUSTRATION (SHAPES REPRESENTATIVE): [SET: Trojan-cloud] Polymele turning beside a size bar (17 miles), Eurybates (40 miles) as a ghost comparison; its small moon appears.
 - Sahne 65 (5.5 sn) · ILLUSTRATION (NOT TO SCALE): [SET: Trojan-cloud] Lucy's path with the probe already on it; Eurybates and Polymele pins light in turn.
@@ -56,10 +58,6 @@ Arka plan promptu: Compositing brief for a real NASA photograph, not for AI gene
 - Sahne 71 (7.5 sn) · ILLUSTRATION (SIMPLIFIED SPACECRAFT): [SET: Mars-Phobos-probe] Big 7 SEP, then 9 SEP, each beside one probe; the orbit lines stay dashed to the end.
 - Sahne 72 (8 sn) · ILLUSTRATION (NOT TO SCALE): [SET: solar-top] Colourful solar system with the episode's date markers, each with its stamp; FIXED ones stay still, TARGET and MAY SLIP ones drift.
 - Sahne 74 (7 sn) · ILLUSTRATION (APPROXIMATE ECLIPSE PATH): [SET: Earth-shadow] Return to the opening globe: the shadow travels the narrow path once more.
-
-## Zayıf eşleşmeler (uyum < 6)
-- Sahne 16 (5/10): Roman 360 dönüşü bu sahnenin brief'ine en yakın NASA klibi; kare koyu olduğu için parlaklık zayıf.
-- Sahne 61 (5/10): Eurybates için tek gerçek NASA turntable klibi; 4K ve 7 saniye sahneye tam uyuyor.
 
 ## Render için
 `production.json` + `assets/` render hattına hazır. `schematic` alanı dolu sahneler kod ile çizilen şematik grafiktir (kanal stil rehberi: zemin #05070C, teal #62C2CF, amber #D9A25B, Inter, etiket ≥36px, hafif hareketli kozmik doku); `ai_prompt` alanı dolu (eski biçim) sahneler için görseli ücretsiz araçlarınla üret.

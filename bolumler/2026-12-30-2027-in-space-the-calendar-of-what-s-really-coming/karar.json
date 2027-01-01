@@ -453,9 +453,200 @@
           ]
         }
       ]
+    },
+    {
+      "round": 4,
+      "avg": 8.4,
+      "min": 7.7,
+      "critical": 0,
+      "decision": "approved",
+      "reviews": [
+        {
+          "role": "dogrulayici",
+          "name": "Doğrulayıcı",
+          "score": 9.0,
+          "verdict": "pass",
+          "summary": "Yeni girişteki tüm sayı, tarih ve görev bilgileri açılan birincil NASA sayfalarıyla doğrulandı ve onaylanmış gövdeyle çelişki yok. Kalan sorunlar kaynak gösterimi ve küçük ifade ayrıntıları.",
+          "claims": {
+            "verified": 9,
+            "disputed": 0,
+            "unsupported": 0
+          },
+          "claims_scope": "Yalnızca yeni giriş ve ekrana yazılacak ifadeler (4. tur). Gövde yalnızca yeni girişle çelişki açısından kontrol edildi.",
+          "claim_checks": [
+            {
+              "claim": "Five shuttles",
+              "status": "verified",
+              "url": "https://www.nasa.gov/news-release/nasas-proud-space-shuttle-program-ends-with-atlantis-landing/",
+              "words": "The five shuttles traveled more than 542 million miles."
+            },
+            {
+              "claim": "A hundred and thirty-five missions",
+              "status": "verified",
+              "url": "https://www.nasa.gov/space-shuttle/",
+              "words": "NASA's space shuttle fleet flew 135 missions, helped construct the International Space Station and inspired generations."
+            },
+            {
+              "claim": "Helping build the space station",
+              "status": "verified",
+              "url": "https://www.nasa.gov/space-shuttle/",
+              "words": "helped construct the International Space Station"
+            },
+            {
+              "claim": "Artemis Two took people around the Moon and back",
+              "status": "verified",
+              "url": "https://www.nasa.gov/news-release/nasa-welcomes-record-setting-artemis-ii-moonfarers-back-to-earth/",
+              "words": "a 10-day journey around the Moon and back to Earth (image caption)"
+            },
+            {
+              "claim": "12 APR 1981, first flight",
+              "status": "verified",
+              "url": "https://www.nasa.gov/mission/sts-1/",
+              "words": "Launched: April 12, 1981 at 7:00:03 a.m. EST"
+            },
+            {
+              "claim": "21 JUL 2011, last landing",
+              "status": "verified",
+              "url": "https://www.nasa.gov/space-shuttle/",
+              "words": "From the first launch on April 12, 1981 to the final landing on July 21, 2011"
+            },
+            {
+              "claim": "STS-135 ATLANTIS, 8 JUL 2011, last launch",
+              "status": "verified",
+              "url": "https://www.nasa.gov/news-release/nasas-final-space-shuttle-mission-begins-with-atlantis-launch/",
+              "words": "Release date \"Jul 08, 2011\"; \"after launching from NASA's Kennedy Space Center at 11:29 a.m. EDT Friday\"; \"With today's final launch of the space shuttle we turn the page.\"; \"STS-135 is the final mission of NASA's Space Shuttle Program.\"",
+              "note": "S75 (images.nasa.gov) bu oturumda açılamadı; tarih bu NASA basın bülteniyle doğrulandı. images.nasa.gov oturumun ağ ayarlarında izinli değil."
+            },
+            {
+              "claim": "APRIL 2026, Artemis II",
+              "status": "verified",
+              "url": "https://www.nasa.gov/news-release/nasa-welcomes-record-setting-artemis-ii-moonfarers-back-to-earth/",
+              "words": "The first Artemis crew launched on NASA's SLS rocket at 6:35 p.m. April 1; release date Apr 10, 2026"
+            },
+            {
+              "claim": "ABOUT 10 DAYS, Artemis II",
+              "status": "verified",
+              "url": "https://www.nasa.gov/news-release/nasa-welcomes-record-setting-artemis-ii-moonfarers-back-to-earth/",
+              "words": "a nearly 10-day journey that took them 252,756 miles from home"
+            }
+          ],
+          "five_shuttles_and_enterprise": "\"Five shuttles\" doğru. Uzaya uçan ve 135 görevi yapan beş yörünge aracı Columbia, Challenger, Discovery, Atlantis ve Endeavour (https://www.nasa.gov/space-shuttle/). Enterprise bir test aracıydı: \"The Enterprise was built as a test vehicle and is not equipped for space flight.\" (https://www.nasa.gov/reference/the-space-shuttle/). NASA'nın bülteni de \"The five shuttles\" diyor. Cümle 135 görevle birlikte söylendiği için ek açıklama gerekmiyor.",
+          "contradiction_check": "Yeni giriş ile \"On August second\" sonrası gövde arasında çelişki yok. Artemis II'nin Ay çevresinde uçması, 2027 Artemis görevinin Ay'a gitmeyip alçak Dünya yörüngesinde kalması ve ilk inişin 2028'i göstermesi birbiriyle uyumlu. 1 Ocak 2027 itibarıyla \"Then Artemis Two took people...\" geçmiş zamanı doğru.",
+          "issues": [
+            {
+              "severity": "minor",
+              "quote": "Five shuttles, a hundred and thirty-five missions, helping build the space station. [S71]",
+              "problem": "S71 135 görevi ve ISS'i destekliyor, beş aracı adıyla sayıyor ama \"five\" sözcüğünü kullanmıyor. \"Five shuttles\" ifadesi açıkça S73'te geçiyor. Araştırma notundaki S71 özeti (\"fleet of five\") bu yüzden birebir değil.",
+              "fix": "Cite [S71][S73] for this sentence."
+            },
+            {
+              "severity": "minor",
+              "quote": "S74. https://www.nasa.gov/news-release/nasa-welcomes-record-setting-artemis-ii-moonfarers-back-to-earth/",
+              "problem": "Ekrana yazılacak \"8 JUL 2011\" tarihi için senaryonun kaynak listesinde kaynak yok. S71-S74 bu tarihi göstermek üzere alıntılanmamış; araştırmadaki S75 listeye alınmamış ve bu oturumda açılamadı.",
+              "fix": "Add to the script's Sources list: https://www.nasa.gov/news-release/nasas-final-space-shuttle-mission-begins-with-atlantis-launch/ (and S75 if it is the clip actually used)."
+            },
+            {
+              "severity": "minor",
+              "quote": "helping build the space station.",
+              "problem": "Hangi istasyon olduğu söylenmiyor. Mekikler Mir'e de kenetlendi; inşasına yardım ettikleri Uluslararası Uzay İstasyonu.",
+              "fix": "Say \"helping build the International Space Station\", or show \"INTERNATIONAL SPACE STATION\" on screen if timing does not allow it."
+            },
+            {
+              "severity": "minor",
+              "quote": "ABOUT 10 DAYS",
+              "problem": "Desteksiz değil, ancak NASA metni \"nearly 10-day\" diyor; 1 Nisan fırlatma ve 10 Nisan iniş arası 9 günü biraz geçiyor.",
+              "fix": "Optionally use \"NEARLY 10 DAYS\" on screen."
+            }
+          ]
+        },
+        {
+          "role": "supheci",
+          "name": "Şüpheci Hakem",
+          "score": 8.5,
+          "verdict": "pass",
+          "summary": "Yeni giriş ölçülü, abartısız ve vaatten önce 22 kelimeyle sınırın içinde; metnin geri kalanı belirsizlikleri dürüstçe aktarıyor. Yayını engelleyen bir sorun yok, ancak mekik cümlesi 135 görevin tamamı istasyon inşası içinmiş gibi duyuluyor ve kolayca düzeltilebilir.",
+          "issues": [
+            {
+              "severity": "minor",
+              "quote": "Five shuttles, a hundred and thirty-five missions, helping build the space station. [S71]",
+              "problem": "Cümle yapısı, beş mekiğin ve 135 görevin tümünün istasyonun inşasına katıldığını düşündürüyor. Oysa görevlerin çoğu istasyonla ilgili değildi; Challenger ise inşa başlamadan yıllar önce kaybedilmişti (genel bilgi, S71'den alıntı değil). Rakamlar doğru, aralarındaki bağ yanıltıcı.",
+              "fix": "\"Five shuttles flew a hundred and thirty-five missions, some building the space station. [S71]\" This keeps the opening at 23 words before the promise (counting thirty-five as one word)."
+            },
+            {
+              "severity": "minor",
+              "quote": "[COLD OPEN: 0-4.5 s, real launch audio, no narration]",
+              "problem": "Kesin tarihler ekrana bırakılmış, ama metinde hiçbir ekran yazısı belirtilmemiş; S72 ve S73 de listede olup hiçbir yerde kullanılmıyor. Görüntü son fırlatma (2011) iken anlatım tüm programı özetliyor; etiket yoksa izleyici hangi uçuşu gördüğünü bilemez.",
+              "fix": "Add explicit cues: [ON SCREEN: REAL - NASA archive, STS-135, July 8, 2011], [ON SCREEN: First launch April 12, 1981 [S72] / Final landing July 21, 2011 [S73]], [ON SCREEN: Artemis II, April 1-10, 2026 [S74]]."
+            },
+            {
+              "severity": "minor",
+              "quote": "So which dates in twenty twenty-seven are fixed, and which may slip?",
+              "problem": "'So' bir sonuç bildiriyor, ama önceki iki cümleden takvim sorusu çıkmıyor; geçiş biraz zorlama. Ayrıca soru iki seçenekli, bölüm ise üç damga kullanıyor; bu, kısa sonra açıklandığı için kabul edilebilir.",
+              "fix": "\"Now for twenty twenty-seven: which dates are fixed, and which may slip?\""
+            },
+            {
+              "severity": "minor",
+              "quote": "One date will not move.",
+              "problem": "Tek bir sabit tarih varmış gibi duyuluyor; oysa metin karşı konumları, Şubat tutulmalarını ve 7 Ağustos asteroit geçişini de sabit sayıyor.",
+              "fix": "\"The sky's dates will not move. On August second, along a narrow path from Spain to Somalia, the Moon will turn day to darkness, right on time. [S2]\""
+            },
+            {
+              "severity": "minor",
+              "quote": "But the European Space Agency has called it an easy target for binoculars. [S66]",
+              "problem": "Revizyon notu S66'nın doğrulandığını söylüyor, fakat S66, S67 ve S68 research.md'de hâlâ yok; dürbün iddiası orada hâlâ 'Not verified - do not use' listesinde. Kaynak izi kendi içinde çelişiyor. Seslendirme metninde değişiklik gerekmiyor.",
+              "fix": "Add S66, S67 and S68 to research.md with the confirmed wording, and update the AN10 binocular row in the 'do not use' table."
+            },
+            {
+              "severity": "minor",
+              "quote": "Another update is due by mid-January. [S13]",
+              "problem": "Yayın ocak ortasına kalırsa bu cümle eskir; kalkan sorusu o sırada yanıtlanmış olabilir.",
+              "fix": "Recheck S13 on the day narration is recorded and again before publishing. If the update is out, replace the question with ESA's answer."
+            }
+          ]
+        },
+        {
+          "role": "hikaye",
+          "name": "Hikâye Editörü",
+          "score": 7.7,
+          "verdict": "revise",
+          "summary": "Yeni giriş kısa, vaat zamanında geliyor ve yaklaşık 50. saniyedeki Artemis ikinci kancası korunuyor; gövdede yeni bir engel yok. Ancak ilk anlatım cümlesi fiilsiz bir liste gibi duyuluyor ve ilk 15 saniyede 2027 videosu izlendiğini gösteren bir işaret yok; ikisi de kısa düzeltmelerle çözülür.",
+          "issues": [
+            {
+              "severity": "major",
+              "quote": "Five shuttles, a hundred and thirty-five missions, helping build the space station. [S71]",
+              "problem": "Anlatıcının ilk cümlesi tam cümle değil. Seslendirmede bir başlık listesi gibi duyulur, 'helping build' neye bağlandığı belli olmadan havada kalır ve fırlatma sesinden sonraki ilk söz zayıflar.",
+              "fix": "Use full sentences, 22 words before the promise (limit 24): \"Five shuttles flew a hundred and thirty-five missions and helped build the space station. [S71] Then Artemis Two flew people around the Moon. [S74]\" Dropping 'and back' pays for the two added words, so the promise should not move (estimate: starts at about second 14-15; confirm on the voiced track). Send the new wording to the fact checker. If 'and back' must stay, the count is exactly 24: \"Then Artemis Two took people around the Moon and back.\""
+            },
+            {
+              "severity": "major",
+              "quote": "[COLD OPEN: 0-4.5 s, real launch audio, no narration]",
+              "problem": "Başlık 2027 takvimi vaat ediyor, izleyici ise yaklaşık 15. saniyeye kadar yalnızca 2011 mekiği ve geçmiş görevleri görüp duyuyor. 'Yanlış video mu, tarih belgeseli mi?' kopuşu en çok burada olur.",
+              "fix": "Keep the audio clean, but put a large, fully opaque line on frame 0 over the bright launch picture: \"2027: FIXED OR SLIPPING?\" Keep it about 3 s, then keep the label 'REAL – NASA archive, 2011' on its own. Change the picture at the Artemis Two sentence (labelled April 2026) and again at the question (a 2027 visual), so the past visibly hands over to the future."
+            },
+            {
+              "severity": "minor",
+              "quote": "So which dates in twenty twenty-seven are fixed, and which may slip? On August second, 2027, the Moon will hide the Sun",
+              "problem": "Birleşme yeri zayıf: sorunun ardından tutulmanın 'kesin' sınıfında olduğu söylenmiyor, yeni bir konuya atlanmış gibi duyuluyor. '2027' de arka arkaya iki kez okunuyor.",
+              "fix": "Join them with the answer: \"So which dates in twenty twenty-seven are fixed, and which may slip? One is already fixed. On August second, the Moon will hide the Sun, for more than six minutes at the best spot.\" The year goes on screen. These words come after the promise, so they do not count toward the 24; the cold open should still end under 24 s."
+            },
+            {
+              "severity": "minor",
+              "quote": "Three stamps will help. Fixed: the sky decides.",
+              "problem": "Giriş artık 'kesin mi, kayabilir mi' diye iki sınıf vaat ediyor, burada ise üçüncü bir sınıf (Target) çıkıyor. Uzman olmayan izleyici için küçük bir uyumsuzluk.",
+              "fix": "\"Between those two there is a third, so three stamps will help.\""
+            },
+            {
+              "severity": "minor",
+              "quote": "So what happened at Mercury?",
+              "problem": "Merkür'den daha önce hiç söz edilmediği için 'So what happened' bir öncesi varmış gibi duyuluyor; hızlı turdaki tarihsiz maddelerden sonra geçiş ani (olası küçük kopma noktası).",
+              "fix": "\"Now to Mercury, where a spacecraft has just had a scare.\""
+            }
+          ]
+        }
+      ]
     }
   ],
-  "round": 2,
-  "decision": "needs_human",
-  "avg": 7.27
+  "round": 4,
+  "decision": "approved",
+  "avg": 8.4
 }

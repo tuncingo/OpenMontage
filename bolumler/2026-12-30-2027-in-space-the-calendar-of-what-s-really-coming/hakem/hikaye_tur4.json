@@ -1,0 +1,37 @@
+{
+  "score": 7.7,
+  "verdict": "revise",
+  "summary": "Yeni giriş kısa, vaat zamanında geliyor ve yaklaşık 50. saniyedeki Artemis ikinci kancası korunuyor; gövdede yeni bir engel yok. Ancak ilk anlatım cümlesi fiilsiz bir liste gibi duyuluyor ve ilk 15 saniyede 2027 videosu izlendiğini gösteren bir işaret yok; ikisi de kısa düzeltmelerle çözülür.",
+  "issues": [
+    {
+      "severity": "major",
+      "quote": "Five shuttles, a hundred and thirty-five missions, helping build the space station. [S71]",
+      "problem": "Anlatıcının ilk cümlesi tam cümle değil. Seslendirmede bir başlık listesi gibi duyulur, 'helping build' neye bağlandığı belli olmadan havada kalır ve fırlatma sesinden sonraki ilk söz zayıflar.",
+      "fix": "Use full sentences, 22 words before the promise (limit 24): \"Five shuttles flew a hundred and thirty-five missions and helped build the space station. [S71] Then Artemis Two flew people around the Moon. [S74]\" Dropping 'and back' pays for the two added words, so the promise should not move (estimate: starts at about second 14-15; confirm on the voiced track). Send the new wording to the fact checker. If 'and back' must stay, the count is exactly 24: \"Then Artemis Two took people around the Moon and back.\""
+    },
+    {
+      "severity": "major",
+      "quote": "[COLD OPEN: 0-4.5 s, real launch audio, no narration]",
+      "problem": "Başlık 2027 takvimi vaat ediyor, izleyici ise yaklaşık 15. saniyeye kadar yalnızca 2011 mekiği ve geçmiş görevleri görüp duyuyor. 'Yanlış video mu, tarih belgeseli mi?' kopuşu en çok burada olur.",
+      "fix": "Keep the audio clean, but put a large, fully opaque line on frame 0 over the bright launch picture: \"2027: FIXED OR SLIPPING?\" Keep it about 3 s, then keep the label 'REAL – NASA archive, 2011' on its own. Change the picture at the Artemis Two sentence (labelled April 2026) and again at the question (a 2027 visual), so the past visibly hands over to the future."
+    },
+    {
+      "severity": "minor",
+      "quote": "So which dates in twenty twenty-seven are fixed, and which may slip? On August second, 2027, the Moon will hide the Sun",
+      "problem": "Birleşme yeri zayıf: sorunun ardından tutulmanın 'kesin' sınıfında olduğu söylenmiyor, yeni bir konuya atlanmış gibi duyuluyor. '2027' de arka arkaya iki kez okunuyor.",
+      "fix": "Join them with the answer: \"So which dates in twenty twenty-seven are fixed, and which may slip? One is already fixed. On August second, the Moon will hide the Sun, for more than six minutes at the best spot.\" The year goes on screen. These words come after the promise, so they do not count toward the 24; the cold open should still end under 24 s."
+    },
+    {
+      "severity": "minor",
+      "quote": "Three stamps will help. Fixed: the sky decides.",
+      "problem": "Giriş artık 'kesin mi, kayabilir mi' diye iki sınıf vaat ediyor, burada ise üçüncü bir sınıf (Target) çıkıyor. Uzman olmayan izleyici için küçük bir uyumsuzluk.",
+      "fix": "\"Between those two there is a third, so three stamps will help.\""
+    },
+    {
+      "severity": "minor",
+      "quote": "So what happened at Mercury?",
+      "problem": "Merkür'den daha önce hiç söz edilmediği için 'So what happened' bir öncesi varmış gibi duyuluyor; hızlı turdaki tarihsiz maddelerden sonra geçiş ani (olası küçük kopma noktası).",
+      "fix": "\"Now to Mercury, where a spacecraft has just had a scare.\""
+    }
+  ]
+}

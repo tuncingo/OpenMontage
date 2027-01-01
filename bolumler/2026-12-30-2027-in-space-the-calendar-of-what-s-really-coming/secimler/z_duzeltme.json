@@ -79,6 +79,62 @@
     "Aynı Merkür geçişi kaynağı (GSFC 2016) başka adaylarda da var; bu sahnede yalnızca bu segment seçildi.",
     "Lisans: NASA kamu malı (GSFC/SDO)."
    ]
+  },
+  {
+   "scene_id": 101,
+   "chosen": 0,
+   "focus_x": 0.5,
+   "start_s": 1148.2,
+   "fit_score": 9,
+   "reason": "Gerçek STS-135 kalkışı, geniş açı, parlak, insan yok.",
+   "issues": []
+  },
+  {
+   "scene_id": 102,
+   "chosen": 0,
+   "focus_x": 0.5,
+   "start_s": 1155.8,
+   "fit_score": 9,
+   "reason": "Atlantis yükselişi, yakın takip.",
+   "issues": []
+  },
+  {
+   "scene_id": 103,
+   "chosen": 0,
+   "focus_x": 0.5,
+   "start_s": 18.5,
+   "fit_score": 8,
+   "reason": "Artemis II, dron; sahne 10 ile farklı açı.",
+   "issues": []
+  },
+  {
+   "scene_id": 9,
+   "chosen": 6,
+   "focus_x": 0.5,
+   "start_s": 7,
+   "fit_score": 8,
+   "reason": "Gerçek EPIC görüntüsü: Ay, güneşli Dünya önünden geçiyor; ESA klibinin yerine.",
+   "issues": [
+    "Yaklaşık 1,5x yakınlaştır: kadrajın kenarı siyah"
+   ]
+  },
+  {
+   "scene_id": 16,
+   "chosen": 2,
+   "focus_x": 0.5,
+   "start_s": 625,
+   "fit_score": 8,
+   "reason": "Roman'ın gerçek fırlatması, parlak takip çekimi.",
+   "issues": []
+  },
+  {
+   "scene_id": 61,
+   "chosen": -1,
+   "focus_x": 0.5,
+   "start_s": 0,
+   "fit_score": 0,
+   "reason": "Koyu NASA klibi yerine kendi 3B sahnemiz.",
+   "issues": []
   }
  ]
 }

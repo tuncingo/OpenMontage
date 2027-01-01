@@ -75,17 +75,50 @@
     "astronomy 2027"
   ],
   "chapters": [
-    {"time_estimate": "00:00", "title": "What is fixed in 2027, and what is not"},
-    {"time_estimate": "01:10", "title": "Roman's planet hunt"},
-    {"time_estimate": "01:40", "title": "February: Jupiter, Mars and two eclipses"},
-    {"time_estimate": "02:45", "title": "Lightning round: Hera, Plato, Haven-1, Starship"},
-    {"time_estimate": "03:25", "title": "BepiColombo at Mercury"},
-    {"time_estimate": "04:15", "title": "Artemis III"},
-    {"time_estimate": "05:15", "title": "The August 2 total solar eclipse"},
-    {"time_estimate": "06:00", "title": "Asteroid 1999 AN10 passes Earth"},
-    {"time_estimate": "07:10", "title": "Lucy visits the Trojan asteroids"},
-    {"time_estimate": "08:15", "title": "Two missions bound for Mars"},
-    {"time_estimate": "08:55", "title": "Your 2027, and the one date that will not move"}
+    {
+      "time_estimate": "00:00",
+      "title": "What is fixed in 2027, and what is not"
+    },
+    {
+      "time_estimate": "01:10",
+      "title": "Roman's planet hunt"
+    },
+    {
+      "time_estimate": "01:40",
+      "title": "February: Jupiter, Mars and two eclipses"
+    },
+    {
+      "time_estimate": "02:45",
+      "title": "Lightning round: Hera, Plato, Haven-1, Starship"
+    },
+    {
+      "time_estimate": "03:25",
+      "title": "BepiColombo at Mercury"
+    },
+    {
+      "time_estimate": "04:15",
+      "title": "Artemis III"
+    },
+    {
+      "time_estimate": "05:15",
+      "title": "The August 2 total solar eclipse"
+    },
+    {
+      "time_estimate": "06:00",
+      "title": "Asteroid 1999 AN10 passes Earth"
+    },
+    {
+      "time_estimate": "07:10",
+      "title": "Lucy visits the Trojan asteroids"
+    },
+    {
+      "time_estimate": "08:15",
+      "title": "Two missions bound for Mars"
+    },
+    {
+      "time_estimate": "08:55",
+      "title": "Your 2027, and the one date that will not move"
+    }
   ],
   "originality": {
     "score": 7,
@@ -98,5 +131,5 @@
     ],
     "notes": "Konu kalabalık: her yıl başında benzer listeler çıkıyor. Ayrışma noktası kesinlik ayrımı (Fixed / Target / May slip), ABD'den görünürlük notları, belirsizliklerin açıkça anlatılması ve tutulmayla açılıp tutulmayla kapanan yapı. Senaryo etiketleri her maddede sesli söylemiyor; bu yüzden etiketler ekranda her maddede aynı yerde ve okunur görünmeli, yine de her madde farklı görsel tiple işlenmeli ki şablon liste gibi durmasın. Kanalda yayınlanmış bölümlerle konu tekrarı yok; yalnızca Roman maddesi 22 Aralık klasörüyle kesişiyor, kısa tutuldu. YouTube'da 2027 önizleme videolarının sayısı ölçülmedi: önceki tek web araması haber ve takvim sayfaları döndürdü."
   },
-  "posting_notes": "UZUN VİDEO: Salı 5 Ocak 2027, 19:00 TR = 11:00 ET = 08:00 PT = 16:00 İngiltere. Ofsetler: TR UTC+3, ET UTC-5, PT UTC-8, İngiltere UTC+0. Bu saat varsayımdır, kanal verisi değil; YouTube Studio'da zamanlayın ve veri oluşunca 'When your viewers are on YouTube' raporuna göre değiştirin. 31 Aralık ve 1 Ocak ABD/İngiltere tatili; o hafta yayın önerilmez. Senaryo 'ESA güncellemesi ocak ortasına kadar bekleniyor' dediği için yayın ocak ortasından sonraya kaymamalı; kayarsa BepiColombo bölümü güncellenmeli. NASA'nın Artemis III tanking testi yayını 6 Ocak 15:00 TR = 07:00 ET = 04:00 PT = 12:00 İngiltere olarak duyurulmuştu (tarih değişebilir; yayından önce kontrol edin). Senaryo testin sonucuna dair bir şey söylemiyor; önemli bir gelişme olursa sabit yorumda not edin.\n\nSABİT YORUM (İngilizce): Which 2027 date do you expect to move first: Artemis III, BepiColombo's science phase, or something else, and why? Sources for the dates in this video are listed in the description.\n\nSHORTS KESİM FİKİRLERİ (zamanlar kelime sayısından tahmin; kesin aralık sahne planından sonra; hedef 40-45 sn):\n1) Tutulma, yaklaşık 00:00-00:25 (açılış; en güçlü iddia ilk cümlelerde, ama 40 sn altında) ya da 05:17-06:00 ('This one is fixed.' cümlesinden). 'NOT TOTAL IN THE US'. Koyu tutulma karesiyle değil parlak koronayla açılmalı.\n2) Artemis III, yaklaşık 04:15-05:00 ('Here is the plan for Artemis III.' cümlesinden). 'ARTEMIS III: NO LANDING'.\n3) Lucy, yaklaşık 07:12-07:55 ('NASA's Lucy has reached...' cümlesinden). Tarihler 'planned' olarak kalmalı.\n4) Roman, yaklaşık 01:10-01:40. 'PLANETS BY THE THOUSAND'. Kısa kalır (yaklaşık 30 sn); 'Roman does its looking for us' köprüsü alınmamalı.\n5) Mars ve Jüpiter karşıt konumu, yaklaşık 01:45-02:20 ('In February, you can look for yourself.' cümlesinden).\n\nSHORTS TAKVİMİ (hepsi 20:00 TR = 12:00 ET = 09:00 PT = 17:00 İngiltere, varsayım): Tutulma Çarşamba 6 Ocak; Artemis III Cuma 8 Ocak (6 Ocak testinin sonucuna bakın, çelişen bir şey varsa erteleyin); Lucy Pazar 10 Ocak; Roman Salı 12 Ocak; Mars Salı 9 Şubat (Jüpiter karşıt konumundan 1, Mars'ınkinden 10 gün önce; Short iki tarihi de söylüyor).\n\nİLK DAKİKALAR (kanal sahibinin isteği ve ogrenilenler F-c): açılış video ya da hareketli illüstrasyonla desteklenmeli; ilk 30 saniye yalnızca hareketli, 30-60 sn arasında yeni bir görsel olay (ikinci kanca) olmalı. Temsili her sahne ILLUSTRATION ya da 3D VISUALIZATION etiketi taşır.\n\nKREDİ VE LİSANS (yayın engeli): Açıklamadaki CREDITS bölümü eksiktir; /gorsel-kurul sonrası credits.txt'de gerçekten kullanılan her koşullu malzeme (ESA CC BY-SA 3.0 IGO için kredi ve lisans bağlantısı, ESA Standard, JAXA, Rocket Lab, Advanced Space, Wikimedia, stok) eklenmeden video yayınlanmaz. Muhtemel satırlar: 'ESA', 'ESA/Proba-3/ASPIICS', 'ESA, acknowledgement ATG Europe', 'ESA/ATG Europe Medialab', 'James Rattray/Rocket Lab USA', 'Matt Bolliger/Advanced Space'. NASA ve Hubble kredileri kaynak sayfadaki gibi yazılır. Kullanılmayan malzemenin kredisi eklenmez. Açıklamadaki Wikipedia bağlantısı yalnızca metin kaynağıdır.\n\nYAYINDAN ÖNCE: 'Far western viewers will likely miss it' (20 Şubat yarı gölge tutulması) senaryo notuna göre yerel ay doğuşu tablosuyla teyit edilmedi; teyit edilmesi iyi olur.\n\nGÖRSEL DÜRÜSTLÜK: Gerçek görüntü REAL (2024 tutulması ve Artemis II görüntülerinde yıl yazılır), kendi grafiğimiz ILLUSTRATION ya da 3D VISUALIZATION (based on NASA data); ESA verisi kullanılan sahnede 'ESA data'. Yapay zeka görseli planlanmıyor, bu nedenle AI NOTES bölümü yok; AI görsel eklenirse AI NOTES eklenmeli. Gerçekçi görünen 3B ya da AI sahne kullanılırsa YouTube 'altered or synthetic content' ayarı Evet seçilmeli. 3B kullanılmazsa açıklamadaki 3D satırı silinmeli. Bölüm zamanları tahmindir; son renderdan sonra güncellenmeli."
+  "posting_notes": "UZUN VİDEO: Salı 5 Ocak 2027, 19:00 TR = 11:00 ET = 08:00 PT = 16:00 İngiltere. Ofsetler: TR UTC+3, ET UTC-5, PT UTC-8, İngiltere UTC+0. Bu saat varsayımdır, kanal verisi değil; YouTube Studio'da zamanlayın ve veri oluşunca 'When your viewers are on YouTube' raporuna göre değiştirin. 31 Aralık ve 1 Ocak ABD/İngiltere tatili; o hafta yayın önerilmez. Senaryo 'ESA güncellemesi ocak ortasına kadar bekleniyor' dediği için yayın ocak ortasından sonraya kaymamalı; kayarsa BepiColombo bölümü güncellenmeli. NASA'nın Artemis III tanking testi yayını 6 Ocak 15:00 TR = 07:00 ET = 04:00 PT = 12:00 İngiltere olarak duyurulmuştu (tarih değişebilir; yayından önce kontrol edin). Senaryo testin sonucuna dair bir şey söylemiyor; önemli bir gelişme olursa sabit yorumda not edin.\n\nSABİT YORUM (İngilizce): Which 2027 date do you expect to move first: Artemis III, BepiColombo's science phase, or something else, and why? Sources for the dates in this video are listed in the description.\n\nSHORTS KESİM FİKİRLERİ (zamanlar kelime sayısından tahmin; kesin aralık sahne planından sonra; hedef 40-45 sn):\n1) Tutulma, yaklaşık 00:00-00:25 (açılış; en güçlü iddia ilk cümlelerde, ama 40 sn altında) ya da 05:17-06:00 ('This one is fixed.' cümlesinden). 'NOT TOTAL IN THE US'. Koyu tutulma karesiyle değil parlak koronayla açılmalı.\n2) Artemis III, yaklaşık 04:15-05:00 ('Here is the plan for Artemis III.' cümlesinden). 'ARTEMIS III: NO LANDING'.\n3) Lucy, yaklaşık 07:12-07:55 ('NASA's Lucy has reached...' cümlesinden). Tarihler 'planned' olarak kalmalı.\n4) Roman, yaklaşık 01:10-01:40. 'PLANETS BY THE THOUSAND'. Kısa kalır (yaklaşık 30 sn); 'Roman does its looking for us' köprüsü alınmamalı.\n5) Mars ve Jüpiter karşıt konumu, yaklaşık 01:45-02:20 ('In February, you can look for yourself.' cümlesinden).\n\nSHORTS TAKVİMİ (hepsi 20:00 TR = 12:00 ET = 09:00 PT = 17:00 İngiltere, varsayım): Tutulma Çarşamba 6 Ocak; Artemis III Cuma 8 Ocak (6 Ocak testinin sonucuna bakın, çelişen bir şey varsa erteleyin); Lucy Pazar 10 Ocak; Roman Salı 12 Ocak; Mars Salı 9 Şubat (Jüpiter karşıt konumundan 1, Mars'ınkinden 10 gün önce; Short iki tarihi de söylüyor).\n\nİLK DAKİKALAR (kanal sahibinin isteği ve ogrenilenler F-c): açılış video ya da hareketli illüstrasyonla desteklenmeli; ilk 30 saniye yalnızca hareketli, 30-60 sn arasında yeni bir görsel olay (ikinci kanca) olmalı. Temsili her sahne ILLUSTRATION ya da 3D VISUALIZATION etiketi taşır.\n\nKREDİ VE LİSANS (yayın engeli): Açıklamadaki CREDITS bölümü eksiktir; /gorsel-kurul sonrası credits.txt'de gerçekten kullanılan her koşullu malzeme (ESA CC BY-SA 3.0 IGO için kredi ve lisans bağlantısı, ESA Standard, JAXA, Rocket Lab, Advanced Space, Wikimedia, stok) eklenmeden video yayınlanmaz. NASA ve Hubble kredileri kaynak sayfadaki gibi yazılır. Kullanılmayan malzemenin kredisi eklenmez. Açıklamadaki Wikipedia bağlantısı yalnızca metin kaynağıdır.\n\nYAYINDAN ÖNCE: 'Far western viewers will likely miss it' (20 Şubat yarı gölge tutulması) senaryo notuna göre yerel ay doğuşu tablosuyla teyit edilmedi; teyit edilmesi iyi olur.\n\nGÖRSEL DÜRÜSTLÜK: Gerçek görüntü REAL (2024 tutulması ve Artemis II görüntülerinde yıl yazılır), kendi grafiğimiz ILLUSTRATION ya da 3D VISUALIZATION (based on NASA data); ESA verisi kullanılan sahnede 'ESA data'. Yapay zeka görseli planlanmıyor, bu nedenle AI NOTES bölümü yok; AI görsel eklenirse AI NOTES eklenmeli. Gerçekçi görünen 3B ya da AI sahne kullanılırsa YouTube 'altered or synthetic content' ayarı Evet seçilmeli. 3B kullanılmazsa açıklamadaki 3D satırı silinmeli. Bölüm zamanları tahmindir; son renderdan sonra güncellenmeli."
 }

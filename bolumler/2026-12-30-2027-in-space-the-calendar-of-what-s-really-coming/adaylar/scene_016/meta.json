@@ -48,6 +48,27 @@
       "page": "https://science.nasa.gov/svs/roman-space-telescope-2026-beauty-passes/",
       "label": null,
       "license": "public domain (NASA)"
+    },
+    {
+      "index": 2,
+      "file": "bolumler/2026-12-30-2027-in-space-the-calendar-of-what-s-really-coming/adaylar/scene_016/aday_2.jpg",
+      "nasa_id": "KSC-20260830-MH-AJN01-0001-Roman_Space_Telescope_Isolated_Launch_and_Landing_Views-M26246",
+      "title": "Roman launch, UCS-7 camera",
+      "center": "NASA",
+      "date": "",
+      "description": "",
+      "links": [],
+      "video_url": "https://images-assets.nasa.gov/video/KSC-20260830-MH-AJN01-0001-Roman_Space_Telescope_Isolated_Launch_and_Landing_Views-M26246/KSC-20260830-MH-AJN01-0001-Roman_Space_Telescope_Isolated_Launch_and_Landing_Views-M26246~large.mp4",
+      "media": "video",
+      "source": "hand-added",
+      "duration_s": 1139.5,
+      "width": 1920,
+      "height": 1080,
+      "start_s": 625.0,
+      "credit_line": "NASA",
+      "page": "https://images.nasa.gov/details/KSC-20260830-MH-AJN01-0001-Roman_Space_Telescope_Isolated_Launch_and_Landing_Views-M26246",
+      "label": null,
+      "license": "public domain (NASA)"
     }
   ],
   "error": "Expecting value: line 1 column 1 (char 0)"

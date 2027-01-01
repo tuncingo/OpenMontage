@@ -147,6 +147,27 @@
       "page": "https://www.esa.int/ESA_Multimedia/Videos/2026/08/A_double_eclipse_for_Proba-3",
       "label": null,
       "license": "koşullu: CC BY-SA 3.0 IGO (credit + licence link + share-alike)"
+    },
+    {
+      "index": 6,
+      "file": "bolumler/2026-12-30-2027-in-space-the-calendar-of-what-s-really-coming/adaylar/scene_009/aday_6.jpg",
+      "nasa_id": "EPICEarthMoonVideo",
+      "title": "Moon crossing the face of Earth (EPIC, 2015)",
+      "center": "NASA",
+      "date": "",
+      "description": "",
+      "links": [],
+      "video_url": "https://assets.science.nasa.gov/content/dam/science/psd/solar/2023/09/e/EPICEarthMoonVideo.mov",
+      "media": "video",
+      "source": "hand-added",
+      "duration_s": 20.0,
+      "width": 1920,
+      "height": 1080,
+      "start_s": 3.5,
+      "credit_line": "NASA/NOAA",
+      "page": "https://science.nasa.gov/resource/from-a-million-miles-away-moon-crossing-face-of-earth/",
+      "label": null,
+      "license": "public domain (NASA)"
     }
   ]
 }

@@ -2,6 +2,9 @@
 
 ## Script
 
+[COLD OPEN: 0-4.2 s, real launch audio, no narration]
+Five shuttles flew a hundred and thirty-five missions and helped build the space station. [S71][S73] Then Artemis Two flew people around the Moon. [S74] So which dates in twenty twenty-seven are fixed, and which may slip?
+
 On August second, 2027, the Moon will hide the Sun, for more than six minutes at the best spot. [S3] Its shadow will sweep from Spain, across North Africa and Arabia, to Somalia. [S2] But nowhere in the United States will that eclipse be total. [S1][S2] Five days later, an asteroid will pass safely by Earth, about as far away as the Moon. [S4][S5] And we already know when, to within one second. [S4]
 
 Other dates for 2027 are far less certain. NASA's crewed Artemis mission planned for that year is not going to the Moon. [S9] Four astronauts are due to stay close to home and practice docking in low Earth orbit. [S9][S10] And there is no launch day yet. [S9][S19]
@@ -104,6 +107,11 @@ S63. https://www.nasa.gov/centers-and-facilities/goddard/nasas-lucy-team-discove
 S66. https://neo.ssa.esa.int/documents/d/guest/newsletter-july-2025
 S67. https://en.wikipedia.org/wiki/February_2027_lunar_eclipse
 S68. https://science.nasa.gov/eclipses/safety/
+S71. https://www.nasa.gov/space-shuttle/
+S72. https://www.nasa.gov/mission/sts-1/
+S73. https://www.nasa.gov/news-release/nasas-proud-space-shuttle-program-ends-with-atlantis-landing/
+S74. https://www.nasa.gov/news-release/nasa-welcomes-record-setting-artemis-ii-moonfarers-back-to-earth/
+S75. https://www.nasa.gov/news-release/nasas-final-space-shuttle-mission-begins-with-atlantis-launch/
 
 ## Revision notes
 - Damga tanımları kullanımla uyumlu hale getirildi: "Target" artık mevsim ya da yılı da, şirketleri de kapsıyor; "May slip" yalnızca "en erken" ya da neredeyse sabitlenmemiş tarih. Seslendirilen biçim sıkıştırıldı (yaklaşık 13 saniye). "Targets are not all equal" Lucy bölümüne taşındı.

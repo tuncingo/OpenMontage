@@ -1,105 +1,826 @@
 {
  "stamp_system": {
-  "FIXED": {"color": "#62C2CF", "shape": "solid teal rectangle, square corners, double border, dark #05070C lettering, small square pin icon", "motion": "lands once and stays completely still"},
-  "TARGET": {"color": "#D9A25B", "shape": "amber rounded pill, 6 px outline, dark fill, concentric-ring target icon", "motion": "lands with one ring pulse"},
-  "MAY SLIP": {"color": "#F2F5FF", "shape": "ice-white slanted parallelogram, dashed 6 px outline, dark fill, right-arrow icon", "motion": "lands, then drifts slightly to the right"}
+  "FIXED": {
+   "color": "#62C2CF",
+   "shape": "solid teal rectangle, square corners, double border, dark #05070C lettering, small square pin icon",
+   "motion": "lands once and stays completely still"
+  },
+  "TARGET": {
+   "color": "#D9A25B",
+   "shape": "amber rounded pill, 6 px outline, dark fill, concentric-ring target icon",
+   "motion": "lands with one ring pulse"
+  },
+  "MAY SLIP": {
+   "color": "#F2F5FF",
+   "shape": "ice-white slanted parallelogram, dashed 6 px outline, dark fill, right-arrow icon",
+   "motion": "lands, then drifts slightly to the right"
+  }
  },
  "overlays": [
-  {"scene_id": 1, "text": "2 AUG 2027", "position": "top", "style": "headline", "in_s": 0, "out_s": 4},
-  {"scene_id": 1, "text": "MORE THAN 6 MINUTES", "position": "lower-third", "style": "number", "in_s": 4.2, "out_s": 7.7},
-  {"scene_id": 2, "text": "SPAIN → NORTH AFRICA → ARABIA → SOMALIA", "position": "top", "style": "label", "in_s": 0.4, "out_s": 5.7},
-  {"scene_id": 3, "text": "NO TOTALITY IN THE U.S.", "position": "top", "style": "headline", "in_s": 0.3, "out_s": 4.7},
-  {"scene_id": 4, "text": "7 AUG 2027", "position": "top", "style": "number", "in_s": 0.4, "out_s": 6.5},
-  {"scene_id": 5, "text": "KNOWN TO WITHIN ONE SECOND", "position": "lower-third", "style": "label", "in_s": 1.2, "out_s": 4},
-  {"scene_id": 6, "text": "NOT A MOON LANDING", "position": "center", "style": "headline", "in_s": 1.5, "out_s": 5.7},
-  {"scene_id": 7, "text": "TARGET · LOW EARTH ORBIT", "position": "lower-third", "style": "label", "stamp": "TARGET", "in_s": 1.5, "out_s": 6.2},
-  {"scene_id": 8, "text": "LAUNCH DAY: --", "position": "center", "style": "headline", "in_s": 0.3, "out_s": 3.3},
-  {"scene_id": 9, "text": "FIXED · THE SKY DECIDES", "position": "lower-third", "style": "label", "stamp": "FIXED", "in_s": 2, "out_s": 4.3},
-  {"scene_id": 10, "text": "TARGET · A NAMED TIME", "position": "lower-third", "style": "label", "stamp": "TARGET", "in_s": 0.2, "out_s": 6.7},
-  {"scene_id": 11, "text": "MAY SLIP · EARLIEST POSSIBLE", "position": "lower-third", "style": "label", "stamp": "MAY SLIP", "in_s": 1.4, "out_s": 4.8},
-  {"scene_id": 12, "text": "EXPECTED: PLANETS BY THE THOUSAND", "position": "lower-third", "style": "headline", "in_s": 4, "out_s": 7.7},
-  {"scene_id": 13, "text": "6 FIELDS", "position": "top", "style": "number", "in_s": 1.5, "out_s": 4.8},
-  {"scene_id": 14, "text": "EVERY 12 MINUTES", "position": "top", "style": "number", "in_s": 0.4, "out_s": 3.8},
-  {"scene_id": 15, "text": "FIRST IMAGES · DEC 2026", "position": "top", "style": "label", "in_s": 0.4, "out_s": 3.8},
-  {"scene_id": 17, "text": "SUN · EARTH · JUPITER", "position": "top", "style": "label", "in_s": 1.5, "out_s": 4.8},
-  {"scene_id": 18, "text": "FIXED · 10 FEB", "position": "lower-third", "style": "number", "stamp": "FIXED", "in_s": 2, "out_s": 4.8},
-  {"scene_id": 19, "text": "FIXED · 19 FEB", "position": "lower-third", "style": "number", "stamp": "FIXED", "in_s": 1.2, "out_s": 4.3},
-  {"scene_id": 20, "text": "RISES AROUND SUNSET", "position": "top", "style": "label", "in_s": 0.6, "out_s": 4.5},
-  {"scene_id": 21, "text": "MARS: A POINT OF LIGHT", "position": "top", "style": "label", "in_s": 1.5, "out_s": 5.7},
-  {"scene_id": 22, "text": "FIXED · 6 FEB", "position": "lower-third", "style": "number", "stamp": "FIXED", "in_s": 1.8, "out_s": 6.7},
-  {"scene_id": 23, "text": "FIXED · 20 FEB", "position": "lower-third", "style": "number", "stamp": "FIXED", "in_s": 2, "out_s": 7.7},
-  {"scene_id": 24, "text": "EAST: UNDER WAY AT MOONRISE", "position": "top", "style": "label", "in_s": 0.5, "out_s": 4.8},
-  {"scene_id": 24, "text": "FAR WEST: LIKELY MISSED", "position": "top", "style": "label", "in_s": 5.2, "out_s": 8.7},
-  {"scene_id": 26, "text": "TARGET · JANUARY", "position": "lower-third", "style": "label", "stamp": "TARGET", "in_s": 0.6, "out_s": 4.8},
-  {"scene_id": 27, "text": "HUNDREDS OF BOULDERS", "position": "top", "style": "headline", "in_s": 2, "out_s": 4.8},
-  {"scene_id": 28, "text": "MAY SLIP · APRIL?", "position": "lower-third", "style": "label", "stamp": "MAY SLIP", "in_s": 2.8, "out_s": 6.7},
-  {"scene_id": 29, "text": "HAVEN-1 PRIVATE SPACE STATION", "position": "top", "style": "label", "in_s": 0.8, "out_s": 10.2},
-  {"scene_id": 29, "text": "POSSIBLE STARSHIP FUEL TRANSFER TEST", "position": "center", "style": "label", "in_s": 3.5, "out_s": 10.2},
-  {"scene_id": 29, "text": "MAY SLIP · MONTH: --", "position": "lower-third", "style": "label", "stamp": "MAY SLIP", "in_s": 7.5, "out_s": 10.2},
-  {"scene_id": 30, "text": "MERCURY?", "position": "center", "style": "headline", "in_s": 0.3, "out_s": 2.8},
-  {"scene_id": 31, "text": "BEPICOLOMBO · EUROPE + JAPAN", "position": "lower-third", "style": "label", "in_s": 1.8, "out_s": 4.3},
-  {"scene_id": 32, "text": "NOV: IN ORBIT", "position": "top", "style": "label", "in_s": 0.4, "out_s": 2.7},
-  {"scene_id": 32, "text": "DEC: TWO ORBITERS", "position": "top", "style": "label", "in_s": 2.9, "out_s": 6.2},
-  {"scene_id": 33, "text": "ORBIT: 75 HOURS, NOT 58", "position": "top", "style": "number", "in_s": 3.5, "out_s": 7.2},
-  {"scene_id": 34, "text": "DATA SUGGESTED: SHIELD SEPARATED", "position": "top", "style": "label", "in_s": 1.5, "out_s": 5},
-  {"scene_id": 34, "text": "LATER: STILL ATTACHED, SPACECRAFT SAFE", "position": "center", "style": "headline", "in_s": 5.2, "out_s": 9.7},
-  {"scene_id": 34, "text": "ESA · 18 DEC 2026", "position": "lower-third", "style": "label", "in_s": 1.5, "out_s": 9.7},
-  {"scene_id": 35, "text": "TARGET · APRIL 2027", "position": "lower-third", "style": "number", "stamp": "TARGET", "in_s": 0.8, "out_s": 6.2},
-  {"scene_id": 36, "text": "UPDATE DUE: MID-JANUARY", "position": "top", "style": "label", "in_s": 0.4, "out_s": 4},
-  {"scene_id": 37, "text": "TARGET · ARTEMIS III", "position": "lower-third", "style": "label", "stamp": "TARGET", "in_s": 2.8, "out_s": 7.7},
-  {"scene_id": 38, "text": "ABOUT 2 WEEKS", "position": "top", "style": "number", "in_s": 0.8, "out_s": 4},
-  {"scene_id": 39, "text": "LATER CREWS: THE MOON", "position": "top", "style": "label", "in_s": 1.5, "out_s": 5},
-  {"scene_id": 40, "text": "TARGET · 2027", "position": "lower-third", "style": "number", "stamp": "TARGET", "in_s": 1, "out_s": 10.7},
-  {"scene_id": 40, "text": "LAUNCH DAY: --", "position": "top", "style": "label", "in_s": 5, "out_s": 10.7},
-  {"scene_id": 40, "text": "LANDERS MUST BE READY", "position": "center", "style": "label", "in_s": 8, "out_s": 10.7},
-  {"scene_id": 41, "text": "28 DEC 2026 · PAD 39B", "position": "top", "style": "label", "in_s": 0.8, "out_s": 7},
-  {"scene_id": 42, "text": "TARGET · LANDING 2028", "position": "lower-third", "style": "number", "stamp": "TARGET", "in_s": 3, "out_s": 7.2},
-  {"scene_id": 44, "text": "FIXED · 2 AUG · LUXOR", "position": "lower-third", "style": "headline", "stamp": "FIXED", "in_s": 2.5, "out_s": 6.7},
-  {"scene_id": 45, "text": "ABOUT 6:22 OF TOTALITY", "position": "top", "style": "number", "in_s": 0.5, "out_s": 4.2},
-  {"scene_id": 47, "text": "FROM THE U.S.: TRAVEL", "position": "top", "style": "headline", "in_s": 0.8, "out_s": 4.8},
-  {"scene_id": 47, "text": "NORTHERN MAINE: PARTIAL ONLY", "position": "top", "style": "label", "in_s": 6, "out_s": 10.2},
-  {"scene_id": 48, "text": "CHECK THE WEATHER ODDS", "position": "top", "style": "label", "in_s": 1.2, "out_s": 6},
-  {"scene_id": 49, "text": "CERTIFIED ECLIPSE GLASSES", "position": "top", "style": "headline", "in_s": 0.5, "out_s": 5.7},
-  {"scene_id": 51, "text": "FIXED · 7 AUG · ~3:09 EDT", "position": "lower-third", "style": "number", "stamp": "FIXED", "in_s": 2, "out_s": 5.7},
-  {"scene_id": 52, "text": "ASTEROID 1999 AN10", "position": "top", "style": "headline", "in_s": 0.8, "out_s": 5},
-  {"scene_id": 53, "text": "ABOUT 242,000 MILES", "position": "top", "style": "number", "in_s": 3.5, "out_s": 7.2},
-  {"scene_id": 54, "text": "FIXED · A MISS", "position": "lower-third", "style": "label", "stamp": "FIXED", "in_s": 0.5, "out_s": 5.2},
-  {"scene_id": 55, "text": "ROUGHLY HALF A MILE", "position": "top", "style": "number", "in_s": 0.4, "out_s": 3.3},
-  {"scene_id": 55, "text": "ABOUT 10 MINUTES ON FOOT", "position": "top", "style": "label", "in_s": 3.5, "out_s": 7.2},
-  {"scene_id": 56, "text": "SHININESS IS ASSUMED", "position": "top", "style": "label", "in_s": 0.8, "out_s": 5.5},
-  {"scene_id": 56, "text": "0.4–0.9 MILE (ESA)", "position": "center", "style": "number", "in_s": 6, "out_s": 10.7},
-  {"scene_id": 57, "text": "BINOCULARS, NOT NAKED EYE", "position": "top", "style": "headline", "in_s": 1.5, "out_s": 9.5},
-  {"scene_id": 58, "text": "CHECK A SKY CHART", "position": "top", "style": "label", "in_s": 3.5, "out_s": 7.7},
-  {"scene_id": 59, "text": "7 AUG → 11 AUG", "position": "top", "style": "label", "in_s": 2.2, "out_s": 5.2},
-  {"scene_id": 61, "text": "EURYBATES · ABOUT 40 MILES", "position": "top", "style": "label", "in_s": 1, "out_s": 5},
-  {"scene_id": 61, "text": "TINY MOON: QUETA", "position": "lower-third", "style": "label", "in_s": 5, "out_s": 6.8},
-  {"scene_id": 62, "text": "PROBABLY UNDER A MILE", "position": "top", "style": "label", "in_s": 0.3, "out_s": 2.8},
-  {"scene_id": 62, "text": "TARGET · 11 AUG (ET)", "position": "lower-third", "style": "number", "stamp": "TARGET", "in_s": 3.5, "out_s": 6.7},
-  {"scene_id": 63, "text": "TARGET · 14 SEP", "position": "lower-third", "style": "number", "stamp": "TARGET", "in_s": 0.6, "out_s": 7.2},
-  {"scene_id": 63, "text": "ABOUT 17 MILES WIDE", "position": "top", "style": "label", "in_s": 2.8, "out_s": 7.2},
-  {"scene_id": 64, "text": "A FEW HUNDRED MILES", "position": "top", "style": "number", "in_s": 1.5, "out_s": 5},
-  {"scene_id": 65, "text": "TARGET · ON COURSE", "position": "lower-third", "style": "label", "stamp": "TARGET", "in_s": 0.8, "out_s": 5.2},
-  {"scene_id": 66, "text": "LUCY'S OWN VIEW", "position": "top", "style": "label", "in_s": 4, "out_s": 7.2},
-  {"scene_id": 68, "text": "TARGET · MMX → PHOBOS", "position": "lower-third", "style": "label", "stamp": "TARGET", "in_s": 2.5, "out_s": 6.2},
-  {"scene_id": 69, "text": "TARGET · SUMMER 2027 (ESA)", "position": "lower-third", "style": "number", "stamp": "TARGET", "in_s": 0.5, "out_s": 4.3},
-  {"scene_id": 69, "text": "TARGET · 2027 (NASA)", "position": "lower-third", "style": "number", "stamp": "TARGET", "in_s": 4.5, "out_s": 7.2},
-  {"scene_id": 70, "text": "TARGET · ESCAPADE", "position": "lower-third", "style": "label", "stamp": "TARGET", "in_s": 0.8, "out_s": 7.7},
-  {"scene_id": 71, "text": "TARGET · 7 SEP / 9 SEP", "position": "lower-third", "style": "number", "stamp": "TARGET", "in_s": 0.5, "out_s": 7.2},
-  {"scene_id": 72, "text": "AS OF 30 DEC 2026", "position": "top", "style": "label", "in_s": 1, "out_s": 5},
-  {"scene_id": 73, "text": "WHICH DATE MOVES FIRST?", "position": "center", "style": "headline", "in_s": 0.5, "out_s": 5.7},
-  {"scene_id": 74, "text": "FIXED · 2 AUG", "position": "lower-third", "style": "number", "stamp": "FIXED", "in_s": 1.5, "out_s": 6.7},
-  {"scene_id": 75, "text": "RIGHT ON TIME", "position": "lower-third", "style": "headline", "in_s": 2, "out_s": 4.8}
+  {
+   "scene_id": 101,
+   "text": "2027: FIXED OR SLIPPING?",
+   "position": "lower-third",
+   "style": "headline",
+   "in_s": 0,
+   "out_s": 3.5
+  },
+  {
+   "scene_id": 102,
+   "text": "5 SHUTTLES · 135 MISSIONS",
+   "position": "lower-third",
+   "style": "number",
+   "in_s": 0.2,
+   "out_s": 4.6
+  },
+  {
+   "scene_id": 102,
+   "text": "FIRST FLIGHT 12 APR 1981 → LAST LANDING 21 JUL 2011 · INTERNATIONAL SPACE STATION",
+   "position": "lower-third",
+   "style": "label",
+   "in_s": 0.2,
+   "out_s": 4.6
+  },
+  {
+   "scene_id": 103,
+   "text": "ARTEMIS II · APRIL 2026 · NEARLY 10 DAYS",
+   "position": "lower-third",
+   "style": "headline",
+   "in_s": 0.2,
+   "out_s": 3.6
+  },
+  {
+   "scene_id": 104,
+   "text": "2027",
+   "position": "top",
+   "style": "number",
+   "in_s": 0,
+   "out_s": 6.4
+  },
+  {
+   "scene_id": 104,
+   "text": "FIXED",
+   "position": "lower-third",
+   "style": "stamp",
+   "stamp": "FIXED",
+   "in_s": 2.4,
+   "out_s": 6.4
+  },
+  {
+   "scene_id": 104,
+   "text": "MAY SLIP",
+   "position": "lower-third",
+   "style": "stamp",
+   "stamp": "MAY SLIP",
+   "in_s": 4.1,
+   "out_s": 6.4
+  },
+  {
+   "scene_id": 1,
+   "text": "2 AUG 2027",
+   "position": "top",
+   "style": "headline",
+   "in_s": 0,
+   "out_s": 4
+  },
+  {
+   "scene_id": 1,
+   "text": "MORE THAN 6 MINUTES",
+   "position": "lower-third",
+   "style": "number",
+   "in_s": 4.2,
+   "out_s": 7.7
+  },
+  {
+   "scene_id": 2,
+   "text": "SPAIN → NORTH AFRICA → ARABIA → SOMALIA",
+   "position": "top",
+   "style": "label",
+   "in_s": 0.4,
+   "out_s": 5.7
+  },
+  {
+   "scene_id": 3,
+   "text": "NO TOTALITY IN THE U.S.",
+   "position": "top",
+   "style": "headline",
+   "in_s": 0.3,
+   "out_s": 4.7
+  },
+  {
+   "scene_id": 4,
+   "text": "7 AUG 2027",
+   "position": "top",
+   "style": "number",
+   "in_s": 0.4,
+   "out_s": 6.5
+  },
+  {
+   "scene_id": 5,
+   "text": "KNOWN TO WITHIN ONE SECOND",
+   "position": "lower-third",
+   "style": "label",
+   "in_s": 1.2,
+   "out_s": 4
+  },
+  {
+   "scene_id": 6,
+   "text": "NOT A MOON LANDING",
+   "position": "center",
+   "style": "headline",
+   "in_s": 1.5,
+   "out_s": 5.7
+  },
+  {
+   "scene_id": 7,
+   "text": "TARGET · LOW EARTH ORBIT",
+   "position": "lower-third",
+   "style": "label",
+   "stamp": "TARGET",
+   "in_s": 1.5,
+   "out_s": 6.2
+  },
+  {
+   "scene_id": 8,
+   "text": "LAUNCH DAY: --",
+   "position": "center",
+   "style": "headline",
+   "in_s": 0.3,
+   "out_s": 3.3
+  },
+  {
+   "scene_id": 9,
+   "text": "FIXED · THE SKY DECIDES",
+   "position": "lower-third",
+   "style": "label",
+   "stamp": "FIXED",
+   "in_s": 2,
+   "out_s": 4.3
+  },
+  {
+   "scene_id": 10,
+   "text": "TARGET · A NAMED TIME",
+   "position": "lower-third",
+   "style": "label",
+   "stamp": "TARGET",
+   "in_s": 0.2,
+   "out_s": 6.7
+  },
+  {
+   "scene_id": 11,
+   "text": "MAY SLIP · EARLIEST POSSIBLE",
+   "position": "lower-third",
+   "style": "label",
+   "stamp": "MAY SLIP",
+   "in_s": 1.4,
+   "out_s": 4.8
+  },
+  {
+   "scene_id": 12,
+   "text": "EXPECTED: PLANETS BY THE THOUSAND",
+   "position": "lower-third",
+   "style": "headline",
+   "in_s": 4,
+   "out_s": 7.7
+  },
+  {
+   "scene_id": 13,
+   "text": "6 FIELDS",
+   "position": "top",
+   "style": "number",
+   "in_s": 1.5,
+   "out_s": 4.8
+  },
+  {
+   "scene_id": 14,
+   "text": "EVERY 12 MINUTES",
+   "position": "top",
+   "style": "number",
+   "in_s": 0.4,
+   "out_s": 3.8
+  },
+  {
+   "scene_id": 15,
+   "text": "FIRST IMAGES · DEC 2026",
+   "position": "top",
+   "style": "label",
+   "in_s": 0.4,
+   "out_s": 3.8
+  },
+  {
+   "scene_id": 17,
+   "text": "SUN · EARTH · JUPITER",
+   "position": "top",
+   "style": "label",
+   "in_s": 1.5,
+   "out_s": 4.8
+  },
+  {
+   "scene_id": 18,
+   "text": "FIXED · 10 FEB",
+   "position": "lower-third",
+   "style": "number",
+   "stamp": "FIXED",
+   "in_s": 2,
+   "out_s": 4.8
+  },
+  {
+   "scene_id": 19,
+   "text": "FIXED · 19 FEB",
+   "position": "lower-third",
+   "style": "number",
+   "stamp": "FIXED",
+   "in_s": 1.2,
+   "out_s": 4.3
+  },
+  {
+   "scene_id": 20,
+   "text": "RISES AROUND SUNSET",
+   "position": "top",
+   "style": "label",
+   "in_s": 0.6,
+   "out_s": 4.5
+  },
+  {
+   "scene_id": 21,
+   "text": "MARS: A POINT OF LIGHT",
+   "position": "top",
+   "style": "label",
+   "in_s": 1.5,
+   "out_s": 5.7
+  },
+  {
+   "scene_id": 22,
+   "text": "FIXED · 6 FEB",
+   "position": "lower-third",
+   "style": "number",
+   "stamp": "FIXED",
+   "in_s": 1.8,
+   "out_s": 6.7
+  },
+  {
+   "scene_id": 23,
+   "text": "FIXED · 20 FEB",
+   "position": "lower-third",
+   "style": "number",
+   "stamp": "FIXED",
+   "in_s": 2,
+   "out_s": 7.7
+  },
+  {
+   "scene_id": 24,
+   "text": "EAST: UNDER WAY AT MOONRISE",
+   "position": "top",
+   "style": "label",
+   "in_s": 0.5,
+   "out_s": 4.8
+  },
+  {
+   "scene_id": 24,
+   "text": "FAR WEST: LIKELY MISSED",
+   "position": "top",
+   "style": "label",
+   "in_s": 5.2,
+   "out_s": 8.7
+  },
+  {
+   "scene_id": 26,
+   "text": "TARGET · JANUARY",
+   "position": "lower-third",
+   "style": "label",
+   "stamp": "TARGET",
+   "in_s": 0.6,
+   "out_s": 4.8
+  },
+  {
+   "scene_id": 27,
+   "text": "HUNDREDS OF BOULDERS",
+   "position": "top",
+   "style": "headline",
+   "in_s": 2,
+   "out_s": 4.8
+  },
+  {
+   "scene_id": 28,
+   "text": "MAY SLIP · APRIL?",
+   "position": "lower-third",
+   "style": "label",
+   "stamp": "MAY SLIP",
+   "in_s": 2.8,
+   "out_s": 6.7
+  },
+  {
+   "scene_id": 29,
+   "text": "HAVEN-1 PRIVATE SPACE STATION",
+   "position": "top",
+   "style": "label",
+   "in_s": 0.8,
+   "out_s": 10.2
+  },
+  {
+   "scene_id": 29,
+   "text": "POSSIBLE STARSHIP FUEL TRANSFER TEST",
+   "position": "center",
+   "style": "label",
+   "in_s": 3.5,
+   "out_s": 10.2
+  },
+  {
+   "scene_id": 29,
+   "text": "MAY SLIP · MONTH: --",
+   "position": "lower-third",
+   "style": "label",
+   "stamp": "MAY SLIP",
+   "in_s": 7.5,
+   "out_s": 10.2
+  },
+  {
+   "scene_id": 30,
+   "text": "MERCURY?",
+   "position": "center",
+   "style": "headline",
+   "in_s": 0.3,
+   "out_s": 2.8
+  },
+  {
+   "scene_id": 31,
+   "text": "BEPICOLOMBO · EUROPE + JAPAN",
+   "position": "lower-third",
+   "style": "label",
+   "in_s": 1.8,
+   "out_s": 4.3
+  },
+  {
+   "scene_id": 32,
+   "text": "NOV: IN ORBIT",
+   "position": "top",
+   "style": "label",
+   "in_s": 0.4,
+   "out_s": 2.7
+  },
+  {
+   "scene_id": 32,
+   "text": "DEC: TWO ORBITERS",
+   "position": "top",
+   "style": "label",
+   "in_s": 2.9,
+   "out_s": 6.2
+  },
+  {
+   "scene_id": 33,
+   "text": "ORBIT: 75 HOURS, NOT 58",
+   "position": "top",
+   "style": "number",
+   "in_s": 3.5,
+   "out_s": 7.2
+  },
+  {
+   "scene_id": 34,
+   "text": "DATA SUGGESTED: SHIELD SEPARATED",
+   "position": "top",
+   "style": "label",
+   "in_s": 1.5,
+   "out_s": 5
+  },
+  {
+   "scene_id": 34,
+   "text": "LATER: STILL ATTACHED, SPACECRAFT SAFE",
+   "position": "center",
+   "style": "headline",
+   "in_s": 5.2,
+   "out_s": 9.7
+  },
+  {
+   "scene_id": 34,
+   "text": "ESA · 18 DEC 2026",
+   "position": "lower-third",
+   "style": "label",
+   "in_s": 1.5,
+   "out_s": 9.7
+  },
+  {
+   "scene_id": 35,
+   "text": "TARGET · APRIL 2027",
+   "position": "lower-third",
+   "style": "number",
+   "stamp": "TARGET",
+   "in_s": 0.8,
+   "out_s": 6.2
+  },
+  {
+   "scene_id": 36,
+   "text": "UPDATE DUE: MID-JANUARY",
+   "position": "top",
+   "style": "label",
+   "in_s": 0.4,
+   "out_s": 4
+  },
+  {
+   "scene_id": 37,
+   "text": "TARGET · ARTEMIS III",
+   "position": "lower-third",
+   "style": "label",
+   "stamp": "TARGET",
+   "in_s": 2.8,
+   "out_s": 7.7
+  },
+  {
+   "scene_id": 38,
+   "text": "ABOUT 2 WEEKS",
+   "position": "top",
+   "style": "number",
+   "in_s": 0.8,
+   "out_s": 4
+  },
+  {
+   "scene_id": 39,
+   "text": "LATER CREWS: THE MOON",
+   "position": "top",
+   "style": "label",
+   "in_s": 1.5,
+   "out_s": 5
+  },
+  {
+   "scene_id": 40,
+   "text": "TARGET · 2027",
+   "position": "lower-third",
+   "style": "number",
+   "stamp": "TARGET",
+   "in_s": 1,
+   "out_s": 10.7
+  },
+  {
+   "scene_id": 40,
+   "text": "LAUNCH DAY: --",
+   "position": "top",
+   "style": "label",
+   "in_s": 5,
+   "out_s": 10.7
+  },
+  {
+   "scene_id": 40,
+   "text": "LANDERS MUST BE READY",
+   "position": "center",
+   "style": "label",
+   "in_s": 8,
+   "out_s": 10.7
+  },
+  {
+   "scene_id": 41,
+   "text": "28 DEC 2026 · PAD 39B",
+   "position": "top",
+   "style": "label",
+   "in_s": 0.8,
+   "out_s": 7
+  },
+  {
+   "scene_id": 42,
+   "text": "TARGET · LANDING 2028",
+   "position": "lower-third",
+   "style": "number",
+   "stamp": "TARGET",
+   "in_s": 3,
+   "out_s": 7.2
+  },
+  {
+   "scene_id": 44,
+   "text": "FIXED · 2 AUG · LUXOR",
+   "position": "lower-third",
+   "style": "headline",
+   "stamp": "FIXED",
+   "in_s": 2.5,
+   "out_s": 6.7
+  },
+  {
+   "scene_id": 45,
+   "text": "ABOUT 6:22 OF TOTALITY",
+   "position": "top",
+   "style": "number",
+   "in_s": 0.5,
+   "out_s": 4.2
+  },
+  {
+   "scene_id": 47,
+   "text": "FROM THE U.S.: TRAVEL",
+   "position": "top",
+   "style": "headline",
+   "in_s": 0.8,
+   "out_s": 4.8
+  },
+  {
+   "scene_id": 47,
+   "text": "NORTHERN MAINE: PARTIAL ONLY",
+   "position": "top",
+   "style": "label",
+   "in_s": 6,
+   "out_s": 10.2
+  },
+  {
+   "scene_id": 48,
+   "text": "CHECK THE WEATHER ODDS",
+   "position": "top",
+   "style": "label",
+   "in_s": 1.2,
+   "out_s": 6
+  },
+  {
+   "scene_id": 49,
+   "text": "CERTIFIED ECLIPSE GLASSES",
+   "position": "top",
+   "style": "headline",
+   "in_s": 0.5,
+   "out_s": 5.7
+  },
+  {
+   "scene_id": 51,
+   "text": "FIXED · 7 AUG · ~3:09 EDT",
+   "position": "lower-third",
+   "style": "number",
+   "stamp": "FIXED",
+   "in_s": 2,
+   "out_s": 5.7
+  },
+  {
+   "scene_id": 52,
+   "text": "ASTEROID 1999 AN10",
+   "position": "top",
+   "style": "headline",
+   "in_s": 0.8,
+   "out_s": 5
+  },
+  {
+   "scene_id": 53,
+   "text": "ABOUT 242,000 MILES",
+   "position": "top",
+   "style": "number",
+   "in_s": 3.5,
+   "out_s": 7.2
+  },
+  {
+   "scene_id": 54,
+   "text": "FIXED · A MISS",
+   "position": "lower-third",
+   "style": "label",
+   "stamp": "FIXED",
+   "in_s": 0.5,
+   "out_s": 5.2
+  },
+  {
+   "scene_id": 55,
+   "text": "ROUGHLY HALF A MILE",
+   "position": "top",
+   "style": "number",
+   "in_s": 0.4,
+   "out_s": 3.3
+  },
+  {
+   "scene_id": 55,
+   "text": "ABOUT 10 MINUTES ON FOOT",
+   "position": "top",
+   "style": "label",
+   "in_s": 3.5,
+   "out_s": 7.2
+  },
+  {
+   "scene_id": 56,
+   "text": "SHININESS IS ASSUMED",
+   "position": "top",
+   "style": "label",
+   "in_s": 0.8,
+   "out_s": 5.5
+  },
+  {
+   "scene_id": 56,
+   "text": "0.4–0.9 MILE (ESA)",
+   "position": "center",
+   "style": "number",
+   "in_s": 6,
+   "out_s": 10.7
+  },
+  {
+   "scene_id": 57,
+   "text": "BINOCULARS, NOT NAKED EYE",
+   "position": "top",
+   "style": "headline",
+   "in_s": 1.5,
+   "out_s": 9.5
+  },
+  {
+   "scene_id": 58,
+   "text": "CHECK A SKY CHART",
+   "position": "top",
+   "style": "label",
+   "in_s": 3.5,
+   "out_s": 7.7
+  },
+  {
+   "scene_id": 59,
+   "text": "7 AUG → 11 AUG",
+   "position": "top",
+   "style": "label",
+   "in_s": 2.2,
+   "out_s": 5.2
+  },
+  {
+   "scene_id": 61,
+   "text": "EURYBATES · ABOUT 40 MILES",
+   "position": "top",
+   "style": "label",
+   "in_s": 1,
+   "out_s": 5
+  },
+  {
+   "scene_id": 61,
+   "text": "TINY MOON: QUETA",
+   "position": "lower-third",
+   "style": "label",
+   "in_s": 5,
+   "out_s": 6.8
+  },
+  {
+   "scene_id": 62,
+   "text": "PROBABLY UNDER A MILE",
+   "position": "top",
+   "style": "label",
+   "in_s": 0.3,
+   "out_s": 2.8
+  },
+  {
+   "scene_id": 62,
+   "text": "TARGET · 11 AUG (ET)",
+   "position": "lower-third",
+   "style": "number",
+   "stamp": "TARGET",
+   "in_s": 3.5,
+   "out_s": 6.7
+  },
+  {
+   "scene_id": 63,
+   "text": "TARGET · 14 SEP",
+   "position": "lower-third",
+   "style": "number",
+   "stamp": "TARGET",
+   "in_s": 0.6,
+   "out_s": 7.2
+  },
+  {
+   "scene_id": 63,
+   "text": "ABOUT 17 MILES WIDE",
+   "position": "top",
+   "style": "label",
+   "in_s": 2.8,
+   "out_s": 7.2
+  },
+  {
+   "scene_id": 64,
+   "text": "A FEW HUNDRED MILES",
+   "position": "top",
+   "style": "number",
+   "in_s": 1.5,
+   "out_s": 5
+  },
+  {
+   "scene_id": 65,
+   "text": "TARGET · ON COURSE",
+   "position": "lower-third",
+   "style": "label",
+   "stamp": "TARGET",
+   "in_s": 0.8,
+   "out_s": 5.2
+  },
+  {
+   "scene_id": 66,
+   "text": "LUCY'S OWN VIEW",
+   "position": "top",
+   "style": "label",
+   "in_s": 4,
+   "out_s": 7.2
+  },
+  {
+   "scene_id": 68,
+   "text": "TARGET · MMX → PHOBOS",
+   "position": "lower-third",
+   "style": "label",
+   "stamp": "TARGET",
+   "in_s": 2.5,
+   "out_s": 6.2
+  },
+  {
+   "scene_id": 69,
+   "text": "TARGET · SUMMER 2027 (ESA)",
+   "position": "lower-third",
+   "style": "number",
+   "stamp": "TARGET",
+   "in_s": 0.5,
+   "out_s": 4.3
+  },
+  {
+   "scene_id": 69,
+   "text": "TARGET · 2027 (NASA)",
+   "position": "lower-third",
+   "style": "number",
+   "stamp": "TARGET",
+   "in_s": 4.5,
+   "out_s": 7.2
+  },
+  {
+   "scene_id": 70,
+   "text": "TARGET · ESCAPADE",
+   "position": "lower-third",
+   "style": "label",
+   "stamp": "TARGET",
+   "in_s": 0.8,
+   "out_s": 7.7
+  },
+  {
+   "scene_id": 71,
+   "text": "TARGET · 7 SEP / 9 SEP",
+   "position": "lower-third",
+   "style": "number",
+   "stamp": "TARGET",
+   "in_s": 0.5,
+   "out_s": 7.2
+  },
+  {
+   "scene_id": 72,
+   "text": "AS OF 30 DEC 2026",
+   "position": "top",
+   "style": "label",
+   "in_s": 1,
+   "out_s": 5
+  },
+  {
+   "scene_id": 73,
+   "text": "WHICH DATE MOVES FIRST?",
+   "position": "center",
+   "style": "headline",
+   "in_s": 0.5,
+   "out_s": 5.7
+  },
+  {
+   "scene_id": 74,
+   "text": "FIXED · 2 AUG",
+   "position": "lower-third",
+   "style": "number",
+   "stamp": "FIXED",
+   "in_s": 1.5,
+   "out_s": 6.7
+  },
+  {
+   "scene_id": 75,
+   "text": "RIGHT ON TIME",
+   "position": "lower-third",
+   "style": "headline",
+   "in_s": 2,
+   "out_s": 4.8
+  }
  ],
  "evidence_tracker": [
-  {"scene_id": 12, "count": 1, "label": "Roman planet hunt"},
-  {"scene_id": 16, "count": 2, "label": "February oppositions"},
-  {"scene_id": 25, "count": 3, "label": "Lightning round"},
-  {"scene_id": 31, "count": 4, "label": "BepiColombo at Mercury"},
-  {"scene_id": 37, "count": 5, "label": "Artemis III plan"},
-  {"scene_id": 44, "count": 6, "label": "2 August eclipse"},
-  {"scene_id": 51, "count": 7, "label": "Asteroid 1999 AN10"},
-  {"scene_id": 60, "count": 8, "label": "Lucy Trojan flybys"},
-  {"scene_id": 68, "count": 9, "label": "Mars arrivals"}
+  {
+   "scene_id": 12,
+   "count": 1,
+   "label": "Roman planet hunt"
+  },
+  {
+   "scene_id": 16,
+   "count": 2,
+   "label": "February oppositions"
+  },
+  {
+   "scene_id": 25,
+   "count": 3,
+   "label": "Lightning round"
+  },
+  {
+   "scene_id": 31,
+   "count": 4,
+   "label": "BepiColombo at Mercury"
+  },
+  {
+   "scene_id": 37,
+   "count": 5,
+   "label": "Artemis III plan"
+  },
+  {
+   "scene_id": 44,
+   "count": 6,
+   "label": "2 August eclipse"
+  },
+  {
+   "scene_id": 51,
+   "count": 7,
+   "label": "Asteroid 1999 AN10"
+  },
+  {
+   "scene_id": 60,
+   "count": 8,
+   "label": "Lucy Trojan flybys"
+  },
+  {
+   "scene_id": 68,
+   "count": 9,
+   "label": "Mars arrivals"
+  }
  ],
  "thumbnail": {
   "headline": "2027 DATES MAY SLIP",

@@ -1,0 +1,26 @@
+{
+  "scene_id": 103,
+  "candidates": [
+    {
+      "index": 0,
+      "file": "bolumler/2026-12-30-2027-in-space-the-calendar-of-what-s-really-coming/adaylar/scene_103/aday_0.jpg",
+      "nasa_id": "KSC-20260401-MH-JMB01-0001-Artemis_II_Launch_UAS_4K-M19183",
+      "title": "Artemis II launch, drone",
+      "center": "NASA",
+      "date": "",
+      "description": "",
+      "links": [],
+      "video_url": "https://images-assets.nasa.gov/video/KSC-20260401-MH-JMB01-0001-Artemis_II_Launch_UAS_4K-M19183/KSC-20260401-MH-JMB01-0001-Artemis_II_Launch_UAS_4K-M19183~large.mp4",
+      "media": "video",
+      "source": "hand-added",
+      "duration_s": 41.9,
+      "width": 1920,
+      "height": 1012,
+      "start_s": 18.0,
+      "credit_line": "NASA",
+      "page": "https://images.nasa.gov/details/KSC-20260401-MH-JMB01-0001-Artemis_II_Launch_UAS_4K-M19183",
+      "label": null,
+      "license": "public domain (NASA)"
+    }
+  ]
+}

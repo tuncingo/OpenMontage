@@ -248,3 +248,11 @@ None of these may appear in narration or on screen unless someone opens a source
 - [S62] NASA, Lucy press kit (Sep 2021): https://www.nasa.gov/wp-content/uploads/2020/11/lucy_press_kit_2.pdf
 - [S63] NASA, Polymele's moon: https://www.nasa.gov/centers-and-facilities/goddard/nasas-lucy-team-discovers-moon-around-asteroid-polymele/
 - [S65] NASA Science, Mars closest encounter (2003): https://science.nasa.gov/missions/hubble/mars-closest-encounter/
+
+## Cold-open sources (added 1 Jan 2027, for the new intro)
+
+- [S71] NASA, Space Shuttle overview (fleet of five, 135 missions, first launch 12 April 1981, final landing 21 July 2011, helped construct the ISS): https://www.nasa.gov/space-shuttle/
+- [S72] NASA, STS-1 mission page (launch 12 April 1981, Pad 39A): https://www.nasa.gov/mission/sts-1/
+- [S73] NASA news release, "NASA's Proud Space Shuttle Program Ends With Atlantis Landing" (wheels stop 21 July 2011, 135th mission): https://www.nasa.gov/news-release/nasas-proud-space-shuttle-program-ends-with-atlantis-landing/
+- [S74] NASA news release, "NASA Welcomes Record-Setting Artemis II Moonfarers Back to Earth" (launch 1 April 2026, splashdown 10 April 2026, nearly 10-day journey around the Moon): https://www.nasa.gov/news-release/nasa-welcomes-record-setting-artemis-ii-moonfarers-back-to-earth/
+- [S75] NASA Image and Video Library, "NASA's Final Space Shuttle Launch 10th Anniversary Replay" (STS-135, 8 July 2011, 11:29 a.m. EDT): https://images.nasa.gov/details/NHQ_2021_0708_NASA's%20Final%20Space%20Shuttle%20Launch%2010th%20Anniversary%20Replay

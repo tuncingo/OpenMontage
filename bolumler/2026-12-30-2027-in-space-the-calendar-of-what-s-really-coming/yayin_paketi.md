@@ -80,12 +80,14 @@ Music: Sir Cubworth - The Long Voyage to Outer Space (YouTube Audio Library)
 Visuals include our own 3D visualizations based on NASA data.
 
 Image & video credits:
-ESA/Proba-3/ASPIICS, CC BY-SA 3.0 IGO (https://creativecommons.org/licenses/by-sa/3.0/igo/) — ESA-2608_020
+NASA — KSC-20260401-MH-JMB01-0001-Artemis_II_Launch_UAS_4K-M19183
+NASA — KSC-20260830-MH-AJN01-0001-Roman_Space_Telescope_Isolated_Launch_and_Landing_Views-M26246
 NASA — KSC-ART-II-Causeway-low-40s
 NASA — Mazatlan-2024-20s
 NASA — Mazatlan-2024-38s
 NASA — Mazatlan-2024-64s
-NASA's Goddard Space Flight Center Conceptual Image Lab (J. North, M. Lentz) — ASTEROIDS_Eurybates.mov
+NASA — NHQ_2021_0708-STS135-ascent
+NASA — NHQ_2021_0708-STS135-pad
 NASA's Goddard Space Flight Center Conceptual Image Lab (J. North, M. Lentz) — Lucy_Flyby_main_1080_H264.mp4
 NASA's Goddard Space Flight Center Conceptual Image Lab (J. North, M. Lentz) — Lucy_black_BG_TT_1080_h264.mp4
 NASA's Goddard Space Flight Center — Jupiter01-H264_1920x1080.mp4
@@ -93,7 +95,6 @@ NASA's Goddard Space Flight Center — Space_Beauty_Shot_2_16_9_1080.mp4
 NASA's Goddard Space Flight Center/SDO — Mercury-transit-2016-16s
 NASA's Goddard Space Flight Center/SDO — Mercury-transit-2016-33s
 NASA's Scientific Visualization Studio (Ernie Wright) — moon_turntable_1080p30.mp4
-NASA's Scientific Visualization Studio — Roman2025_360Spin_1080.mp4
 NASA, ESA, Amy Simon (NASA-GSFC) — hubble-jupiter-jan2024-stsci-01hppsva1p4cahhx3waqc29wa6.mp4
 NASA, ESA, CSA, STScI, Caltech/IPAC (AstroViz, NASA's Universe of Learning) — STScI-01JSZ3G2CEMVS4WBP0HQ8D07TJ.mp4
 NASA, ESA, F. Summers, G. Bacon, Z. Levay, J. DePasquale, L. Hustak, L. Frattare, M. Robberto (STScI), R. Hurt (Caltech/IPAC) — orion_vis-1920x1080.mp4
@@ -115,6 +116,7 @@ NASA/Johns Hopkins University Applied Physics Laboratory/Carnegie Institution of
 NASA/KSC — KSC-04012026-Artemis II_Launch-1
 NASA/MSFC — SLS_KSC_Artemis III Short Stack Rollout_2
 NASA/MSFC — SLS_KSC_Artemis III Short Stack Rollout_3
+NASA/NOAA — EPICEarthMoonVideo
 
 Music: Sir Cubworth - The Long Voyage to Outer Space (YouTube Audio Library)
 ```
