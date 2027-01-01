@@ -1,0 +1,68 @@
+{
+  "scene_id": 19,
+  "media": "video",
+  "scene_duration_s": 4.5,
+  "narration": "Mars follows on February nineteenth. Both dates are fixed.",
+  "visual_brief": "Hubble Mars rotation with a big 19 FEB and the FIXED stamp.",
+  "purpose": "evidence",
+  "nasa_query": "Mars rotation Hubble",
+  "candidates": [
+    {
+      "index": 0,
+      "file": "bolumler/2026-12-30-2027-in-space-the-calendar-of-what-s-really-coming/adaylar/scene_019/aday_0.jpg",
+      "nasa_id": "PIA01250",
+      "title": "Hubble Captures A Full Rotation Of Mars",
+      "center": "JPL",
+      "date": "1998-05-02",
+      "description": "Hubble Captures A Full Rotation Of Mars",
+      "links": [
+        "https://images-assets.nasa.gov/image/PIA01250/PIA01250~medium.jpg",
+        "https://images-assets.nasa.gov/image/PIA01250/PIA01250~small.jpg",
+        "https://images-assets.nasa.gov/image/PIA01250/PIA01250~thumb.jpg",
+        "https://images-assets.nasa.gov/image/PIA01250/PIA01250~large.jpg",
+        "https://images-assets.nasa.gov/image/PIA01250/PIA01250~orig.jpg"
+      ],
+      "media": "photo",
+      "source": "nasa"
+    },
+    {
+      "index": 1,
+      "file": "bolumler/2026-12-30-2027-in-space-the-calendar-of-what-s-really-coming/adaylar/scene_019/aday_1.jpg",
+      "nasa_id": "GSFC_20171208_Archive_e000333",
+      "title": "Hubble Takes Mars Portrait Near Close Approach",
+      "center": "GSFC",
+      "date": "2017-12-08",
+      "description": "Mars is looking mighty fine in this portrait nabbed by the Hubble Space Telescope on a near close approach! Read more: <a href=\"http://go.nasa.gov/1rWYiBT\" rel=\"nofollow\">go.nasa.gov/1rWYiBT</a> The Hubble Space Telescope is more well known for its picturesque views of nebulae and galaxies, but it's",
+      "links": [
+        "https://images-assets.nasa.gov/image/GSFC_20171208_Archive_e000333/GSFC_20171208_Archive_e000333~medium.jpg",
+        "https://images-assets.nasa.gov/image/GSFC_20171208_Archive_e000333/GSFC_20171208_Archive_e000333~small.jpg",
+        "https://images-assets.nasa.gov/image/GSFC_20171208_Archive_e000333/GSFC_20171208_Archive_e000333~thumb.jpg",
+        "https://images-assets.nasa.gov/image/GSFC_20171208_Archive_e000333/GSFC_20171208_Archive_e000333~large.jpg",
+        "https://images-assets.nasa.gov/image/GSFC_20171208_Archive_e000333/GSFC_20171208_Archive_e000333~orig.jpg"
+      ],
+      "media": "photo",
+      "source": "nasa"
+    },
+    {
+      "index": 2,
+      "file": "bolumler/2026-12-30-2027-in-space-the-calendar-of-what-s-really-coming/adaylar/scene_019/aday_2.jpg",
+      "nasa_id": "STScI-01JQ6NVC0ADF4DHTSFB9YVRZ7R.mp4",
+      "title": "Hubble Mars rotation",
+      "center": "NASA",
+      "date": "",
+      "description": "",
+      "links": [],
+      "video_url": "https://assets.science.nasa.gov/content/dam/science/missions/hubble/releases/2025/04/STScI-01JQ6NVC0ADF4DHTSFB9YVRZ7R.mp4",
+      "media": "video",
+      "source": "hand-added",
+      "duration_s": 30.0,
+      "width": 1920,
+      "height": 1080,
+      "start_s": 0.0,
+      "credit_line": "NASA, ESA, STScI, Joseph DePasquale (STScI), Leah Hustak (STScI); Acknowledgement: Amy Simon (GSFC)",
+      "page": "https://science.nasa.gov/asset/hubble/mars-rotation/",
+      "label": null,
+      "license": "public domain (NASA)"
+    }
+  ]
+}

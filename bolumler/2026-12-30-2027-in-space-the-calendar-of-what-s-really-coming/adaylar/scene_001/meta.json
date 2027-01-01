@@ -1,0 +1,130 @@
+{
+  "scene_id": 1,
+  "media": "video",
+  "scene_duration_s": 8.0,
+  "narration": "On August second, 2027, the Moon will hide the Sun, for more than six minutes at the best spot.",
+  "visual_brief": "[SET: Earth-shadow] Frame 0: bright sunlit Blue Marble Earth fills the frame, the Moon's shadow already moving over North Africa, camera pushing in, black sky only in a small corner. At 4 s cut to a huge bright solar crescent closing to totality, corona opening. No shot over 4 s.",
+  "purpose": "hook",
+  "nasa_query": "Blue Marble Earth",
+  "candidates": [
+    {
+      "index": 0,
+      "file": "bolumler/2026-12-30-2027-in-space-the-calendar-of-what-s-really-coming/adaylar/scene_001/aday_0.jpg",
+      "nasa_id": "ART-CMA1_2022_325_1250_SHARED_art001m1203251250",
+      "title": "Earthrise after Orion Executes Outbound Powered Flyby",
+      "center": "JSC",
+      "date": "2022-11-21",
+      "description": "art001m1203251250 (Nov. 21, 2022) - The Earth is seen rising from behind the shadowed surface of the Moon in this video taken on the sixth day of the Artemis I mission by a camera on the tip of one of Orion’s solar arrays. The spacecraft had just successfully executed the Outbound Powered Flyby mane",
+      "links": [
+        "https://images-assets.nasa.gov/video/ART-CMA1_2022_325_1250_SHARED_art001m1203251250/ART-CMA1_2022_325_1250_SHARED_art001m1203251250~large.jpg",
+        "https://images-assets.nasa.gov/video/ART-CMA1_2022_325_1250_SHARED_art001m1203251250/ART-CMA1_2022_325_1250_SHARED_art001m1203251250~medium.jpg",
+        "https://images-assets.nasa.gov/video/ART-CMA1_2022_325_1250_SHARED_art001m1203251250/ART-CMA1_2022_325_1250_SHARED_art001m1203251250~small.jpg",
+        "https://images-assets.nasa.gov/video/ART-CMA1_2022_325_1250_SHARED_art001m1203251250/ART-CMA1_2022_325_1250_SHARED_art001m1203251250~thumb.jpg"
+      ],
+      "media": "video",
+      "source": "nasa-video",
+      "mp4": [
+        "http://images-assets.nasa.gov/video/ART-CMA1_2022_325_1250_SHARED_art001m1203251250/ART-CMA1_2022_325_1250_SHARED_art001m1203251250~medium.mp4",
+        "http://images-assets.nasa.gov/video/ART-CMA1_2022_325_1250_SHARED_art001m1203251250/ART-CMA1_2022_325_1250_SHARED_art001m1203251250~mobile.mp4",
+        "http://images-assets.nasa.gov/video/ART-CMA1_2022_325_1250_SHARED_art001m1203251250/ART-CMA1_2022_325_1250_SHARED_art001m1203251250~small.mp4",
+        "http://images-assets.nasa.gov/video/ART-CMA1_2022_325_1250_SHARED_art001m1203251250/ART-CMA1_2022_325_1250_SHARED_art001m1203251250~preview.mp4",
+        "http://images-assets.nasa.gov/video/ART-CMA1_2022_325_1250_SHARED_art001m1203251250/ART-CMA1_2022_325_1250_SHARED_art001m1203251250~orig.mp4"
+      ],
+      "duration_s": 457.0,
+      "width": 1280,
+      "height": 1024
+    },
+    {
+      "index": 1,
+      "file": "bolumler/2026-12-30-2027-in-space-the-calendar-of-what-s-really-coming/adaylar/scene_001/aday_1.jpg",
+      "nasa_id": "ART-DL-1_2022_325_1209_SHARED_art001m1013251209",
+      "title": "Earthset as Orion Prepares for Outbound Powered Flyby",
+      "center": "JSC",
+      "date": "2022-11-21",
+      "description": "art001m1013251209 (Nov. 21, 2022) - The Earth is seen setting from the far side of the Moon just beyond the Orion spacecraft in this video taken on the sixth day of the Artemis I mission by a camera on the tip of one of Orion’s solar arrays. The spacecraft was preparing for the Outbound Powered Flyb",
+      "links": [
+        "https://images-assets.nasa.gov/video/ART-DL-1_2022_325_1209_SHARED_art001m1013251209/ART-DL-1_2022_325_1209_SHARED_art001m1013251209~large.jpg",
+        "https://images-assets.nasa.gov/video/ART-DL-1_2022_325_1209_SHARED_art001m1013251209/ART-DL-1_2022_325_1209_SHARED_art001m1013251209~medium.jpg",
+        "https://images-assets.nasa.gov/video/ART-DL-1_2022_325_1209_SHARED_art001m1013251209/ART-DL-1_2022_325_1209_SHARED_art001m1013251209~small.jpg",
+        "https://images-assets.nasa.gov/video/ART-DL-1_2022_325_1209_SHARED_art001m1013251209/ART-DL-1_2022_325_1209_SHARED_art001m1013251209~thumb.jpg"
+      ],
+      "media": "video",
+      "source": "nasa-video",
+      "mp4": [
+        "http://images-assets.nasa.gov/video/ART-DL-1_2022_325_1209_SHARED_art001m1013251209/ART-DL-1_2022_325_1209_SHARED_art001m1013251209~large.mp4",
+        "http://images-assets.nasa.gov/video/ART-DL-1_2022_325_1209_SHARED_art001m1013251209/ART-DL-1_2022_325_1209_SHARED_art001m1013251209~medium.mp4",
+        "http://images-assets.nasa.gov/video/ART-DL-1_2022_325_1209_SHARED_art001m1013251209/ART-DL-1_2022_325_1209_SHARED_art001m1013251209~mobile.mp4",
+        "http://images-assets.nasa.gov/video/ART-DL-1_2022_325_1209_SHARED_art001m1013251209/ART-DL-1_2022_325_1209_SHARED_art001m1013251209~small.mp4",
+        "http://images-assets.nasa.gov/video/ART-DL-1_2022_325_1209_SHARED_art001m1013251209/ART-DL-1_2022_325_1209_SHARED_art001m1013251209~preview.mp4",
+        "http://images-assets.nasa.gov/video/ART-DL-1_2022_325_1209_SHARED_art001m1013251209/ART-DL-1_2022_325_1209_SHARED_art001m1013251209~orig.mp4"
+      ],
+      "duration_s": 1008.3,
+      "width": 1280,
+      "height": 720
+    },
+    {
+      "index": 2,
+      "file": "bolumler/2026-12-30-2027-in-space-the-calendar-of-what-s-really-coming/adaylar/scene_001/aday_2.jpg",
+      "nasa_id": "GSFC_20181022_ICON_m12902_Airglow",
+      "title": "The Secrets behind Earth’s Multi-colored Glow",
+      "center": "GSFC",
+      "date": "2018-10-22",
+      "description": "What does our planet look like from space? Most are familiar with the beloved images of the blue marble or pale blue dot — Earth from 18,000 and 3.7 billion miles away, respectively. But closer to home, within the nearest region of space, you might encounter an unfamiliar sight. If you peer down on ",
+      "links": [
+        "https://images-assets.nasa.gov/video/GSFC_20181022_ICON_m12902_Airglow/GSFC_20181022_ICON_m12902_Airglow~large.jpg",
+        "https://images-assets.nasa.gov/video/GSFC_20181022_ICON_m12902_Airglow/GSFC_20181022_ICON_m12902_Airglow~medium.jpg",
+        "https://images-assets.nasa.gov/video/GSFC_20181022_ICON_m12902_Airglow/GSFC_20181022_ICON_m12902_Airglow~small.jpg",
+        "https://images-assets.nasa.gov/video/GSFC_20181022_ICON_m12902_Airglow/GSFC_20181022_ICON_m12902_Airglow~thumb.jpg"
+      ],
+      "media": "video",
+      "source": "nasa-video",
+      "mp4": [
+        "http://images-assets.nasa.gov/video/GSFC_20181022_ICON_m12902_Airglow/GSFC_20181022_ICON_m12902_Airglow~large.mp4",
+        "http://images-assets.nasa.gov/video/GSFC_20181022_ICON_m12902_Airglow/GSFC_20181022_ICON_m12902_Airglow~medium.mp4",
+        "http://images-assets.nasa.gov/video/GSFC_20181022_ICON_m12902_Airglow/GSFC_20181022_ICON_m12902_Airglow~mobile.mp4",
+        "http://images-assets.nasa.gov/video/GSFC_20181022_ICON_m12902_Airglow/GSFC_20181022_ICON_m12902_Airglow~small.mp4",
+        "http://images-assets.nasa.gov/video/GSFC_20181022_ICON_m12902_Airglow/GSFC_20181022_ICON_m12902_Airglow~preview.mp4",
+        "http://images-assets.nasa.gov/video/GSFC_20181022_ICON_m12902_Airglow/GSFC_20181022_ICON_m12902_Airglow~orig.mp4"
+      ],
+      "duration_s": 194.0,
+      "width": 1920,
+      "height": 1080
+    },
+    {
+      "index": 3,
+      "file": "bolumler/2026-12-30-2027-in-space-the-calendar-of-what-s-really-coming/adaylar/scene_001/aday_3.jpg",
+      "nasa_id": "GSFC_20171208_Archive_e001386",
+      "title": "Most Amazing High Definition Image of Earth - Blue Marble 2012",
+      "center": "GSFC",
+      "date": "2017-12-08",
+      "description": "January 25, 2012 <b>*Updated February 2, 2012: According to Flickr, &quot;The western hemisphere Blue Marble 2012 image has rocketed up to over 3.1 million views making it one of the all time most viewed images on the site after only one week.&quot;</b> A 'Blue Marble' image of the Earth taken from ",
+      "links": [
+        "https://images-assets.nasa.gov/image/GSFC_20171208_Archive_e001386/GSFC_20171208_Archive_e001386~medium.jpg",
+        "https://images-assets.nasa.gov/image/GSFC_20171208_Archive_e001386/GSFC_20171208_Archive_e001386~small.jpg",
+        "https://images-assets.nasa.gov/image/GSFC_20171208_Archive_e001386/GSFC_20171208_Archive_e001386~thumb.jpg",
+        "https://images-assets.nasa.gov/image/GSFC_20171208_Archive_e001386/GSFC_20171208_Archive_e001386~large.jpg",
+        "https://images-assets.nasa.gov/image/GSFC_20171208_Archive_e001386/GSFC_20171208_Archive_e001386~orig.jpg"
+      ],
+      "media": "photo",
+      "source": "nasa"
+    },
+    {
+      "index": 4,
+      "file": "bolumler/2026-12-30-2027-in-space-the-calendar-of-what-s-really-coming/adaylar/scene_001/aday_4.jpg",
+      "nasa_id": "PIA18033",
+      "title": "Earth",
+      "center": "JPL",
+      "date": "2012-01-30",
+      "description": "Behold one of the more detailed images of the Earth yet created. This Blue Marble Earth montage shown above -- created from photographs taken by the Visible/Infrared Imager Radiometer Suite (VIIRS) instrument on board the new Suomi NPP satellite -- shows many stunning details of our home planet. The",
+      "links": [
+        "https://images-assets.nasa.gov/image/PIA18033/PIA18033~medium.jpg",
+        "https://images-assets.nasa.gov/image/PIA18033/PIA18033~small.jpg",
+        "https://images-assets.nasa.gov/image/PIA18033/PIA18033~thumb.jpg",
+        "https://images-assets.nasa.gov/image/PIA18033/PIA18033~large.jpg",
+        "https://images-assets.nasa.gov/image/PIA18033/PIA18033~orig.jpg"
+      ],
+      "media": "photo",
+      "source": "nasa"
+    }
+  ]
+}

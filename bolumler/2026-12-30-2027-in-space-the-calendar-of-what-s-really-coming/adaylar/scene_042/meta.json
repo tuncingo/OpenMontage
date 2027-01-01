@@ -1,0 +1,68 @@
+{
+  "scene_id": 42,
+  "media": "video",
+  "scene_duration_s": 7.5,
+  "narration": "So when do boots reach the Moon? NASA was still pointing to 2028 for the first Artemis landing.",
+  "visual_brief": "Bright rotating Moon (LRO visualization), big 2028 rises at 3 s.",
+  "purpose": "explain",
+  "nasa_query": "Moon rotating LRO",
+  "candidates": [
+    {
+      "index": 0,
+      "file": "bolumler/2026-12-30-2027-in-space-the-calendar-of-what-s-really-coming/adaylar/scene_042/aday_0.jpg",
+      "nasa_id": "KSC-2009-2002",
+      "title": "KSC-2009-2002",
+      "center": "KSC",
+      "date": "2009-03-07",
+      "description": "CAPE CANAVERAL, Fla. – At Astrotech in Titusville, Fla., NASA's Lunar Reconnaissance Orbiter, or LRO, spacecraft is being prepared for lifting to an Aronson table. The LRO will be rotated on the table to provide proper access for processing. The orbiter will carry seven instruments to provide scient",
+      "links": [
+        "https://images-assets.nasa.gov/image/KSC-2009-2002/KSC-2009-2002~medium.jpg",
+        "https://images-assets.nasa.gov/image/KSC-2009-2002/KSC-2009-2002~small.jpg",
+        "https://images-assets.nasa.gov/image/KSC-2009-2002/KSC-2009-2002~thumb.jpg",
+        "https://images-assets.nasa.gov/image/KSC-2009-2002/KSC-2009-2002~large.jpg",
+        "https://images-assets.nasa.gov/image/KSC-2009-2002/KSC-2009-2002~orig.jpg"
+      ],
+      "media": "photo",
+      "source": "nasa"
+    },
+    {
+      "index": 1,
+      "file": "bolumler/2026-12-30-2027-in-space-the-calendar-of-what-s-really-coming/adaylar/scene_042/aday_1.jpg",
+      "nasa_id": "KSC-2009-2010",
+      "title": "KSC-2009-2010",
+      "center": "KSC",
+      "date": "2009-03-07",
+      "description": "CAPE CANAVERAL, Fla. – At Astrotech in Titusville, Fla., an overhead crane lowers NASA's Lunar Reconnaissance Orbiter, or LRO, onto the Aronson table. The orbiter will be rotated on the table to provide proper access for processing. The orbiter will carry seven instruments to provide scientists with",
+      "links": [
+        "https://images-assets.nasa.gov/image/KSC-2009-2010/KSC-2009-2010~medium.jpg",
+        "https://images-assets.nasa.gov/image/KSC-2009-2010/KSC-2009-2010~small.jpg",
+        "https://images-assets.nasa.gov/image/KSC-2009-2010/KSC-2009-2010~thumb.jpg",
+        "https://images-assets.nasa.gov/image/KSC-2009-2010/KSC-2009-2010~large.jpg",
+        "https://images-assets.nasa.gov/image/KSC-2009-2010/KSC-2009-2010~orig.jpg"
+      ],
+      "media": "photo",
+      "source": "nasa"
+    },
+    {
+      "index": 2,
+      "file": "bolumler/2026-12-30-2027-in-space-the-calendar-of-what-s-really-coming/adaylar/scene_042/aday_2.jpg",
+      "nasa_id": "moon_turntable_1080p30.mp4",
+      "title": "Moon Essentials: Turntable (LRO)",
+      "center": "NASA",
+      "date": "",
+      "description": "",
+      "links": [],
+      "video_url": "https://assets.science.nasa.gov/content/dam/science/cds/svs/a000000/a005300/a005319/moon_turntable_1080p30.mp4",
+      "media": "video",
+      "source": "hand-added",
+      "duration_s": 120.0,
+      "width": 1920,
+      "height": 1080,
+      "start_s": 0.0,
+      "credit_line": "NASA's Scientific Visualization Studio (Ernie Wright)",
+      "page": "https://science.nasa.gov/svs/moon-essentials-turntable/",
+      "label": null,
+      "license": "public domain (NASA)"
+    }
+  ]
+}

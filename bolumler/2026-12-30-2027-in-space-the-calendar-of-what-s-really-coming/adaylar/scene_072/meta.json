@@ -1,0 +1,125 @@
+{
+  "scene_id": 72,
+  "media": "video",
+  "scene_duration_s": 8.0,
+  "narration": "So here is your 2027, as it stood on December thirtieth, 2026. Which date do you think moves first?",
+  "visual_brief": "[SET: solar-top] Colourful solar system with the episode's date markers, each with its stamp; FIXED ones stay still, TARGET and MAY SLIP ones drift.",
+  "purpose": "outro",
+  "nasa_query": "solar system",
+  "candidates": [
+    {
+      "index": 0,
+      "file": "bolumler/2026-12-30-2027-in-space-the-calendar-of-what-s-really-coming/adaylar/scene_072/aday_0.jpg",
+      "nasa_id": "GSFC_20170905_Solar_m12639_System",
+      "title": "Where is the Edge of the Solar System?",
+      "center": "GSFC",
+      "date": "2017-09-17",
+      "description": "Where does the solar system end? It all depends on the criteria you are using. Based on where the planets end, you could say it's Neptune and the Kuiper Belt. If you measure by edge of the sun's magnetic fields, the end is the heliosphere. If you judge by the stopping point of sun's gravitational in",
+      "links": [
+        "https://images-assets.nasa.gov/video/GSFC_20170905_Solar_m12639_System/GSFC_20170905_Solar_m12639_System~large.jpg",
+        "https://images-assets.nasa.gov/video/GSFC_20170905_Solar_m12639_System/GSFC_20170905_Solar_m12639_System~medium.jpg",
+        "https://images-assets.nasa.gov/video/GSFC_20170905_Solar_m12639_System/GSFC_20170905_Solar_m12639_System~small.jpg",
+        "https://images-assets.nasa.gov/video/GSFC_20170905_Solar_m12639_System/GSFC_20170905_Solar_m12639_System~thumb.jpg"
+      ],
+      "media": "video",
+      "source": "nasa-video",
+      "mp4": [
+        "http://images-assets.nasa.gov/video/GSFC_20170905_Solar_m12639_System/GSFC_20170905_Solar_m12639_System~large.mp4",
+        "http://images-assets.nasa.gov/video/GSFC_20170905_Solar_m12639_System/GSFC_20170905_Solar_m12639_System~medium.mp4",
+        "http://images-assets.nasa.gov/video/GSFC_20170905_Solar_m12639_System/GSFC_20170905_Solar_m12639_System~mobile.mp4",
+        "http://images-assets.nasa.gov/video/GSFC_20170905_Solar_m12639_System/GSFC_20170905_Solar_m12639_System~small.mp4",
+        "http://images-assets.nasa.gov/video/GSFC_20170905_Solar_m12639_System/GSFC_20170905_Solar_m12639_System~preview.mp4",
+        "http://images-assets.nasa.gov/video/GSFC_20170905_Solar_m12639_System/GSFC_20170905_Solar_m12639_System~orig.mp4"
+      ],
+      "duration_s": 57.0,
+      "width": 3840,
+      "height": 2160
+    },
+    {
+      "index": 1,
+      "file": "bolumler/2026-12-30-2027-in-space-the-calendar-of-what-s-really-coming/adaylar/scene_072/aday_1.jpg",
+      "nasa_id": "Advanced Composite Solar Sail System Overview Video",
+      "title": "Advanced Composite Solar Sail System Overview Video",
+      "center": "ARC",
+      "date": "2024-04-11",
+      "description": "NASA’s Advanced Composite Solar Sail System seeks to advance future space travel and expand our understanding of our Sun and Solar System. Learn more: https://www.nasa.gov/general/nasa-next-generation-solar-sail-boom-technology-ready-for-launch/ ",
+      "links": [
+        "https://images-assets.nasa.gov/video/Advanced Composite Solar Sail System Overview Video/Advanced Composite Solar Sail System Overview Video~large.jpg",
+        "https://images-assets.nasa.gov/video/Advanced Composite Solar Sail System Overview Video/Advanced Composite Solar Sail System Overview Video~medium.jpg",
+        "https://images-assets.nasa.gov/video/Advanced Composite Solar Sail System Overview Video/Advanced Composite Solar Sail System Overview Video~small.jpg",
+        "https://images-assets.nasa.gov/video/Advanced Composite Solar Sail System Overview Video/Advanced Composite Solar Sail System Overview Video~thumb.jpg"
+      ],
+      "media": "video",
+      "source": "nasa-video",
+      "mp4": [
+        "http://images-assets.nasa.gov/video/Advanced Composite Solar Sail System Overview Video/Advanced Composite Solar Sail System Overview Video~large.mp4",
+        "http://images-assets.nasa.gov/video/Advanced Composite Solar Sail System Overview Video/Advanced Composite Solar Sail System Overview Video~medium.mp4",
+        "http://images-assets.nasa.gov/video/Advanced Composite Solar Sail System Overview Video/Advanced Composite Solar Sail System Overview Video~mobile.mp4",
+        "http://images-assets.nasa.gov/video/Advanced Composite Solar Sail System Overview Video/Advanced Composite Solar Sail System Overview Video~small.mp4",
+        "http://images-assets.nasa.gov/video/Advanced Composite Solar Sail System Overview Video/Advanced Composite Solar Sail System Overview Video~preview.mp4",
+        "http://images-assets.nasa.gov/video/Advanced Composite Solar Sail System Overview Video/Advanced Composite Solar Sail System Overview Video~orig.mp4",
+        "http://images-assets.nasa.gov/video/Advanced Composite Solar Sail System Overview Video/Advanced Composite Solar Sail System Overview Video~orig.mp4"
+      ],
+      "duration_s": 92.5,
+      "width": 1920,
+      "height": 1080
+    },
+    {
+      "index": 2,
+      "file": "bolumler/2026-12-30-2027-in-space-the-calendar-of-what-s-really-coming/adaylar/scene_072/aday_2.jpg",
+      "nasa_id": "Our_Solar_System_-_Instagram",
+      "title": "Our Solar System",
+      "center": "GSFC",
+      "date": "2019-03-12",
+      "description": "Stefanie Milam talks about Webb's focus on our solar system.",
+      "links": [
+        "https://images-assets.nasa.gov/video/Our_Solar_System_-_Instagram/Our_Solar_System_-_Instagram~large.jpg",
+        "https://images-assets.nasa.gov/video/Our_Solar_System_-_Instagram/Our_Solar_System_-_Instagram~medium.jpg",
+        "https://images-assets.nasa.gov/video/Our_Solar_System_-_Instagram/Our_Solar_System_-_Instagram~small.jpg",
+        "https://images-assets.nasa.gov/video/Our_Solar_System_-_Instagram/Our_Solar_System_-_Instagram~thumb.jpg"
+      ],
+      "media": "video",
+      "source": "nasa-video",
+      "mp4": [
+        "http://images-assets.nasa.gov/video/Our_Solar_System_-_Instagram/Our_Solar_System_-_Instagram~mobile.mp4",
+        "http://images-assets.nasa.gov/video/Our_Solar_System_-_Instagram/Our_Solar_System_-_Instagram~small.mp4",
+        "http://images-assets.nasa.gov/video/Our_Solar_System_-_Instagram/Our_Solar_System_-_Instagram~preview.mp4",
+        "http://images-assets.nasa.gov/video/Our_Solar_System_-_Instagram/Our_Solar_System_-_Instagram~orig.mp4"
+      ],
+      "duration_s": 57.8,
+      "width": 1080,
+      "height": 1080
+    },
+    {
+      "index": 3,
+      "file": "bolumler/2026-12-30-2027-in-space-the-calendar-of-what-s-really-coming/adaylar/scene_072/aday_3.jpg",
+      "nasa_id": "PIA14074",
+      "title": "A Solar System Family Portrait, from the Inside Out.",
+      "center": "JPL",
+      "date": "2011-02-18",
+      "description": "A Solar System Family Portrait, from the Inside Out.",
+      "links": [
+        "https://images-assets.nasa.gov/image/PIA14074/PIA14074~thumb.jpg",
+        "https://images-assets.nasa.gov/image/PIA14074/PIA14074~orig.jpg"
+      ],
+      "media": "photo",
+      "source": "nasa"
+    },
+    {
+      "index": 4,
+      "file": "bolumler/2026-12-30-2027-in-space-the-calendar-of-what-s-really-coming/adaylar/scene_072/aday_4.jpg",
+      "nasa_id": "PIA09776",
+      "title": "Solar System in Miniature",
+      "center": "JPL",
+      "date": "2007-11-21",
+      "description": "Solar System in Miniature",
+      "links": [
+        "https://images-assets.nasa.gov/image/PIA09776/PIA09776~small.jpg",
+        "https://images-assets.nasa.gov/image/PIA09776/PIA09776~thumb.jpg",
+        "https://images-assets.nasa.gov/image/PIA09776/PIA09776~orig.jpg"
+      ],
+      "media": "photo",
+      "source": "nasa"
+    }
+  ]
+}

@@ -1,0 +1,128 @@
+{
+  "scene_id": 17,
+  "media": "video",
+  "scene_duration_s": 5.0,
+  "narration": "Picture the Sun, then Earth, then Jupiter, lined up in a row.",
+  "visual_brief": "[SET: solar-top] Top view: Sun, Earth and Jupiter appear one by one and slide into one line.",
+  "purpose": "explain",
+  "nasa_query": "Sun Earth Jupiter",
+  "candidates": [
+    {
+      "index": 0,
+      "file": "bolumler/2026-12-30-2027-in-space-the-calendar-of-what-s-really-coming/adaylar/scene_017/aday_0.jpg",
+      "nasa_id": "GSFC_20160629_Juno_m12296_Magnetometer",
+      "title": "Exploring Jupiter's Magnetic Field",
+      "center": "GSFC",
+      "date": "2016-06-29",
+      "description": "Magnetic fields are all around us, unseen forces that can shape their environments in profound ways. Earth's magnetic field shields us from the solar wind, but the dynamo that generates it is hidden from view by the magnetized rock beneath our feet. Aside from the Sun, the solar system's largest mag",
+      "links": [
+        "https://images-assets.nasa.gov/video/GSFC_20160629_Juno_m12296_Magnetometer/GSFC_20160629_Juno_m12296_Magnetometer~large.jpg",
+        "https://images-assets.nasa.gov/video/GSFC_20160629_Juno_m12296_Magnetometer/GSFC_20160629_Juno_m12296_Magnetometer~medium.jpg",
+        "https://images-assets.nasa.gov/video/GSFC_20160629_Juno_m12296_Magnetometer/GSFC_20160629_Juno_m12296_Magnetometer~small.jpg",
+        "https://images-assets.nasa.gov/video/GSFC_20160629_Juno_m12296_Magnetometer/GSFC_20160629_Juno_m12296_Magnetometer~thumb.jpg"
+      ],
+      "media": "video",
+      "source": "nasa-video",
+      "mp4": [
+        "http://images-assets.nasa.gov/video/GSFC_20160629_Juno_m12296_Magnetometer/GSFC_20160629_Juno_m12296_Magnetometer~large.mp4",
+        "http://images-assets.nasa.gov/video/GSFC_20160629_Juno_m12296_Magnetometer/GSFC_20160629_Juno_m12296_Magnetometer~medium.mp4",
+        "http://images-assets.nasa.gov/video/GSFC_20160629_Juno_m12296_Magnetometer/GSFC_20160629_Juno_m12296_Magnetometer~mobile.mp4",
+        "http://images-assets.nasa.gov/video/GSFC_20160629_Juno_m12296_Magnetometer/GSFC_20160629_Juno_m12296_Magnetometer~small.mp4",
+        "http://images-assets.nasa.gov/video/GSFC_20160629_Juno_m12296_Magnetometer/GSFC_20160629_Juno_m12296_Magnetometer~preview.mp4",
+        "http://images-assets.nasa.gov/video/GSFC_20160629_Juno_m12296_Magnetometer/GSFC_20160629_Juno_m12296_Magnetometer~orig.mp4"
+      ],
+      "duration_s": 253.0,
+      "width": 1920,
+      "height": 1080
+    },
+    {
+      "index": 1,
+      "file": "bolumler/2026-12-30-2027-in-space-the-calendar-of-what-s-really-coming/adaylar/scene_017/aday_1.jpg",
+      "nasa_id": "JPL-20230717-PSYCHEf-0001-ASU Psyche Mission Trailer Revised",
+      "title": "NASA's Psyche Mission to an Asteroid: Official NASA Trailer Revised",
+      "center": "JPL",
+      "date": "2023-07-17",
+      "description": "Join the journey as NASA’s Psyche mission team launches in 2023 to explore a unique metallic asteroid orbiting the sun between Mars and Jupiter. The asteroid, likely made largely of nickel-iron metal mixed with rock, could contain metal from the core of a planetesimal (the building block of an early",
+      "links": [
+        "https://images-assets.nasa.gov/video/JPL-20230717-PSYCHEf-0001-ASU Psyche Mission Trailer Revised/JPL-20230717-PSYCHEf-0001-ASU Psyche Mission Trailer Revised~large.jpg",
+        "https://images-assets.nasa.gov/video/JPL-20230717-PSYCHEf-0001-ASU Psyche Mission Trailer Revised/JPL-20230717-PSYCHEf-0001-ASU Psyche Mission Trailer Revised~medium.jpg",
+        "https://images-assets.nasa.gov/video/JPL-20230717-PSYCHEf-0001-ASU Psyche Mission Trailer Revised/JPL-20230717-PSYCHEf-0001-ASU Psyche Mission Trailer Revised~small.jpg",
+        "https://images-assets.nasa.gov/video/JPL-20230717-PSYCHEf-0001-ASU Psyche Mission Trailer Revised/JPL-20230717-PSYCHEf-0001-ASU Psyche Mission Trailer Revised~thumb.jpg"
+      ],
+      "media": "video",
+      "source": "nasa-video",
+      "mp4": [
+        "http://images-assets.nasa.gov/video/JPL-20230717-PSYCHEf-0001-ASU Psyche Mission Trailer Revised/JPL-20230717-PSYCHEf-0001-ASU Psyche Mission Trailer Revised~large.mp4",
+        "http://images-assets.nasa.gov/video/JPL-20230717-PSYCHEf-0001-ASU Psyche Mission Trailer Revised/JPL-20230717-PSYCHEf-0001-ASU Psyche Mission Trailer Revised~medium.mp4",
+        "http://images-assets.nasa.gov/video/JPL-20230717-PSYCHEf-0001-ASU Psyche Mission Trailer Revised/JPL-20230717-PSYCHEf-0001-ASU Psyche Mission Trailer Revised~mobile.mp4",
+        "http://images-assets.nasa.gov/video/JPL-20230717-PSYCHEf-0001-ASU Psyche Mission Trailer Revised/JPL-20230717-PSYCHEf-0001-ASU Psyche Mission Trailer Revised~small.mp4",
+        "http://images-assets.nasa.gov/video/JPL-20230717-PSYCHEf-0001-ASU Psyche Mission Trailer Revised/JPL-20230717-PSYCHEf-0001-ASU Psyche Mission Trailer Revised~preview.mp4",
+        "http://images-assets.nasa.gov/video/JPL-20230717-PSYCHEf-0001-ASU Psyche Mission Trailer Revised/JPL-20230717-PSYCHEf-0001-ASU Psyche Mission Trailer Revised~orig.mp4"
+      ],
+      "duration_s": 204.9,
+      "width": 3840,
+      "height": 2160
+    },
+    {
+      "index": 2,
+      "file": "bolumler/2026-12-30-2027-in-space-the-calendar-of-what-s-really-coming/adaylar/scene_017/aday_2.jpg",
+      "nasa_id": "JPL-20230929-PSYCHEf-0004-Hype",
+      "title": "NASA’s Psyche Mission to a Metal-Rich Asteroid (Teaser Trailer)",
+      "center": "JPL",
+      "date": "2023-09-29",
+      "description": "There are millions of asteroids in our solar system, so why is NASA going to the asteroid Psyche? Scientists hypothesize that this particular asteroid, which orbits the Sun between Mars and Jupiter, could be part of the metal-rich interior of a planetesimal, a building block of the rocky planets in ",
+      "links": [
+        "https://images-assets.nasa.gov/video/JPL-20230929-PSYCHEf-0004-Hype/JPL-20230929-PSYCHEf-0004-Hype~large.jpg",
+        "https://images-assets.nasa.gov/video/JPL-20230929-PSYCHEf-0004-Hype/JPL-20230929-PSYCHEf-0004-Hype~medium.jpg",
+        "https://images-assets.nasa.gov/video/JPL-20230929-PSYCHEf-0004-Hype/JPL-20230929-PSYCHEf-0004-Hype~small.jpg",
+        "https://images-assets.nasa.gov/video/JPL-20230929-PSYCHEf-0004-Hype/JPL-20230929-PSYCHEf-0004-Hype~thumb.jpg"
+      ],
+      "media": "video",
+      "source": "nasa-video",
+      "mp4": [
+        "http://images-assets.nasa.gov/video/JPL-20230929-PSYCHEf-0004-Hype/JPL-20230929-PSYCHEf-0004-Hype~large.mp4",
+        "http://images-assets.nasa.gov/video/JPL-20230929-PSYCHEf-0004-Hype/JPL-20230929-PSYCHEf-0004-Hype~medium.mp4",
+        "http://images-assets.nasa.gov/video/JPL-20230929-PSYCHEf-0004-Hype/JPL-20230929-PSYCHEf-0004-Hype~mobile.mp4",
+        "http://images-assets.nasa.gov/video/JPL-20230929-PSYCHEf-0004-Hype/JPL-20230929-PSYCHEf-0004-Hype~small.mp4",
+        "http://images-assets.nasa.gov/video/JPL-20230929-PSYCHEf-0004-Hype/JPL-20230929-PSYCHEf-0004-Hype~preview.mp4",
+        "http://images-assets.nasa.gov/video/JPL-20230929-PSYCHEf-0004-Hype/JPL-20230929-PSYCHEf-0004-Hype~orig.mp4"
+      ],
+      "duration_s": 45.0,
+      "width": 3840,
+      "height": 2160
+    },
+    {
+      "index": 3,
+      "file": "bolumler/2026-12-30-2027-in-space-the-calendar-of-what-s-really-coming/adaylar/scene_017/aday_3.jpg",
+      "nasa_id": "PIA20703",
+      "title": "Juno Points Homeward (Artist Concept)",
+      "center": "JPL",
+      "date": "2016-06-29",
+      "description": "This illustration depicts NASA's Juno spacecraft at Jupiter, with its solar arrays and main antenna pointed toward the distant sun and Earth. http://photojournal.jpl.nasa.gov/catalog/PIA20703",
+      "links": [
+        "https://images-assets.nasa.gov/image/PIA20703/PIA20703~small.jpg",
+        "https://images-assets.nasa.gov/image/PIA20703/PIA20703~thumb.jpg",
+        "https://images-assets.nasa.gov/image/PIA20703/PIA20703~orig.jpg"
+      ],
+      "media": "photo",
+      "source": "nasa"
+    },
+    {
+      "index": 4,
+      "file": "bolumler/2026-12-30-2027-in-space-the-calendar-of-what-s-really-coming/adaylar/scene_017/aday_4.jpg",
+      "nasa_id": "PIA17304",
+      "title": "Gas Planet Orbits",
+      "center": "JPL",
+      "date": "2008-08-19",
+      "description": "Jupiter, Saturn, Uranus, and Neptune are known as the jovian Jupiter-like planets because they are all gigantic compared with Earth, and they have a gaseous nature. This diagram shows the approximate distance of the jovian planets from the Sun.",
+      "links": [
+        "https://images-assets.nasa.gov/image/PIA17304/PIA17304~medium.jpg",
+        "https://images-assets.nasa.gov/image/PIA17304/PIA17304~small.jpg",
+        "https://images-assets.nasa.gov/image/PIA17304/PIA17304~thumb.jpg",
+        "https://images-assets.nasa.gov/image/PIA17304/PIA17304~orig.jpg"
+      ],
+      "media": "photo",
+      "source": "nasa"
+    }
+  ]
+}

@@ -1,0 +1,64 @@
+{
+  "scene_id": 50,
+  "media": "video",
+  "scene_duration_s": 3.0,
+  "narration": "The sky is not finished that week.",
+  "visual_brief": "Colourful Orion Nebula flythrough.",
+  "purpose": "cutaway",
+  "nasa_query": "Orion Nebula Hubble",
+  "candidates": [
+    {
+      "index": 0,
+      "file": "bolumler/2026-12-30-2027-in-space-the-calendar-of-what-s-really-coming/adaylar/scene_050/aday_0.jpg",
+      "nasa_id": "PIA04227",
+      "title": "Orion Nebula and Bow Shock",
+      "center": "JPL",
+      "date": "1999-12-02",
+      "description": "Astronomers using NASA Hubble Space Telescope have found a bow shock around a very young star in the nearby Orion nebula, an intense star-forming region of gas and dust. ",
+      "links": [
+        "https://images-assets.nasa.gov/image/PIA04227/PIA04227~small.jpg",
+        "https://images-assets.nasa.gov/image/PIA04227/PIA04227~thumb.jpg",
+        "https://images-assets.nasa.gov/image/PIA04227/PIA04227~orig.jpg"
+      ],
+      "media": "photo",
+      "source": "nasa"
+    },
+    {
+      "index": 1,
+      "file": "bolumler/2026-12-30-2027-in-space-the-calendar-of-what-s-really-coming/adaylar/scene_050/aday_1.jpg",
+      "nasa_id": "PIA22089",
+      "title": "Hubble Space Telescope,Spitzer Space Telescope",
+      "center": "JPL",
+      "date": "2018-01-11",
+      "description": "This image showcases both the visible and infrared visualizations of the Orion Nebula. This view from a movie sequence looks down the 'valley' leading to the star cluster at the far end. The left side of the image shows the visible-light visualization, which fades to the infrared-light visualization",
+      "links": [
+        "https://images-assets.nasa.gov/image/PIA22089/PIA22089~small.jpg",
+        "https://images-assets.nasa.gov/image/PIA22089/PIA22089~thumb.jpg",
+        "https://images-assets.nasa.gov/image/PIA22089/PIA22089~orig.tif"
+      ],
+      "media": "photo",
+      "source": "nasa"
+    },
+    {
+      "index": 2,
+      "file": "bolumler/2026-12-30-2027-in-space-the-calendar-of-what-s-really-coming/adaylar/scene_050/aday_2.jpg",
+      "nasa_id": "orion_vis-1920x1080.mp4",
+      "title": "Flight through the Orion Nebula, visible light",
+      "center": "NASA",
+      "date": "",
+      "description": "",
+      "links": [],
+      "video_url": "https://assets.science.nasa.gov/content/dam/science/cds/svs/a030000/a030900/a030957/orion_vis-1920x1080.mp4",
+      "media": "video",
+      "source": "hand-added",
+      "duration_s": 120.0,
+      "width": 1920,
+      "height": 1080,
+      "start_s": 12.0,
+      "credit_line": "NASA, ESA, F. Summers, G. Bacon, Z. Levay, J. DePasquale, L. Hustak, L. Frattare, M. Robberto (STScI), R. Hurt (Caltech/IPAC)",
+      "page": "https://science.nasa.gov/svs/flight-through-the-orion-nebula-in-visible-and-infrared-light/",
+      "label": null,
+      "license": "public domain (NASA)"
+    }
+  ]
+}

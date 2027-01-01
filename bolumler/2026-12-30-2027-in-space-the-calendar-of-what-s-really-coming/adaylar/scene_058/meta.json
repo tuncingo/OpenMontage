@@ -1,0 +1,33 @@
+{
+  "scene_id": 58,
+  "media": "video",
+  "scene_duration_s": 8.0,
+  "narration": "Whether you can catch it depends on where you are, so check a current sky chart in early August.",
+  "visual_brief": "Real time-lapse from orbit: night lights, aurora and stars moving past.",
+  "purpose": "cutaway",
+  "nasa_query": "ISS night aurora timelapse",
+  "candidates": [
+    {
+      "index": 0,
+      "file": "bolumler/2026-12-30-2027-in-space-the-calendar-of-what-s-really-coming/adaylar/scene_058/aday_0.jpg",
+      "nasa_id": "iss029_aurora_20110917_2304p.mp4",
+      "title": "ISS timelapse: Aurora Australis",
+      "center": "NASA",
+      "date": "",
+      "description": "",
+      "links": [],
+      "video_url": "https://assets.science.nasa.gov/content/dam/science/cds/svs/a030000/a030100/a030179/iss029_aurora_20110917_2304p.mp4",
+      "media": "video",
+      "source": "hand-added",
+      "duration_s": 45.8,
+      "width": 4096,
+      "height": 2304,
+      "start_s": 12.0,
+      "credit_line": "NASA/JSC Earth Science and Remote Sensing Unit",
+      "page": "https://science.nasa.gov/svs/iss-timelapse-aurora-australis/",
+      "label": null,
+      "license": "public domain (NASA)"
+    }
+  ],
+  "error": "Expecting value: line 1 column 1 (char 0)"
+}

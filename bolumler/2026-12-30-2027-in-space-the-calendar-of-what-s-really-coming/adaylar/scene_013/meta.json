@@ -1,0 +1,127 @@
+{
+  "scene_id": 13,
+  "media": "video",
+  "scene_duration_s": 5.0,
+  "narration": "During its main observing seasons, it will revisit six patches of sky",
+  "visual_brief": "[SET: solar-top] Camera turns toward the bright galactic centre; six fields light up one by one (positions representative).",
+  "purpose": "explain",
+  "nasa_query": "galactic center stars",
+  "candidates": [
+    {
+      "index": 0,
+      "file": "bolumler/2026-12-30-2027-in-space-the-calendar-of-what-s-really-coming/adaylar/scene_013/aday_0.jpg",
+      "nasa_id": "ARC-20200103-AAV3244-SOFIA-GalacticCenter-RptrPkg-NASAWeb",
+      "title": "SOFIA Reveals New View of Milky Way’s Center",
+      "center": "ARC",
+      "date": "2020-01-03",
+      "description": "NASA’s flying telescope SOFIA captured a crisp infrared image of the center of our Milky Way galaxy. Spanning more than 600 light-years, the panorama reveals details within the dense swirls of gas and dust, opening the door to future research into how massive stars are forming and what’s feeding the",
+      "links": [
+        "https://images-assets.nasa.gov/video/ARC-20200103-AAV3244-SOFIA-GalacticCenter-RptrPkg-NASAWeb/ARC-20200103-AAV3244-SOFIA-GalacticCenter-RptrPkg-NASAWeb~large.jpg",
+        "https://images-assets.nasa.gov/video/ARC-20200103-AAV3244-SOFIA-GalacticCenter-RptrPkg-NASAWeb/ARC-20200103-AAV3244-SOFIA-GalacticCenter-RptrPkg-NASAWeb~medium.jpg",
+        "https://images-assets.nasa.gov/video/ARC-20200103-AAV3244-SOFIA-GalacticCenter-RptrPkg-NASAWeb/ARC-20200103-AAV3244-SOFIA-GalacticCenter-RptrPkg-NASAWeb~small.jpg",
+        "https://images-assets.nasa.gov/video/ARC-20200103-AAV3244-SOFIA-GalacticCenter-RptrPkg-NASAWeb/ARC-20200103-AAV3244-SOFIA-GalacticCenter-RptrPkg-NASAWeb~thumb.jpg"
+      ],
+      "media": "video",
+      "source": "nasa-video",
+      "mp4": [
+        "http://images-assets.nasa.gov/video/ARC-20200103-AAV3244-SOFIA-GalacticCenter-RptrPkg-NASAWeb/ARC-20200103-AAV3244-SOFIA-GalacticCenter-RptrPkg-NASAWeb~large.mp4",
+        "http://images-assets.nasa.gov/video/ARC-20200103-AAV3244-SOFIA-GalacticCenter-RptrPkg-NASAWeb/ARC-20200103-AAV3244-SOFIA-GalacticCenter-RptrPkg-NASAWeb~medium.mp4",
+        "http://images-assets.nasa.gov/video/ARC-20200103-AAV3244-SOFIA-GalacticCenter-RptrPkg-NASAWeb/ARC-20200103-AAV3244-SOFIA-GalacticCenter-RptrPkg-NASAWeb~mobile.mp4",
+        "http://images-assets.nasa.gov/video/ARC-20200103-AAV3244-SOFIA-GalacticCenter-RptrPkg-NASAWeb/ARC-20200103-AAV3244-SOFIA-GalacticCenter-RptrPkg-NASAWeb~small.mp4",
+        "http://images-assets.nasa.gov/video/ARC-20200103-AAV3244-SOFIA-GalacticCenter-RptrPkg-NASAWeb/ARC-20200103-AAV3244-SOFIA-GalacticCenter-RptrPkg-NASAWeb~preview.mp4",
+        "http://images-assets.nasa.gov/video/ARC-20200103-AAV3244-SOFIA-GalacticCenter-RptrPkg-NASAWeb/ARC-20200103-AAV3244-SOFIA-GalacticCenter-RptrPkg-NASAWeb~orig.mp4"
+      ],
+      "duration_s": 85.1,
+      "width": 1280,
+      "height": 720
+    },
+    {
+      "index": 1,
+      "file": "bolumler/2026-12-30-2027-in-space-the-calendar-of-what-s-really-coming/adaylar/scene_013/aday_1.jpg",
+      "nasa_id": "ksc_062304_chandra",
+      "title": "KSC-04-S-00200",
+      "center": "KSC",
+      "date": "2004-06-24",
+      "description": "There are plenty of mysteries in our galaxy... black holes, white dwarves, and now… hot gas? NASA's Chandra X-Ray Observatory has located an enormous source of x-ray radiation at the center of the Milky Way, and astronomers believe that source is an extremely hot cloud of interstellar gas. Astronome",
+      "links": [
+        "https://images-assets.nasa.gov/video/ksc_062304_chandra/ksc_062304_chandra~small.jpg",
+        "https://images-assets.nasa.gov/video/ksc_062304_chandra/ksc_062304_chandra~thumb.jpg"
+      ],
+      "media": "video",
+      "source": "nasa-video",
+      "mp4": [
+        "http://images-assets.nasa.gov/video/ksc_062304_chandra/ksc_062304_chandra~mobile.mp4",
+        "http://images-assets.nasa.gov/video/ksc_062304_chandra/ksc_062304_chandra~preview.mp4",
+        "http://images-assets.nasa.gov/video/ksc_062304_chandra/ksc_062304_chandra~orig.mp4"
+      ],
+      "duration_s": 73.8,
+      "width": 320,
+      "height": 212
+    },
+    {
+      "index": 2,
+      "file": "bolumler/2026-12-30-2027-in-space-the-calendar-of-what-s-really-coming/adaylar/scene_013/aday_2.jpg",
+      "nasa_id": "JPL-20260630-WHATSUf-0001-Whats_Up_July_2026",
+      "title": "What's Up: July 2026 Skywatching Tips from NASA",
+      "center": "JPL",
+      "date": "2026-06-30",
+      "description": "A predawn meetup between the Moon and planets, a returning comet, dark skies for the Milky Way, and Saturn's unusually thin rings. Before sunrise on July 11 and 12, look east/southeast for the waning crescent Moon, Mars, and Saturn. Uranus is in the same part of the sky, but you will need binoculars",
+      "links": [
+        "https://images-assets.nasa.gov/video/JPL-20260630-WHATSUf-0001-Whats_Up_July_2026/JPL-20260630-WHATSUf-0001-Whats_Up_July_2026~large.jpg",
+        "https://images-assets.nasa.gov/video/JPL-20260630-WHATSUf-0001-Whats_Up_July_2026/JPL-20260630-WHATSUf-0001-Whats_Up_July_2026~medium.jpg",
+        "https://images-assets.nasa.gov/video/JPL-20260630-WHATSUf-0001-Whats_Up_July_2026/JPL-20260630-WHATSUf-0001-Whats_Up_July_2026~small.jpg",
+        "https://images-assets.nasa.gov/video/JPL-20260630-WHATSUf-0001-Whats_Up_July_2026/JPL-20260630-WHATSUf-0001-Whats_Up_July_2026~thumb.jpg"
+      ],
+      "media": "video",
+      "source": "nasa-video",
+      "mp4": [
+        "http://images-assets.nasa.gov/video/JPL-20260630-WHATSUf-0001-Whats_Up_July_2026/JPL-20260630-WHATSUf-0001-Whats_Up_July_2026~large.mp4",
+        "http://images-assets.nasa.gov/video/JPL-20260630-WHATSUf-0001-Whats_Up_July_2026/JPL-20260630-WHATSUf-0001-Whats_Up_July_2026~medium.mp4",
+        "http://images-assets.nasa.gov/video/JPL-20260630-WHATSUf-0001-Whats_Up_July_2026/JPL-20260630-WHATSUf-0001-Whats_Up_July_2026~mobile.mp4",
+        "http://images-assets.nasa.gov/video/JPL-20260630-WHATSUf-0001-Whats_Up_July_2026/JPL-20260630-WHATSUf-0001-Whats_Up_July_2026~small.mp4",
+        "http://images-assets.nasa.gov/video/JPL-20260630-WHATSUf-0001-Whats_Up_July_2026/JPL-20260630-WHATSUf-0001-Whats_Up_July_2026~preview.mp4",
+        "http://images-assets.nasa.gov/video/JPL-20260630-WHATSUf-0001-Whats_Up_July_2026/JPL-20260630-WHATSUf-0001-Whats_Up_July_2026~orig.mp4",
+        "http://images-assets.nasa.gov/video/JPL-20260630-WHATSUf-0001-Whats_Up_July_2026/JPL-20260630-WHATSUf-0001-Whats_Up_July_2026~orig.mp4"
+      ],
+      "duration_s": 200.0,
+      "width": 1920,
+      "height": 1080
+    },
+    {
+      "index": 3,
+      "file": "bolumler/2026-12-30-2027-in-space-the-calendar-of-what-s-really-coming/adaylar/scene_013/aday_3.jpg",
+      "nasa_id": "PIA13995",
+      "title": "WISE Eyes Evolution of Massive Stars",
+      "center": "JPL",
+      "date": "2011-04-08",
+      "description": "In the Perseus spiral arm of the Milky Way galaxy, opposite the galactic center, lies the nebula SH 2-235. As seen in infrared light, NASA Wide-field Infrared Survey Explorer reveals SH 2-235 to be a huge star formation complex.",
+      "links": [
+        "https://images-assets.nasa.gov/image/PIA13995/PIA13995~medium.jpg",
+        "https://images-assets.nasa.gov/image/PIA13995/PIA13995~small.jpg",
+        "https://images-assets.nasa.gov/image/PIA13995/PIA13995~thumb.jpg",
+        "https://images-assets.nasa.gov/image/PIA13995/PIA13995~large.jpg",
+        "https://images-assets.nasa.gov/image/PIA13995/PIA13995~orig.jpg"
+      ],
+      "media": "photo",
+      "source": "nasa"
+    },
+    {
+      "index": 4,
+      "file": "bolumler/2026-12-30-2027-in-space-the-calendar-of-what-s-really-coming/adaylar/scene_013/aday_4.jpg",
+      "nasa_id": "PIA12074",
+      "title": "Baby Stars Finally Found in Jumbled Galactic Center",
+      "center": "JPL",
+      "date": "2009-06-10",
+      "description": "This infrared image from NASA Spitzer Space Telescope shows three baby stars in the bustling center of our Milky Way galaxy. The three stars are the first to be discovered in the region.",
+      "links": [
+        "https://images-assets.nasa.gov/image/PIA12074/PIA12074~medium.jpg",
+        "https://images-assets.nasa.gov/image/PIA12074/PIA12074~small.jpg",
+        "https://images-assets.nasa.gov/image/PIA12074/PIA12074~thumb.jpg",
+        "https://images-assets.nasa.gov/image/PIA12074/PIA12074~large.jpg",
+        "https://images-assets.nasa.gov/image/PIA12074/PIA12074~orig.jpg"
+      ],
+      "media": "photo",
+      "source": "nasa"
+    }
+  ]
+}

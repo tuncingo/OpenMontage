@@ -1,0 +1,114 @@
+{
+  "scene_id": 26,
+  "media": "video",
+  "scene_duration_s": 5.0,
+  "narration": "In January, Europe's Hera spacecraft aims to release two small satellites",
+  "visual_brief": "[SET: Earth-Moon-asteroid] Variant: simplified Hera craft releases two small cubes near an asteroid.",
+  "purpose": "evidence",
+  "nasa_query": "DART Didymos Dimorphos",
+  "candidates": [
+    {
+      "index": 0,
+      "file": "bolumler/2026-12-30-2027-in-space-the-calendar-of-what-s-really-coming/adaylar/scene_026/aday_0.jpg",
+      "nasa_id": "NASA's DART Mission, First-Ever Planetary Defense Test",
+      "title": "NASA's DART Mission: First-Ever Planetary Defense Test",
+      "center": "HQ",
+      "date": "2022-10-11",
+      "description": "Experts discuss early results of the NASA's Double Asteroid Redirection Test (DART) mission and its intentional collision with its target asteroid, Dimorphos. On Monday, Sept. 26, DART successfully impacted its asteroid target in the world’s first planetary defense technology demonstration. As a par",
+      "links": [
+        "https://images-assets.nasa.gov/video/NASA's DART Mission, First-Ever Planetary Defense Test/NASA's DART Mission, First-Ever Planetary Defense Test~large.jpg",
+        "https://images-assets.nasa.gov/video/NASA's DART Mission, First-Ever Planetary Defense Test/NASA's DART Mission, First-Ever Planetary Defense Test~medium.jpg",
+        "https://images-assets.nasa.gov/video/NASA's DART Mission, First-Ever Planetary Defense Test/NASA's DART Mission, First-Ever Planetary Defense Test~small.jpg",
+        "https://images-assets.nasa.gov/video/NASA's DART Mission, First-Ever Planetary Defense Test/NASA's DART Mission, First-Ever Planetary Defense Test~thumb.jpg"
+      ],
+      "media": "video",
+      "source": "nasa-video",
+      "mp4": [
+        "http://images-assets.nasa.gov/video/NASA's DART Mission, First-Ever Planetary Defense Test/NASA's DART Mission, First-Ever Planetary Defense Test~large.mp4",
+        "http://images-assets.nasa.gov/video/NASA's DART Mission, First-Ever Planetary Defense Test/NASA's DART Mission, First-Ever Planetary Defense Test~medium.mp4",
+        "http://images-assets.nasa.gov/video/NASA's DART Mission, First-Ever Planetary Defense Test/NASA's DART Mission, First-Ever Planetary Defense Test~mobile.mp4",
+        "http://images-assets.nasa.gov/video/NASA's DART Mission, First-Ever Planetary Defense Test/NASA's DART Mission, First-Ever Planetary Defense Test~small.mp4",
+        "http://images-assets.nasa.gov/video/NASA's DART Mission, First-Ever Planetary Defense Test/NASA's DART Mission, First-Ever Planetary Defense Test~preview.mp4",
+        "http://images-assets.nasa.gov/video/NASA's DART Mission, First-Ever Planetary Defense Test/NASA's DART Mission, First-Ever Planetary Defense Test~orig.mp4"
+      ],
+      "duration_s": 3637.0,
+      "width": 1280,
+      "height": 720
+    },
+    {
+      "index": 1,
+      "file": "bolumler/2026-12-30-2027-in-space-the-calendar-of-what-s-really-coming/adaylar/scene_026/aday_1.jpg",
+      "nasa_id": "DART_explainer_video",
+      "title": "DART: chocando contra un asteroide... a propósito",
+      "center": "GSFC",
+      "date": "2021-11-22",
+      "description": "La Prueba de redireccionamiento del asteroide doble (DART, por sus siglas en inglés), de la NASA y Johns Hopkins APL, es la primera misión de prueba de defensa planetaria diseñada para cambiar el curso de un asteroide. La misión ayudará a determinar si estrellar deliberadamente una nave espacial con",
+      "links": [
+        "https://images-assets.nasa.gov/video/DART_explainer_video/DART_explainer_video~large.jpg",
+        "https://images-assets.nasa.gov/video/DART_explainer_video/DART_explainer_video~medium.jpg",
+        "https://images-assets.nasa.gov/video/DART_explainer_video/DART_explainer_video~small.jpg",
+        "https://images-assets.nasa.gov/video/DART_explainer_video/DART_explainer_video~thumb.jpg"
+      ],
+      "media": "video",
+      "source": "nasa-video",
+      "mp4": [
+        "http://images-assets.nasa.gov/video/DART_explainer_video/DART_explainer_video~large.mp4",
+        "http://images-assets.nasa.gov/video/DART_explainer_video/DART_explainer_video~medium.mp4",
+        "http://images-assets.nasa.gov/video/DART_explainer_video/DART_explainer_video~mobile.mp4",
+        "http://images-assets.nasa.gov/video/DART_explainer_video/DART_explainer_video~small.mp4",
+        "http://images-assets.nasa.gov/video/DART_explainer_video/DART_explainer_video~preview.mp4",
+        "http://images-assets.nasa.gov/video/DART_explainer_video/DART_explainer_video~orig.mp4"
+      ],
+      "duration_s": 134.6,
+      "width": 1920,
+      "height": 1080
+    },
+    {
+      "index": 2,
+      "file": "bolumler/2026-12-30-2027-in-space-the-calendar-of-what-s-really-coming/adaylar/scene_026/aday_2.jpg",
+      "nasa_id": "NASA Minute March 13, 2026",
+      "title": "NASA Minute: March 13, 2026",
+      "center": "HQ",
+      "date": "2026-03-13",
+      "description": "From low Earth orbit to deep space, NASA leads in exploration, science, and planetary defense. Here’s what’s new this week in your NASA Minute.",
+      "links": [
+        "https://images-assets.nasa.gov/video/NASA Minute March 13, 2026/NASA Minute March 13, 2026~large.jpg",
+        "https://images-assets.nasa.gov/video/NASA Minute March 13, 2026/NASA Minute March 13, 2026~medium.jpg",
+        "https://images-assets.nasa.gov/video/NASA Minute March 13, 2026/NASA Minute March 13, 2026~small.jpg",
+        "https://images-assets.nasa.gov/video/NASA Minute March 13, 2026/NASA Minute March 13, 2026~thumb.jpg"
+      ],
+      "media": "video",
+      "source": "nasa-video",
+      "mp4": [
+        "http://images-assets.nasa.gov/video/NASA Minute March 13, 2026/NASA Minute March 13, 2026~large.mp4",
+        "http://images-assets.nasa.gov/video/NASA Minute March 13, 2026/NASA Minute March 13, 2026~medium.mp4",
+        "http://images-assets.nasa.gov/video/NASA Minute March 13, 2026/NASA Minute March 13, 2026~mobile.mp4",
+        "http://images-assets.nasa.gov/video/NASA Minute March 13, 2026/NASA Minute March 13, 2026~small.mp4",
+        "http://images-assets.nasa.gov/video/NASA Minute March 13, 2026/NASA Minute March 13, 2026~preview.mp4",
+        "http://images-assets.nasa.gov/video/NASA Minute March 13, 2026/NASA Minute March 13, 2026~orig.mp4",
+        "http://images-assets.nasa.gov/video/NASA Minute March 13, 2026/NASA Minute March 13, 2026~orig.mp4"
+      ],
+      "duration_s": 87.4,
+      "width": 1080,
+      "height": 1080
+    },
+    {
+      "index": 3,
+      "file": "bolumler/2026-12-30-2027-in-space-the-calendar-of-what-s-really-coming/adaylar/scene_026/aday_3.jpg",
+      "nasa_id": "PIA25329",
+      "title": "NASA's DART at the Didymos System",
+      "center": "JPL",
+      "date": "2022-09-22",
+      "description": "This illustration depicts NASA's Double Asteroid Redirection Test (DART) spacecraft prior to impact at the Didymos binary asteroid system. DART's target asteroid is the moonlet Dimorphos, which orbits the larger asteroid Didymos; the pair are not a threat to Earth. This asteroid system will be a tes",
+      "links": [
+        "https://images-assets.nasa.gov/image/PIA25329/PIA25329~medium.jpg",
+        "https://images-assets.nasa.gov/image/PIA25329/PIA25329~small.jpg",
+        "https://images-assets.nasa.gov/image/PIA25329/PIA25329~thumb.jpg",
+        "https://images-assets.nasa.gov/image/PIA25329/PIA25329~large.jpg",
+        "https://images-assets.nasa.gov/image/PIA25329/PIA25329~orig.jpg"
+      ],
+      "media": "photo",
+      "source": "nasa"
+    }
+  ]
+}

@@ -1,0 +1,86 @@
+{
+  "scene_id": 11,
+  "media": "video",
+  "scene_duration_s": 5.0,
+  "narration": "It can change. May slip: earliest possible, or barely pinned down.",
+  "visual_brief": "Two spinning Jupiter globes; MAY SLIP stamp lands and a date cursor slides to the right.",
+  "purpose": "cutaway",
+  "nasa_query": "Jupiter rotation Hubble",
+  "candidates": [
+    {
+      "index": 0,
+      "file": "bolumler/2026-12-30-2027-in-space-the-calendar-of-what-s-really-coming/adaylar/scene_011/aday_0.jpg",
+      "nasa_id": "GSFC_20171208_Archive_e000537",
+      "title": "Hubble’s Planetary Portrait Captures New Changes in Jupiter’s Great Red Spot",
+      "center": "GSFC",
+      "date": "2017-12-08",
+      "description": "New imagery from the Hubble Space Telescope is revealing details never before seen on Jupiter. Hubble’s new Jupiter maps were used to create this Ultra HD animation. These new maps and spinning globes of Jupiter were made from observations performed with NASA’s Hubble Space Telescope. They are the f",
+      "links": [
+        "https://images-assets.nasa.gov/image/GSFC_20171208_Archive_e000537/GSFC_20171208_Archive_e000537~medium.jpg",
+        "https://images-assets.nasa.gov/image/GSFC_20171208_Archive_e000537/GSFC_20171208_Archive_e000537~small.jpg",
+        "https://images-assets.nasa.gov/image/GSFC_20171208_Archive_e000537/GSFC_20171208_Archive_e000537~thumb.jpg",
+        "https://images-assets.nasa.gov/image/GSFC_20171208_Archive_e000537/GSFC_20171208_Archive_e000537~orig.jpg"
+      ],
+      "media": "photo",
+      "source": "nasa"
+    },
+    {
+      "index": 1,
+      "file": "bolumler/2026-12-30-2027-in-space-the-calendar-of-what-s-really-coming/adaylar/scene_011/aday_1.jpg",
+      "nasa_id": "GSFC_20171208_Archive_e000536",
+      "title": "Hubble’s Planetary Portrait Captures New Changes in Jupiter’s Great Red Spot",
+      "center": "GSFC",
+      "date": "2017-12-08",
+      "description": "New imagery from the Hubble Space Telescope is revealing details never before seen on Jupiter. Hubble’s new Jupiter maps were used to create this Ultra HD animation. These new maps and spinning globes of Jupiter were made from observations performed with NASA’s Hubble Space Telescope. They are the f",
+      "links": [
+        "https://images-assets.nasa.gov/image/GSFC_20171208_Archive_e000536/GSFC_20171208_Archive_e000536~small.jpg",
+        "https://images-assets.nasa.gov/image/GSFC_20171208_Archive_e000536/GSFC_20171208_Archive_e000536~thumb.jpg",
+        "https://images-assets.nasa.gov/image/GSFC_20171208_Archive_e000536/GSFC_20171208_Archive_e000536~orig.jpg"
+      ],
+      "media": "photo",
+      "source": "nasa"
+    },
+    {
+      "index": 2,
+      "file": "bolumler/2026-12-30-2027-in-space-the-calendar-of-what-s-really-coming/adaylar/scene_011/aday_2.jpg",
+      "nasa_id": "Hubble_Jupiter_maps_compared_H264_1920x1080.mp4",
+      "title": "Hubble Jupiter maps (full frame, bright)",
+      "center": "NASA",
+      "date": "",
+      "description": "",
+      "links": [],
+      "video_url": "https://assets.science.nasa.gov/content/dam/science/cds/svs/a010000/a012000/a012021/Hubble_Jupiter_maps_compared_H264_1920x1080.mp4",
+      "media": "video",
+      "source": "hand-added",
+      "duration_s": 6.0,
+      "width": 1920,
+      "height": 1080,
+      "start_s": 0.0,
+      "credit_line": "NASA's Goddard Space Flight Center",
+      "page": "https://science.nasa.gov/svs/hubble-maps-jupiter-in-4k-ultra-hd/",
+      "label": null,
+      "license": "public domain (NASA)"
+    },
+    {
+      "index": 3,
+      "file": "bolumler/2026-12-30-2027-in-space-the-calendar-of-what-s-really-coming/adaylar/scene_011/aday_3.jpg",
+      "nasa_id": "Jupiter01-H264_1920x1080.mp4",
+      "title": "Hubble spinning Jupiter globe",
+      "center": "NASA",
+      "date": "",
+      "description": "",
+      "links": [],
+      "video_url": "https://assets.science.nasa.gov/content/dam/science/cds/svs/a010000/a012000/a012021/Jupiter01-H264_1920x1080.mp4",
+      "media": "video",
+      "source": "hand-added",
+      "duration_s": 24.0,
+      "width": 1920,
+      "height": 1080,
+      "start_s": 0.0,
+      "credit_line": "NASA's Goddard Space Flight Center",
+      "page": "https://science.nasa.gov/svs/hubble-maps-jupiter-in-4k-ultra-hd/",
+      "label": null,
+      "license": "public domain (NASA)"
+    }
+  ]
+}

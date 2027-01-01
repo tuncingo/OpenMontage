@@ -1,0 +1,155 @@
+{
+  "scene_id": 10,
+  "media": "video",
+  "scene_duration_s": 7.0,
+  "narration": "Target: an agency or company has named a time, even just a season or a year.",
+  "visual_brief": "Artemis II liftoff (real), large label from frame 0, TARGET stamp lands.",
+  "purpose": "explain",
+  "nasa_query": "Artemis II launch",
+  "candidates": [
+    {
+      "index": 0,
+      "file": "bolumler/2026-12-30-2027-in-space-the-calendar-of-what-s-really-coming/adaylar/scene_010/aday_0.jpg",
+      "nasa_id": "KSC ART II Cause Way Launch low angle",
+      "title": "Artemis II launch Causeway Slow-motion ",
+      "center": "MSFC",
+      "date": "2026-04-01",
+      "description": "Four astronauts aboard NASA’s Orion spacecraft atop the SLS (Space Launch System) rocket launch on the agency’s Artemis II test flight, Wednesday, April 1 from Launch Complex 39B at NASA’s Kennedy Space Center in Florida. Artemis II lifted off at 6:35 p.m. ET. Artemis II is the first crewed mission ",
+      "links": [
+        "https://images-assets.nasa.gov/video/KSC ART II Cause Way Launch low angle/KSC ART II Cause Way Launch low angle~large.jpg",
+        "https://images-assets.nasa.gov/video/KSC ART II Cause Way Launch low angle/KSC ART II Cause Way Launch low angle~medium.jpg",
+        "https://images-assets.nasa.gov/video/KSC ART II Cause Way Launch low angle/KSC ART II Cause Way Launch low angle~small.jpg",
+        "https://images-assets.nasa.gov/video/KSC ART II Cause Way Launch low angle/KSC ART II Cause Way Launch low angle~thumb.jpg"
+      ],
+      "media": "video",
+      "source": "nasa-video",
+      "mp4": [
+        "http://images-assets.nasa.gov/video/KSC ART II Cause Way Launch low angle/KSC ART II Cause Way Launch low angle~large.mp4",
+        "http://images-assets.nasa.gov/video/KSC ART II Cause Way Launch low angle/KSC ART II Cause Way Launch low angle~medium.mp4",
+        "http://images-assets.nasa.gov/video/KSC ART II Cause Way Launch low angle/KSC ART II Cause Way Launch low angle~mobile.mp4",
+        "http://images-assets.nasa.gov/video/KSC ART II Cause Way Launch low angle/KSC ART II Cause Way Launch low angle~small.mp4",
+        "http://images-assets.nasa.gov/video/KSC ART II Cause Way Launch low angle/KSC ART II Cause Way Launch low angle~preview.mp4",
+        "http://images-assets.nasa.gov/video/KSC ART II Cause Way Launch low angle/KSC ART II Cause Way Launch low angle~orig.mp4",
+        "http://images-assets.nasa.gov/video/KSC ART II Cause Way Launch low angle/KSC ART II Cause Way Launch low angle~orig.mp4"
+      ],
+      "duration_s": 527.2,
+      "width": 3840,
+      "height": 2160
+    },
+    {
+      "index": 1,
+      "file": "bolumler/2026-12-30-2027-in-space-the-calendar-of-what-s-really-coming/adaylar/scene_010/aday_1.jpg",
+      "nasa_id": "Around the Moon for All Humanity Artemis II (Official Launch Trailer)",
+      "title": "Around the Moon for All Humanity: Artemis II (Official Launch Trailer)",
+      "center": "HQ",
+      "date": "2026-03-31",
+      "description": "Artemis II will launch four astronauts on a mission around the Moon no earlier than April 1, 2026. The approximately ten-day mission begins with a launch on the SLS (Space Launch System) rocket from NASA's Kennedy Space Center, embarks on a lunar flyby, and ends with a splashdown in the Pacific Ocea",
+      "links": [
+        "https://images-assets.nasa.gov/video/Around the Moon for All Humanity Artemis II (Official Launch Trailer)/Around the Moon for All Humanity Artemis II (Official Launch Trailer)~large.jpg",
+        "https://images-assets.nasa.gov/video/Around the Moon for All Humanity Artemis II (Official Launch Trailer)/Around the Moon for All Humanity Artemis II (Official Launch Trailer)~medium.jpg",
+        "https://images-assets.nasa.gov/video/Around the Moon for All Humanity Artemis II (Official Launch Trailer)/Around the Moon for All Humanity Artemis II (Official Launch Trailer)~small.jpg",
+        "https://images-assets.nasa.gov/video/Around the Moon for All Humanity Artemis II (Official Launch Trailer)/Around the Moon for All Humanity Artemis II (Official Launch Trailer)~thumb.jpg"
+      ],
+      "media": "video",
+      "source": "nasa-video",
+      "mp4": [
+        "http://images-assets.nasa.gov/video/Around the Moon for All Humanity Artemis II (Official Launch Trailer)/Around the Moon for All Humanity Artemis II (Official Launch Trailer)~large.mp4",
+        "http://images-assets.nasa.gov/video/Around the Moon for All Humanity Artemis II (Official Launch Trailer)/Around the Moon for All Humanity Artemis II (Official Launch Trailer)~medium.mp4",
+        "http://images-assets.nasa.gov/video/Around the Moon for All Humanity Artemis II (Official Launch Trailer)/Around the Moon for All Humanity Artemis II (Official Launch Trailer)~mobile.mp4",
+        "http://images-assets.nasa.gov/video/Around the Moon for All Humanity Artemis II (Official Launch Trailer)/Around the Moon for All Humanity Artemis II (Official Launch Trailer)~small.mp4",
+        "http://images-assets.nasa.gov/video/Around the Moon for All Humanity Artemis II (Official Launch Trailer)/Around the Moon for All Humanity Artemis II (Official Launch Trailer)~preview.mp4",
+        "http://images-assets.nasa.gov/video/Around the Moon for All Humanity Artemis II (Official Launch Trailer)/Around the Moon for All Humanity Artemis II (Official Launch Trailer)~orig.mp4",
+        "http://images-assets.nasa.gov/video/Around the Moon for All Humanity Artemis II (Official Launch Trailer)/Around the Moon for All Humanity Artemis II (Official Launch Trailer)~orig.mp4"
+      ],
+      "duration_s": 75.4,
+      "width": 3840,
+      "height": 2160
+    },
+    {
+      "index": 2,
+      "file": "bolumler/2026-12-30-2027-in-space-the-calendar-of-what-s-really-coming/adaylar/scene_010/aday_2.jpg",
+      "nasa_id": "KSC ART II Cause Way Launch high angle",
+      "title": "Artemis II launch Causeway Slow-motion alt wide",
+      "center": "MSFC",
+      "date": "2026-04-01",
+      "description": "Four astronauts aboard NASA’s Orion spacecraft atop the SLS (Space Launch System) rocket launch on the agency’s Artemis II test flight, Wednesday, April 1 from Launch Complex 39B at NASA’s Kennedy Space Center in Florida. Artemis II lifted off at 6:35 p.m. ET. Artemis II is the first crewed mission ",
+      "links": [
+        "https://images-assets.nasa.gov/video/KSC ART II Cause Way Launch high angle/KSC ART II Cause Way Launch high angle~large.jpg",
+        "https://images-assets.nasa.gov/video/KSC ART II Cause Way Launch high angle/KSC ART II Cause Way Launch high angle~medium.jpg",
+        "https://images-assets.nasa.gov/video/KSC ART II Cause Way Launch high angle/KSC ART II Cause Way Launch high angle~small.jpg",
+        "https://images-assets.nasa.gov/video/KSC ART II Cause Way Launch high angle/KSC ART II Cause Way Launch high angle~thumb.jpg"
+      ],
+      "media": "video",
+      "source": "nasa-video",
+      "mp4": [
+        "http://images-assets.nasa.gov/video/KSC ART II Cause Way Launch high angle/KSC ART II Cause Way Launch high angle~large.mp4",
+        "http://images-assets.nasa.gov/video/KSC ART II Cause Way Launch high angle/KSC ART II Cause Way Launch high angle~medium.mp4",
+        "http://images-assets.nasa.gov/video/KSC ART II Cause Way Launch high angle/KSC ART II Cause Way Launch high angle~mobile.mp4",
+        "http://images-assets.nasa.gov/video/KSC ART II Cause Way Launch high angle/KSC ART II Cause Way Launch high angle~small.mp4",
+        "http://images-assets.nasa.gov/video/KSC ART II Cause Way Launch high angle/KSC ART II Cause Way Launch high angle~preview.mp4",
+        "http://images-assets.nasa.gov/video/KSC ART II Cause Way Launch high angle/KSC ART II Cause Way Launch high angle~orig.mp4",
+        "http://images-assets.nasa.gov/video/KSC ART II Cause Way Launch high angle/KSC ART II Cause Way Launch high angle~orig.mp4"
+      ],
+      "duration_s": 574.1,
+      "width": 3840,
+      "height": 2160
+    },
+    {
+      "index": 3,
+      "file": "bolumler/2026-12-30-2027-in-space-the-calendar-of-what-s-really-coming/adaylar/scene_010/aday_3.jpg",
+      "nasa_id": "SLS_MAF_20260401_ArtemisIILaunch_08",
+      "title": "Artemis II launch ",
+      "center": "MAF",
+      "date": "2026-04-01",
+      "description": "Four astronauts aboard NASA’s Orion spacecraft atop the SLS (Space Launch System) rocket launch on the agency’s Artemis II test flight, Wednesday, April 1 from Launch Complex 39B at NASA’s Kennedy Space Center in Florida. Artemis II lifted off at 6:35 p.m. ET. Artemis II is the first crewed mission ",
+      "links": [
+        "https://images-assets.nasa.gov/image/SLS_MAF_20260401_ArtemisIILaunch_08/SLS_MAF_20260401_ArtemisIILaunch_08~large.jpg",
+        "https://images-assets.nasa.gov/image/SLS_MAF_20260401_ArtemisIILaunch_08/SLS_MAF_20260401_ArtemisIILaunch_08~medium.jpg",
+        "https://images-assets.nasa.gov/image/SLS_MAF_20260401_ArtemisIILaunch_08/SLS_MAF_20260401_ArtemisIILaunch_08~small.jpg",
+        "https://images-assets.nasa.gov/image/SLS_MAF_20260401_ArtemisIILaunch_08/SLS_MAF_20260401_ArtemisIILaunch_08~thumb.jpg",
+        "https://images-assets.nasa.gov/image/SLS_MAF_20260401_ArtemisIILaunch_08/SLS_MAF_20260401_ArtemisIILaunch_08~orig.JPG"
+      ],
+      "media": "photo",
+      "source": "nasa"
+    },
+    {
+      "index": 4,
+      "file": "bolumler/2026-12-30-2027-in-space-the-calendar-of-what-s-really-coming/adaylar/scene_010/aday_4.jpg",
+      "nasa_id": "SLS_MAF_20260401_ArtemisIILaunch_01",
+      "title": "Artemis II launch ",
+      "center": "MSFC",
+      "date": "2026-04-01",
+      "description": "Four astronauts aboard NASA’s Orion spacecraft atop the SLS (Space Launch System) rocket launch on the agency’s Artemis II test flight, Wednesday, April 1 from Launch Complex 39B at NASA’s Kennedy Space Center in Florida. Artemis II lifted off at 6:35 p.m. ET. Artemis II is the first crewed mission ",
+      "links": [
+        "https://images-assets.nasa.gov/image/SLS_MAF_20260401_ArtemisIILaunch_01/SLS_MAF_20260401_ArtemisIILaunch_01~large.jpg",
+        "https://images-assets.nasa.gov/image/SLS_MAF_20260401_ArtemisIILaunch_01/SLS_MAF_20260401_ArtemisIILaunch_01~medium.jpg",
+        "https://images-assets.nasa.gov/image/SLS_MAF_20260401_ArtemisIILaunch_01/SLS_MAF_20260401_ArtemisIILaunch_01~small.jpg",
+        "https://images-assets.nasa.gov/image/SLS_MAF_20260401_ArtemisIILaunch_01/SLS_MAF_20260401_ArtemisIILaunch_01~thumb.jpg",
+        "https://images-assets.nasa.gov/image/SLS_MAF_20260401_ArtemisIILaunch_01/SLS_MAF_20260401_ArtemisIILaunch_01~orig.JPG"
+      ],
+      "media": "photo",
+      "source": "nasa"
+    },
+    {
+      "index": 5,
+      "file": "bolumler/2026-12-30-2027-in-space-the-calendar-of-what-s-really-coming/adaylar/scene_010/aday_5.jpg",
+      "nasa_id": "KSC-ART-II-Causeway-low-40s",
+      "title": "Artemis II launch, causeway slow motion (starts at liftoff)",
+      "center": "NASA",
+      "date": "",
+      "description": "",
+      "links": [],
+      "video_url": "https://images-assets.nasa.gov/video/KSC%20ART%20II%20Cause%20Way%20Launch%20low%20angle/KSC%20ART%20II%20Cause%20Way%20Launch%20low%20angle~large.mp4",
+      "media": "video",
+      "source": "hand-added",
+      "duration_s": 527.2,
+      "width": 1920,
+      "height": 1080,
+      "start_s": 40.0,
+      "credit_line": "NASA",
+      "page": "https://images.nasa.gov/details/KSC%20ART%20II%20Cause%20Way%20Launch%20low%20angle",
+      "label": null,
+      "license": "public domain (NASA)"
+    }
+  ]
+}

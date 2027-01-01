@@ -1,0 +1,127 @@
+{
+  "scene_id": 54,
+  "media": "video",
+  "scene_duration_s": 5.5,
+  "narration": "It is a miss, and the date is fixed. How big is it?",
+  "visual_brief": "[SET: Earth-Moon-asteroid] Step 3: the asteroid's path continues safely away from Earth; camera then swings in on the rock.",
+  "purpose": "explain",
+  "nasa_query": "asteroid close up",
+  "candidates": [
+    {
+      "index": 0,
+      "file": "bolumler/2026-12-30-2027-in-space-the-calendar-of-what-s-really-coming/adaylar/scene_054/aday_0.jpg",
+      "nasa_id": "JPL-20220411-PSYCHEf-0001 Psyche Media Day Reel",
+      "title": "NASA Psyche Media Day Video Clips",
+      "center": "JPL",
+      "date": "2022-04-11",
+      "description": "B-roll and soundbites for media and public use. As NASA’s Psyche mission undergoes final preparations for the journey to its launch site, members of the media got an up-close look at the first spacecraft to visit a metal-rich asteroid in the clean room at the agency's Jet Propulsion Laboratory on Ap",
+      "links": [
+        "https://images-assets.nasa.gov/video/JPL-20220411-PSYCHEf-0001 Psyche Media Day Reel/JPL-20220411-PSYCHEf-0001 Psyche Media Day Reel~large.jpg",
+        "https://images-assets.nasa.gov/video/JPL-20220411-PSYCHEf-0001 Psyche Media Day Reel/JPL-20220411-PSYCHEf-0001 Psyche Media Day Reel~medium.jpg",
+        "https://images-assets.nasa.gov/video/JPL-20220411-PSYCHEf-0001 Psyche Media Day Reel/JPL-20220411-PSYCHEf-0001 Psyche Media Day Reel~small.jpg",
+        "https://images-assets.nasa.gov/video/JPL-20220411-PSYCHEf-0001 Psyche Media Day Reel/JPL-20220411-PSYCHEf-0001 Psyche Media Day Reel~thumb.jpg"
+      ],
+      "media": "video",
+      "source": "nasa-video",
+      "mp4": [
+        "http://images-assets.nasa.gov/video/JPL-20220411-PSYCHEf-0001 Psyche Media Day Reel/JPL-20220411-PSYCHEf-0001 Psyche Media Day Reel~large.mp4",
+        "http://images-assets.nasa.gov/video/JPL-20220411-PSYCHEf-0001 Psyche Media Day Reel/JPL-20220411-PSYCHEf-0001 Psyche Media Day Reel~medium.mp4",
+        "http://images-assets.nasa.gov/video/JPL-20220411-PSYCHEf-0001 Psyche Media Day Reel/JPL-20220411-PSYCHEf-0001 Psyche Media Day Reel~mobile.mp4",
+        "http://images-assets.nasa.gov/video/JPL-20220411-PSYCHEf-0001 Psyche Media Day Reel/JPL-20220411-PSYCHEf-0001 Psyche Media Day Reel~small.mp4",
+        "http://images-assets.nasa.gov/video/JPL-20220411-PSYCHEf-0001 Psyche Media Day Reel/JPL-20220411-PSYCHEf-0001 Psyche Media Day Reel~preview.mp4",
+        "http://images-assets.nasa.gov/video/JPL-20220411-PSYCHEf-0001 Psyche Media Day Reel/JPL-20220411-PSYCHEf-0001 Psyche Media Day Reel~orig.mp4"
+      ],
+      "duration_s": 242.1,
+      "width": 3840,
+      "height": 2160
+    },
+    {
+      "index": 1,
+      "file": "bolumler/2026-12-30-2027-in-space-the-calendar-of-what-s-really-coming/adaylar/scene_054/aday_1.jpg",
+      "nasa_id": "Launching America On a Commercial Spacecraft on This Week @NASA – June 5, 2020",
+      "title": "Launching America On a Commercial Spacecraft on This Week @NASA – June 5, 2020",
+      "center": "HQ",
+      "date": "2020-06-05",
+      "description": "Launching America on a commercial spacecraft, a NASA astronaut is headed back to the space station, and new close-up imagery of asteroid Bennu … a few of the stories to tell you about – This Week at NASA!",
+      "links": [
+        "https://images-assets.nasa.gov/video/Launching America On a Commercial Spacecraft on This Week @NASA – June 5, 2020/Launching America On a Commercial Spacecraft on This Week @NASA – June 5, 2020~large.jpg",
+        "https://images-assets.nasa.gov/video/Launching America On a Commercial Spacecraft on This Week @NASA – June 5, 2020/Launching America On a Commercial Spacecraft on This Week @NASA – June 5, 2020~medium.jpg",
+        "https://images-assets.nasa.gov/video/Launching America On a Commercial Spacecraft on This Week @NASA – June 5, 2020/Launching America On a Commercial Spacecraft on This Week @NASA – June 5, 2020~small.jpg",
+        "https://images-assets.nasa.gov/video/Launching America On a Commercial Spacecraft on This Week @NASA – June 5, 2020/Launching America On a Commercial Spacecraft on This Week @NASA – June 5, 2020~thumb.jpg"
+      ],
+      "media": "video",
+      "source": "nasa-video",
+      "mp4": [
+        "http://images-assets.nasa.gov/video/Launching America On a Commercial Spacecraft on This Week @NASA – June 5, 2020/Launching America On a Commercial Spacecraft on This Week @NASA – June 5, 2020~large.mp4",
+        "http://images-assets.nasa.gov/video/Launching America On a Commercial Spacecraft on This Week @NASA – June 5, 2020/Launching America On a Commercial Spacecraft on This Week @NASA – June 5, 2020~medium.mp4",
+        "http://images-assets.nasa.gov/video/Launching America On a Commercial Spacecraft on This Week @NASA – June 5, 2020/Launching America On a Commercial Spacecraft on This Week @NASA – June 5, 2020~mobile.mp4",
+        "http://images-assets.nasa.gov/video/Launching America On a Commercial Spacecraft on This Week @NASA – June 5, 2020/Launching America On a Commercial Spacecraft on This Week @NASA – June 5, 2020~small.mp4",
+        "http://images-assets.nasa.gov/video/Launching America On a Commercial Spacecraft on This Week @NASA – June 5, 2020/Launching America On a Commercial Spacecraft on This Week @NASA – June 5, 2020~preview.mp4",
+        "http://images-assets.nasa.gov/video/Launching America On a Commercial Spacecraft on This Week @NASA – June 5, 2020/Launching America On a Commercial Spacecraft on This Week @NASA – June 5, 2020~orig.mp4"
+      ],
+      "duration_s": 243.4,
+      "width": 1920,
+      "height": 1080
+    },
+    {
+      "index": 2,
+      "file": "bolumler/2026-12-30-2027-in-space-the-calendar-of-what-s-really-coming/adaylar/scene_054/aday_2.jpg",
+      "nasa_id": "JPL-20230929-PSYCHEf-0004-Hype",
+      "title": "NASA’s Psyche Mission to a Metal-Rich Asteroid (Teaser Trailer)",
+      "center": "JPL",
+      "date": "2023-09-29",
+      "description": "There are millions of asteroids in our solar system, so why is NASA going to the asteroid Psyche? Scientists hypothesize that this particular asteroid, which orbits the Sun between Mars and Jupiter, could be part of the metal-rich interior of a planetesimal, a building block of the rocky planets in ",
+      "links": [
+        "https://images-assets.nasa.gov/video/JPL-20230929-PSYCHEf-0004-Hype/JPL-20230929-PSYCHEf-0004-Hype~large.jpg",
+        "https://images-assets.nasa.gov/video/JPL-20230929-PSYCHEf-0004-Hype/JPL-20230929-PSYCHEf-0004-Hype~medium.jpg",
+        "https://images-assets.nasa.gov/video/JPL-20230929-PSYCHEf-0004-Hype/JPL-20230929-PSYCHEf-0004-Hype~small.jpg",
+        "https://images-assets.nasa.gov/video/JPL-20230929-PSYCHEf-0004-Hype/JPL-20230929-PSYCHEf-0004-Hype~thumb.jpg"
+      ],
+      "media": "video",
+      "source": "nasa-video",
+      "mp4": [
+        "http://images-assets.nasa.gov/video/JPL-20230929-PSYCHEf-0004-Hype/JPL-20230929-PSYCHEf-0004-Hype~large.mp4",
+        "http://images-assets.nasa.gov/video/JPL-20230929-PSYCHEf-0004-Hype/JPL-20230929-PSYCHEf-0004-Hype~medium.mp4",
+        "http://images-assets.nasa.gov/video/JPL-20230929-PSYCHEf-0004-Hype/JPL-20230929-PSYCHEf-0004-Hype~mobile.mp4",
+        "http://images-assets.nasa.gov/video/JPL-20230929-PSYCHEf-0004-Hype/JPL-20230929-PSYCHEf-0004-Hype~small.mp4",
+        "http://images-assets.nasa.gov/video/JPL-20230929-PSYCHEf-0004-Hype/JPL-20230929-PSYCHEf-0004-Hype~preview.mp4",
+        "http://images-assets.nasa.gov/video/JPL-20230929-PSYCHEf-0004-Hype/JPL-20230929-PSYCHEf-0004-Hype~orig.mp4"
+      ],
+      "duration_s": 45.0,
+      "width": 3840,
+      "height": 2160
+    },
+    {
+      "index": 3,
+      "file": "bolumler/2026-12-30-2027-in-space-the-calendar-of-what-s-really-coming/adaylar/scene_054/aday_3.jpg",
+      "nasa_id": "PIA14736",
+      "title": "Portrait of Two Asteroids in Different Light",
+      "center": "JPL",
+      "date": "2011-09-29",
+      "description": "This frame from an animation illustrates the benefits of observing asteroids in infrared light. It begins by showing two artistic interpretations of asteroids up close.",
+      "links": [
+        "https://images-assets.nasa.gov/image/PIA14736/PIA14736~small.jpg",
+        "https://images-assets.nasa.gov/image/PIA14736/PIA14736~thumb.jpg",
+        "https://images-assets.nasa.gov/image/PIA14736/PIA14736~orig.jpg"
+      ],
+      "media": "photo",
+      "source": "nasa"
+    },
+    {
+      "index": 4,
+      "file": "bolumler/2026-12-30-2027-in-space-the-calendar-of-what-s-really-coming/adaylar/scene_054/aday_4.jpg",
+      "nasa_id": "PIA15457",
+      "title": "Calpurnia and Minucia Craters",
+      "center": "JPL",
+      "date": "2012-03-14",
+      "description": "This image from NASA Dawn spacecraft shows a close up image of two of the craters that make up the three Snowman craters on asteroid Vesta.",
+      "links": [
+        "https://images-assets.nasa.gov/image/PIA15457/PIA15457~small.jpg",
+        "https://images-assets.nasa.gov/image/PIA15457/PIA15457~thumb.jpg",
+        "https://images-assets.nasa.gov/image/PIA15457/PIA15457~orig.jpg"
+      ],
+      "media": "photo",
+      "source": "nasa"
+    }
+  ]
+}

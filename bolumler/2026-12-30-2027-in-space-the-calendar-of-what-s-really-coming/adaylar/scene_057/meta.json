@@ -1,0 +1,102 @@
+{
+  "scene_id": 57,
+  "media": "photo",
+  "scene_duration_s": 10.0,
+  "narration": "Can you see it? Not with your eyes alone. But the European Space Agency has called it an easy target for binoculars.",
+  "visual_brief": "Bright real Milky Way / star field seen from orbit; a binocular circle slides in and finds a small marked point (illustrative marker, no real sky position).",
+  "purpose": "explain",
+  "nasa_query": "Milky Way space station",
+  "candidates": [
+    {
+      "index": 0,
+      "file": "bolumler/2026-12-30-2027-in-space-the-calendar-of-what-s-really-coming/adaylar/scene_057/aday_0.jpg",
+      "nasa_id": "iss071e256593",
+      "title": "The Milky Way appears behind the SpaceX Dragon Endeavour",
+      "center": "JSC",
+      "date": "2024-07-01",
+      "description": "iss071e256593 (July 1, 2024) --- The Milky Way appears in the vastness of space behind the dimly lit SpaceX Dragon Endeavour spacecraft docked to the Harmony module's space-facing port on the International Space Station.",
+      "links": [
+        "https://images-assets.nasa.gov/image/iss071e256593/iss071e256593~medium.jpg",
+        "https://images-assets.nasa.gov/image/iss071e256593/iss071e256593~small.jpg",
+        "https://images-assets.nasa.gov/image/iss071e256593/iss071e256593~thumb.jpg",
+        "https://images-assets.nasa.gov/image/iss071e256593/iss071e256593~large.jpg",
+        "https://images-assets.nasa.gov/image/iss071e256593/iss071e256593~orig.jpg"
+      ],
+      "media": "photo",
+      "source": "nasa"
+    },
+    {
+      "index": 1,
+      "file": "bolumler/2026-12-30-2027-in-space-the-calendar-of-what-s-really-coming/adaylar/scene_057/aday_1.jpg",
+      "nasa_id": "PIA26718",
+      "title": "Goldstone’s DSS-15 Antenna and the Milky Way",
+      "center": "JPL",
+      "date": "2026-01-27",
+      "description": "Deep Space Station 15 (DSS-15), one of the 112-foot (34-meter) antennas at the Goldstone Deep Space Communications Complex near Barstow, California, looks skyward, with the stars of the Milky Way overhead, in September 2025. Goldstone is part of NASA’s Deep Space Network (DSN), which operates three ",
+      "links": [
+        "https://images-assets.nasa.gov/image/PIA26718/PIA26718~large.jpg",
+        "https://images-assets.nasa.gov/image/PIA26718/PIA26718~medium.jpg",
+        "https://images-assets.nasa.gov/image/PIA26718/PIA26718~small.jpg",
+        "https://images-assets.nasa.gov/image/PIA26718/PIA26718~thumb.jpg",
+        "https://images-assets.nasa.gov/image/PIA26718/PIA26718~orig.png"
+      ],
+      "media": "photo",
+      "source": "nasa"
+    },
+    {
+      "index": 2,
+      "file": "bolumler/2026-12-30-2027-in-space-the-calendar-of-what-s-really-coming/adaylar/scene_057/aday_2.jpg",
+      "nasa_id": "iss071e523798",
+      "title": "iss071e523798",
+      "center": "JSC",
+      "date": "2024-08-07",
+      "description": "iss071e523798 (Aug. 7, 2024) --- The Milky Way is pictured from the International Space Station near the top of this long-duration photograph with a camera programmed for high sensitivity.",
+      "links": [
+        "https://images-assets.nasa.gov/image/iss071e523798/iss071e523798~medium.jpg",
+        "https://images-assets.nasa.gov/image/iss071e523798/iss071e523798~small.jpg",
+        "https://images-assets.nasa.gov/image/iss071e523798/iss071e523798~thumb.jpg",
+        "https://images-assets.nasa.gov/image/iss071e523798/iss071e523798~large.jpg",
+        "https://images-assets.nasa.gov/image/iss071e523798/iss071e523798~orig.jpg"
+      ],
+      "media": "photo",
+      "source": "nasa"
+    },
+    {
+      "index": 3,
+      "file": "bolumler/2026-12-30-2027-in-space-the-calendar-of-what-s-really-coming/adaylar/scene_057/aday_3.jpg",
+      "nasa_id": "iss071e264174",
+      "title": "The Milky Way appears behind the SpaceX Dragon Endeavour",
+      "center": "JSC",
+      "date": "2024-06-29",
+      "description": "iss071e264174 (June 29, 2024) --- The Milky Way appears in the vastness of space behind the SpaceX Dragon crew spacecraft docked to the Harmony module's space-facing port on the International Space Station. NASA astronaut and Expedition 71 Flight Engineer Matt Dominick can be seen peering out of the",
+      "links": [
+        "https://images-assets.nasa.gov/image/iss071e264174/iss071e264174~medium.jpg",
+        "https://images-assets.nasa.gov/image/iss071e264174/iss071e264174~small.jpg",
+        "https://images-assets.nasa.gov/image/iss071e264174/iss071e264174~thumb.jpg",
+        "https://images-assets.nasa.gov/image/iss071e264174/iss071e264174~large.jpg",
+        "https://images-assets.nasa.gov/image/iss071e264174/iss071e264174~orig.jpg"
+      ],
+      "media": "photo",
+      "source": "nasa"
+    },
+    {
+      "index": 4,
+      "file": "bolumler/2026-12-30-2027-in-space-the-calendar-of-what-s-really-coming/adaylar/scene_057/aday_4.jpg",
+      "nasa_id": "iss063e058409",
+      "title": "Milky Way above Earth horizon, from the space station",
+      "center": "NASA",
+      "date": "",
+      "description": "",
+      "links": [
+        "https://images-assets.nasa.gov/image/iss063e058409/iss063e058409~orig.jpg"
+      ],
+      "full_url": "https://images-assets.nasa.gov/image/iss063e058409/iss063e058409~orig.jpg",
+      "media": "photo",
+      "source": "science.nasa.gov (hand-added)",
+      "credit_line": "NASA/JSC",
+      "page": "https://images.nasa.gov/details/iss063e058409",
+      "label": null,
+      "license": "public domain (NASA)"
+    }
+  ]
+}

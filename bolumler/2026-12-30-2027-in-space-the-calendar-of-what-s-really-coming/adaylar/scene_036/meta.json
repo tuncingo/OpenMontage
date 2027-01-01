@@ -1,0 +1,148 @@
+{
+  "scene_id": 36,
+  "media": "video",
+  "scene_duration_s": 7.5,
+  "narration": "Another update is due by mid-January. That mission carries instruments. The next schedule carries four people.",
+  "visual_brief": "Mercury crossing the bright Sun (SDO, 2016); at 4 s zoom out and whip towards the next chapter.",
+  "purpose": "transition",
+  "nasa_query": "Mercury transit SDO",
+  "candidates": [
+    {
+      "index": 0,
+      "file": "bolumler/2026-12-30-2027-in-space-the-calendar-of-what-s-really-coming/adaylar/scene_036/aday_0.jpg",
+      "nasa_id": "GSFC_20160601_Mercury_m12268_Transit",
+      "title": "2016 Mercury Transit",
+      "center": "GSFC",
+      "date": "2016-06-01",
+      "description": "Around 13 times per century, Mercury passes between Earth and the sun in a rare astronomical event known as a planetary transit. Mercury orbits in a plane that is tilted from Earth’s orbit, moving above or below our line of sight to the sun. The 2016 Mercury transit occurred on May 9th, between abou",
+      "links": [
+        "https://images-assets.nasa.gov/video/GSFC_20160601_Mercury_m12268_Transit/GSFC_20160601_Mercury_m12268_Transit~large.jpg",
+        "https://images-assets.nasa.gov/video/GSFC_20160601_Mercury_m12268_Transit/GSFC_20160601_Mercury_m12268_Transit~medium.jpg",
+        "https://images-assets.nasa.gov/video/GSFC_20160601_Mercury_m12268_Transit/GSFC_20160601_Mercury_m12268_Transit~small.jpg",
+        "https://images-assets.nasa.gov/video/GSFC_20160601_Mercury_m12268_Transit/GSFC_20160601_Mercury_m12268_Transit~thumb.jpg"
+      ],
+      "media": "video",
+      "source": "nasa-video",
+      "mp4": [
+        "http://images-assets.nasa.gov/video/GSFC_20160601_Mercury_m12268_Transit/GSFC_20160601_Mercury_m12268_Transit~large.mp4",
+        "http://images-assets.nasa.gov/video/GSFC_20160601_Mercury_m12268_Transit/GSFC_20160601_Mercury_m12268_Transit~medium.mp4",
+        "http://images-assets.nasa.gov/video/GSFC_20160601_Mercury_m12268_Transit/GSFC_20160601_Mercury_m12268_Transit~mobile.mp4",
+        "http://images-assets.nasa.gov/video/GSFC_20160601_Mercury_m12268_Transit/GSFC_20160601_Mercury_m12268_Transit~small.mp4",
+        "http://images-assets.nasa.gov/video/GSFC_20160601_Mercury_m12268_Transit/GSFC_20160601_Mercury_m12268_Transit~preview.mp4",
+        "http://images-assets.nasa.gov/video/GSFC_20160601_Mercury_m12268_Transit/GSFC_20160601_Mercury_m12268_Transit~orig.mp4"
+      ],
+      "duration_s": 84.7,
+      "width": 1920,
+      "height": 1080
+    },
+    {
+      "index": 1,
+      "file": "bolumler/2026-12-30-2027-in-space-the-calendar-of-what-s-really-coming/adaylar/scene_036/aday_1.jpg",
+      "nasa_id": "GSFC_20160509_Mercury_m12235_Transit2016",
+      "title": "2016 Mercury Transit Timelapse",
+      "center": "GSFC",
+      "date": "2016-05-09",
+      "description": "Around 13 times per century, Mercury passes between Earth and the sun in a rare astronomical event known as a planetary transit. Mercury orbits in a plane that is tilted from Earth’s orbit, moving above or below our line of sight to the sun. The 2016 Mercury transit occurred on May 9th, between abou",
+      "links": [
+        "https://images-assets.nasa.gov/video/GSFC_20160509_Mercury_m12235_Transit2016/GSFC_20160509_Mercury_m12235_Transit2016~large.jpg",
+        "https://images-assets.nasa.gov/video/GSFC_20160509_Mercury_m12235_Transit2016/GSFC_20160509_Mercury_m12235_Transit2016~medium.jpg",
+        "https://images-assets.nasa.gov/video/GSFC_20160509_Mercury_m12235_Transit2016/GSFC_20160509_Mercury_m12235_Transit2016~small.jpg",
+        "https://images-assets.nasa.gov/video/GSFC_20160509_Mercury_m12235_Transit2016/GSFC_20160509_Mercury_m12235_Transit2016~thumb.jpg"
+      ],
+      "media": "video",
+      "source": "nasa-video",
+      "mp4": [
+        "http://images-assets.nasa.gov/video/GSFC_20160509_Mercury_m12235_Transit2016/GSFC_20160509_Mercury_m12235_Transit2016~large.mp4",
+        "http://images-assets.nasa.gov/video/GSFC_20160509_Mercury_m12235_Transit2016/GSFC_20160509_Mercury_m12235_Transit2016~medium.mp4",
+        "http://images-assets.nasa.gov/video/GSFC_20160509_Mercury_m12235_Transit2016/GSFC_20160509_Mercury_m12235_Transit2016~mobile.mp4",
+        "http://images-assets.nasa.gov/video/GSFC_20160509_Mercury_m12235_Transit2016/GSFC_20160509_Mercury_m12235_Transit2016~small.mp4",
+        "http://images-assets.nasa.gov/video/GSFC_20160509_Mercury_m12235_Transit2016/GSFC_20160509_Mercury_m12235_Transit2016~preview.mp4",
+        "http://images-assets.nasa.gov/video/GSFC_20160509_Mercury_m12235_Transit2016/GSFC_20160509_Mercury_m12235_Transit2016~orig.mp4"
+      ],
+      "duration_s": 124.6,
+      "width": 1920,
+      "height": 1080
+    },
+    {
+      "index": 2,
+      "file": "bolumler/2026-12-30-2027-in-space-the-calendar-of-what-s-really-coming/adaylar/scene_036/aday_2.jpg",
+      "nasa_id": "GSFC_20160601_Mercury_m12268_Transit_4K",
+      "title": "2016 Mercury Transit in 4K",
+      "center": "GSFC",
+      "date": "2016-06-01",
+      "description": "Around 13 times per century, Mercury passes between Earth and the sun in a rare astronomical event known as a planetary transit. Mercury orbits in a plane that is tilted from Earth’s orbit, moving above or below our line of sight to the sun. The 2016 Mercury transit occurred on May 9th, between abou",
+      "links": [
+        "https://images-assets.nasa.gov/video/GSFC_20160601_Mercury_m12268_Transit_4K/GSFC_20160601_Mercury_m12268_Transit_4K~large.jpg",
+        "https://images-assets.nasa.gov/video/GSFC_20160601_Mercury_m12268_Transit_4K/GSFC_20160601_Mercury_m12268_Transit_4K~medium.jpg",
+        "https://images-assets.nasa.gov/video/GSFC_20160601_Mercury_m12268_Transit_4K/GSFC_20160601_Mercury_m12268_Transit_4K~small.jpg",
+        "https://images-assets.nasa.gov/video/GSFC_20160601_Mercury_m12268_Transit_4K/GSFC_20160601_Mercury_m12268_Transit_4K~thumb.jpg"
+      ],
+      "media": "video",
+      "source": "nasa-video",
+      "mp4": [
+        "http://images-assets.nasa.gov/video/GSFC_20160601_Mercury_m12268_Transit_4K/GSFC_20160601_Mercury_m12268_Transit_4K~large.mp4",
+        "http://images-assets.nasa.gov/video/GSFC_20160601_Mercury_m12268_Transit_4K/GSFC_20160601_Mercury_m12268_Transit_4K~medium.mp4",
+        "http://images-assets.nasa.gov/video/GSFC_20160601_Mercury_m12268_Transit_4K/GSFC_20160601_Mercury_m12268_Transit_4K~mobile.mp4",
+        "http://images-assets.nasa.gov/video/GSFC_20160601_Mercury_m12268_Transit_4K/GSFC_20160601_Mercury_m12268_Transit_4K~small.mp4",
+        "http://images-assets.nasa.gov/video/GSFC_20160601_Mercury_m12268_Transit_4K/GSFC_20160601_Mercury_m12268_Transit_4K~preview.mp4",
+        "http://images-assets.nasa.gov/video/GSFC_20160601_Mercury_m12268_Transit_4K/GSFC_20160601_Mercury_m12268_Transit_4K~orig.mp4"
+      ],
+      "duration_s": 84.7,
+      "width": 3840,
+      "height": 2160
+    },
+    {
+      "index": 3,
+      "file": "bolumler/2026-12-30-2027-in-space-the-calendar-of-what-s-really-coming/adaylar/scene_036/aday_3.jpg",
+      "nasa_id": "GSFC_20171208_Archive_e000345",
+      "title": "NASA's SDO Captures Mercury Transit Time-lapses SDO Captures Mercury Transit Time-lapse",
+      "center": "GSFC",
+      "date": "2017-12-08",
+      "description": "Less than once per decade, Mercury passes between the Earth and the sun in a rare astronomical event known as a planetary transit. The 2016 Mercury transit occurred on May 9th, between roughly 7:12 a.m. and 2:42 p.m. EDT. The images in this video are from NASA’s Solar Dynamics Observatory Music: Enc",
+      "links": [
+        "https://images-assets.nasa.gov/image/GSFC_20171208_Archive_e000345/GSFC_20171208_Archive_e000345~small.jpg",
+        "https://images-assets.nasa.gov/image/GSFC_20171208_Archive_e000345/GSFC_20171208_Archive_e000345~thumb.jpg",
+        "https://images-assets.nasa.gov/image/GSFC_20171208_Archive_e000345/GSFC_20171208_Archive_e000345~orig.jpg"
+      ],
+      "media": "photo",
+      "source": "nasa"
+    },
+    {
+      "index": 4,
+      "file": "bolumler/2026-12-30-2027-in-space-the-calendar-of-what-s-really-coming/adaylar/scene_036/aday_4.jpg",
+      "nasa_id": "GSFC_20171208_Archive_e000343",
+      "title": "Mercury Transit (Composite Image)",
+      "center": "GSFC",
+      "date": "2017-12-08",
+      "description": "On May 9, 2016, Mercury passed directly between the sun and Earth. This event – which happens about 13 times each century – is called a transit. NASA’s Solar Dynamics Observatory, or SDO, studies the sun 24/7 and captured the entire seven-and-a-half-hour event. This composite image of Mercury’s jour",
+      "links": [
+        "https://images-assets.nasa.gov/image/GSFC_20171208_Archive_e000343/GSFC_20171208_Archive_e000343~small.jpg",
+        "https://images-assets.nasa.gov/image/GSFC_20171208_Archive_e000343/GSFC_20171208_Archive_e000343~thumb.jpg",
+        "https://images-assets.nasa.gov/image/GSFC_20171208_Archive_e000343/GSFC_20171208_Archive_e000343~orig.jpg"
+      ],
+      "media": "photo",
+      "source": "nasa"
+    },
+    {
+      "index": 5,
+      "file": "bolumler/2026-12-30-2027-in-space-the-calendar-of-what-s-really-coming/adaylar/scene_036/aday_5.jpg",
+      "nasa_id": "Mercury-transit-2016-16s",
+      "title": "2016 Mercury transit, SDO visible light",
+      "center": "NASA",
+      "date": "",
+      "description": "",
+      "links": [],
+      "video_url": "https://images-assets.nasa.gov/video/GSFC_20160509_Mercury_m12235_Transit2016/GSFC_20160509_Mercury_m12235_Transit2016~large.mp4",
+      "media": "video",
+      "source": "hand-added",
+      "duration_s": 124.6,
+      "width": 1920,
+      "height": 1080,
+      "start_s": 16.0,
+      "credit_line": "NASA's Goddard Space Flight Center/SDO",
+      "page": "https://images.nasa.gov/details/GSFC_20160509_Mercury_m12235_Transit2016",
+      "label": null,
+      "license": "public domain (NASA)"
+    }
+  ]
+}

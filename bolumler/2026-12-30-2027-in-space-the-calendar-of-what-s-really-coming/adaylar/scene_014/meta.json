@@ -1,0 +1,44 @@
+{
+  "scene_id": 14,
+  "media": "video",
+  "scene_duration_s": 4.0,
+  "narration": "toward the center of our galaxy every twelve minutes.",
+  "visual_brief": "[SET: solar-top] A clock ring counts 12 minutes around a field; planet dots appear in the star field.",
+  "purpose": "explain",
+  "nasa_query": "galactic bulge stars",
+  "candidates": [
+    {
+      "index": 0,
+      "file": "bolumler/2026-12-30-2027-in-space-the-calendar-of-what-s-really-coming/adaylar/scene_014/aday_0.jpg",
+      "nasa_id": "PIA04203",
+      "title": "Entire Sky",
+      "center": "JPL",
+      "date": "1999-12-01",
+      "description": "Aitoff projection of the three-color composite JHKs source count map of the entire sky, based on 95,851,173 stars with Ks 13.5. What appears most prominently are the Galactic plane and the Galactic bulge. ",
+      "links": [
+        "https://images-assets.nasa.gov/image/PIA04203/PIA04203~medium.jpg",
+        "https://images-assets.nasa.gov/image/PIA04203/PIA04203~small.jpg",
+        "https://images-assets.nasa.gov/image/PIA04203/PIA04203~thumb.jpg",
+        "https://images-assets.nasa.gov/image/PIA04203/PIA04203~orig.jpg"
+      ],
+      "media": "photo",
+      "source": "nasa"
+    },
+    {
+      "index": 1,
+      "file": "bolumler/2026-12-30-2027-in-space-the-calendar-of-what-s-really-coming/adaylar/scene_014/aday_1.jpg",
+      "nasa_id": "hubble-sees-galaxy-hiding-in-the-night-sky_26774948406_o",
+      "title": "Hiding in the night sky",
+      "center": "GSFC",
+      "date": "2016-04-04",
+      "description": " This striking NASA/ESA Hubble Space Telescope image captures the galaxy UGC 477, located just over 110 million light-years away in the constellation of Pisces (The Fish). UGC 477 is a low surface brightness (LSB) galaxy. First proposed in 1976 by Mike Disney, the existence of LSB galaxies was confi",
+      "links": [
+        "https://images-assets.nasa.gov/image/hubble-sees-galaxy-hiding-in-the-night-sky_26774948406_o/hubble-sees-galaxy-hiding-in-the-night-sky_26774948406_o~small.jpg",
+        "https://images-assets.nasa.gov/image/hubble-sees-galaxy-hiding-in-the-night-sky_26774948406_o/hubble-sees-galaxy-hiding-in-the-night-sky_26774948406_o~thumb.jpg",
+        "https://images-assets.nasa.gov/image/hubble-sees-galaxy-hiding-in-the-night-sky_26774948406_o/hubble-sees-galaxy-hiding-in-the-night-sky_26774948406_o~orig.jpg"
+      ],
+      "media": "photo",
+      "source": "nasa"
+    }
+  ]
+}

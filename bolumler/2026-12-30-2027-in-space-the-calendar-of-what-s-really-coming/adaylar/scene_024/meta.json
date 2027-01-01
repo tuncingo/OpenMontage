@@ -1,0 +1,83 @@
+{
+  "scene_id": 24,
+  "media": "photo",
+  "scene_duration_s": 9.0,
+  "narration": "In the eastern United States, the Moon rises with it already under way. Far western viewers will likely miss it.",
+  "visual_brief": "Real bright moonrise over a US skyline or landmark; overlay marker EAST, then at 5 s WEST.",
+  "purpose": "explain",
+  "nasa_query": "moonrise",
+  "candidates": [
+    {
+      "index": 0,
+      "file": "bolumler/2026-12-30-2027-in-space-the-calendar-of-what-s-really-coming/adaylar/scene_024/aday_0.jpg",
+      "nasa_id": "NHQ202105250001",
+      "title": "Moonrise",
+      "center": "HQ",
+      "date": "2021-05-25",
+      "description": "Moonrise, Tuesday, May 25, 2021, as seen from under the Woodrow Wilson Memorial Bridge in Alexandria, Virginia. Photo Credit: (NASA/Bill Ingalls)",
+      "links": [
+        "https://images-assets.nasa.gov/image/NHQ202105250001/NHQ202105250001~medium.jpg",
+        "https://images-assets.nasa.gov/image/NHQ202105250001/NHQ202105250001~small.jpg",
+        "https://images-assets.nasa.gov/image/NHQ202105250001/NHQ202105250001~thumb.jpg",
+        "https://images-assets.nasa.gov/image/NHQ202105250001/NHQ202105250001~large.jpg",
+        "https://images-assets.nasa.gov/image/NHQ202105250001/NHQ202105250001~orig.jpg"
+      ],
+      "media": "photo",
+      "source": "nasa"
+    },
+    {
+      "index": 1,
+      "file": "bolumler/2026-12-30-2027-in-space-the-calendar-of-what-s-really-coming/adaylar/scene_024/aday_1.jpg",
+      "nasa_id": "NHQ201907160022",
+      "title": "Moonrise on the 50th Anniversary of the Apollo 11 Launc",
+      "center": "HQ",
+      "date": "2019-07-16",
+      "description": "The Moon rises as a Metrorail car crosses the Potomac river in Washington 50 years to the day after astronauts Neil Armstrong, Michael Collins, and Buzz Aldrin launched on Apollo 11, the first mission to land astronauts on the Moon, Tuesday, July 16, 2019. Photo Credit: (NASA/Bill Ingalls)",
+      "links": [
+        "https://images-assets.nasa.gov/image/NHQ201907160022/NHQ201907160022~medium.jpg",
+        "https://images-assets.nasa.gov/image/NHQ201907160022/NHQ201907160022~small.jpg",
+        "https://images-assets.nasa.gov/image/NHQ201907160022/NHQ201907160022~thumb.jpg",
+        "https://images-assets.nasa.gov/image/NHQ201907160022/NHQ201907160022~large.jpg",
+        "https://images-assets.nasa.gov/image/NHQ201907160022/NHQ201907160022~orig.tif"
+      ],
+      "media": "photo",
+      "source": "nasa"
+    },
+    {
+      "index": 2,
+      "file": "bolumler/2026-12-30-2027-in-space-the-calendar-of-what-s-really-coming/adaylar/scene_024/aday_2.jpg",
+      "nasa_id": "NHQ202105250002",
+      "title": "Moonrise",
+      "center": "HQ",
+      "date": "2021-05-25",
+      "description": "A nearly full moon rises over National Harbor in Fort Washington, Maryland, Tuesday, May 25, 2021, as seen from Alexandria, Virginia. Photo Credit: (NASA/Bill Ingalls)",
+      "links": [
+        "https://images-assets.nasa.gov/image/NHQ202105250002/NHQ202105250002~medium.jpg",
+        "https://images-assets.nasa.gov/image/NHQ202105250002/NHQ202105250002~small.jpg",
+        "https://images-assets.nasa.gov/image/NHQ202105250002/NHQ202105250002~thumb.jpg",
+        "https://images-assets.nasa.gov/image/NHQ202105250002/NHQ202105250002~large.jpg",
+        "https://images-assets.nasa.gov/image/NHQ202105250002/NHQ202105250002~orig.jpg"
+      ],
+      "media": "photo",
+      "source": "nasa"
+    },
+    {
+      "index": 3,
+      "file": "bolumler/2026-12-30-2027-in-space-the-calendar-of-what-s-really-coming/adaylar/scene_024/aday_3.jpg",
+      "nasa_id": "iss034e054873",
+      "title": "Lunar Observations taken by Expedition 34 crewmember",
+      "center": "JSC",
+      "date": "2013-02-24",
+      "description": "Lunar observation taken during moonrise by Expedition 34 crewmember.",
+      "links": [
+        "https://images-assets.nasa.gov/image/iss034e054873/iss034e054873~medium.jpg",
+        "https://images-assets.nasa.gov/image/iss034e054873/iss034e054873~small.jpg",
+        "https://images-assets.nasa.gov/image/iss034e054873/iss034e054873~thumb.jpg",
+        "https://images-assets.nasa.gov/image/iss034e054873/iss034e054873~large.jpg",
+        "https://images-assets.nasa.gov/image/iss034e054873/iss034e054873~orig.jpg"
+      ],
+      "media": "photo",
+      "source": "nasa"
+    }
+  ]
+}

@@ -1,0 +1,151 @@
+{
+  "scene_id": 48,
+  "media": "video",
+  "scene_duration_s": 6.5,
+  "narration": "If you do travel, check the weather odds first, because clouds do not read calendars.",
+  "visual_brief": "Real clouds drifting over Earth seen from orbit.",
+  "purpose": "cutaway",
+  "nasa_query": "clouds from space station",
+  "candidates": [
+    {
+      "index": 0,
+      "file": "bolumler/2026-12-30-2027-in-space-the-calendar-of-what-s-really-coming/adaylar/scene_048/aday_0.jpg",
+      "nasa_id": "GSFC_20150226_CATS_m11787_Install",
+      "title": "CATS Up and Running on the Space Station",
+      "center": "GSFC",
+      "date": "2015-02-26",
+      "description": "On January 22, 2015, the Cloud-Aerosol Transport System was installed on the International Space Station. This procedure involved the first ever hand-off between the two robotic arms on the ISS, with the first arm removing the instrument from the SpaceX Dragon capsule that ferried it to the station,",
+      "links": [
+        "https://images-assets.nasa.gov/video/GSFC_20150226_CATS_m11787_Install/GSFC_20150226_CATS_m11787_Install~large.jpg",
+        "https://images-assets.nasa.gov/video/GSFC_20150226_CATS_m11787_Install/GSFC_20150226_CATS_m11787_Install~medium.jpg",
+        "https://images-assets.nasa.gov/video/GSFC_20150226_CATS_m11787_Install/GSFC_20150226_CATS_m11787_Install~small.jpg",
+        "https://images-assets.nasa.gov/video/GSFC_20150226_CATS_m11787_Install/GSFC_20150226_CATS_m11787_Install~thumb.jpg"
+      ],
+      "media": "video",
+      "source": "nasa-video",
+      "mp4": [
+        "http://images-assets.nasa.gov/video/GSFC_20150226_CATS_m11787_Install/GSFC_20150226_CATS_m11787_Install~medium.mp4",
+        "http://images-assets.nasa.gov/video/GSFC_20150226_CATS_m11787_Install/GSFC_20150226_CATS_m11787_Install~mobile.mp4",
+        "http://images-assets.nasa.gov/video/GSFC_20150226_CATS_m11787_Install/GSFC_20150226_CATS_m11787_Install~small.mp4",
+        "http://images-assets.nasa.gov/video/GSFC_20150226_CATS_m11787_Install/GSFC_20150226_CATS_m11787_Install~preview.mp4",
+        "http://images-assets.nasa.gov/video/GSFC_20150226_CATS_m11787_Install/GSFC_20150226_CATS_m11787_Install~orig.mp4"
+      ],
+      "duration_s": 105.0,
+      "width": 1280,
+      "height": 720
+    },
+    {
+      "index": 1,
+      "file": "bolumler/2026-12-30-2027-in-space-the-calendar-of-what-s-really-coming/adaylar/scene_048/aday_1.jpg",
+      "nasa_id": "JPL-20220429-EMITf-0001-EMIT Mission Overview",
+      "title": "What Is NASA’s Earth Surface Mineral Dust Source Investigation (EMIT)? (Mission Overview)",
+      "center": "JPL",
+      "date": "2022-04-29",
+      "description": "Soon to be operating from the International Space Station, NASA’s Earth Surface Mineral Dust Source Investigation (EMIT) mission will comprehensively measure the mineral composition of Earth’s mineral dust source regions to help scientists understand how dust particles carried by wind heat or cool o",
+      "links": [
+        "https://images-assets.nasa.gov/video/JPL-20220429-EMITf-0001-EMIT Mission Overview/JPL-20220429-EMITf-0001-EMIT Mission Overview~large.jpg",
+        "https://images-assets.nasa.gov/video/JPL-20220429-EMITf-0001-EMIT Mission Overview/JPL-20220429-EMITf-0001-EMIT Mission Overview~medium.jpg",
+        "https://images-assets.nasa.gov/video/JPL-20220429-EMITf-0001-EMIT Mission Overview/JPL-20220429-EMITf-0001-EMIT Mission Overview~small.jpg",
+        "https://images-assets.nasa.gov/video/JPL-20220429-EMITf-0001-EMIT Mission Overview/JPL-20220429-EMITf-0001-EMIT Mission Overview~thumb.jpg"
+      ],
+      "media": "video",
+      "source": "nasa-video",
+      "mp4": [
+        "http://images-assets.nasa.gov/video/JPL-20220429-EMITf-0001-EMIT Mission Overview/JPL-20220429-EMITf-0001-EMIT Mission Overview~large.mp4",
+        "http://images-assets.nasa.gov/video/JPL-20220429-EMITf-0001-EMIT Mission Overview/JPL-20220429-EMITf-0001-EMIT Mission Overview~medium.mp4",
+        "http://images-assets.nasa.gov/video/JPL-20220429-EMITf-0001-EMIT Mission Overview/JPL-20220429-EMITf-0001-EMIT Mission Overview~mobile.mp4",
+        "http://images-assets.nasa.gov/video/JPL-20220429-EMITf-0001-EMIT Mission Overview/JPL-20220429-EMITf-0001-EMIT Mission Overview~small.mp4",
+        "http://images-assets.nasa.gov/video/JPL-20220429-EMITf-0001-EMIT Mission Overview/JPL-20220429-EMITf-0001-EMIT Mission Overview~preview.mp4",
+        "http://images-assets.nasa.gov/video/JPL-20220429-EMITf-0001-EMIT Mission Overview/JPL-20220429-EMITf-0001-EMIT Mission Overview~orig.mp4"
+      ],
+      "duration_s": 179.0,
+      "width": 3840,
+      "height": 2160
+    },
+    {
+      "index": 2,
+      "file": "bolumler/2026-12-30-2027-in-space-the-calendar-of-what-s-really-coming/adaylar/scene_048/aday_2.jpg",
+      "nasa_id": "KSC-20231204-MH-CSH01-0001-PACE_Processing-M2981",
+      "title": "PACE Processing",
+      "center": "KSC",
+      "date": "2023-12-04",
+      "description": "Technicians work to process the NASA’s Plankton, Aerosol, Cloud, ocean Ecosystem (PACE) observatory on a spacecraft dolly in a high bay at the Astrotech Space Operations Facility near the agency’s Kennedy Space Center in Florida on Monday, Dec. 4, 2023. PACE will extend and improve upon NASA’s 20-pl",
+      "links": [
+        "https://images-assets.nasa.gov/video/KSC-20231204-MH-CSH01-0001-PACE_Processing-M2981/KSC-20231204-MH-CSH01-0001-PACE_Processing-M2981~large.jpg",
+        "https://images-assets.nasa.gov/video/KSC-20231204-MH-CSH01-0001-PACE_Processing-M2981/KSC-20231204-MH-CSH01-0001-PACE_Processing-M2981~medium.jpg",
+        "https://images-assets.nasa.gov/video/KSC-20231204-MH-CSH01-0001-PACE_Processing-M2981/KSC-20231204-MH-CSH01-0001-PACE_Processing-M2981~small.jpg",
+        "https://images-assets.nasa.gov/video/KSC-20231204-MH-CSH01-0001-PACE_Processing-M2981/KSC-20231204-MH-CSH01-0001-PACE_Processing-M2981~thumb.jpg"
+      ],
+      "media": "video",
+      "source": "nasa-video",
+      "mp4": [
+        "http://images-assets.nasa.gov/video/KSC-20231204-MH-CSH01-0001-PACE_Processing-M2981/KSC-20231204-MH-CSH01-0001-PACE_Processing-M2981~large.mp4",
+        "http://images-assets.nasa.gov/video/KSC-20231204-MH-CSH01-0001-PACE_Processing-M2981/KSC-20231204-MH-CSH01-0001-PACE_Processing-M2981~medium.mp4",
+        "http://images-assets.nasa.gov/video/KSC-20231204-MH-CSH01-0001-PACE_Processing-M2981/KSC-20231204-MH-CSH01-0001-PACE_Processing-M2981~mobile.mp4",
+        "http://images-assets.nasa.gov/video/KSC-20231204-MH-CSH01-0001-PACE_Processing-M2981/KSC-20231204-MH-CSH01-0001-PACE_Processing-M2981~small.mp4",
+        "http://images-assets.nasa.gov/video/KSC-20231204-MH-CSH01-0001-PACE_Processing-M2981/KSC-20231204-MH-CSH01-0001-PACE_Processing-M2981~preview.mp4",
+        "http://images-assets.nasa.gov/video/KSC-20231204-MH-CSH01-0001-PACE_Processing-M2981/KSC-20231204-MH-CSH01-0001-PACE_Processing-M2981~orig.mp4"
+      ],
+      "duration_s": 97.2,
+      "width": 3840,
+      "height": 2160
+    },
+    {
+      "index": 3,
+      "file": "bolumler/2026-12-30-2027-in-space-the-calendar-of-what-s-really-coming/adaylar/scene_048/aday_3.jpg",
+      "nasa_id": "sl4-137-3566",
+      "title": "Clouds near New Zealand photographed from Skylab space station",
+      "center": "JSC",
+      "date": "1973-12-12",
+      "description": "SL4-137-3566 (12 Dec. 1973) --- A group of clouds near New Zealand, as photographed from the Skylab space station in Earth orbit by one of the Skylab 4 crew members. The camera used was a hand-held 70mm Hasselblad with SO-368 medium speed Ektachrome. This picture shows vividly how low sun angles enh",
+      "links": [
+        "https://images-assets.nasa.gov/image/sl4-137-3566/sl4-137-3566~medium.jpg",
+        "https://images-assets.nasa.gov/image/sl4-137-3566/sl4-137-3566~small.jpg",
+        "https://images-assets.nasa.gov/image/sl4-137-3566/sl4-137-3566~thumb.jpg",
+        "https://images-assets.nasa.gov/image/sl4-137-3566/sl4-137-3566~large.jpg",
+        "https://images-assets.nasa.gov/image/sl4-137-3566/sl4-137-3566~orig.jpg"
+      ],
+      "media": "photo",
+      "source": "nasa"
+    },
+    {
+      "index": 4,
+      "file": "bolumler/2026-12-30-2027-in-space-the-calendar-of-what-s-really-coming/adaylar/scene_048/aday_4.jpg",
+      "nasa_id": "iss072e487315",
+      "title": "An orbital sunrise above Namibia in Africa",
+      "center": "JSC",
+      "date": "2025-01-16",
+      "description": "An orbital sunrise illuminates the cloud tops in this photograph from the International Space Station as it soared 262 miles above Namibia near the Atlantic coast.",
+      "links": [
+        "https://images-assets.nasa.gov/image/iss072e487315/iss072e487315~medium.jpg",
+        "https://images-assets.nasa.gov/image/iss072e487315/iss072e487315~small.jpg",
+        "https://images-assets.nasa.gov/image/iss072e487315/iss072e487315~thumb.jpg",
+        "https://images-assets.nasa.gov/image/iss072e487315/iss072e487315~large.jpg",
+        "https://images-assets.nasa.gov/image/iss072e487315/iss072e487315~orig.jpg"
+      ],
+      "media": "photo",
+      "source": "nasa"
+    },
+    {
+      "index": 5,
+      "file": "bolumler/2026-12-30-2027-in-space-the-calendar-of-what-s-really-coming/adaylar/scene_048/aday_5.jpg",
+      "nasa_id": "ISS-Exp65-4K-1348s",
+      "title": "Earth from Space in 4K, Expedition 65 (clouds over ocean)",
+      "center": "NASA",
+      "date": "",
+      "description": "",
+      "links": [],
+      "video_url": "https://images-assets.nasa.gov/video/jsc2022m000172_Earth_in_4K_Expedition_65_Edition/jsc2022m000172_Earth_in_4K_Expedition_65_Edition~large.mp4",
+      "media": "video",
+      "source": "hand-added",
+      "duration_s": 3000.3,
+      "width": 1920,
+      "height": 1012,
+      "start_s": 1348.0,
+      "credit_line": "NASA/JSC",
+      "page": "https://images.nasa.gov/details/jsc2022m000172_Earth_in_4K_Expedition_65_Edition",
+      "label": null,
+      "license": "public domain (NASA)"
+    }
+  ]
+}

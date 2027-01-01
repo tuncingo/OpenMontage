@@ -1,0 +1,123 @@
+{
+  "scene_id": 51,
+  "media": "video",
+  "scene_duration_s": 6.0,
+  "narration": "On August seventh, at about three oh nine in the morning Eastern time,",
+  "visual_brief": "[SET: Earth-Moon-asteroid] Clock and date lock at 3:09 a.m. EDT while the asteroid approaches in the background.",
+  "purpose": "evidence",
+  "nasa_query": "asteroid approach Earth",
+  "candidates": [
+    {
+      "index": 0,
+      "file": "bolumler/2026-12-30-2027-in-space-the-calendar-of-what-s-really-coming/adaylar/scene_051/aday_0.jpg",
+      "nasa_id": "GSFC_20130207_NEO_m11098_OSIRIS_REx",
+      "title": "OSIRIS-REx Targets Near-Earth Asteroid",
+      "center": "GSFC",
+      "date": "2013-02-07",
+      "description": "On February 15, 2013, a 45-meter asteroid called Duende (formerly 2012 DA14) passed within 28,000 kilometers of Earth - the closest approach on record for an object of this size. Although such Near-Earth Objects, or NEO's, cross our planet's orbit on a regular basis, only a handful are large enough ",
+      "links": [
+        "https://images-assets.nasa.gov/video/GSFC_20130207_NEO_m11098_OSIRIS_REx/GSFC_20130207_NEO_m11098_OSIRIS_REx~large.jpg",
+        "https://images-assets.nasa.gov/video/GSFC_20130207_NEO_m11098_OSIRIS_REx/GSFC_20130207_NEO_m11098_OSIRIS_REx~medium.jpg",
+        "https://images-assets.nasa.gov/video/GSFC_20130207_NEO_m11098_OSIRIS_REx/GSFC_20130207_NEO_m11098_OSIRIS_REx~small.jpg",
+        "https://images-assets.nasa.gov/video/GSFC_20130207_NEO_m11098_OSIRIS_REx/GSFC_20130207_NEO_m11098_OSIRIS_REx~thumb.jpg"
+      ],
+      "media": "video",
+      "source": "nasa-video",
+      "mp4": [
+        "http://images-assets.nasa.gov/video/GSFC_20130207_NEO_m11098_OSIRIS_REx/GSFC_20130207_NEO_m11098_OSIRIS_REx~medium.mp4",
+        "http://images-assets.nasa.gov/video/GSFC_20130207_NEO_m11098_OSIRIS_REx/GSFC_20130207_NEO_m11098_OSIRIS_REx~mobile.mp4",
+        "http://images-assets.nasa.gov/video/GSFC_20130207_NEO_m11098_OSIRIS_REx/GSFC_20130207_NEO_m11098_OSIRIS_REx~small.mp4",
+        "http://images-assets.nasa.gov/video/GSFC_20130207_NEO_m11098_OSIRIS_REx/GSFC_20130207_NEO_m11098_OSIRIS_REx~preview.mp4"
+      ],
+      "duration_s": 146.0,
+      "width": 1280,
+      "height": 720
+    },
+    {
+      "index": 1,
+      "file": "bolumler/2026-12-30-2027-in-space-the-calendar-of-what-s-really-coming/adaylar/scene_051/aday_1.jpg",
+      "nasa_id": "GSFC_20201020_M13741_OSIRIS_TaG",
+      "title": "OSIRIS-REx TaG Live Event",
+      "center": "GSFC",
+      "date": "2020-10-20",
+      "description": "OSIRIS-REx, which is about the size of a 15-passenger van, is currently orbiting the asteroid Bennu 200 million miles from Earth. Bennu contains material from the early solar system and may contain the molecular precursors to life and Earth’s oceans. The asteroid is about as tall as the Empire State",
+      "links": [
+        "https://images-assets.nasa.gov/video/GSFC_20201020_M13741_OSIRIS_TaG/GSFC_20201020_M13741_OSIRIS_TaG~large.jpg",
+        "https://images-assets.nasa.gov/video/GSFC_20201020_M13741_OSIRIS_TaG/GSFC_20201020_M13741_OSIRIS_TaG~medium.jpg",
+        "https://images-assets.nasa.gov/video/GSFC_20201020_M13741_OSIRIS_TaG/GSFC_20201020_M13741_OSIRIS_TaG~small.jpg",
+        "https://images-assets.nasa.gov/video/GSFC_20201020_M13741_OSIRIS_TaG/GSFC_20201020_M13741_OSIRIS_TaG~thumb.jpg"
+      ],
+      "media": "video",
+      "source": "nasa-video",
+      "mp4": [
+        "http://images-assets.nasa.gov/video/GSFC_20201020_M13741_OSIRIS_TaG/GSFC_20201020_M13741_OSIRIS_TaG~medium.mp4",
+        "http://images-assets.nasa.gov/video/GSFC_20201020_M13741_OSIRIS_TaG/GSFC_20201020_M13741_OSIRIS_TaG~mobile.mp4",
+        "http://images-assets.nasa.gov/video/GSFC_20201020_M13741_OSIRIS_TaG/GSFC_20201020_M13741_OSIRIS_TaG~small.mp4",
+        "http://images-assets.nasa.gov/video/GSFC_20201020_M13741_OSIRIS_TaG/GSFC_20201020_M13741_OSIRIS_TaG~preview.mp4",
+        "http://images-assets.nasa.gov/video/GSFC_20201020_M13741_OSIRIS_TaG/GSFC_20201020_M13741_OSIRIS_TaG~orig.mp4"
+      ],
+      "duration_s": 5339.0,
+      "width": 1280,
+      "height": 720
+    },
+    {
+      "index": 2,
+      "file": "bolumler/2026-12-30-2027-in-space-the-calendar-of-what-s-really-coming/adaylar/scene_051/aday_2.jpg",
+      "nasa_id": "GSFC_20181210_M12658_ORExArrives",
+      "title": "AGU OSIRIS REx Arrives at Bennu Briefing",
+      "center": "GSFC",
+      "date": "2018-12-10",
+      "description": "NASA’s OSIRIS-REx mission presented the science results gained during the spacecraft’s approach toward the asteroid Bennu at a press conference hosted during AGU’s Fall Meeting at 2 p.m. ET, Monday, Dec. 10. The Origins, Spectral Interpretation, Resource Identification, Security-Regolith Explorer (O",
+      "links": [
+        "https://images-assets.nasa.gov/video/GSFC_20181210_M12658_ORExArrives/GSFC_20181210_M12658_ORExArrives~large.jpg",
+        "https://images-assets.nasa.gov/video/GSFC_20181210_M12658_ORExArrives/GSFC_20181210_M12658_ORExArrives~medium.jpg",
+        "https://images-assets.nasa.gov/video/GSFC_20181210_M12658_ORExArrives/GSFC_20181210_M12658_ORExArrives~small.jpg",
+        "https://images-assets.nasa.gov/video/GSFC_20181210_M12658_ORExArrives/GSFC_20181210_M12658_ORExArrives~thumb.jpg"
+      ],
+      "media": "video",
+      "source": "nasa-video",
+      "mp4": [
+        "http://images-assets.nasa.gov/video/GSFC_20181210_M12658_ORExArrives/GSFC_20181210_M12658_ORExArrives~medium.mp4",
+        "http://images-assets.nasa.gov/video/GSFC_20181210_M12658_ORExArrives/GSFC_20181210_M12658_ORExArrives~mobile.mp4",
+        "http://images-assets.nasa.gov/video/GSFC_20181210_M12658_ORExArrives/GSFC_20181210_M12658_ORExArrives~small.mp4",
+        "http://images-assets.nasa.gov/video/GSFC_20181210_M12658_ORExArrives/GSFC_20181210_M12658_ORExArrives~preview.mp4",
+        "http://images-assets.nasa.gov/video/GSFC_20181210_M12658_ORExArrives/GSFC_20181210_M12658_ORExArrives~orig.mp4"
+      ],
+      "duration_s": 2820.0,
+      "width": 1280,
+      "height": 720
+    },
+    {
+      "index": 3,
+      "file": "bolumler/2026-12-30-2027-in-space-the-calendar-of-what-s-really-coming/adaylar/scene_051/aday_3.jpg",
+      "nasa_id": "PIA16736",
+      "title": "Gingin Observatory Spots Near-Earth Asteroid at Closest Approach",
+      "center": "JPL",
+      "date": "2013-02-15",
+      "description": "This frame from a movie shows the asteroid 2012 DA14 flying safely by Earth, as seen by the Gingin Observatory in Australia around the time of its closest approach, 11:24:42 a.m. PST 2:24:42 p. The animation is available in the Planetary Photojournal.",
+      "links": [
+        "https://images-assets.nasa.gov/image/PIA16736/PIA16736~small.jpg",
+        "https://images-assets.nasa.gov/image/PIA16736/PIA16736~thumb.jpg",
+        "https://images-assets.nasa.gov/image/PIA16736/PIA16736~orig.jpg"
+      ],
+      "media": "photo",
+      "source": "nasa"
+    },
+    {
+      "index": 4,
+      "file": "bolumler/2026-12-30-2027-in-space-the-calendar-of-what-s-really-coming/adaylar/scene_051/aday_4.jpg",
+      "nasa_id": "PIA23195",
+      "title": "Asteroid Apophis",
+      "center": "JPL",
+      "date": "2019-04-29",
+      "description": "This animation shows the distance between the Apophis asteroid and Earth at the time of the asteroid's closest approach. The blue dots are the many man-made satellites that orbit our planet, and the pink represents the International Space Station. Movie available at https://photojournal.jpl.nasa.gov",
+      "links": [
+        "https://images-assets.nasa.gov/image/PIA23195/PIA23195~small.jpg",
+        "https://images-assets.nasa.gov/image/PIA23195/PIA23195~thumb.jpg",
+        "https://images-assets.nasa.gov/image/PIA23195/PIA23195~orig.jpg"
+      ],
+      "media": "photo",
+      "source": "nasa"
+    }
+  ]
+}

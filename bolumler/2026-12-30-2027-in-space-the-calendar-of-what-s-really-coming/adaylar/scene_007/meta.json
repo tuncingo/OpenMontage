@@ -1,0 +1,133 @@
+{
+  "scene_id": 7,
+  "media": "video",
+  "scene_duration_s": 6.5,
+  "narration": "Four astronauts are due to stay close to home and practice docking in low Earth orbit.",
+  "visual_brief": "[SET: capsule-lander] Simple capsule in low orbit over a bright textured Earth; at 3.5 s cut closer as it docks with a generic lander. No company design.",
+  "purpose": "explain",
+  "nasa_query": "Orion low Earth orbit",
+  "candidates": [
+    {
+      "index": 0,
+      "file": "bolumler/2026-12-30-2027-in-space-the-calendar-of-what-s-really-coming/adaylar/scene_007/aday_0.jpg",
+      "nasa_id": "jsc2026m000056_Artemis_II_Trans_Lunar_Injection__AVAIL",
+      "title": "Artemis II Trans Lunar Injection",
+      "center": "JSC",
+      "date": "2026-04-03",
+      "description": "Artemis II Mission Specialist Christina Koch talks about the amazing maneuver that will propel the Orion spacecraft and its crew around low Earth orbit, towards the Moon, and home again. Known as TLI, or Trans Lunar Injection, this single event sets the path for the entire Artemis II mission. ",
+      "links": [
+        "https://images-assets.nasa.gov/video/jsc2026m000056_Artemis_II_Trans_Lunar_Injection__AVAIL/jsc2026m000056_Artemis_II_Trans_Lunar_Injection__AVAIL~large.jpg",
+        "https://images-assets.nasa.gov/video/jsc2026m000056_Artemis_II_Trans_Lunar_Injection__AVAIL/jsc2026m000056_Artemis_II_Trans_Lunar_Injection__AVAIL~medium.jpg",
+        "https://images-assets.nasa.gov/video/jsc2026m000056_Artemis_II_Trans_Lunar_Injection__AVAIL/jsc2026m000056_Artemis_II_Trans_Lunar_Injection__AVAIL~small.jpg",
+        "https://images-assets.nasa.gov/video/jsc2026m000056_Artemis_II_Trans_Lunar_Injection__AVAIL/jsc2026m000056_Artemis_II_Trans_Lunar_Injection__AVAIL~thumb.jpg"
+      ],
+      "media": "video",
+      "source": "nasa-video",
+      "mp4": [
+        "http://images-assets.nasa.gov/video/jsc2026m000056_Artemis_II_Trans_Lunar_Injection__AVAIL/jsc2026m000056_Artemis_II_Trans_Lunar_Injection__AVAIL~large.mp4",
+        "http://images-assets.nasa.gov/video/jsc2026m000056_Artemis_II_Trans_Lunar_Injection__AVAIL/jsc2026m000056_Artemis_II_Trans_Lunar_Injection__AVAIL~medium.mp4",
+        "http://images-assets.nasa.gov/video/jsc2026m000056_Artemis_II_Trans_Lunar_Injection__AVAIL/jsc2026m000056_Artemis_II_Trans_Lunar_Injection__AVAIL~mobile.mp4",
+        "http://images-assets.nasa.gov/video/jsc2026m000056_Artemis_II_Trans_Lunar_Injection__AVAIL/jsc2026m000056_Artemis_II_Trans_Lunar_Injection__AVAIL~small.mp4",
+        "http://images-assets.nasa.gov/video/jsc2026m000056_Artemis_II_Trans_Lunar_Injection__AVAIL/jsc2026m000056_Artemis_II_Trans_Lunar_Injection__AVAIL~preview.mp4",
+        "http://images-assets.nasa.gov/video/jsc2026m000056_Artemis_II_Trans_Lunar_Injection__AVAIL/jsc2026m000056_Artemis_II_Trans_Lunar_Injection__AVAIL~orig.mp4",
+        "http://images-assets.nasa.gov/video/jsc2026m000056_Artemis_II_Trans_Lunar_Injection__AVAIL/jsc2026m000056_Artemis_II_Trans_Lunar_Injection__AVAIL~orig.mp4"
+      ],
+      "duration_s": 72.5,
+      "width": 1920,
+      "height": 1080
+    },
+    {
+      "index": 1,
+      "file": "bolumler/2026-12-30-2027-in-space-the-calendar-of-what-s-really-coming/adaylar/scene_007/aday_1.jpg",
+      "nasa_id": "SLS-Built-to-Explore-020922_V5_0077",
+      "title": "SLS-Built-to-Explore-020922_V5_0077",
+      "center": "MSFC",
+      "date": "2022-02-09",
+      "description": "NASA’s Space Launch System (SLS) rocket will enable a new era of space exploration. With NASA’s Orion spacecraft, SLS will launch astronauts on missions to the Moon, Mars, and beyond. Artemis I, the first integrated flight SLS and an uncrewed Orion, is the first in a series of increasingly complex m",
+      "links": [
+        "https://images-assets.nasa.gov/video/SLS-Built-to-Explore-020922_V5_0077/SLS-Built-to-Explore-020922_V5_0077~large.jpg",
+        "https://images-assets.nasa.gov/video/SLS-Built-to-Explore-020922_V5_0077/SLS-Built-to-Explore-020922_V5_0077~medium.jpg",
+        "https://images-assets.nasa.gov/video/SLS-Built-to-Explore-020922_V5_0077/SLS-Built-to-Explore-020922_V5_0077~small.jpg",
+        "https://images-assets.nasa.gov/video/SLS-Built-to-Explore-020922_V5_0077/SLS-Built-to-Explore-020922_V5_0077~thumb.jpg"
+      ],
+      "media": "video",
+      "source": "nasa-video",
+      "mp4": [
+        "http://images-assets.nasa.gov/video/SLS-Built-to-Explore-020922_V5_0077/SLS-Built-to-Explore-020922_V5_0077~large.mp4",
+        "http://images-assets.nasa.gov/video/SLS-Built-to-Explore-020922_V5_0077/SLS-Built-to-Explore-020922_V5_0077~medium.mp4",
+        "http://images-assets.nasa.gov/video/SLS-Built-to-Explore-020922_V5_0077/SLS-Built-to-Explore-020922_V5_0077~mobile.mp4",
+        "http://images-assets.nasa.gov/video/SLS-Built-to-Explore-020922_V5_0077/SLS-Built-to-Explore-020922_V5_0077~small.mp4",
+        "http://images-assets.nasa.gov/video/SLS-Built-to-Explore-020922_V5_0077/SLS-Built-to-Explore-020922_V5_0077~preview.mp4",
+        "http://images-assets.nasa.gov/video/SLS-Built-to-Explore-020922_V5_0077/SLS-Built-to-Explore-020922_V5_0077~orig.mp4"
+      ],
+      "duration_s": 30.2,
+      "width": 1920,
+      "height": 1080
+    },
+    {
+      "index": 2,
+      "file": "bolumler/2026-12-30-2027-in-space-the-calendar-of-what-s-really-coming/adaylar/scene_007/aday_2.jpg",
+      "nasa_id": "KSC-202600829-RV-FMX01-Artemis_III_RS-25_Engine_Processing_Timelapse-WON_M21611",
+      "title": "Artemis III RS-25 Engine Processing Timelapse",
+      "center": "KSC",
+      "date": "2026-08-29",
+      "description": "Technicians install two of four RS-25 SLS (Space Launch System) rocket engines on the work stand for integration with the Artemis III core stage rocket on Saturday, Aug. 29, 2026, inside the Vehicle Assembly Building at NASA’s Kennedy Space Center in Florida. During Artemis III, the four RS-25 engin",
+      "links": [
+        "https://images-assets.nasa.gov/video/KSC-202600829-RV-FMX01-Artemis_III_RS-25_Engine_Processing_Timelapse-WON_M21611/KSC-202600829-RV-FMX01-Artemis_III_RS-25_Engine_Processing_Timelapse-WON_M21611~large.jpg",
+        "https://images-assets.nasa.gov/video/KSC-202600829-RV-FMX01-Artemis_III_RS-25_Engine_Processing_Timelapse-WON_M21611/KSC-202600829-RV-FMX01-Artemis_III_RS-25_Engine_Processing_Timelapse-WON_M21611~medium.jpg",
+        "https://images-assets.nasa.gov/video/KSC-202600829-RV-FMX01-Artemis_III_RS-25_Engine_Processing_Timelapse-WON_M21611/KSC-202600829-RV-FMX01-Artemis_III_RS-25_Engine_Processing_Timelapse-WON_M21611~small.jpg",
+        "https://images-assets.nasa.gov/video/KSC-202600829-RV-FMX01-Artemis_III_RS-25_Engine_Processing_Timelapse-WON_M21611/KSC-202600829-RV-FMX01-Artemis_III_RS-25_Engine_Processing_Timelapse-WON_M21611~thumb.jpg"
+      ],
+      "media": "video",
+      "source": "nasa-video",
+      "mp4": [
+        "http://images-assets.nasa.gov/video/KSC-202600829-RV-FMX01-Artemis_III_RS-25_Engine_Processing_Timelapse-WON_M21611/KSC-202600829-RV-FMX01-Artemis_III_RS-25_Engine_Processing_Timelapse-WON_M21611~large.mp4",
+        "http://images-assets.nasa.gov/video/KSC-202600829-RV-FMX01-Artemis_III_RS-25_Engine_Processing_Timelapse-WON_M21611/KSC-202600829-RV-FMX01-Artemis_III_RS-25_Engine_Processing_Timelapse-WON_M21611~medium.mp4",
+        "http://images-assets.nasa.gov/video/KSC-202600829-RV-FMX01-Artemis_III_RS-25_Engine_Processing_Timelapse-WON_M21611/KSC-202600829-RV-FMX01-Artemis_III_RS-25_Engine_Processing_Timelapse-WON_M21611~mobile.mp4",
+        "http://images-assets.nasa.gov/video/KSC-202600829-RV-FMX01-Artemis_III_RS-25_Engine_Processing_Timelapse-WON_M21611/KSC-202600829-RV-FMX01-Artemis_III_RS-25_Engine_Processing_Timelapse-WON_M21611~small.mp4",
+        "http://images-assets.nasa.gov/video/KSC-202600829-RV-FMX01-Artemis_III_RS-25_Engine_Processing_Timelapse-WON_M21611/KSC-202600829-RV-FMX01-Artemis_III_RS-25_Engine_Processing_Timelapse-WON_M21611~preview.mp4",
+        "http://images-assets.nasa.gov/video/KSC-202600829-RV-FMX01-Artemis_III_RS-25_Engine_Processing_Timelapse-WON_M21611/KSC-202600829-RV-FMX01-Artemis_III_RS-25_Engine_Processing_Timelapse-WON_M21611~orig.mp4",
+        "http://images-assets.nasa.gov/video/KSC-202600829-RV-FMX01-Artemis_III_RS-25_Engine_Processing_Timelapse-WON_M21611/KSC-202600829-RV-FMX01-Artemis_III_RS-25_Engine_Processing_Timelapse-WON_M21611~orig.mp4"
+      ],
+      "duration_s": 104.1,
+      "width": 3840,
+      "height": 2160
+    },
+    {
+      "index": 3,
+      "file": "bolumler/2026-12-30-2027-in-space-the-calendar-of-what-s-really-coming/adaylar/scene_007/aday_3.jpg",
+      "nasa_id": "MK2_EOR_ArtemisIII_Dock",
+      "title": "Artist’s Concept Depicts Blue Origin’s Blue Moon Mark 2 HLS Test Article for NASA’s Artemis III Mission",
+      "center": "MSFC",
+      "date": "2026-07-16",
+      "description": "This artist’s concept depicts Blue Origin’s Blue Moon Mark 2 human landing system test article in Earth orbit with NASA’s Orion spacecraft during rendezvous and docking operations as part of NASA’s upcoming Artemis III demonstration mission in low Earth orbit. NASA is working with two American compa",
+      "links": [
+        "https://images-assets.nasa.gov/image/MK2_EOR_ArtemisIII_Dock/MK2_EOR_ArtemisIII_Dock~large.jpg",
+        "https://images-assets.nasa.gov/image/MK2_EOR_ArtemisIII_Dock/MK2_EOR_ArtemisIII_Dock~medium.jpg",
+        "https://images-assets.nasa.gov/image/MK2_EOR_ArtemisIII_Dock/MK2_EOR_ArtemisIII_Dock~small.jpg",
+        "https://images-assets.nasa.gov/image/MK2_EOR_ArtemisIII_Dock/MK2_EOR_ArtemisIII_Dock~thumb.jpg",
+        "https://images-assets.nasa.gov/image/MK2_EOR_ArtemisIII_Dock/MK2_EOR_ArtemisIII_Dock~orig.jpg"
+      ],
+      "media": "photo",
+      "source": "nasa"
+    },
+    {
+      "index": 4,
+      "file": "bolumler/2026-12-30-2027-in-space-the-calendar-of-what-s-really-coming/adaylar/scene_007/aday_4.jpg",
+      "nasa_id": "07 06 26 Artemis3_composite",
+      "title": "Artist’s Concepts Depict SpaceX’s Starship HLS Test Article for NASA’s Artemis III",
+      "center": "MSFC",
+      "date": "2026-07-16",
+      "description": "These artist’s concepts depict NASA’s Orion spacecraft and SpaceX’s Starship human landing system test article during rendezvous and docking operations as part of NASA’s upcoming Artemis III demonstration mission in low Earth orbit. NASA is working with two American companies to develop the human la",
+      "links": [
+        "https://images-assets.nasa.gov/image/07 06 26 Artemis3_composite/07 06 26 Artemis3_composite~large.jpg",
+        "https://images-assets.nasa.gov/image/07 06 26 Artemis3_composite/07 06 26 Artemis3_composite~medium.jpg",
+        "https://images-assets.nasa.gov/image/07 06 26 Artemis3_composite/07 06 26 Artemis3_composite~small.jpg",
+        "https://images-assets.nasa.gov/image/07 06 26 Artemis3_composite/07 06 26 Artemis3_composite~thumb.jpg",
+        "https://images-assets.nasa.gov/image/07 06 26 Artemis3_composite/07 06 26 Artemis3_composite~orig.jpg"
+      ],
+      "media": "photo",
+      "source": "nasa"
+    }
+  ]
+}

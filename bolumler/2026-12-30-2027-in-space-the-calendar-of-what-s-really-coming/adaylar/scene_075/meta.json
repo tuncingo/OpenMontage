@@ -1,0 +1,155 @@
+{
+  "scene_id": 75,
+  "media": "video",
+  "scene_duration_s": 5.0,
+  "narration": "the Moon will turn day to darkness, right on time.",
+  "visual_brief": "Anchor: real 2024 totality, corona bright, hold as the closing image.",
+  "purpose": "outro",
+  "nasa_query": "2024 eclipse totality",
+  "candidates": [
+    {
+      "index": 0,
+      "file": "bolumler/2026-12-30-2027-in-space-the-calendar-of-what-s-really-coming/adaylar/scene_075/aday_0.jpg",
+      "nasa_id": "14520_TSEBroadcastTrailer_YT",
+      "title": "2024 Total Solar Eclipse: Through the Eyes of NASA Official Trailer",
+      "center": "HQ",
+      "date": "2024-02-09",
+      "description": "On April 8, 2024, a total solar eclipse will travel through Mexico, cross the United States from Texas to Maine, and exit North America along Canada’s Atlantic coast. A total solar eclipse occurs when the Moon passes between the Sun and Earth and briefly covers the full disk of the Sun. This reveals",
+      "links": [
+        "https://images-assets.nasa.gov/video/14520_TSEBroadcastTrailer_YT/14520_TSEBroadcastTrailer_YT~large.jpg",
+        "https://images-assets.nasa.gov/video/14520_TSEBroadcastTrailer_YT/14520_TSEBroadcastTrailer_YT~medium.jpg",
+        "https://images-assets.nasa.gov/video/14520_TSEBroadcastTrailer_YT/14520_TSEBroadcastTrailer_YT~small.jpg",
+        "https://images-assets.nasa.gov/video/14520_TSEBroadcastTrailer_YT/14520_TSEBroadcastTrailer_YT~thumb.jpg"
+      ],
+      "media": "video",
+      "source": "nasa-video",
+      "mp4": [
+        "http://images-assets.nasa.gov/video/14520_TSEBroadcastTrailer_YT/14520_TSEBroadcastTrailer_YT~large.mp4",
+        "http://images-assets.nasa.gov/video/14520_TSEBroadcastTrailer_YT/14520_TSEBroadcastTrailer_YT~medium.mp4",
+        "http://images-assets.nasa.gov/video/14520_TSEBroadcastTrailer_YT/14520_TSEBroadcastTrailer_YT~mobile.mp4",
+        "http://images-assets.nasa.gov/video/14520_TSEBroadcastTrailer_YT/14520_TSEBroadcastTrailer_YT~small.mp4",
+        "http://images-assets.nasa.gov/video/14520_TSEBroadcastTrailer_YT/14520_TSEBroadcastTrailer_YT~preview.mp4",
+        "http://images-assets.nasa.gov/video/14520_TSEBroadcastTrailer_YT/14520_TSEBroadcastTrailer_YT~orig.mp4",
+        "http://images-assets.nasa.gov/video/14520_TSEBroadcastTrailer_YT/14520_TSEBroadcastTrailer_YT~orig.mp4"
+      ],
+      "duration_s": 68.8,
+      "width": 1920,
+      "height": 1080
+    },
+    {
+      "index": 1,
+      "file": "bolumler/2026-12-30-2027-in-space-the-calendar-of-what-s-really-coming/adaylar/scene_075/aday_1.jpg",
+      "nasa_id": "GSFC_20240408_Solar_Eclipse_Telescopes",
+      "title": "2024 Total Solar Eclipse: Through the Eyes of NASA [Telescope Feed]",
+      "center": "GSFC",
+      "date": "2024-04-08",
+      "description": "2024 Total Solar Eclipse: Through the Eyes of NASA [Telescope Feed] on April 8, 2024. Telescope locations: - Mazatlan, Mexico - Torreon, Mexico - Junction, Texas - Kerrville, Texas - Dallas, Texas - Russellville, Arkansas - Carbondale, Illinois - Indianapolis, Indiana - Cleveland, Ohio - Tupper Lake",
+      "links": [
+        "https://images-assets.nasa.gov/video/GSFC_20240408_Solar_Eclipse_Telescopes/GSFC_20240408_Solar_Eclipse_Telescopes~large.jpg",
+        "https://images-assets.nasa.gov/video/GSFC_20240408_Solar_Eclipse_Telescopes/GSFC_20240408_Solar_Eclipse_Telescopes~medium.jpg",
+        "https://images-assets.nasa.gov/video/GSFC_20240408_Solar_Eclipse_Telescopes/GSFC_20240408_Solar_Eclipse_Telescopes~small.jpg",
+        "https://images-assets.nasa.gov/video/GSFC_20240408_Solar_Eclipse_Telescopes/GSFC_20240408_Solar_Eclipse_Telescopes~thumb.jpg"
+      ],
+      "media": "video",
+      "source": "nasa-video",
+      "mp4": [
+        "http://images-assets.nasa.gov/video/GSFC_20240408_Solar_Eclipse_Telescopes/GSFC_20240408_Solar_Eclipse_Telescopes~large.mp4",
+        "http://images-assets.nasa.gov/video/GSFC_20240408_Solar_Eclipse_Telescopes/GSFC_20240408_Solar_Eclipse_Telescopes~medium.mp4",
+        "http://images-assets.nasa.gov/video/GSFC_20240408_Solar_Eclipse_Telescopes/GSFC_20240408_Solar_Eclipse_Telescopes~mobile.mp4",
+        "http://images-assets.nasa.gov/video/GSFC_20240408_Solar_Eclipse_Telescopes/GSFC_20240408_Solar_Eclipse_Telescopes~small.mp4",
+        "http://images-assets.nasa.gov/video/GSFC_20240408_Solar_Eclipse_Telescopes/GSFC_20240408_Solar_Eclipse_Telescopes~preview.mp4",
+        "http://images-assets.nasa.gov/video/GSFC_20240408_Solar_Eclipse_Telescopes/GSFC_20240408_Solar_Eclipse_Telescopes~orig.mp4",
+        "http://images-assets.nasa.gov/video/GSFC_20240408_Solar_Eclipse_Telescopes/GSFC_20240408_Solar_Eclipse_Telescopes~orig.mp4"
+      ],
+      "duration_s": 10771.4,
+      "width": 1920,
+      "height": 1080
+    },
+    {
+      "index": 2,
+      "file": "bolumler/2026-12-30-2027-in-space-the-calendar-of-what-s-really-coming/adaylar/scene_075/aday_2.jpg",
+      "nasa_id": "NHQ_2024_0408_2024 Total Solar Eclipse Through the Eyes of NASA V3",
+      "title": "2024 Total Solar Eclipse Through the Eyes of NASA",
+      "center": "HQ",
+      "date": "2024-04-08",
+      "description": "Watch with us as a total solar eclipse moves across Mexico, the United States and Canada. Weather permitting, people throughout most of North and Central America, including all of the contiguous United States, will be able to view at least a partial solar eclipse. See views of the eclipse from sites",
+      "links": [
+        "https://images-assets.nasa.gov/video/NHQ_2024_0408_2024 Total Solar Eclipse Through the Eyes of NASA V3/NHQ_2024_0408_2024 Total Solar Eclipse Through the Eyes of NASA V3~large.jpg",
+        "https://images-assets.nasa.gov/video/NHQ_2024_0408_2024 Total Solar Eclipse Through the Eyes of NASA V3/NHQ_2024_0408_2024 Total Solar Eclipse Through the Eyes of NASA V3~medium.jpg",
+        "https://images-assets.nasa.gov/video/NHQ_2024_0408_2024 Total Solar Eclipse Through the Eyes of NASA V3/NHQ_2024_0408_2024 Total Solar Eclipse Through the Eyes of NASA V3~small.jpg",
+        "https://images-assets.nasa.gov/video/NHQ_2024_0408_2024 Total Solar Eclipse Through the Eyes of NASA V3/NHQ_2024_0408_2024 Total Solar Eclipse Through the Eyes of NASA V3~thumb.jpg"
+      ],
+      "media": "video",
+      "source": "nasa-video",
+      "mp4": [
+        "http://images-assets.nasa.gov/video/NHQ_2024_0408_2024 Total Solar Eclipse Through the Eyes of NASA V3/NHQ_2024_0408_2024 Total Solar Eclipse Through the Eyes of NASA V3~large.mp4",
+        "http://images-assets.nasa.gov/video/NHQ_2024_0408_2024 Total Solar Eclipse Through the Eyes of NASA V3/NHQ_2024_0408_2024 Total Solar Eclipse Through the Eyes of NASA V3~medium.mp4",
+        "http://images-assets.nasa.gov/video/NHQ_2024_0408_2024 Total Solar Eclipse Through the Eyes of NASA V3/NHQ_2024_0408_2024 Total Solar Eclipse Through the Eyes of NASA V3~mobile.mp4",
+        "http://images-assets.nasa.gov/video/NHQ_2024_0408_2024 Total Solar Eclipse Through the Eyes of NASA V3/NHQ_2024_0408_2024 Total Solar Eclipse Through the Eyes of NASA V3~small.mp4",
+        "http://images-assets.nasa.gov/video/NHQ_2024_0408_2024 Total Solar Eclipse Through the Eyes of NASA V3/NHQ_2024_0408_2024 Total Solar Eclipse Through the Eyes of NASA V3~preview.mp4",
+        "http://images-assets.nasa.gov/video/NHQ_2024_0408_2024 Total Solar Eclipse Through the Eyes of NASA V3/NHQ_2024_0408_2024 Total Solar Eclipse Through the Eyes of NASA V3~orig.mp4",
+        "http://images-assets.nasa.gov/video/NHQ_2024_0408_2024 Total Solar Eclipse Through the Eyes of NASA V3/NHQ_2024_0408_2024 Total Solar Eclipse Through the Eyes of NASA V3~orig.mp4"
+      ],
+      "duration_s": 10805.1,
+      "width": 1920,
+      "height": 1080
+    },
+    {
+      "index": 3,
+      "file": "bolumler/2026-12-30-2027-in-space-the-calendar-of-what-s-really-coming/adaylar/scene_075/aday_3.jpg",
+      "nasa_id": "GRC-2024-C-02612",
+      "title": "2024 Total Solar Eclipse",
+      "center": "GRC",
+      "date": "2024-04-08",
+      "description": "A total solar eclipse is seen from NASA's Glenn Research Center, Monday, April 8, 2024, in Cleveland, Ohio. A total solar eclipse swept across a narrow portion of the North American continent from Mexico’s Pacific coast to the Atlantic coast of Newfoundland, Canada. A partial solar eclipse was visib",
+      "links": [
+        "https://images-assets.nasa.gov/image/GRC-2024-C-02612/GRC-2024-C-02612~medium.jpg",
+        "https://images-assets.nasa.gov/image/GRC-2024-C-02612/GRC-2024-C-02612~small.jpg",
+        "https://images-assets.nasa.gov/image/GRC-2024-C-02612/GRC-2024-C-02612~thumb.jpg",
+        "https://images-assets.nasa.gov/image/GRC-2024-C-02612/GRC-2024-C-02612~large.jpg",
+        "https://images-assets.nasa.gov/image/GRC-2024-C-02612/GRC-2024-C-02612~orig.jpg"
+      ],
+      "media": "photo",
+      "source": "nasa"
+    },
+    {
+      "index": 4,
+      "file": "bolumler/2026-12-30-2027-in-space-the-calendar-of-what-s-really-coming/adaylar/scene_075/aday_4.jpg",
+      "nasa_id": "GRC-2024-C-02634",
+      "title": "2024 Total Solar Eclipse",
+      "center": "GRC",
+      "date": "2024-04-08",
+      "description": "A total solar eclipse is seen from NASA's Glenn Research Center, Monday, April 8, 2024, in Cleveland, Ohio. A total solar eclipse swept across a narrow portion of the North American continent from Mexico’s Pacific coast to the Atlantic coast of Newfoundland, Canada. A partial solar eclipse was visib",
+      "links": [
+        "https://images-assets.nasa.gov/image/GRC-2024-C-02634/GRC-2024-C-02634~medium.jpg",
+        "https://images-assets.nasa.gov/image/GRC-2024-C-02634/GRC-2024-C-02634~small.jpg",
+        "https://images-assets.nasa.gov/image/GRC-2024-C-02634/GRC-2024-C-02634~thumb.jpg",
+        "https://images-assets.nasa.gov/image/GRC-2024-C-02634/GRC-2024-C-02634~large.jpg",
+        "https://images-assets.nasa.gov/image/GRC-2024-C-02634/GRC-2024-C-02634~orig.jpg"
+      ],
+      "media": "photo",
+      "source": "nasa"
+    },
+    {
+      "index": 5,
+      "file": "bolumler/2026-12-30-2027-in-space-the-calendar-of-what-s-really-coming/adaylar/scene_075/aday_5.jpg",
+      "nasa_id": "Mazatlan-2024-64s",
+      "title": "2024 eclipse, Mazatlán: corona to returning light",
+      "center": "NASA",
+      "date": "",
+      "description": "",
+      "links": [],
+      "video_url": "https://images-assets.nasa.gov/video/TIME%20WARP%20TOTAL%20SOLAR%20ECLIPSE%20TIMELAPSE_HD/TIME%20WARP%20TOTAL%20SOLAR%20ECLIPSE%20TIMELAPSE_HD~large.mp4",
+      "media": "video",
+      "source": "hand-added",
+      "duration_s": 85.3,
+      "width": 1920,
+      "height": 1080,
+      "start_s": 64.0,
+      "credit_line": "NASA",
+      "page": "https://images.nasa.gov/",
+      "label": null,
+      "license": "public domain (NASA)"
+    }
+  ]
+}

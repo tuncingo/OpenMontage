@@ -1,0 +1,67 @@
+{
+  "scene_id": 68,
+  "media": "video",
+  "scene_duration_s": 6.5,
+  "narration": "Japan's MMX probe launched in October, bound for Phobos, a small moon of Mars.",
+  "visual_brief": "[SET: Mars-Phobos-probe] Simplified probe cruising toward Mars; Phobos highlighted as it orbits.",
+  "purpose": "evidence",
+  "nasa_query": "Mars Phobos",
+  "candidates": [
+    {
+      "index": 0,
+      "file": "bolumler/2026-12-30-2027-in-space-the-calendar-of-what-s-really-coming/adaylar/scene_068/aday_0.jpg",
+      "nasa_id": "ksc_080805_mro_smrekar8",
+      "title": "KSC-05-S-00257",
+      "center": "KSC",
+      "date": "2005-08-18",
+      "description": "Pawan also has another question. Could you explain more about the experimental navigation camera and how it is different from the other cameras that the MRO is carrying? Sure. Well, the optical navigation camera, its goal is to be able to send future spacecraft, we're not actually using it for our s",
+      "links": [
+        "https://images-assets.nasa.gov/video/ksc_080805_mro_smrekar8/ksc_080805_mro_smrekar8~small.jpg",
+        "https://images-assets.nasa.gov/video/ksc_080805_mro_smrekar8/ksc_080805_mro_smrekar8~thumb.jpg"
+      ],
+      "media": "video",
+      "source": "nasa-video",
+      "mp4": [
+        "http://images-assets.nasa.gov/video/ksc_080805_mro_smrekar8/ksc_080805_mro_smrekar8~mobile.mp4",
+        "http://images-assets.nasa.gov/video/ksc_080805_mro_smrekar8/ksc_080805_mro_smrekar8~preview.mp4",
+        "http://images-assets.nasa.gov/video/ksc_080805_mro_smrekar8/ksc_080805_mro_smrekar8~orig.mp4"
+      ],
+      "duration_s": 103.6,
+      "width": 320,
+      "height": 212
+    },
+    {
+      "index": 1,
+      "file": "bolumler/2026-12-30-2027-in-space-the-calendar-of-what-s-really-coming/adaylar/scene_068/aday_1.jpg",
+      "nasa_id": "PIA22249",
+      "title": "Mars Odyssey Observes Phobos",
+      "center": "JPL",
+      "date": "2018-02-22",
+      "description": "Colors in this image of the Martian moon Phobos indicate a range of surface temperatures detected by observing the moon on February 15, 2018, with the Thermal Emission Imaging System (THEMIS) camera on NASA's Mars Odyssey orbiter. The left edge of the small moon is in darkness, and the right edge in",
+      "links": [
+        "https://images-assets.nasa.gov/image/PIA22249/PIA22249~medium.jpg",
+        "https://images-assets.nasa.gov/image/PIA22249/PIA22249~small.jpg",
+        "https://images-assets.nasa.gov/image/PIA22249/PIA22249~thumb.jpg",
+        "https://images-assets.nasa.gov/image/PIA22249/PIA22249~large.jpg",
+        "https://images-assets.nasa.gov/image/PIA22249/PIA22249~orig.tif"
+      ],
+      "media": "photo",
+      "source": "nasa"
+    },
+    {
+      "index": 2,
+      "file": "bolumler/2026-12-30-2027-in-space-the-calendar-of-what-s-really-coming/adaylar/scene_068/aday_2.jpg",
+      "nasa_id": "PIA06335",
+      "title": "Phobos Viewed from Mars",
+      "center": "JPL",
+      "date": "2005-09-11",
+      "description": "Taking advantage of extra solar energy collected during the day, NASA's Mars Exploration Rover Spirit settled in for an evening of stargazing, photographing the two moons of Mars as they crossed the night sky. The first two images in this sequence show gradual enhancements in the surface detail of M",
+      "links": [
+        "https://images-assets.nasa.gov/image/PIA06335/PIA06335~thumb.jpg",
+        "https://images-assets.nasa.gov/image/PIA06335/PIA06335~orig.jpg"
+      ],
+      "media": "photo",
+      "source": "nasa"
+    }
+  ]
+}

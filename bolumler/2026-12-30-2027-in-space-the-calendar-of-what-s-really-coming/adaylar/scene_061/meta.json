@@ -1,0 +1,33 @@
+{
+  "scene_id": 61,
+  "media": "video",
+  "scene_duration_s": 7.0,
+  "narration": "Its first Trojan target is Eurybates, about forty miles wide, with a tiny moon called Queta,",
+  "visual_brief": "NASA Eurybates model turntable with its tiny moon marked.",
+  "purpose": "explain",
+  "nasa_query": "Lucy Eurybates Queta",
+  "candidates": [
+    {
+      "index": 0,
+      "file": "bolumler/2026-12-30-2027-in-space-the-calendar-of-what-s-really-coming/adaylar/scene_061/aday_0.jpg",
+      "nasa_id": "ASTEROIDS_Eurybates.mov",
+      "title": "Eurybates turntable (artist concept)",
+      "center": "NASA",
+      "date": "",
+      "description": "",
+      "links": [],
+      "video_url": "https://assets.science.nasa.gov/content/dam/science/cds/svs/a020000/a020300/a020301/ASTEROIDS_Eurybates.mov",
+      "media": "video",
+      "source": "hand-added",
+      "duration_s": 7.0,
+      "width": 3840,
+      "height": 2160,
+      "start_s": 0.0,
+      "credit_line": "NASA's Goddard Space Flight Center Conceptual Image Lab (J. North, M. Lentz)",
+      "page": "https://science.nasa.gov/svs/lucy-mission-animations/",
+      "label": null,
+      "license": "public domain (NASA)"
+    }
+  ],
+  "error": "Expecting value: line 1 column 1 (char 0)"
+}

@@ -1,0 +1,155 @@
+{
+  "scene_id": 12,
+  "media": "video",
+  "scene_duration_s": 8.0,
+  "narration": "First, a hunt for new worlds. NASA's Nancy Grace Roman Space Telescope is expected to find planets by the thousand.",
+  "visual_brief": "Two Roman Beauty Passes shots, cut at 3 s, no shot over 5 s.",
+  "purpose": "evidence",
+  "nasa_query": "Roman Space Telescope",
+  "candidates": [
+    {
+      "index": 0,
+      "file": "bolumler/2026-12-30-2027-in-space-the-calendar-of-what-s-really-coming/adaylar/scene_012/aday_0.jpg",
+      "nasa_id": "15081- Roman Mission Trailer - Long",
+      "title": "The Nancy Grace Roman Space Telescope Mission Trailer ",
+      "center": "GSFC",
+      "date": "2026-08-24",
+      "description": "Our newest orbiting observatory, the Nancy Grace Roman Space Telescope, is scheduled to lift off on Aug. 30. After launching, it will start its journey to its new home 1 million miles away from Earth. Named after NASA’s first chief astronomer, the Nancy Grace Roman Space Telescope will have a deep, ",
+      "links": [
+        "https://images-assets.nasa.gov/video/15081- Roman Mission Trailer - Long/15081- Roman Mission Trailer - Long~large.jpg",
+        "https://images-assets.nasa.gov/video/15081- Roman Mission Trailer - Long/15081- Roman Mission Trailer - Long~medium.jpg",
+        "https://images-assets.nasa.gov/video/15081- Roman Mission Trailer - Long/15081- Roman Mission Trailer - Long~small.jpg",
+        "https://images-assets.nasa.gov/video/15081- Roman Mission Trailer - Long/15081- Roman Mission Trailer - Long~thumb.jpg"
+      ],
+      "media": "video",
+      "source": "nasa-video",
+      "mp4": [
+        "http://images-assets.nasa.gov/video/15081- Roman Mission Trailer - Long/15081- Roman Mission Trailer - Long~large.mp4",
+        "http://images-assets.nasa.gov/video/15081- Roman Mission Trailer - Long/15081- Roman Mission Trailer - Long~medium.mp4",
+        "http://images-assets.nasa.gov/video/15081- Roman Mission Trailer - Long/15081- Roman Mission Trailer - Long~mobile.mp4",
+        "http://images-assets.nasa.gov/video/15081- Roman Mission Trailer - Long/15081- Roman Mission Trailer - Long~small.mp4",
+        "http://images-assets.nasa.gov/video/15081- Roman Mission Trailer - Long/15081- Roman Mission Trailer - Long~preview.mp4",
+        "http://images-assets.nasa.gov/video/15081- Roman Mission Trailer - Long/15081- Roman Mission Trailer - Long~orig.mp4",
+        "http://images-assets.nasa.gov/video/15081- Roman Mission Trailer - Long/15081- Roman Mission Trailer - Long~orig.mp4"
+      ],
+      "duration_s": 90.0,
+      "width": 3840,
+      "height": 2160
+    },
+    {
+      "index": 1,
+      "file": "bolumler/2026-12-30-2027-in-space-the-calendar-of-what-s-really-coming/adaylar/scene_012/aday_1.jpg",
+      "nasa_id": "20260729_GSFC_Roman_L-30_Briefing",
+      "title": "Nancy Grace Roman Space Telescope L-30 Briefing",
+      "center": "GSFC",
+      "date": "2026-07-29",
+      "description": "Tune in as we preview the Nancy Grace Roman Space Telescope mission one month ahead of its scheduled launch on Aug. 30! Experts from NASA are providing an overview of the mission and its current status: Shawn Domagal-Goldman, director, Astrophysics Division, NASA Headquarters Jackie Townsend, Roman ",
+      "links": [
+        "https://images-assets.nasa.gov/video/20260729_GSFC_Roman_L-30_Briefing/20260729_GSFC_Roman_L-30_Briefing~large.jpg",
+        "https://images-assets.nasa.gov/video/20260729_GSFC_Roman_L-30_Briefing/20260729_GSFC_Roman_L-30_Briefing~medium.jpg",
+        "https://images-assets.nasa.gov/video/20260729_GSFC_Roman_L-30_Briefing/20260729_GSFC_Roman_L-30_Briefing~small.jpg",
+        "https://images-assets.nasa.gov/video/20260729_GSFC_Roman_L-30_Briefing/20260729_GSFC_Roman_L-30_Briefing~thumb.jpg"
+      ],
+      "media": "video",
+      "source": "nasa-video",
+      "mp4": [
+        "http://images-assets.nasa.gov/video/20260729_GSFC_Roman_L-30_Briefing/20260729_GSFC_Roman_L-30_Briefing~large.mp4",
+        "http://images-assets.nasa.gov/video/20260729_GSFC_Roman_L-30_Briefing/20260729_GSFC_Roman_L-30_Briefing~medium.mp4",
+        "http://images-assets.nasa.gov/video/20260729_GSFC_Roman_L-30_Briefing/20260729_GSFC_Roman_L-30_Briefing~mobile.mp4",
+        "http://images-assets.nasa.gov/video/20260729_GSFC_Roman_L-30_Briefing/20260729_GSFC_Roman_L-30_Briefing~small.mp4",
+        "http://images-assets.nasa.gov/video/20260729_GSFC_Roman_L-30_Briefing/20260729_GSFC_Roman_L-30_Briefing~preview.mp4",
+        "http://images-assets.nasa.gov/video/20260729_GSFC_Roman_L-30_Briefing/20260729_GSFC_Roman_L-30_Briefing~orig.mp4",
+        "http://images-assets.nasa.gov/video/20260729_GSFC_Roman_L-30_Briefing/20260729_GSFC_Roman_L-30_Briefing~orig.mp4"
+      ],
+      "duration_s": 3716.7,
+      "width": 3840,
+      "height": 2160
+    },
+    {
+      "index": 2,
+      "file": "bolumler/2026-12-30-2027-in-space-the-calendar-of-what-s-really-coming/adaylar/scene_012/aday_2.jpg",
+      "nasa_id": "KSC-20260621-MH-SNW01-0001-Roman_Space_Telescope_Arrival_GSFC_Broll_Trimmed-M21913",
+      "title": "Roman Space Telescope Arrival at PHSF",
+      "center": "KSC",
+      "date": "2026-06-21",
+      "description": "NASA’s Nancy Grace Roman Space Telescope arrives at the Payload Hazardous Servicing Facility at the agency’s Kennedy Space Center in Florida on Sunday, June 21, 2026, to begin prelaunch processing. NASA designed Roman to survey billions of galaxies, assemble the most comprehensive 3D map of the univ",
+      "links": [
+        "https://images-assets.nasa.gov/video/KSC-20260621-MH-SNW01-0001-Roman_Space_Telescope_Arrival_GSFC_Broll_Trimmed-M21913/KSC-20260621-MH-SNW01-0001-Roman_Space_Telescope_Arrival_GSFC_Broll_Trimmed-M21913~large.jpg",
+        "https://images-assets.nasa.gov/video/KSC-20260621-MH-SNW01-0001-Roman_Space_Telescope_Arrival_GSFC_Broll_Trimmed-M21913/KSC-20260621-MH-SNW01-0001-Roman_Space_Telescope_Arrival_GSFC_Broll_Trimmed-M21913~medium.jpg",
+        "https://images-assets.nasa.gov/video/KSC-20260621-MH-SNW01-0001-Roman_Space_Telescope_Arrival_GSFC_Broll_Trimmed-M21913/KSC-20260621-MH-SNW01-0001-Roman_Space_Telescope_Arrival_GSFC_Broll_Trimmed-M21913~small.jpg",
+        "https://images-assets.nasa.gov/video/KSC-20260621-MH-SNW01-0001-Roman_Space_Telescope_Arrival_GSFC_Broll_Trimmed-M21913/KSC-20260621-MH-SNW01-0001-Roman_Space_Telescope_Arrival_GSFC_Broll_Trimmed-M21913~thumb.jpg"
+      ],
+      "media": "video",
+      "source": "nasa-video",
+      "mp4": [
+        "http://images-assets.nasa.gov/video/KSC-20260621-MH-SNW01-0001-Roman_Space_Telescope_Arrival_GSFC_Broll_Trimmed-M21913/KSC-20260621-MH-SNW01-0001-Roman_Space_Telescope_Arrival_GSFC_Broll_Trimmed-M21913~large.mp4",
+        "http://images-assets.nasa.gov/video/KSC-20260621-MH-SNW01-0001-Roman_Space_Telescope_Arrival_GSFC_Broll_Trimmed-M21913/KSC-20260621-MH-SNW01-0001-Roman_Space_Telescope_Arrival_GSFC_Broll_Trimmed-M21913~medium.mp4",
+        "http://images-assets.nasa.gov/video/KSC-20260621-MH-SNW01-0001-Roman_Space_Telescope_Arrival_GSFC_Broll_Trimmed-M21913/KSC-20260621-MH-SNW01-0001-Roman_Space_Telescope_Arrival_GSFC_Broll_Trimmed-M21913~mobile.mp4",
+        "http://images-assets.nasa.gov/video/KSC-20260621-MH-SNW01-0001-Roman_Space_Telescope_Arrival_GSFC_Broll_Trimmed-M21913/KSC-20260621-MH-SNW01-0001-Roman_Space_Telescope_Arrival_GSFC_Broll_Trimmed-M21913~small.mp4",
+        "http://images-assets.nasa.gov/video/KSC-20260621-MH-SNW01-0001-Roman_Space_Telescope_Arrival_GSFC_Broll_Trimmed-M21913/KSC-20260621-MH-SNW01-0001-Roman_Space_Telescope_Arrival_GSFC_Broll_Trimmed-M21913~preview.mp4",
+        "http://images-assets.nasa.gov/video/KSC-20260621-MH-SNW01-0001-Roman_Space_Telescope_Arrival_GSFC_Broll_Trimmed-M21913/KSC-20260621-MH-SNW01-0001-Roman_Space_Telescope_Arrival_GSFC_Broll_Trimmed-M21913~orig.mp4",
+        "http://images-assets.nasa.gov/video/KSC-20260621-MH-SNW01-0001-Roman_Space_Telescope_Arrival_GSFC_Broll_Trimmed-M21913/KSC-20260621-MH-SNW01-0001-Roman_Space_Telescope_Arrival_GSFC_Broll_Trimmed-M21913~orig.mp4"
+      ],
+      "duration_s": 262.7,
+      "width": 3840,
+      "height": 2160
+    },
+    {
+      "index": 3,
+      "file": "bolumler/2026-12-30-2027-in-space-the-calendar-of-what-s-really-coming/adaylar/scene_012/aday_3.jpg",
+      "nasa_id": "KSC-20260824-PH-SER02_0001",
+      "title": "Roman Space Telescope Encapsulation",
+      "center": "KSC",
+      "date": "2026-08-24",
+      "description": "NASA’s Nancy Grace Roman Space Telescope is photographed after encapsulation inside its payload fairing in the Payload Hazardous Servicing Facility at NASA’s Kennedy Space Center in Florida on Monday, Aug. 24, 2026, ahead of mating to a SpaceX Falcon Heavy rocket. Encapsulation shields the spacecraf",
+      "links": [
+        "https://images-assets.nasa.gov/image/KSC-20260824-PH-SER02_0001/KSC-20260824-PH-SER02_0001~large.jpg",
+        "https://images-assets.nasa.gov/image/KSC-20260824-PH-SER02_0001/KSC-20260824-PH-SER02_0001~medium.jpg",
+        "https://images-assets.nasa.gov/image/KSC-20260824-PH-SER02_0001/KSC-20260824-PH-SER02_0001~small.jpg",
+        "https://images-assets.nasa.gov/image/KSC-20260824-PH-SER02_0001/KSC-20260824-PH-SER02_0001~thumb.jpg",
+        "https://images-assets.nasa.gov/image/KSC-20260824-PH-SER02_0001/KSC-20260824-PH-SER02_0001~orig.jpg"
+      ],
+      "media": "photo",
+      "source": "nasa"
+    },
+    {
+      "index": 4,
+      "file": "bolumler/2026-12-30-2027-in-space-the-calendar-of-what-s-really-coming/adaylar/scene_012/aday_4.jpg",
+      "nasa_id": "KSC-20260821-PH-SER01_0002",
+      "title": "Roman Space Telescope Encapsulation",
+      "center": "KSC",
+      "date": "2026-08-21",
+      "description": "Teams inside the Payload Hazardous Servicing Facility at NASA’s Kennedy Space Center in Florida encapsulate the agency’s Nancy Grace Roman Space Telescope within the payload fairing on Friday, Aug. 21, 2026, ahead of mating to a SpaceX Falcon Heavy rocket. Encapsulation shields the spacecraft during",
+      "links": [
+        "https://images-assets.nasa.gov/image/KSC-20260821-PH-SER01_0002/KSC-20260821-PH-SER01_0002~large.jpg",
+        "https://images-assets.nasa.gov/image/KSC-20260821-PH-SER01_0002/KSC-20260821-PH-SER01_0002~medium.jpg",
+        "https://images-assets.nasa.gov/image/KSC-20260821-PH-SER01_0002/KSC-20260821-PH-SER01_0002~small.jpg",
+        "https://images-assets.nasa.gov/image/KSC-20260821-PH-SER01_0002/KSC-20260821-PH-SER01_0002~thumb.jpg",
+        "https://images-assets.nasa.gov/image/KSC-20260821-PH-SER01_0002/KSC-20260821-PH-SER01_0002~orig.jpg"
+      ],
+      "media": "photo",
+      "source": "nasa"
+    },
+    {
+      "index": 5,
+      "file": "bolumler/2026-12-30-2027-in-space-the-calendar-of-what-s-really-coming/adaylar/scene_012/aday_5.jpg",
+      "nasa_id": "Space_Beauty_Shot_2_16_9_1080.mp4",
+      "title": "Roman 2026 Beauty Pass 2",
+      "center": "NASA",
+      "date": "",
+      "description": "",
+      "links": [],
+      "video_url": "https://assets.science.nasa.gov/content/dam/science/cds/svs/a020000/a020400/a020416/Space_Beauty_Shot_2_16_9_1080.mp4",
+      "media": "video",
+      "source": "hand-added",
+      "duration_s": 37.1,
+      "width": 1920,
+      "height": 1080,
+      "start_s": 14.0,
+      "credit_line": "NASA's Goddard Space Flight Center",
+      "page": "https://science.nasa.gov/svs/roman-space-telescope-2026-beauty-passes/",
+      "label": null,
+      "license": "public domain (NASA)"
+    }
+  ]
+}

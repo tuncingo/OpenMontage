@@ -1,0 +1,130 @@
+{
+  "scene_id": 60,
+  "media": "video",
+  "scene_duration_s": 6.0,
+  "narration": "NASA's Lucy has reached the Trojan asteroids, a population that shares Jupiter's orbit.",
+  "visual_brief": "[SET: Trojan-cloud] Top view: Jupiter's orbit with the Trojan swarms; Lucy's path arrives in the leading swarm.",
+  "purpose": "evidence",
+  "nasa_query": "Jupiter Trojan asteroids",
+  "candidates": [
+    {
+      "index": 0,
+      "file": "bolumler/2026-12-30-2027-in-space-the-calendar-of-what-s-really-coming/adaylar/scene_060/aday_0.jpg",
+      "nasa_id": "Lucy_EP6_Into_the_Unknown",
+      "title": "Lucy: Ep 6 Into the Unknown",
+      "center": "HQ",
+      "date": "2025-05-22",
+      "description": "Meet Lucy as she prepares for the first ever journey to the Trojan asteroids, a population of primitive small bodies orbiting in tandem with Jupiter.",
+      "links": [
+        "https://images-assets.nasa.gov/video/Lucy_EP6_Into_the_Unknown/Lucy_EP6_Into_the_Unknown~large.jpg",
+        "https://images-assets.nasa.gov/video/Lucy_EP6_Into_the_Unknown/Lucy_EP6_Into_the_Unknown~medium.jpg",
+        "https://images-assets.nasa.gov/video/Lucy_EP6_Into_the_Unknown/Lucy_EP6_Into_the_Unknown~small.jpg",
+        "https://images-assets.nasa.gov/video/Lucy_EP6_Into_the_Unknown/Lucy_EP6_Into_the_Unknown~thumb.jpg"
+      ],
+      "media": "video",
+      "source": "nasa-video",
+      "mp4": [
+        "http://images-assets.nasa.gov/video/Lucy_EP6_Into_the_Unknown/Lucy_EP6_Into_the_Unknown~large.mp4",
+        "http://images-assets.nasa.gov/video/Lucy_EP6_Into_the_Unknown/Lucy_EP6_Into_the_Unknown~medium.mp4",
+        "http://images-assets.nasa.gov/video/Lucy_EP6_Into_the_Unknown/Lucy_EP6_Into_the_Unknown~mobile.mp4",
+        "http://images-assets.nasa.gov/video/Lucy_EP6_Into_the_Unknown/Lucy_EP6_Into_the_Unknown~small.mp4",
+        "http://images-assets.nasa.gov/video/Lucy_EP6_Into_the_Unknown/Lucy_EP6_Into_the_Unknown~preview.mp4",
+        "http://images-assets.nasa.gov/video/Lucy_EP6_Into_the_Unknown/Lucy_EP6_Into_the_Unknown~orig.mp4",
+        "http://images-assets.nasa.gov/video/Lucy_EP6_Into_the_Unknown/Lucy_EP6_Into_the_Unknown~orig.mp4"
+      ],
+      "duration_s": 77.1,
+      "width": 3840,
+      "height": 2160
+    },
+    {
+      "index": 1,
+      "file": "bolumler/2026-12-30-2027-in-space-the-calendar-of-what-s-really-coming/adaylar/scene_060/aday_1.jpg",
+      "nasa_id": "Lucy_EP7_Earth_Gravity_Assist",
+      "title": "Lucy: Ep 7 Earth Gravity Assist",
+      "center": "HQ",
+      "date": "2025-05-22",
+      "description": "Meet Lucy as she prepares for the first ever journey to the Trojan asteroids, a population of primitive small bodies orbiting in tandem with Jupiter.",
+      "links": [
+        "https://images-assets.nasa.gov/video/Lucy_EP7_Earth_Gravity_Assist/Lucy_EP7_Earth_Gravity_Assist~large.jpg",
+        "https://images-assets.nasa.gov/video/Lucy_EP7_Earth_Gravity_Assist/Lucy_EP7_Earth_Gravity_Assist~medium.jpg",
+        "https://images-assets.nasa.gov/video/Lucy_EP7_Earth_Gravity_Assist/Lucy_EP7_Earth_Gravity_Assist~small.jpg",
+        "https://images-assets.nasa.gov/video/Lucy_EP7_Earth_Gravity_Assist/Lucy_EP7_Earth_Gravity_Assist~thumb.jpg"
+      ],
+      "media": "video",
+      "source": "nasa-video",
+      "mp4": [
+        "http://images-assets.nasa.gov/video/Lucy_EP7_Earth_Gravity_Assist/Lucy_EP7_Earth_Gravity_Assist~large.mp4",
+        "http://images-assets.nasa.gov/video/Lucy_EP7_Earth_Gravity_Assist/Lucy_EP7_Earth_Gravity_Assist~medium.mp4",
+        "http://images-assets.nasa.gov/video/Lucy_EP7_Earth_Gravity_Assist/Lucy_EP7_Earth_Gravity_Assist~mobile.mp4",
+        "http://images-assets.nasa.gov/video/Lucy_EP7_Earth_Gravity_Assist/Lucy_EP7_Earth_Gravity_Assist~small.mp4",
+        "http://images-assets.nasa.gov/video/Lucy_EP7_Earth_Gravity_Assist/Lucy_EP7_Earth_Gravity_Assist~preview.mp4",
+        "http://images-assets.nasa.gov/video/Lucy_EP7_Earth_Gravity_Assist/Lucy_EP7_Earth_Gravity_Assist~orig.mp4",
+        "http://images-assets.nasa.gov/video/Lucy_EP7_Earth_Gravity_Assist/Lucy_EP7_Earth_Gravity_Assist~orig.mp4"
+      ],
+      "duration_s": 115.3,
+      "width": 3840,
+      "height": 2160
+    },
+    {
+      "index": 2,
+      "file": "bolumler/2026-12-30-2027-in-space-the-calendar-of-what-s-really-coming/adaylar/scene_060/aday_2.jpg",
+      "nasa_id": "Lucy_EP5_First_Flyby",
+      "title": "Lucy: Ep 5 First Flyby",
+      "center": "HQ",
+      "date": "2025-05-22",
+      "description": "Meet Lucy as she prepares for the first ever journey to the Trojan asteroids, a population of primitive small bodies orbiting in tandem with Jupiter.",
+      "links": [
+        "https://images-assets.nasa.gov/video/Lucy_EP5_First_Flyby/Lucy_EP5_First_Flyby~large.jpg",
+        "https://images-assets.nasa.gov/video/Lucy_EP5_First_Flyby/Lucy_EP5_First_Flyby~medium.jpg",
+        "https://images-assets.nasa.gov/video/Lucy_EP5_First_Flyby/Lucy_EP5_First_Flyby~small.jpg",
+        "https://images-assets.nasa.gov/video/Lucy_EP5_First_Flyby/Lucy_EP5_First_Flyby~thumb.jpg"
+      ],
+      "media": "video",
+      "source": "nasa-video",
+      "mp4": [
+        "http://images-assets.nasa.gov/video/Lucy_EP5_First_Flyby/Lucy_EP5_First_Flyby~large.mp4",
+        "http://images-assets.nasa.gov/video/Lucy_EP5_First_Flyby/Lucy_EP5_First_Flyby~medium.mp4",
+        "http://images-assets.nasa.gov/video/Lucy_EP5_First_Flyby/Lucy_EP5_First_Flyby~mobile.mp4",
+        "http://images-assets.nasa.gov/video/Lucy_EP5_First_Flyby/Lucy_EP5_First_Flyby~small.mp4",
+        "http://images-assets.nasa.gov/video/Lucy_EP5_First_Flyby/Lucy_EP5_First_Flyby~preview.mp4",
+        "http://images-assets.nasa.gov/video/Lucy_EP5_First_Flyby/Lucy_EP5_First_Flyby~orig.mp4",
+        "http://images-assets.nasa.gov/video/Lucy_EP5_First_Flyby/Lucy_EP5_First_Flyby~orig.mp4"
+      ],
+      "duration_s": 89.1,
+      "width": 3840,
+      "height": 2160
+    },
+    {
+      "index": 3,
+      "file": "bolumler/2026-12-30-2027-in-space-the-calendar-of-what-s-really-coming/adaylar/scene_060/aday_3.jpg",
+      "nasa_id": "PIA12653",
+      "title": "Closest View of Helene",
+      "center": "JPL",
+      "date": "2010-06-11",
+      "description": "NASA Cassini spacecraft snapped this image during the spacecraft closest flyby of Saturn moon Helene, on March 3, 2010. Helene is a Trojan moon of Dione, named for the Trojan asteroids that orbit ahead of and behind Jupiter.",
+      "links": [
+        "https://images-assets.nasa.gov/image/PIA12653/PIA12653~small.jpg",
+        "https://images-assets.nasa.gov/image/PIA12653/PIA12653~thumb.jpg",
+        "https://images-assets.nasa.gov/image/PIA12653/PIA12653~orig.jpg"
+      ],
+      "media": "photo",
+      "source": "nasa"
+    },
+    {
+      "index": 4,
+      "file": "bolumler/2026-12-30-2027-in-space-the-calendar-of-what-s-really-coming/adaylar/scene_060/aday_4.jpg",
+      "nasa_id": "PIA12758",
+      "title": "Flying by Helene",
+      "center": "JPL",
+      "date": "2011-03-21",
+      "description": "NASA Cassini spacecraft imaged the surface of Saturn moon Helene as the it flew by the moon on Jan. 31, 2011. Helene is a Trojan moon of Dione, named for the Trojan asteroids that orbit 60 degrees ahead of and behind Jupiter as it circles the Sun.",
+      "links": [
+        "https://images-assets.nasa.gov/image/PIA12758/PIA12758~small.jpg",
+        "https://images-assets.nasa.gov/image/PIA12758/PIA12758~thumb.jpg",
+        "https://images-assets.nasa.gov/image/PIA12758/PIA12758~orig.jpg"
+      ],
+      "media": "photo",
+      "source": "nasa"
+    }
+  ]
+}

@@ -1,0 +1,83 @@
+{
+  "scene_id": 6,
+  "media": "photo",
+  "scene_duration_s": 6.0,
+  "narration": "NASA's crewed Artemis mission planned for that year is not going to the Moon.",
+  "visual_brief": "Second hook: real photo of the 28 December Artemis III short stack at Pad 39B, strong push-in.",
+  "purpose": "hook",
+  "nasa_query": "Artemis III stack rollout",
+  "candidates": [
+    {
+      "index": 0,
+      "file": "bolumler/2026-12-30-2027-in-space-the-calendar-of-what-s-really-coming/adaylar/scene_006/aday_0.jpg",
+      "nasa_id": "SLS_KSC_Artemis III Short Stack Rollout_11",
+      "title": "Artemis III Short Stack Rollout to Pad 39B",
+      "center": "MSFC",
+      "date": "2026-12-28",
+      "description": "NASA’s Artemis III SLS (Space Launch System) rocket in the short stack configuration, which includes the core stage and solid rocket boosters without the upper stage, rolls to Launch Complex 39B at NASA’s Kennedy Space Center in Florida on Monday, Dec. 28, 2026. Teams will perform a tanking test and",
+      "links": [
+        "https://images-assets.nasa.gov/image/SLS_KSC_Artemis III Short Stack Rollout_11/SLS_KSC_Artemis III Short Stack Rollout_11~large.jpg",
+        "https://images-assets.nasa.gov/image/SLS_KSC_Artemis III Short Stack Rollout_11/SLS_KSC_Artemis III Short Stack Rollout_11~medium.jpg",
+        "https://images-assets.nasa.gov/image/SLS_KSC_Artemis III Short Stack Rollout_11/SLS_KSC_Artemis III Short Stack Rollout_11~small.jpg",
+        "https://images-assets.nasa.gov/image/SLS_KSC_Artemis III Short Stack Rollout_11/SLS_KSC_Artemis III Short Stack Rollout_11~thumb.jpg",
+        "https://images-assets.nasa.gov/image/SLS_KSC_Artemis III Short Stack Rollout_11/SLS_KSC_Artemis III Short Stack Rollout_11~orig.jpg"
+      ],
+      "media": "photo",
+      "source": "nasa"
+    },
+    {
+      "index": 1,
+      "file": "bolumler/2026-12-30-2027-in-space-the-calendar-of-what-s-really-coming/adaylar/scene_006/aday_1.jpg",
+      "nasa_id": "SLS_KSC_Artemis III Short Stack Rollout_3",
+      "title": "Artemis III Short Stack Rollout Outside VAB – is rolling ",
+      "center": "MSFC",
+      "date": "2026-12-28",
+      "description": "NASA’s Artemis III SLS (Space Launch System) rocket in the short stack configuration, which includes the core stage and solid rocket boosters without the upper stage, begins to roll out on the mobile launcher from the Vehicle Assembly Building to Launch Complex 39B at NASA’s Kennedy Space Center in ",
+      "links": [
+        "https://images-assets.nasa.gov/image/SLS_KSC_Artemis III Short Stack Rollout_3/SLS_KSC_Artemis III Short Stack Rollout_3~large.jpg",
+        "https://images-assets.nasa.gov/image/SLS_KSC_Artemis III Short Stack Rollout_3/SLS_KSC_Artemis III Short Stack Rollout_3~medium.jpg",
+        "https://images-assets.nasa.gov/image/SLS_KSC_Artemis III Short Stack Rollout_3/SLS_KSC_Artemis III Short Stack Rollout_3~small.jpg",
+        "https://images-assets.nasa.gov/image/SLS_KSC_Artemis III Short Stack Rollout_3/SLS_KSC_Artemis III Short Stack Rollout_3~thumb.jpg",
+        "https://images-assets.nasa.gov/image/SLS_KSC_Artemis III Short Stack Rollout_3/SLS_KSC_Artemis III Short Stack Rollout_3~orig.jpg"
+      ],
+      "media": "photo",
+      "source": "nasa"
+    },
+    {
+      "index": 2,
+      "file": "bolumler/2026-12-30-2027-in-space-the-calendar-of-what-s-really-coming/adaylar/scene_006/aday_2.jpg",
+      "nasa_id": "SLS_KSC_Artemis III Short Stack Rollout_1",
+      "title": "Artemis III Short Stack Rollout Outside VAB – is rolling ",
+      "center": "MSFC",
+      "date": "2026-12-28",
+      "description": "NASA’s Artemis III SLS (Space Launch System) rocket in the short stack configuration, which includes the core stage and solid rocket boosters without the upper stage, begins to roll out on the mobile launcher from the Vehicle Assembly Building to Launch Complex 39B at NASA’s Kennedy Space Center in ",
+      "links": [
+        "https://images-assets.nasa.gov/image/SLS_KSC_Artemis III Short Stack Rollout_1/SLS_KSC_Artemis III Short Stack Rollout_1~large.jpg",
+        "https://images-assets.nasa.gov/image/SLS_KSC_Artemis III Short Stack Rollout_1/SLS_KSC_Artemis III Short Stack Rollout_1~medium.jpg",
+        "https://images-assets.nasa.gov/image/SLS_KSC_Artemis III Short Stack Rollout_1/SLS_KSC_Artemis III Short Stack Rollout_1~small.jpg",
+        "https://images-assets.nasa.gov/image/SLS_KSC_Artemis III Short Stack Rollout_1/SLS_KSC_Artemis III Short Stack Rollout_1~thumb.jpg",
+        "https://images-assets.nasa.gov/image/SLS_KSC_Artemis III Short Stack Rollout_1/SLS_KSC_Artemis III Short Stack Rollout_1~orig.jpg"
+      ],
+      "media": "photo",
+      "source": "nasa"
+    },
+    {
+      "index": 3,
+      "file": "bolumler/2026-12-30-2027-in-space-the-calendar-of-what-s-really-coming/adaylar/scene_006/aday_3.jpg",
+      "nasa_id": "SLS_KSC_Artemis III Short Stack Rollout_2",
+      "title": "Artemis III Short Stack Rollout Outside VAB – is rolling ",
+      "center": "MSFC",
+      "date": "2026-12-28",
+      "description": "NASA’s Artemis III SLS (Space Launch System) rocket in the short stack configuration, which includes the core stage and solid rocket boosters without the upper stage, begins to roll out on the mobile launcher from the Vehicle Assembly Building to Launch Complex 39B at NASA’s Kennedy Space Center in ",
+      "links": [
+        "https://images-assets.nasa.gov/image/SLS_KSC_Artemis III Short Stack Rollout_2/SLS_KSC_Artemis III Short Stack Rollout_2~large.jpg",
+        "https://images-assets.nasa.gov/image/SLS_KSC_Artemis III Short Stack Rollout_2/SLS_KSC_Artemis III Short Stack Rollout_2~medium.jpg",
+        "https://images-assets.nasa.gov/image/SLS_KSC_Artemis III Short Stack Rollout_2/SLS_KSC_Artemis III Short Stack Rollout_2~small.jpg",
+        "https://images-assets.nasa.gov/image/SLS_KSC_Artemis III Short Stack Rollout_2/SLS_KSC_Artemis III Short Stack Rollout_2~thumb.jpg",
+        "https://images-assets.nasa.gov/image/SLS_KSC_Artemis III Short Stack Rollout_2/SLS_KSC_Artemis III Short Stack Rollout_2~orig.jpg"
+      ],
+      "media": "photo",
+      "source": "nasa"
+    }
+  ]
+}

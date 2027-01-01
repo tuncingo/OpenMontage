@@ -1,0 +1,66 @@
+{
+  "scene_id": 30,
+  "media": "video",
+  "scene_duration_s": 3.0,
+  "narration": "So what happened at Mercury?",
+  "visual_brief": "Colour-enhanced Mercury globe spinning (MESSENGER).",
+  "purpose": "cutaway",
+  "nasa_query": "Mercury MESSENGER globe",
+  "candidates": [
+    {
+      "index": 0,
+      "file": "bolumler/2026-12-30-2027-in-space-the-calendar-of-what-s-really-coming/adaylar/scene_030/aday_0.jpg",
+      "nasa_id": "PIA12051",
+      "title": "A Global View of Mercury Surface",
+      "center": "JPL",
+      "date": "2009-05-12",
+      "description": "NASA MESSENGER shows the thin crescent of Mercury during approach forming the right portion of the globe and the fuller departure view showing Caloris basin forming the left side and majority of the view. ",
+      "links": [
+        "https://images-assets.nasa.gov/image/PIA12051/PIA12051~small.jpg",
+        "https://images-assets.nasa.gov/image/PIA12051/PIA12051~thumb.jpg",
+        "https://images-assets.nasa.gov/image/PIA12051/PIA12051~orig.jpg"
+      ],
+      "media": "photo",
+      "source": "nasa"
+    },
+    {
+      "index": 1,
+      "file": "bolumler/2026-12-30-2027-in-space-the-calendar-of-what-s-really-coming/adaylar/scene_030/aday_1.jpg",
+      "nasa_id": "PIA19419",
+      "title": "Unmasking the Secrets of Mercury",
+      "center": "JPL",
+      "date": "2015-04-16",
+      "description": "The MASCS instrument onboard NASA MESSENGER spacecraft was designed to study both the exosphere and surface of Mercury. To learn more about the minerals and surface processes on Mercury, the Visual and Infrared Spectrometer (VIRS) portion of MASCS has been diligently collecting single tracks of spec",
+      "links": [
+        "https://images-assets.nasa.gov/image/PIA19419/PIA19419~medium.jpg",
+        "https://images-assets.nasa.gov/image/PIA19419/PIA19419~small.jpg",
+        "https://images-assets.nasa.gov/image/PIA19419/PIA19419~thumb.jpg",
+        "https://images-assets.nasa.gov/image/PIA19419/PIA19419~large.jpg",
+        "https://images-assets.nasa.gov/image/PIA19419/PIA19419~orig.jpg"
+      ],
+      "media": "photo",
+      "source": "nasa"
+    },
+    {
+      "index": 2,
+      "file": "bolumler/2026-12-30-2027-in-space-the-calendar-of-what-s-really-coming/adaylar/scene_030/aday_2.jpg",
+      "nasa_id": "MESSENGER_falsecolor_Mercury_globe_spin_big.mov",
+      "title": "MESSENGER false-color Mercury spin (840x840, square)",
+      "center": "NASA",
+      "date": "",
+      "description": "",
+      "links": [],
+      "video_url": "https://assets.science.nasa.gov/content/dam/science/psd/solar/2023/09/m/MESSENGER_falsecolor_Mercury_globe_spin_big.mov",
+      "media": "video",
+      "source": "hand-added",
+      "duration_s": 15.0,
+      "width": 840,
+      "height": 840,
+      "start_s": 0.0,
+      "credit_line": "NASA/Johns Hopkins University Applied Physics Laboratory/Carnegie Institution of Washington",
+      "page": "https://science.nasa.gov/resource/mercury-false-color-rotation-movie/",
+      "label": null,
+      "license": "public domain (NASA)"
+    }
+  ]
+}

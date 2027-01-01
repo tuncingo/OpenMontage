@@ -1,0 +1,129 @@
+{
+  "scene_id": 21,
+  "media": "video",
+  "scene_duration_s": 6.0,
+  "narration": "To your eyes, Mars will still be a point of light, not a second Moon.",
+  "visual_brief": "[SET: Earth-Moon-asteroid] Evening sky: a large bright Moon beside a tiny orange dot; the dot gets a ring marker.",
+  "purpose": "explain",
+  "nasa_query": "Moon and Mars sky",
+  "candidates": [
+    {
+      "index": 0,
+      "file": "bolumler/2026-12-30-2027-in-space-the-calendar-of-what-s-really-coming/adaylar/scene_021/aday_0.jpg",
+      "nasa_id": "JPL-20200401-WHATSUf-0001-Whats Up April 2020",
+      "title": "What's Up: April 2020 Skywatching Tips from NASA",
+      "center": "JPL",
+      "date": "2020-04-01",
+      "description": "What are some astronomy highlights in the sky in April 2020? This month, Venus visits the Pleiades; Mars, Jupiter and Saturn begin their breakup; and we ask, \"What is the Moon illusion?\" ",
+      "links": [
+        "https://images-assets.nasa.gov/video/JPL-20200401-WHATSUf-0001-Whats Up April 2020/JPL-20200401-WHATSUf-0001-Whats Up April 2020~large.jpg",
+        "https://images-assets.nasa.gov/video/JPL-20200401-WHATSUf-0001-Whats Up April 2020/JPL-20200401-WHATSUf-0001-Whats Up April 2020~medium.jpg",
+        "https://images-assets.nasa.gov/video/JPL-20200401-WHATSUf-0001-Whats Up April 2020/JPL-20200401-WHATSUf-0001-Whats Up April 2020~small.jpg",
+        "https://images-assets.nasa.gov/video/JPL-20200401-WHATSUf-0001-Whats Up April 2020/JPL-20200401-WHATSUf-0001-Whats Up April 2020~thumb.jpg"
+      ],
+      "media": "video",
+      "source": "nasa-video",
+      "mp4": [
+        "http://images-assets.nasa.gov/video/JPL-20200401-WHATSUf-0001-Whats Up April 2020/JPL-20200401-WHATSUf-0001-Whats Up April 2020~large.mp4",
+        "http://images-assets.nasa.gov/video/JPL-20200401-WHATSUf-0001-Whats Up April 2020/JPL-20200401-WHATSUf-0001-Whats Up April 2020~medium.mp4",
+        "http://images-assets.nasa.gov/video/JPL-20200401-WHATSUf-0001-Whats Up April 2020/JPL-20200401-WHATSUf-0001-Whats Up April 2020~mobile.mp4",
+        "http://images-assets.nasa.gov/video/JPL-20200401-WHATSUf-0001-Whats Up April 2020/JPL-20200401-WHATSUf-0001-Whats Up April 2020~small.mp4",
+        "http://images-assets.nasa.gov/video/JPL-20200401-WHATSUf-0001-Whats Up April 2020/JPL-20200401-WHATSUf-0001-Whats Up April 2020~preview.mp4",
+        "http://images-assets.nasa.gov/video/JPL-20200401-WHATSUf-0001-Whats Up April 2020/JPL-20200401-WHATSUf-0001-Whats Up April 2020~orig.mp4"
+      ],
+      "duration_s": 198.8,
+      "width": 1920,
+      "height": 1080
+    },
+    {
+      "index": 1,
+      "file": "bolumler/2026-12-30-2027-in-space-the-calendar-of-what-s-really-coming/adaylar/scene_021/aday_1.jpg",
+      "nasa_id": "JPL-20260630-WHATSUf-0001-Whats_Up_July_2026",
+      "title": "What's Up: July 2026 Skywatching Tips from NASA",
+      "center": "JPL",
+      "date": "2026-06-30",
+      "description": "A predawn meetup between the Moon and planets, a returning comet, dark skies for the Milky Way, and Saturn's unusually thin rings. Before sunrise on July 11 and 12, look east/southeast for the waning crescent Moon, Mars, and Saturn. Uranus is in the same part of the sky, but you will need binoculars",
+      "links": [
+        "https://images-assets.nasa.gov/video/JPL-20260630-WHATSUf-0001-Whats_Up_July_2026/JPL-20260630-WHATSUf-0001-Whats_Up_July_2026~large.jpg",
+        "https://images-assets.nasa.gov/video/JPL-20260630-WHATSUf-0001-Whats_Up_July_2026/JPL-20260630-WHATSUf-0001-Whats_Up_July_2026~medium.jpg",
+        "https://images-assets.nasa.gov/video/JPL-20260630-WHATSUf-0001-Whats_Up_July_2026/JPL-20260630-WHATSUf-0001-Whats_Up_July_2026~small.jpg",
+        "https://images-assets.nasa.gov/video/JPL-20260630-WHATSUf-0001-Whats_Up_July_2026/JPL-20260630-WHATSUf-0001-Whats_Up_July_2026~thumb.jpg"
+      ],
+      "media": "video",
+      "source": "nasa-video",
+      "mp4": [
+        "http://images-assets.nasa.gov/video/JPL-20260630-WHATSUf-0001-Whats_Up_July_2026/JPL-20260630-WHATSUf-0001-Whats_Up_July_2026~large.mp4",
+        "http://images-assets.nasa.gov/video/JPL-20260630-WHATSUf-0001-Whats_Up_July_2026/JPL-20260630-WHATSUf-0001-Whats_Up_July_2026~medium.mp4",
+        "http://images-assets.nasa.gov/video/JPL-20260630-WHATSUf-0001-Whats_Up_July_2026/JPL-20260630-WHATSUf-0001-Whats_Up_July_2026~mobile.mp4",
+        "http://images-assets.nasa.gov/video/JPL-20260630-WHATSUf-0001-Whats_Up_July_2026/JPL-20260630-WHATSUf-0001-Whats_Up_July_2026~small.mp4",
+        "http://images-assets.nasa.gov/video/JPL-20260630-WHATSUf-0001-Whats_Up_July_2026/JPL-20260630-WHATSUf-0001-Whats_Up_July_2026~preview.mp4",
+        "http://images-assets.nasa.gov/video/JPL-20260630-WHATSUf-0001-Whats_Up_July_2026/JPL-20260630-WHATSUf-0001-Whats_Up_July_2026~orig.mp4",
+        "http://images-assets.nasa.gov/video/JPL-20260630-WHATSUf-0001-Whats_Up_July_2026/JPL-20260630-WHATSUf-0001-Whats_Up_July_2026~orig.mp4"
+      ],
+      "duration_s": 200.0,
+      "width": 1920,
+      "height": 1080
+    },
+    {
+      "index": 2,
+      "file": "bolumler/2026-12-30-2027-in-space-the-calendar-of-what-s-really-coming/adaylar/scene_021/aday_2.jpg",
+      "nasa_id": "JPL-20221229-WHATSUf-0001-Whats_Up_January_2023",
+      "title": "What's Up: January 2023 Skywatching Tips from NASA ",
+      "center": "JPL",
+      "date": "2022-12-29",
+      "description": "What are some skywatching highlights in January 2023? Some lovely groupings this month include the Moon with Mars, and later with Jupiter, and a close conjunction of Venus and Saturn. The brilliant stars of the Northern Hemisphere's winter sky are a dazzling sight all month long. And a comet discove",
+      "links": [
+        "https://images-assets.nasa.gov/video/JPL-20221229-WHATSUf-0001-Whats_Up_January_2023/JPL-20221229-WHATSUf-0001-Whats_Up_January_2023~large.jpg",
+        "https://images-assets.nasa.gov/video/JPL-20221229-WHATSUf-0001-Whats_Up_January_2023/JPL-20221229-WHATSUf-0001-Whats_Up_January_2023~medium.jpg",
+        "https://images-assets.nasa.gov/video/JPL-20221229-WHATSUf-0001-Whats_Up_January_2023/JPL-20221229-WHATSUf-0001-Whats_Up_January_2023~small.jpg",
+        "https://images-assets.nasa.gov/video/JPL-20221229-WHATSUf-0001-Whats_Up_January_2023/JPL-20221229-WHATSUf-0001-Whats_Up_January_2023~thumb.jpg"
+      ],
+      "media": "video",
+      "source": "nasa-video",
+      "mp4": [
+        "http://images-assets.nasa.gov/video/JPL-20221229-WHATSUf-0001-Whats_Up_January_2023/JPL-20221229-WHATSUf-0001-Whats_Up_January_2023~large.mp4",
+        "http://images-assets.nasa.gov/video/JPL-20221229-WHATSUf-0001-Whats_Up_January_2023/JPL-20221229-WHATSUf-0001-Whats_Up_January_2023~medium.mp4",
+        "http://images-assets.nasa.gov/video/JPL-20221229-WHATSUf-0001-Whats_Up_January_2023/JPL-20221229-WHATSUf-0001-Whats_Up_January_2023~mobile.mp4",
+        "http://images-assets.nasa.gov/video/JPL-20221229-WHATSUf-0001-Whats_Up_January_2023/JPL-20221229-WHATSUf-0001-Whats_Up_January_2023~small.mp4",
+        "http://images-assets.nasa.gov/video/JPL-20221229-WHATSUf-0001-Whats_Up_January_2023/JPL-20221229-WHATSUf-0001-Whats_Up_January_2023~preview.mp4",
+        "http://images-assets.nasa.gov/video/JPL-20221229-WHATSUf-0001-Whats_Up_January_2023/JPL-20221229-WHATSUf-0001-Whats_Up_January_2023~orig.mp4"
+      ],
+      "duration_s": 204.7,
+      "width": 1920,
+      "height": 1080
+    },
+    {
+      "index": 3,
+      "file": "bolumler/2026-12-30-2027-in-space-the-calendar-of-what-s-really-coming/adaylar/scene_021/aday_3.jpg",
+      "nasa_id": "PIA17936",
+      "title": "Bright Evening Star Seen from Mars is Earth",
+      "center": "JPL",
+      "date": "2014-02-06",
+      "description": "This view of the twilight sky and Martian horizon taken by NASA Curiosity Mars rover includes Earth as the brightest point of light in the night sky. Earth is a little left of center in the image, and our moon is just below Earth.",
+      "links": [
+        "https://images-assets.nasa.gov/image/PIA17936/PIA17936~medium.jpg",
+        "https://images-assets.nasa.gov/image/PIA17936/PIA17936~small.jpg",
+        "https://images-assets.nasa.gov/image/PIA17936/PIA17936~thumb.jpg",
+        "https://images-assets.nasa.gov/image/PIA17936/PIA17936~large.jpg",
+        "https://images-assets.nasa.gov/image/PIA17936/PIA17936~orig.jpg"
+      ],
+      "media": "photo",
+      "source": "nasa"
+    },
+    {
+      "index": 4,
+      "file": "bolumler/2026-12-30-2027-in-space-the-calendar-of-what-s-really-coming/adaylar/scene_021/aday_4.jpg",
+      "nasa_id": "PIA17935",
+      "title": "Curiosity Mars Rover First Image of Earth and Earth Moon",
+      "center": "JPL",
+      "date": "2014-02-06",
+      "description": "The two bodies in this portion of an evening-sky view by NASA Mars rover Curiosity are Earth and Earth moon. The rover Mast Camera Mastcam imaged them in the twilight sky of Curiosity 529th Martian day, or sol Jan. 31, 2014.",
+      "links": [
+        "https://images-assets.nasa.gov/image/PIA17935/PIA17935~thumb.jpg",
+        "https://images-assets.nasa.gov/image/PIA17935/PIA17935~orig.jpg"
+      ],
+      "media": "photo",
+      "source": "nasa"
+    }
+  ]
+}

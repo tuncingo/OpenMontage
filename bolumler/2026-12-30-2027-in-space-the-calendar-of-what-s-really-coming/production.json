@@ -1,0 +1,2828 @@
+{
+  "slug": "2026-12-30-2027-in-space-the-calendar-of-what-s-really-coming",
+  "total_duration_s": 495.0,
+  "music": {
+    "mood": "curious, bright, steady forward motion",
+    "changes": [
+      {
+        "at_scene": 1,
+        "mood": "wide, bright tension"
+      },
+      {
+        "at_scene": 12,
+        "mood": "curious discovery"
+      },
+      {
+        "at_scene": 30,
+        "mood": "quiet suspense"
+      },
+      {
+        "at_scene": 37,
+        "mood": "purposeful, human"
+      },
+      {
+        "at_scene": 43,
+        "mood": "awe, slow swell"
+      },
+      {
+        "at_scene": 51,
+        "mood": "precise, ticking pulse"
+      },
+      {
+        "at_scene": 60,
+        "mood": "exploratory"
+      },
+      {
+        "at_scene": 72,
+        "mood": "warm resolve"
+      }
+    ]
+  },
+  "music_file": "kanal/muzik/long_voyage_to_outer_space.mp3",
+  "director_notes": "Bölümün görsel fikri bir takvim: her tarih FIXED / TARGET / MAY SLIP damgasıyla gelir. Gökyüzünün belirlediği tarihler yerinde sabit durur, diğerlerinin imleci hafifçe kayar. Tutulma bölümü açar ve kapatır. Gerçek görüntüsü olmayan olaylar (2027 tutulması, AN10, Artemis III kenetlenmesi, MMX, ESCAPADE) altı yeniden kullanılabilir 3B setle anlatılır: Earth-shadow, Earth-Moon-asteroid, solar-top, capsule-lander, Mars-Phobos-probe (Merkür çeşidiyle), Trojan-cloud. Çapa görüntüsü 2024 tam tutulma çekimidir ve her seferinde 'NOT 2027' etiketi taşır. Açılış notundan sapmalar: 75 sahne sınırı için aynı konudaki komşu çekimler tek sahnede birleştirildi (1, 4, 5, 7, 12, 20); sahne içi kesme gorsel_olay'da, tek çekim 6 saniyeyi aşmamalı. Süreler tahmindir, gerçek süreler seslendirmeden alınacak; 8 saniyeyi aşan hareketli sahne çıkarsa iki klibe bölünmeli.",
+  "thumbnail": {
+    "headline": "2027 DATES MAY SLIP",
+    "layout": "Sol yarıda dev, kalın, buz beyazı '2027'; altında turuncu (#FF6A00) 'DATES MAY SLIP'. Sağ üçte birde büyük, parlak güneş koronası ve kara Ay diski. Altta, metnin altından geçen ince teal takvim çizgisi ve tek işaret. Zemin düz siyah değil, açık laciverttenTeal'e yumuşak geçiş; karartma yalnızca yazı arkasında yerel. Sağ alt köşe boş. Yazılar büyük harfle doğrudan yazılır.",
+    "image_prompt": "Compositing brief for a real NASA photograph, not for AI generation: a large bright solar corona around the dark Moon disk on the right third, taken from NASA's 2024 total solar eclipse imagery, lifted deep-blue to teal background, a thin teal timeline with one marker along the bottom, generous clean space on the left for large bold lettering, crisp high contrast, no red cast, no text in image.",
+    "text_color": "#F2F5FF",
+    "accent_color": "#FF6A00"
+  },
+  "design_notes": "Damga sistemi: FIXED = teal düz dikdörtgen (hareketsiz); TARGET = amber yuvarlak hap ve hedef halkası; MAY SLIP = buz beyazı kesikli eğik paralelkenar (hafifçe sağa kayar). Renk ve şekil birlikte ayırır. Damgalı bindirmelerde 'stamp' alanı ve en üstte 'stamp_system' var; çizici bu alanları okumuyorsa damgalar düz yazı olarak görünür, render öncesi kontrol edilmeli. Damgalar hep alt üçte birde (solda); sağ alt köşe etiket ve kaynak satırı için boş. Kanıt sahnelerinde sol üst sayaç için bindirmeler üstte değil. Sahne süreleri tahmini; seslendirmeden sonra giriş-çıkış zamanları anlatıma göre ayarlanmalı. Sahne 29 ve 34 kartları bindirme satırlarıyla kuruluyor; sahne 34'te 5. saniyedeki üstü çizme kartın kendisinde yapılmalı. Sahne 33'teki '75 HOURS, NOT 58' anlatımda yok, sahne planından ve [S13]'ten. Sahne 5'te 07:09 UTC yazılmadı (anlatımda yok ve 3D'de tarih zaten büyük); sahne 51'de 'about' yerine '~' kullanıldı. Kapak görselleri için sahne planında nasa_id yok. Temiz kapakta koyu boşluk geniş olduğu için ilk kare/kapak luma eşiği (en az 52) ölçülmeli.",
+  "style_guide": "# Rebel Minds: Cosmos — Style Guide\n\n## Voice\nCurious, slightly rebellious, evidence-driven. We question the consensus but never overclaim. We make the viewer feel smart, not lectured. No hype words (\"scientists are shocked\", \"this changes everything\", \"proves\").\n\n## Narrator voice (TTS)\nThe channel's default narrator is **Kokoro `bm_lewis` (British English), speed 0.9** (settings in `kanal/ayarlar.json`: `narration_voice`, `narration_speed`, `narration_lang`). Calm, measured, slightly warm documentary delivery. Each sentence is synthesised on its own with **~0.35 s of silence after a sentence** and **~0.7 s between paragraphs**, then normalised to **-14 LUFS**. Shorts use the same voice automatically: they re-cut the episode's own narration (the per-scene wavs or `final.mp4` audio) and never synthesise a second voice.\n\n## Script\n- Language: English. Pace: ~140 words per minute. Default length: 10 minutes.\n- First 15 seconds: a hook built on genuine tension or a question — no false promises.\n- Short-to-medium sentences written for text-to-speech; no parentheses; numbers written the way they should be spoken.\n- Cite every factual sentence with [S1], [S2]… mapped to a `## Sources` list.\n- Put `[EVIDENCE: short label]` on its own line right before a NEW piece of evidence is introduced (drives the evidence tracker).\n- Open curiosity loops and pay them off. Reflective close, one natural call to action.\n\n## Look\nThe channel's look is quiet and precise: a near-black ground, hairline line graphics, thin numerals, small restrained colour. Think scientific figure, not poster.\n- Ground: `#05070C` (near-black), with a light drifting star/dust layer. No bright gradients behind graphics.\n- Strokes: hairlines (1.5–3 px) in teal, with a muted amber for the thing being highlighted. Grey for axes and context.\n- Constantly moving, never a static frame: slow push-in, pull-out, pan, parallax, slow drift of lines and dust.\n- Never the same visual treatment twice in a row; never the same image twice in an episode.\n- Prefer real imagery (NASA/ESA/ESO) when the narration refers to a real mission, object or instrument. Where no honest image exists, use a generic cosmic cutaway (below) instead of a look-alike photo of a different vehicle or mission; never present a stand-in as the real thing.\n- Anything drawn rather than photographed that stands in for a real mission carries a small \"Illustration\" label.\n\n## Visual priority and movement (since 27 Dec 2026; binding rule: `kanal/ogrenilenler.md` section F)\n- Görsel öncelik sırası: (a) gerçek NASA/ESA/ESO fotoğraf ve videosu, (b) NASA'nın resmi animasyonları (SVS, JPL Eyes), (c) kendi 3B görselleştirmemiz (gerçek veriye dayalı), (d) AI üretim video yalnızca a-c bulunamazsa.\n- \"Gerçek önce\" ve \"hareket önce\" birlikte geçerlidir: fotoğraf + kaydırma tek başına yetmez.\n- (English: real archive photo/video first, then official NASA animations, then our own data-based 3D, AI video last. A still with a pan is not \"movement\".)\n\n## Cosmic cutaways\n(Rule source: `kanal/ogrenilenler.md` D) item 8, \"Cosmic interstitials\".)\nŞematik çizgi grafikler yalnızca veri, rakam ve karşılaştırma için. Genel cümlelerde renkli, hareketli kozmik ara planlar (nebula, yıldız kümesi, gezegen) kullanılmaya devam eder; bunlar ilgisiz sayılmaz.\n(English: line schematics are only for data, numbers and comparisons. General sentences keep using colourful, moving cosmic backgrounds — nebulae, star clusters, planets — and a reviewer must not count them as irrelevant.)\n- Cutaways are real NASA/ESA/ESO images with slow Ken Burns, parallax and the drifting star/dust layer; credit them in the source line.\n\n## Moving footage\nHer sahne için Yönetmen \"photo\" ya da \"video\" seçer. Genel cümleler ve kozmik ara planlar için video tercih edilir; belirli bir nesnenin, donanımın ya da kanıt anının fotoğrafı için photo.\n(English: every scene is planned as `photo` or `video`. Video is preferred for general sentences and cosmic cutaways; photo is for a specific named object, hardware or evidence moment.)\n- Video comes from the NASA Image Library (media type video) and NASA's Scientific Visualization Studio (svs.gsfc.nasa.gov). Both are credited in the source line (\"Video: NASA/GSFC\", \"Video: NASA's Scientific Visualization Studio\").\n- Clips are cut to the scene, muted (the narration and the music are the only sound), at most 1080p. A clip shorter than its scene loops; prefer calm, repeating motion for those.\n- The image selector looks at the preview frame and the clip's length and resolution; clips with baked-in captions or logos are rejected.\n\n## Music\nThe channel's default music is `kanal/muzik/long_voyage_to_outer_space.mp3` (YouTube Audio Library). If an episode has its own `bolumler/<kod>/muzik/` folder, the first track in it is used instead.\n- The music bed sits about **20 dB under the narration** (≈ -34 LUFS against narration at **-14 LUFS**); the narration level is never changed by the music.\n- A soft fade in at the start and a soft fade out at the end (2 s / 3 s for episodes, 0.4 s / 1.5 s for Shorts).\n- A track shorter than the video loops: its end is cross-faded (equal power, 4 s) into its start so the seam is not noticeable.\n- The credit line \"Music: Sir Cubworth - The Long Voyage to Outer Space (YouTube Audio Library)\" goes into `credits.txt` and the description.\n\n## Shorts\nVertical 1080x1920, 4-5 per episode, made by `/shorts <kod>`. Cut points are chosen by the YouTube strategist; **every Short starts at the beginning of a sentence and ends at the end of a sentence**, 20-55 seconds.\n- **Layout:** each Short is composed natively as a 1080x1920 vertical frame in Remotion, re-rendered from the episode's original `assets/` photos and clips — never a crop of the finished 16:9 video. Every photo and clip **fills the whole frame (cover)**; there is **no 16:9 box and no blurred band**. The image selector gives each scene a focus point `focus_x` (0-1 across the width); the Ken Burns move is a slow **horizontal pan across that point** (plus a gentle push-in), so the subject is never cut off. Schematic graphics are redrawn for the vertical frame (axis running top to bottom, labels beside it, all text ≥ 36 px, everything inside x 60-900 and y 230-1120); big numbers, headlines and the evidence tracker sit in the same zone on a soft dark scrim, are never cut at the edges, and wait until the hook has finished (the first 2 s). The small grey source credit sits just above the caption zone (y ≈ 1158).\n- **No flat black (backdrop), and no darkening (since Dec 2026, `kanal/ogrenilenler.md` section C-g):** in scenes that are a schematic graphic or a code-drawn drawing, one of the episode's own space photos or clips (or, with `visual_beats`, a changing sequence of NASA pictures) fills the whole frame at FULL brightness, moving slowly (horizontal pan and push-in), and the graphic sits on top of it with thick (6 px), bright lines and a dark halo. Real NASA pictures may get a brightness/contrast/saturation grade of at most +15 %. The only darkening is a soft local scrim behind text boxes. A short beat on a black space ground is allowed for variety, but it lowers the p10 luma, so keep it to about 2 s. Shorts rendered before 6 Dec 2026 (25 % backdrops) keep their old look.\n- **Temperature scale over a photo (`thermal_inset`):** the photograph fills the screen, darkened (about 30 % brightness), **with no circular mask or panel** — the scale is drawn straight on top of it.\n- **Schematic sizes for a phone:** strokes at least **3 px** (axes and ticks 3-4 px, bars 10 px); axis, tick, kicker and label text at least **48 px**; big numerals (the temperature readout, the phase numerals 01/02/03, the \"2027\") **1.3x** their 16:9 size, as far as the 840 px safe width allows; overlay numbers likewise. A schematic uses the safe zone fully: **y 230-1150**, x 60-900. The graphic carries a faint dark shadow so it reads on any backdrop.\n- **Captions (safe area):** centred on **y ≈ 1250**; **600 px stay empty at the bottom** (nothing below y 1320) and **180 px stay empty on the right** (nothing right of x 900); **at most 2 lines**, about 20 characters per line, Inter Medium 48 px on a soft dark pill. Captions follow the narration (timing from `subtitles_en.srt`).\n- **Hook (first 2 seconds):** a big visual hook at the top of the picture: one number (Inter Light, very large) or a short claim of at most 6 words, with an amber hairline and an optional small caps line in teal. It must come from the script and be supported by its sources. **Since December 2026 (Venus data, `kanal/ogrenilenler.md` section C):** the hook is fully opaque and sharp ON frame 0 (no fade-in, blur or slide; only the exit fades), it sits on a LIGHT scrim (about 55 % dark at the top, fading out by y 760) with a text shadow instead of the former near-opaque panel, and the first scene's backdrop is only lightly darkened (95 % brightness instead of 25 %), so a bright picture stays bright. A Short's frame 0 must reach a mean luma of at least `short_first_frame_min_luma` (`tools/kurul_luma.py`). Shorts rendered before this change keep their old look.\n- **End card (last 2 seconds):** \"Full episode on the channel\" (Inter Medium, 84 px) over a dimmed picture, with \"Rebel Minds: Cosmos\" in grey capitals beneath.\n- **Sound:** narration at **-14 LUFS**, music as in the Music section (about 20 dB under the narration).\n- **Visual beats (since Dec 2026):** a scene's picture may change every 3-5 s while the narration runs on: `shorts_plani.json` → `visual_beats: [{\"scene\": 28, \"beats\": [{\"asset\": \"ek/<file>\", \"t0\": 0, \"t1\": 3, \"focus_x\": 0.5, \"credit\": \"NASA/JPL\"}]}]` (assets in `bolumler/<kod>/assets/`; pictures or short muted clips; a beat without `asset` is the schematic on a black ground; optional `overlay_out_s` ends a scene overlay with its first picture). Each beat has its own slow zoom/pan and a cross-fade; something must move in every 5-second window and no more than two one-toned (orange/brown) pictures may follow each other. The narration is never changed by a beat plan — only which picture stands behind which sentence, and it is noted in the plan (`gorsel_notu`).\n- **Packaging:** each Short has a vertical cover brief (1080x1920, key content away from the bottom 600 px and the right 180 px), an English title (max 70 characters), description and pinned comment, all in `yayin_paketi.md`. Sober and scientifically accurate, like everything else.\n\n## Schematic graphics\nKey facts are shown as drawn line graphics that build themselves on screen (lines draw, markers slide, numerals count up):\n- Timelines for plans and schedule slips (planned vs. now), scales for comparisons (e.g. temperature), orbits and lattices for physical ideas.\n- Axes and ticks in grey, the subject in teal, the change or the warning in muted amber.\n- Every graphic names its source in the bottom-right source line.\n- Draw only numbers that are in the script and its sources. Do not invent positions or dates; if an exact value is unknown, use a bracket or range, not a point.\n\n## On-screen text (must be legible on a phone)\n- Big numbers: Inter Light, very large, with a hairline rule underneath and a one-line explanation in Inter Regular. They enter with a rise and un-blur (counting up where it makes sense) and leave the same way.\n- Labels, kickers and captions: Inter Medium, letter-spaced capitals, **at least 36 px on a 1080p frame**. Nothing smaller except the source line.\n- Headlines and lower thirds: Inter Medium, at least 60 px, a thin teal bar at the left; max 6 words.\n- Everything stays inside 10% safe margins; use a soft dark scrim only when the background is a photograph.\n- Few overlays rather than many — only where they help understanding or land a key number.\n\n## Source line\nEvery scene with a photo or a graphic shows a small, pale-grey source or image credit at the bottom right (for example \"Image: NASA/JSC\" or \"Source: SpacePolicyOnline, Nov 2026\"). It fades in a moment after the scene starts and out before it ends.\n\n## Evidence tracker\nA recurring graphic at the top left that appears ONLY when a new piece of evidence is introduced, then disappears: an outlined counter circle (the number rolls up), a hairline that draws out, \"EVIDENCE\" and a short label (36 px) typed in. It folds away after a few seconds. Never permanent clutter.\n\n## Palette & type\n- Ground `#05070C`, ice white `#F2F5FF`, teal `#62C2CF` (accent), muted amber `#D9A25B` (highlight), grey `#8A93A6` (axes, context), dim grey `#5E6678`.\n- Inter only: Light for big numerals, Regular for explanations, Medium for labels, headlines and tracker.\n- Fonts are bundled in the renderer (SIL OFL); do not depend on a network font service.\n\n## Thumbnail\nMax 4 words, one focal subject, readable at phone size, built from the palette above (near-black ground, teal and amber accents).\n\n### Cover concepts (3 per episode)\nEvery episode gets three cover concepts for the main video — **number** (one figure that is in the script), **mystery** (an open question, never a fake threat) and **clean** (one subject, lots of dark space, hairline detail). Each has an English headline of at most 4 words and an English visual brief to paste into Canva. Headlines are sober and scientifically accurate: no \"shocking\", \"proves\", \"secret\", \"impossible\"; nothing the video does not show. Where a real mission is meant, the brief names the real NASA/ESA/ESO image to upload instead of generating a look-alike. All of it lives, ready to paste, in `bolumler/<kod>/yayin_paketi.md`.\n",
+  "scenes": [
+    {
+      "id": 1,
+      "start_s": 0.0,
+      "duration_s": 8.0,
+      "narration": "On August second, 2027, the Moon will hide the Sun, for more than six minutes at the best spot.",
+      "purpose": "hook",
+      "motion": "push-in, shadow travels; crescent closes",
+      "transition": "cut",
+      "media": "photo",
+      "image": null,
+      "video": null,
+      "schematic": null,
+      "ai_prompt": null,
+      "uc_boyut": true,
+      "brief_3d": "[SET: Earth-shadow] Frame 0: bright sunlit Blue Marble Earth fills the frame, the Moon's shadow already moving over North Africa, camera pushing in, black sky only in a small corner. At 4 s cut to a huge bright solar crescent closing to totality, corona opening. No shot over 4 s.",
+      "etiket": "ILLUSTRATION (ECLIPSE SHADOW)",
+      "kaynak": "kendi 3B; NASA Earth Observatory Blue Marble dokusu; tarih ve süre S2, S3",
+      "overlays": [
+        {
+          "scene_id": 1,
+          "text": "2 AUG 2027",
+          "position": "top",
+          "style": "headline",
+          "in_s": 0,
+          "out_s": 4
+        },
+        {
+          "scene_id": 1,
+          "text": "MORE THAN 6 MINUTES",
+          "position": "lower-third",
+          "style": "number",
+          "in_s": 4.2,
+          "out_s": 7.7
+        }
+      ],
+      "evidence_tracker": null
+    },
+    {
+      "id": 2,
+      "start_s": 8.0,
+      "duration_s": 6.0,
+      "narration": "Its shadow will sweep from Spain, across North Africa and Arabia, to Somalia.",
+      "purpose": "explain",
+      "motion": "shadow sweeps, names pop in",
+      "transition": "cut",
+      "media": "photo",
+      "image": null,
+      "video": null,
+      "schematic": null,
+      "ai_prompt": null,
+      "uc_boyut": true,
+      "brief_3d": "[SET: Earth-shadow] Wide view of the same globe: the shadow runs from Spain to Somalia, the track draws behind it, names appear as the shadow passes.",
+      "etiket": "ILLUSTRATION (APPROXIMATE ECLIPSE PATH)",
+      "kaynak": "kendi 3B; iz ESA 2 Aug 2027 haritasından yaklaşık [S61]",
+      "overlays": [
+        {
+          "scene_id": 2,
+          "text": "SPAIN → NORTH AFRICA → ARABIA → SOMALIA",
+          "position": "top",
+          "style": "label",
+          "in_s": 0.4,
+          "out_s": 5.7
+        }
+      ],
+      "evidence_tracker": null
+    },
+    {
+      "id": 3,
+      "start_s": 14.0,
+      "duration_s": 5.0,
+      "narration": "But nowhere in the United States will that eclipse be total.",
+      "purpose": "hook",
+      "motion": "globe rotates to the US",
+      "transition": "whip",
+      "media": "photo",
+      "image": null,
+      "video": null,
+      "schematic": null,
+      "ai_prompt": null,
+      "uc_boyut": true,
+      "brief_3d": "[SET: Earth-shadow] The sunlit globe rotates to the United States; the totality band stays beyond the horizon.",
+      "etiket": "ILLUSTRATION (EARTH VIEW)",
+      "kaynak": "kendi 3B; Blue Marble dokusu; S1, S2",
+      "overlays": [
+        {
+          "scene_id": 3,
+          "text": "NO TOTALITY IN THE U.S.",
+          "position": "top",
+          "style": "headline",
+          "in_s": 0.3,
+          "out_s": 4.7
+        }
+      ],
+      "evidence_tracker": null
+    },
+    {
+      "id": 4,
+      "start_s": 19.0,
+      "duration_s": 7.0,
+      "narration": "Five days later, an asteroid will pass safely by Earth, about as far away as the Moon.",
+      "purpose": "hook",
+      "motion": "orbit draws, asteroid slides",
+      "transition": "cut",
+      "media": "photo",
+      "image": null,
+      "video": null,
+      "schematic": null,
+      "ai_prompt": null,
+      "uc_boyut": true,
+      "brief_3d": "[SET: Earth-Moon-asteroid] Bright Earth, the Moon's orbit draws; at 4 s cut to the asteroid in close-up sliding into frame while a distance line appears. Asteroid shape is representative.",
+      "etiket": "ILLUSTRATION (ORBIT BASED ON ESA DATA)",
+      "kaynak": "kendi 3B; yörünge verisi ESA NEOCC 137108 [S4, S5]; asteroit şekli temsili",
+      "overlays": [
+        {
+          "scene_id": 4,
+          "text": "7 AUG 2027",
+          "position": "top",
+          "style": "number",
+          "in_s": 0.4,
+          "out_s": 6.5
+        }
+      ],
+      "evidence_tracker": null
+    },
+    {
+      "id": 5,
+      "start_s": 26.0,
+      "duration_s": 7.5,
+      "narration": "And we already know when, to within one second. Other dates for 2027 are far less certain.",
+      "purpose": "transition",
+      "motion": "clock locks; markers jitter",
+      "transition": "whip",
+      "media": "photo",
+      "image": null,
+      "video": null,
+      "schematic": null,
+      "ai_prompt": null,
+      "uc_boyut": true,
+      "brief_3d": "[SET: Earth-Moon-asteroid] Large '7 AUG 2027' and a ticking clock that locks, asteroid and Earth behind it. At 4 s cut to [SET: solar-top]: colourful rings, other date markers tremble and drift.",
+      "etiket": "3D VISUALIZATION (based on ESA data)",
+      "kaynak": "kendi 3B; ESA NEOCC [S4]",
+      "overlays": [
+        {
+          "scene_id": 5,
+          "text": "KNOWN TO WITHIN ONE SECOND",
+          "position": "lower-third",
+          "style": "label",
+          "in_s": 1.2,
+          "out_s": 4
+        }
+      ],
+      "evidence_tracker": null
+    },
+    {
+      "id": 6,
+      "start_s": 33.5,
+      "duration_s": 6.0,
+      "narration": "NASA's crewed Artemis mission planned for that year is not going to the Moon.",
+      "purpose": "hook",
+      "motion": "strong push-in",
+      "transition": "cut",
+      "media": "photo",
+      "image": {
+        "file": "assets/scene_006.jpg",
+        "source": "nasa",
+        "nasa_id": "SLS_KSC_Artemis III Short Stack Rollout_3",
+        "title": "Artemis III Short Stack Rollout Outside VAB – is rolling ",
+        "credit": "NASA/MSFC — SLS_KSC_Artemis III Short Stack Rollout_3",
+        "fit_score": 8,
+        "reason": "Yatay, parlak ve keskin bir Artemis III short stack rollout fotoğrafı; roket ve mobil rampa push-in için uygun bir odak veriyor.",
+        "focus_x": 0.42
+      },
+      "video": null,
+      "schematic": null,
+      "ai_prompt": null,
+      "uc_boyut": false,
+      "brief_3d": null,
+      "etiket": "REAL PHOTO · ARTEMIS III STACK, DEC 2026",
+      "kaynak": "NASA/Jonathan Shaban, NASA blog 28 Dec 2026 [S19]",
+      "overlays": [
+        {
+          "scene_id": 6,
+          "text": "NOT A MOON LANDING",
+          "position": "center",
+          "style": "headline",
+          "in_s": 1.5,
+          "out_s": 5.7
+        }
+      ],
+      "evidence_tracker": null
+    },
+    {
+      "id": 7,
+      "start_s": 39.5,
+      "duration_s": 6.5,
+      "narration": "Four astronauts are due to stay close to home and practice docking in low Earth orbit.",
+      "purpose": "explain",
+      "motion": "approach and dock",
+      "transition": "cut",
+      "media": "photo",
+      "image": null,
+      "video": null,
+      "schematic": null,
+      "ai_prompt": null,
+      "uc_boyut": true,
+      "brief_3d": "[SET: capsule-lander] Simple capsule in low orbit over a bright textured Earth; at 3.5 s cut closer as it docks with a generic lander. No company design.",
+      "etiket": "ILLUSTRATION (GENERIC LANDER)",
+      "kaynak": "kendi 3B; NASA Artemis III mission plan [S9, S10]",
+      "overlays": [
+        {
+          "scene_id": 7,
+          "text": "TARGET · LOW EARTH ORBIT",
+          "position": "lower-third",
+          "style": "label",
+          "stamp": "TARGET",
+          "in_s": 1.5,
+          "out_s": 6.2
+        }
+      ],
+      "evidence_tracker": null
+    },
+    {
+      "id": 8,
+      "start_s": 46.0,
+      "duration_s": 3.5,
+      "narration": "And there is no launch day yet.",
+      "purpose": "explain",
+      "motion": "pages flip",
+      "transition": "cut",
+      "media": "photo",
+      "image": null,
+      "video": null,
+      "schematic": null,
+      "ai_prompt": null,
+      "uc_boyut": true,
+      "brief_3d": "[SET: solar-top] Calendar pages flip fast over a colourful orbit backdrop; the day field stays empty.",
+      "etiket": "ILLUSTRATION (CALENDAR)",
+      "kaynak": "kendi 3B; S9, S19",
+      "overlays": [
+        {
+          "scene_id": 8,
+          "text": "LAUNCH DAY: --",
+          "position": "center",
+          "style": "headline",
+          "in_s": 0.3,
+          "out_s": 3.3
+        }
+      ],
+      "evidence_tracker": null
+    },
+    {
+      "id": 9,
+      "start_s": 49.5,
+      "duration_s": 4.5,
+      "narration": "Three stamps will help. Fixed: the sky decides.",
+      "purpose": "explain",
+      "motion": "real coronagraph motion, slight zoom",
+      "transition": "crossfade",
+      "media": "video",
+      "image": null,
+      "video": {
+        "file": "assets/scene_009.mp4",
+        "source": "nasa",
+        "nasa_id": "ESA-2608_020",
+        "title": "A double eclipse for Proba-3 (12 Aug 2026)",
+        "credit": "ESA/Proba-3/ASPIICS, CC BY-SA 3.0 IGO (https://creativecommons.org/licenses/by-sa/3.0/igo/) — ESA-2608_020",
+        "fit_score": 6,
+        "reason": "Proba-3 yapay tutulma koronası gerçek ESA görüntüsü ve brief'in istediği tek uygun klip; kare içinde küçük logo ve zaman damgası olduğu için kırpma gerekir.",
+        "media": "video",
+        "clip_s": 5.17,
+        "width": 1920,
+        "height": 1080,
+        "start_s": 0.0,
+        "source_clip_s": 5.2,
+        "focus_x": 0.5
+      },
+      "schematic": null,
+      "ai_prompt": null,
+      "uc_boyut": false,
+      "brief_3d": null,
+      "etiket": "REAL: PROBA-3 ARTIFICIAL ECLIPSE, WITH THE MOON CROSSING, 12 AUG 2026",
+      "kaynak": "ESA/Proba-3/ASPIICS, A double eclipse for Proba-3 [S41]",
+      "overlays": [
+        {
+          "scene_id": 9,
+          "text": "FIXED · THE SKY DECIDES",
+          "position": "lower-third",
+          "style": "label",
+          "stamp": "FIXED",
+          "in_s": 2,
+          "out_s": 4.3
+        }
+      ],
+      "evidence_tracker": null
+    },
+    {
+      "id": 10,
+      "start_s": 54.0,
+      "duration_s": 7.0,
+      "narration": "Target: an agency or company has named a time, even just a season or a year.",
+      "purpose": "explain",
+      "motion": "real launch footage",
+      "transition": "cut",
+      "media": "video",
+      "image": null,
+      "video": {
+        "file": "assets/scene_010.mp4",
+        "source": "nasa",
+        "nasa_id": "KSC-ART-II-Causeway-low-40s",
+        "title": "Artemis II launch, causeway slow motion (starts at liftoff)",
+        "credit": "NASA — KSC-ART-II-Causeway-low-40s",
+        "fit_score": 8,
+        "reason": "Artemis II kalkışı gerçek NASA görüntüsü; editörün kontrol ettiği hand-added klip 40. saniyede kalkışa giriyor ve roket merkezde.",
+        "media": "video",
+        "clip_s": 12.7,
+        "width": 1920,
+        "height": 1080,
+        "start_s": 40.0,
+        "source_clip_s": 527.2,
+        "focus_x": 0.5
+      },
+      "schematic": null,
+      "ai_prompt": null,
+      "uc_boyut": false,
+      "brief_3d": null,
+      "etiket": "REAL FOOTAGE · ARTEMIS II, APRIL 2026",
+      "kaynak": "NASA SVS #31385, Artemis II launch",
+      "overlays": [
+        {
+          "scene_id": 10,
+          "text": "TARGET · A NAMED TIME",
+          "position": "lower-third",
+          "style": "label",
+          "stamp": "TARGET",
+          "in_s": 0.2,
+          "out_s": 6.7
+        }
+      ],
+      "evidence_tracker": null
+    },
+    {
+      "id": 11,
+      "start_s": 61.0,
+      "duration_s": 5.0,
+      "narration": "It can change. May slip: earliest possible, or barely pinned down.",
+      "purpose": "cutaway",
+      "motion": "rotation, cursor slides",
+      "transition": "whip",
+      "media": "video",
+      "image": null,
+      "video": {
+        "file": "assets/scene_011.mp4",
+        "source": "nasa",
+        "nasa_id": "Jupiter01-H264_1920x1080.mp4",
+        "title": "Hubble spinning Jupiter globe",
+        "credit": "NASA's Goddard Space Flight Center — Jupiter01-H264_1920x1080.mp4",
+        "fit_score": 8,
+        "reason": "Hubble Jüpiter küresi siyah fonda parlak ve keskin, dönen globe brief'ine tam uyuyor.",
+        "media": "video",
+        "clip_s": 9.5,
+        "width": 1920,
+        "height": 1080,
+        "start_s": 0.0,
+        "source_clip_s": 24.0,
+        "focus_x": 0.5
+      },
+      "schematic": null,
+      "ai_prompt": null,
+      "uc_boyut": false,
+      "brief_3d": null,
+      "etiket": "ILLUSTRATION (ANIMATION FROM HUBBLE MAPS)",
+      "kaynak": "NASA SVS, Hubble Maps Jupiter in 4K",
+      "overlays": [
+        {
+          "scene_id": 11,
+          "text": "MAY SLIP · EARLIEST POSSIBLE",
+          "position": "lower-third",
+          "style": "label",
+          "stamp": "MAY SLIP",
+          "in_s": 1.4,
+          "out_s": 4.8
+        }
+      ],
+      "evidence_tracker": null
+    },
+    {
+      "id": 12,
+      "start_s": 66.0,
+      "duration_s": 8.0,
+      "narration": "First, a hunt for new worlds. NASA's Nancy Grace Roman Space Telescope is expected to find planets by the thousand.",
+      "purpose": "evidence",
+      "motion": "orbiting camera",
+      "transition": "cut",
+      "media": "video",
+      "image": null,
+      "video": {
+        "file": "assets/scene_012.mp4",
+        "source": "nasa",
+        "nasa_id": "Space_Beauty_Shot_2_16_9_1080.mp4",
+        "title": "Roman 2026 Beauty Pass 2",
+        "credit": "NASA's Goddard Space Flight Center — Space_Beauty_Shot_2_16_9_1080.mp4",
+        "fit_score": 7,
+        "reason": "Roman uzay teleskobunun yıldız alanı önünde parlak ve keskin beauty pass görüntüsü; brief'teki Roman beauty pass çekimine uyuyor.",
+        "media": "video",
+        "clip_s": 14.3,
+        "width": 1920,
+        "height": 1080,
+        "start_s": 14.0,
+        "source_clip_s": 37.1,
+        "focus_x": 0.47
+      },
+      "schematic": null,
+      "ai_prompt": null,
+      "uc_boyut": false,
+      "brief_3d": null,
+      "etiket": "ILLUSTRATION (NASA ANIMATION)",
+      "kaynak": "NASA/GSFC, Roman 2026 Beauty Passes; S39",
+      "overlays": [
+        {
+          "scene_id": 12,
+          "text": "EXPECTED: PLANETS BY THE THOUSAND",
+          "position": "lower-third",
+          "style": "headline",
+          "in_s": 4,
+          "out_s": 7.7
+        }
+      ],
+      "evidence_tracker": {
+        "scene_id": 12,
+        "count": 1,
+        "label": "Roman planet hunt"
+      }
+    },
+    {
+      "id": 13,
+      "start_s": 74.0,
+      "duration_s": 5.0,
+      "narration": "During its main observing seasons, it will revisit six patches of sky",
+      "purpose": "explain",
+      "motion": "fields light in sequence",
+      "transition": "zoom-through",
+      "media": "photo",
+      "image": null,
+      "video": null,
+      "schematic": null,
+      "ai_prompt": null,
+      "uc_boyut": true,
+      "brief_3d": "[SET: solar-top] Camera turns toward the bright galactic centre; six fields light up one by one (positions representative).",
+      "etiket": "ILLUSTRATION (FIELD POSITIONS REPRESENTATIVE)",
+      "kaynak": "kendi 3B; NASA Galactic Bulge Time-Domain Survey [S39]",
+      "overlays": [
+        {
+          "scene_id": 13,
+          "text": "6 FIELDS",
+          "position": "top",
+          "style": "number",
+          "in_s": 1.5,
+          "out_s": 4.8
+        }
+      ],
+      "evidence_tracker": null
+    },
+    {
+      "id": 14,
+      "start_s": 79.0,
+      "duration_s": 4.0,
+      "narration": "toward the center of our galaxy every twelve minutes.",
+      "purpose": "explain",
+      "motion": "ring counts up",
+      "transition": "cut",
+      "media": "photo",
+      "image": null,
+      "video": null,
+      "schematic": null,
+      "ai_prompt": null,
+      "uc_boyut": true,
+      "brief_3d": "[SET: solar-top] A clock ring counts 12 minutes around a field; planet dots appear in the star field.",
+      "etiket": "ILLUSTRATION (OBSERVING CADENCE)",
+      "kaynak": "kendi 3B; S39",
+      "overlays": [
+        {
+          "scene_id": 14,
+          "text": "EVERY 12 MINUTES",
+          "position": "top",
+          "style": "number",
+          "in_s": 0.4,
+          "out_s": 3.8
+        }
+      ],
+      "evidence_tracker": null
+    },
+    {
+      "id": 15,
+      "start_s": 83.0,
+      "duration_s": 4.0,
+      "narration": "It sent home its first images in early December.",
+      "purpose": "evidence",
+      "motion": "strong push-in",
+      "transition": "cut",
+      "media": "video",
+      "image": null,
+      "video": {
+        "file": "assets/scene_015.mp4",
+        "source": "nasa",
+        "nasa_id": "Roman-tour-gc",
+        "title": "Roman first image tour: galactic center",
+        "credit": "NASA, STScI, Caltech/IPAC; Producer: Scott Wiessinger (NASA Goddard) — Roman-tour-gc",
+        "fit_score": 8,
+        "reason": "Roman'ın ilk görüntülerinden galaktik merkez yıldız alanı; parlak, renkli ve basın etkinliği olmayan NASA turu klibi.",
+        "media": "video",
+        "clip_s": 7.9,
+        "width": 1920,
+        "height": 1080,
+        "start_s": 26.0,
+        "source_clip_s": 77.1,
+        "focus_x": 0.5
+      },
+      "schematic": null,
+      "ai_prompt": null,
+      "uc_boyut": false,
+      "brief_3d": null,
+      "etiket": "REAL IMAGE · ROMAN, DEC 2026",
+      "kaynak": "NASA, STScI, Caltech/IPAC; Producer: Scott Wiessinger [S14]",
+      "overlays": [
+        {
+          "scene_id": 15,
+          "text": "FIRST IMAGES · DEC 2026",
+          "position": "top",
+          "style": "label",
+          "in_s": 0.4,
+          "out_s": 3.8
+        }
+      ],
+      "evidence_tracker": null
+    },
+    {
+      "id": 16,
+      "start_s": 87.0,
+      "duration_s": 6.0,
+      "narration": "Roman does its looking for us. In February, you can look for yourself.",
+      "purpose": "transition",
+      "motion": "turntable then zoom-through",
+      "transition": "zoom-through",
+      "media": "video",
+      "image": null,
+      "video": {
+        "file": "assets/scene_016.mp4",
+        "source": "nasa",
+        "nasa_id": "Roman2025_360Spin_1080.mp4",
+        "title": "Roman 360 spin",
+        "credit": "NASA's Scientific Visualization Studio — Roman2025_360Spin_1080.mp4",
+        "fit_score": 5,
+        "reason": "Roman 360 dönüşü bu sahnenin brief'ine en yakın NASA klibi; kare koyu olduğu için parlaklık zayıf.",
+        "media": "video",
+        "clip_s": 11.1,
+        "width": 1920,
+        "height": 1080,
+        "start_s": 2.0,
+        "source_clip_s": 40.0,
+        "focus_x": 0.53
+      },
+      "schematic": null,
+      "ai_prompt": null,
+      "uc_boyut": false,
+      "brief_3d": null,
+      "etiket": "ILLUSTRATION (NASA ANIMATION)",
+      "kaynak": "NASA SVS, 2026 Roman 360 Animation / Beauty Passes",
+      "overlays": [],
+      "evidence_tracker": {
+        "scene_id": 16,
+        "count": 2,
+        "label": "February oppositions"
+      }
+    },
+    {
+      "id": 17,
+      "start_s": 93.0,
+      "duration_s": 5.0,
+      "narration": "Picture the Sun, then Earth, then Jupiter, lined up in a row.",
+      "purpose": "explain",
+      "motion": "three bodies align",
+      "transition": "cut",
+      "media": "photo",
+      "image": null,
+      "video": null,
+      "schematic": null,
+      "ai_prompt": null,
+      "uc_boyut": true,
+      "brief_3d": "[SET: solar-top] Top view: Sun, Earth and Jupiter appear one by one and slide into one line.",
+      "etiket": "ILLUSTRATION (NOT TO SCALE)",
+      "kaynak": "kendi 3B (geometri; ölçekli değil)",
+      "overlays": [
+        {
+          "scene_id": 17,
+          "text": "SUN · EARTH · JUPITER",
+          "position": "top",
+          "style": "label",
+          "in_s": 1.5,
+          "out_s": 4.8
+        }
+      ],
+      "evidence_tracker": null
+    },
+    {
+      "id": 18,
+      "start_s": 98.0,
+      "duration_s": 5.0,
+      "narration": "That is opposition, and Jupiter reaches it on February tenth.",
+      "purpose": "evidence",
+      "motion": "real rotation sequence",
+      "transition": "crossfade",
+      "media": "video",
+      "image": null,
+      "video": {
+        "file": "assets/scene_018.mp4",
+        "source": "nasa",
+        "nasa_id": "hubble-jupiter-jan2024-stsci-01hppsva1p4cahhx3waqc29wa6.mp4",
+        "title": "Hubble January 2024 Jupiter rotation",
+        "credit": "NASA, ESA, Amy Simon (NASA-GSFC) — hubble-jupiter-jan2024-stsci-01hppsva1p4cahhx3waqc29wa6.mp4",
+        "fit_score": 8,
+        "reason": "Hubble'ın Ocak 2024 Jüpiter dönüşü tam ekranda parlak, renkli ve keskin; brief'teki Jüpiter dönüşü sahnesine uygun.",
+        "media": "video",
+        "clip_s": 9.5,
+        "width": 1920,
+        "height": 1080,
+        "start_s": 12.0,
+        "source_clip_s": 31.1,
+        "focus_x": 0.5
+      },
+      "schematic": null,
+      "ai_prompt": null,
+      "uc_boyut": false,
+      "brief_3d": null,
+      "etiket": "REAL (HUBBLE, JAN 2024)",
+      "kaynak": "NASA, ESA, Amy Simon (NASA-GSFC), Hubble Jupiter Jan 2024 [S46]; tarih S6",
+      "overlays": [
+        {
+          "scene_id": 18,
+          "text": "FIXED · 10 FEB",
+          "position": "lower-third",
+          "style": "number",
+          "stamp": "FIXED",
+          "in_s": 2,
+          "out_s": 4.8
+        }
+      ],
+      "evidence_tracker": null
+    },
+    {
+      "id": 19,
+      "start_s": 103.0,
+      "duration_s": 4.5,
+      "narration": "Mars follows on February nineteenth. Both dates are fixed.",
+      "purpose": "evidence",
+      "motion": "rotation",
+      "transition": "cut",
+      "media": "video",
+      "image": null,
+      "video": {
+        "file": "assets/scene_019.mp4",
+        "source": "nasa",
+        "nasa_id": "STScI-01JQ6NVC0ADF4DHTSFB9YVRZ7R.mp4",
+        "title": "Hubble Mars rotation",
+        "credit": "NASA, ESA, STScI, Joseph DePasquale (STScI), Leah Hustak (STScI); Acknowledgement: Amy Simon (GSFC) — STScI-01JQ6NVC0ADF4DHTSFB9YVRZ7R.mp4",
+        "fit_score": 7,
+        "reason": "Hubble Mars dönüşü siyah fonda parlak ve tam disk; 19 ŞUBAT ve FIXED damgası için alan bırakıyor.",
+        "media": "video",
+        "clip_s": 8.7,
+        "width": 1920,
+        "height": 1080,
+        "start_s": 0.0,
+        "source_clip_s": 30.0,
+        "focus_x": 0.5
+      },
+      "schematic": null,
+      "ai_prompt": null,
+      "uc_boyut": false,
+      "brief_3d": null,
+      "etiket": "REAL (HUBBLE DATA, DEC 2024)",
+      "kaynak": "NASA, ESA, STScI, J. DePasquale, L. Hustak; Ack. A. Simon, Hubble Mars rotation [S45]; tarih S6",
+      "overlays": [
+        {
+          "scene_id": 19,
+          "text": "FIXED · 19 FEB",
+          "position": "lower-third",
+          "style": "number",
+          "stamp": "FIXED",
+          "in_s": 1.2,
+          "out_s": 4.3
+        }
+      ],
+      "evidence_tracker": null
+    },
+    {
+      "id": 20,
+      "start_s": 107.5,
+      "duration_s": 8.0,
+      "narration": "Each planet rises around sunset and stays up most of the night, for skywatchers all across the United States.",
+      "purpose": "explain",
+      "motion": "planets rise, terminator sweeps",
+      "transition": "cut",
+      "media": "photo",
+      "image": null,
+      "video": null,
+      "schematic": null,
+      "ai_prompt": null,
+      "uc_boyut": true,
+      "brief_3d": "[SET: solar-top] Same alignment diagram: camera drops to Earth's night side, two bright points rise on the horizon at sunset; at 4.5 s the day-night line sweeps across the United States.",
+      "etiket": "ILLUSTRATION (SKY GEOMETRY)",
+      "kaynak": "kendi 3B; Blue Marble dokusu",
+      "overlays": [
+        {
+          "scene_id": 20,
+          "text": "RISES AROUND SUNSET",
+          "position": "top",
+          "style": "label",
+          "in_s": 0.6,
+          "out_s": 4.5
+        }
+      ],
+      "evidence_tracker": null
+    },
+    {
+      "id": 21,
+      "start_s": 115.5,
+      "duration_s": 6.0,
+      "narration": "To your eyes, Mars will still be a point of light, not a second Moon.",
+      "purpose": "explain",
+      "motion": "slow tilt, marker draws",
+      "transition": "crossfade",
+      "media": "photo",
+      "image": null,
+      "video": null,
+      "schematic": null,
+      "ai_prompt": null,
+      "uc_boyut": true,
+      "brief_3d": "[SET: Earth-Moon-asteroid] Evening sky: a large bright Moon beside a tiny orange dot; the dot gets a ring marker.",
+      "etiket": "ILLUSTRATION (NAKED-EYE VIEW)",
+      "kaynak": "kendi 3B; NASA SVS CGI Moon Kit (LRO) dokusu",
+      "overlays": [
+        {
+          "scene_id": 21,
+          "text": "MARS: A POINT OF LIGHT",
+          "position": "top",
+          "style": "label",
+          "in_s": 1.5,
+          "out_s": 5.7
+        }
+      ],
+      "evidence_tracker": null
+    },
+    {
+      "id": 22,
+      "start_s": 121.5,
+      "duration_s": 7.0,
+      "narration": "February also brings a ring eclipse on the sixth, over parts of South America and Africa.",
+      "purpose": "explain",
+      "motion": "ring forms, pull-out",
+      "transition": "cut",
+      "media": "photo",
+      "image": null,
+      "video": null,
+      "schematic": null,
+      "ai_prompt": null,
+      "uc_boyut": true,
+      "brief_3d": "[SET: Earth-shadow] Bright ring of Sun around the Moon, then the camera pulls to a globe with South America and Africa marked broadly (no precise path).",
+      "etiket": "ILLUSTRATION (RING ECLIPSE)",
+      "kaynak": "kendi 3B; NASA Future Eclipses [S1]",
+      "overlays": [
+        {
+          "scene_id": 22,
+          "text": "FIXED · 6 FEB",
+          "position": "lower-third",
+          "style": "number",
+          "stamp": "FIXED",
+          "in_s": 1.8,
+          "out_s": 6.7
+        }
+      ],
+      "evidence_tracker": null
+    },
+    {
+      "id": 23,
+      "start_s": 128.5,
+      "duration_s": 8.0,
+      "narration": "Two weeks later, on February twentieth, comes a penumbral lunar eclipse, a subtle shading that is hard to notice.",
+      "purpose": "explain",
+      "motion": "shadow creeps, slow push-in",
+      "transition": "crossfade",
+      "media": "photo",
+      "image": null,
+      "video": null,
+      "schematic": null,
+      "ai_prompt": null,
+      "uc_boyut": true,
+      "brief_3d": "[SET: Earth-Moon-asteroid] Large bright textured Moon; a very faint shading creeps across one side. Keep it subtle.",
+      "etiket": "ILLUSTRATION (PENUMBRAL ECLIPSE)",
+      "kaynak": "kendi 3B; NASA SVS CGI Moon Kit (LRO); S1, S67",
+      "overlays": [
+        {
+          "scene_id": 23,
+          "text": "FIXED · 20 FEB",
+          "position": "lower-third",
+          "style": "number",
+          "stamp": "FIXED",
+          "in_s": 2,
+          "out_s": 7.7
+        }
+      ],
+      "evidence_tracker": null
+    },
+    {
+      "id": 24,
+      "start_s": 136.5,
+      "duration_s": 9.0,
+      "narration": "In the eastern United States, the Moon rises with it already under way. Far western viewers will likely miss it.",
+      "purpose": "explain",
+      "motion": "pan with push-in",
+      "transition": "cut",
+      "media": "photo",
+      "image": {
+        "file": "assets/scene_024.jpg",
+        "source": "nasa",
+        "nasa_id": "NHQ201907160022",
+        "title": "Moonrise on the 50th Anniversary of the Apollo 11 Launc",
+        "credit": "NASA/HQ — NHQ201907160022",
+        "fit_score": 8,
+        "reason": "Yatay, gerçek Ay doğuşu (ABD, 2019); önceki seçimde ön planda insanlar vardı.",
+        "focus_x": 0.6
+      },
+      "video": null,
+      "schematic": null,
+      "ai_prompt": null,
+      "uc_boyut": false,
+      "brief_3d": null,
+      "etiket": "REAL PHOTO (NOT THE 2027 ECLIPSE)",
+      "kaynak": "NASA Image Library, moonrise (görsel seçici kimliği yazacak); S67",
+      "overlays": [
+        {
+          "scene_id": 24,
+          "text": "EAST: UNDER WAY AT MOONRISE",
+          "position": "top",
+          "style": "label",
+          "in_s": 0.5,
+          "out_s": 4.8
+        },
+        {
+          "scene_id": 24,
+          "text": "FAR WEST: LIKELY MISSED",
+          "position": "top",
+          "style": "label",
+          "in_s": 5.2,
+          "out_s": 8.7
+        }
+      ],
+      "evidence_tracker": null
+    },
+    {
+      "id": 25,
+      "start_s": 145.5,
+      "duration_s": 4.0,
+      "narration": "Now a quick round of other dates to watch.",
+      "purpose": "cutaway",
+      "motion": "fly-in",
+      "transition": "whip",
+      "media": "video",
+      "image": null,
+      "video": {
+        "file": "assets/scene_025.mp4",
+        "source": "nasa",
+        "nasa_id": "STScI-01JSZ3G2CEMVS4WBP0HQ8D07TJ.mp4",
+        "title": "Exploring the Cosmic Cliffs in 3D",
+        "credit": "NASA, ESA, CSA, STScI, Caltech/IPAC (AstroViz, NASA's Universe of Learning) — STScI-01JSZ3G2CEMVS4WBP0HQ8D07TJ.mp4",
+        "fit_score": 9,
+        "reason": "Webb Cosmic Cliffs 3D klibi parlak, renkli ve keskin; Carina Nebulası uçuşu brief'iyle birebir uyuyor.",
+        "media": "video",
+        "clip_s": 7.9,
+        "width": 1920,
+        "height": 1080,
+        "start_s": 36.0,
+        "source_clip_s": 103.6,
+        "focus_x": 0.55
+      },
+      "schematic": null,
+      "ai_prompt": null,
+      "uc_boyut": false,
+      "brief_3d": null,
+      "etiket": "ILLUSTRATION (DATA VISUALIZATION)",
+      "kaynak": "NASA, ESA, CSA, STScI, Webb Carina (video)",
+      "overlays": [],
+      "evidence_tracker": {
+        "scene_id": 25,
+        "count": 3,
+        "label": "Lightning round"
+      }
+    },
+    {
+      "id": 26,
+      "start_s": 149.5,
+      "duration_s": 5.0,
+      "narration": "In January, Europe's Hera spacecraft aims to release two small satellites",
+      "purpose": "evidence",
+      "motion": "two cubes separate",
+      "transition": "cut",
+      "media": "photo",
+      "image": null,
+      "video": null,
+      "schematic": null,
+      "ai_prompt": null,
+      "uc_boyut": true,
+      "brief_3d": "[SET: Earth-Moon-asteroid] Variant: simplified Hera craft releases two small cubes near an asteroid.",
+      "etiket": "ILLUSTRATION (SIMPLIFIED SPACECRAFT)",
+      "kaynak": "kendi 3B; ESA Hera [S18]",
+      "overlays": [
+        {
+          "scene_id": 26,
+          "text": "TARGET · JANUARY",
+          "position": "lower-third",
+          "style": "label",
+          "stamp": "TARGET",
+          "in_s": 0.6,
+          "out_s": 4.8
+        }
+      ],
+      "evidence_tracker": null
+    },
+    {
+      "id": 27,
+      "start_s": 154.5,
+      "duration_s": 5.0,
+      "narration": "around an asteroid and its little moon, among hundreds of boulders.",
+      "purpose": "explain",
+      "motion": "pull-out, boulders drift",
+      "transition": "crossfade",
+      "media": "photo",
+      "image": null,
+      "video": null,
+      "schematic": null,
+      "ai_prompt": null,
+      "uc_boyut": true,
+      "brief_3d": "[SET: Earth-Moon-asteroid] Pull out: large asteroid, its small moon, many representative boulders drifting around.",
+      "etiket": "ILLUSTRATION (BOULDERS REPRESENTATIVE)",
+      "kaynak": "kendi 3B; S18, S22 (kayalar temsili)",
+      "overlays": [
+        {
+          "scene_id": 27,
+          "text": "HUNDREDS OF BOULDERS",
+          "position": "top",
+          "style": "headline",
+          "in_s": 2,
+          "out_s": 4.8
+        }
+      ],
+      "evidence_tracker": null
+    },
+    {
+      "id": 28,
+      "start_s": 159.5,
+      "duration_s": 7.0,
+      "narration": "Europe's planet hunter, Plato, is planned for April, but that may be only the earliest date.",
+      "purpose": "explain",
+      "motion": "path draws, marker slides",
+      "transition": "cut",
+      "media": "photo",
+      "image": null,
+      "video": null,
+      "schematic": null,
+      "ai_prompt": null,
+      "uc_boyut": true,
+      "brief_3d": "[SET: solar-top] A simple probe flies from Earth toward L2; the APRIL marker starts sliding to the right.",
+      "etiket": "ILLUSTRATION (NOT TO SCALE)",
+      "kaynak": "kendi 3B; ESA Plato [S30], S6",
+      "overlays": [
+        {
+          "scene_id": 28,
+          "text": "MAY SLIP · APRIL?",
+          "position": "lower-third",
+          "style": "label",
+          "stamp": "MAY SLIP",
+          "in_s": 2.8,
+          "out_s": 6.7
+        }
+      ],
+      "evidence_tracker": null
+    },
+    {
+      "id": 29,
+      "start_s": 166.5,
+      "duration_s": 10.5,
+      "narration": "And a private space station called Haven-1, plus a possible Starship test of moving fuel between tanks in orbit, have no month at all.",
+      "purpose": "explain",
+      "motion": "slow zoom, entries build",
+      "transition": "cut",
+      "media": "photo",
+      "image": {
+        "file": "assets/scene_029.jpg",
+        "source": "nasa",
+        "nasa_id": "iss071e439624",
+        "title": "An orbital sunrise colorfully illuminates the Earth's atmosphere",
+        "credit": "NASA/JSC — iss071e439624",
+        "fit_score": 7,
+        "reason": "Parlak mavi-turuncu atmosfer hattı ve koyu uzay; metin kartı için yeterince sakin bir arka plan sağlıyor.",
+        "focus_x": 0.5
+      },
+      "video": null,
+      "schematic": null,
+      "ai_prompt": null,
+      "uc_boyut": false,
+      "brief_3d": null,
+      "etiket": "ILLUSTRATION (OUR LIST)",
+      "kaynak": "kendi kart; Planetary Society calendar [S6]; zemin NASA fotoğrafı",
+      "overlays": [
+        {
+          "scene_id": 29,
+          "text": "HAVEN-1 PRIVATE SPACE STATION",
+          "position": "top",
+          "style": "label",
+          "in_s": 0.8,
+          "out_s": 10.2
+        },
+        {
+          "scene_id": 29,
+          "text": "POSSIBLE STARSHIP FUEL TRANSFER TEST",
+          "position": "center",
+          "style": "label",
+          "in_s": 3.5,
+          "out_s": 10.2
+        },
+        {
+          "scene_id": 29,
+          "text": "MAY SLIP · MONTH: --",
+          "position": "lower-third",
+          "style": "label",
+          "stamp": "MAY SLIP",
+          "in_s": 7.5,
+          "out_s": 10.2
+        }
+      ],
+      "evidence_tracker": null
+    },
+    {
+      "id": 30,
+      "start_s": 177.0,
+      "duration_s": 3.0,
+      "narration": "So what happened at Mercury?",
+      "purpose": "cutaway",
+      "motion": "rotation",
+      "transition": "zoom-through",
+      "media": "video",
+      "image": null,
+      "video": {
+        "file": "assets/scene_030.mp4",
+        "source": "nasa",
+        "nasa_id": "MESSENGER_falsecolor_Mercury_globe_spin_big.mov",
+        "title": "MESSENGER false-color Mercury spin (840x840, square)",
+        "credit": "NASA/Johns Hopkins University Applied Physics Laboratory/Carnegie Institution of Washington — MESSENGER_falsecolor_Mercury_globe_spin_big.mov",
+        "fit_score": 8,
+        "reason": "Dönen Merkür (MESSENGER yanlış renk); hareketli ve renkli.",
+        "media": "video",
+        "clip_s": 6.3,
+        "width": 840,
+        "height": 840,
+        "start_s": 0.0,
+        "source_clip_s": 15.0,
+        "focus_x": 0.5
+      },
+      "schematic": null,
+      "ai_prompt": null,
+      "uc_boyut": false,
+      "brief_3d": null,
+      "etiket": "REAL DATA (MESSENGER, ENHANCED COLOUR)",
+      "kaynak": "NASA/Johns Hopkins APL/Carnegie, MESSENGER",
+      "overlays": [
+        {
+          "scene_id": 30,
+          "text": "MERCURY?",
+          "position": "center",
+          "style": "headline",
+          "in_s": 0.3,
+          "out_s": 2.8
+        }
+      ],
+      "evidence_tracker": null
+    },
+    {
+      "id": 31,
+      "start_s": 180.0,
+      "duration_s": 4.5,
+      "narration": "BepiColombo, a mission from Europe and Japan, is already there.",
+      "purpose": "evidence",
+      "motion": "animation",
+      "transition": "cut",
+      "media": "photo",
+      "image": null,
+      "video": null,
+      "schematic": null,
+      "ai_prompt": null,
+      "uc_boyut": true,
+      "brief_3d": "[SET: Mercury-orbits] Bright MESSENGER-textured Mercury fills half the frame; two simplified orbiters glide in side by side. Name label BEPICOLOMBO, EUROPE + JAPAN.",
+      "etiket": "ILLUSTRATION (SIMPLIFIED SPACECRAFT)",
+      "kaynak": "kendi 3B; NASA/JHUAPL MESSENGER dokusu; ESA [S13]",
+      "overlays": [
+        {
+          "scene_id": 31,
+          "text": "BEPICOLOMBO · EUROPE + JAPAN",
+          "position": "lower-third",
+          "style": "label",
+          "in_s": 1.8,
+          "out_s": 4.3
+        }
+      ],
+      "evidence_tracker": {
+        "scene_id": 31,
+        "count": 4,
+        "label": "BepiColombo at Mercury"
+      }
+    },
+    {
+      "id": 32,
+      "start_s": 184.5,
+      "duration_s": 6.5,
+      "narration": "It entered orbit in November, and its two orbiters separated in December. Arrival was bumpy.",
+      "purpose": "explain",
+      "motion": "capture then separation",
+      "transition": "crossfade",
+      "media": "photo",
+      "image": null,
+      "video": null,
+      "schematic": null,
+      "ai_prompt": null,
+      "uc_boyut": true,
+      "brief_3d": "[SET: Mars-Phobos-probe] Mercury variant: simplified craft curves into orbit, then splits into two orbiters; a small jolt on 'bumpy'.",
+      "etiket": "ILLUSTRATION (SIMPLIFIED SPACECRAFT)",
+      "kaynak": "kendi 3B; ESA arrival updates [S13]",
+      "overlays": [
+        {
+          "scene_id": 32,
+          "text": "NOV: IN ORBIT",
+          "position": "top",
+          "style": "label",
+          "in_s": 0.4,
+          "out_s": 2.7
+        },
+        {
+          "scene_id": 32,
+          "text": "DEC: TWO ORBITERS",
+          "position": "top",
+          "style": "label",
+          "in_s": 2.9,
+          "out_s": 6.2
+        }
+      ],
+      "evidence_tracker": null
+    },
+    {
+      "id": 33,
+      "start_s": 191.0,
+      "duration_s": 7.5,
+      "narration": "A software glitch cut one engine burn short, leaving the spacecraft in a longer orbit than planned.",
+      "purpose": "evidence",
+      "motion": "burn stops, ellipses draw",
+      "transition": "cut",
+      "media": "photo",
+      "image": null,
+      "video": null,
+      "schematic": null,
+      "ai_prompt": null,
+      "uc_boyut": true,
+      "brief_3d": "[SET: Mars-Phobos-probe] Mercury variant: engine flame cuts off early; the planned orbit (58 h) and the wider actual orbit (75 h) draw around Mercury.",
+      "etiket": "ILLUSTRATION (ORBITS NOT TO SCALE)",
+      "kaynak": "kendi 3B; ESA [S13]",
+      "overlays": [
+        {
+          "scene_id": 33,
+          "text": "ORBIT: 75 HOURS, NOT 58",
+          "position": "top",
+          "style": "number",
+          "in_s": 3.5,
+          "out_s": 7.2
+        }
+      ],
+      "evidence_tracker": null
+    },
+    {
+      "id": 34,
+      "start_s": 198.5,
+      "duration_s": 10.0,
+      "narration": "Then came a sunshield scare. Data suggested the shield had separated. Later analysis says it is still attached, and the spacecraft is safe.",
+      "purpose": "evidence",
+      "motion": "slow zoom, card builds",
+      "transition": "cut",
+      "media": "photo",
+      "image": {
+        "file": "assets/scene_034.jpg",
+        "source": "nasa",
+        "nasa_id": "GSFC_20171208_Archive_e001425",
+        "title": "Enhanced Color Mercury Map",
+        "credit": "NASA/GSFC — GSFC_20171208_Archive_e001425",
+        "fit_score": 8,
+        "reason": "GSFC'nin renk zenginleştirilmiş Merkür haritası parlak turuncu-mavi dokuya sahip; metin kartının altında iyi bir zemin oluşturur.",
+        "focus_x": 0.5
+      },
+      "video": null,
+      "schematic": null,
+      "ai_prompt": null,
+      "uc_boyut": false,
+      "brief_3d": null,
+      "etiket": "ILLUSTRATION (OUR EVIDENCE CARD)",
+      "kaynak": "kendi kart; ESA [S13]; zemin NASA/JHUAPL MESSENGER",
+      "overlays": [
+        {
+          "scene_id": 34,
+          "text": "DATA SUGGESTED: SHIELD SEPARATED",
+          "position": "top",
+          "style": "label",
+          "in_s": 1.5,
+          "out_s": 5
+        },
+        {
+          "scene_id": 34,
+          "text": "LATER: STILL ATTACHED, SPACECRAFT SAFE",
+          "position": "center",
+          "style": "headline",
+          "in_s": 5.2,
+          "out_s": 9.7
+        },
+        {
+          "scene_id": 34,
+          "text": "ESA · 18 DEC 2026",
+          "position": "lower-third",
+          "style": "label",
+          "in_s": 1.5,
+          "out_s": 9.7
+        }
+      ],
+      "evidence_tracker": null
+    },
+    {
+      "id": 35,
+      "start_s": 208.5,
+      "duration_s": 6.5,
+      "narration": "ESA still lists April for the main science phase. Will that scare touch the date?",
+      "purpose": "explain",
+      "motion": "orbiters move, date rises",
+      "transition": "crossfade",
+      "media": "photo",
+      "image": null,
+      "video": null,
+      "schematic": null,
+      "ai_prompt": null,
+      "uc_boyut": true,
+      "brief_3d": "[SET: Mars-Phobos-probe] Mercury variant: bright Mercury with both orbiters; big APRIL 2027, then a question mark beside it.",
+      "etiket": "ILLUSTRATION (SIMPLIFIED SPACECRAFT)",
+      "kaynak": "kendi 3B; ESA [S13]",
+      "overlays": [
+        {
+          "scene_id": 35,
+          "text": "TARGET · APRIL 2027",
+          "position": "lower-third",
+          "style": "number",
+          "stamp": "TARGET",
+          "in_s": 0.8,
+          "out_s": 6.2
+        }
+      ],
+      "evidence_tracker": null
+    },
+    {
+      "id": 36,
+      "start_s": 215.0,
+      "duration_s": 7.5,
+      "narration": "Another update is due by mid-January. That mission carries instruments. The next schedule carries four people.",
+      "purpose": "transition",
+      "motion": "real transit motion, zoom-out",
+      "transition": "whip",
+      "media": "video",
+      "image": null,
+      "video": {
+        "file": "assets/scene_036.mp4",
+        "source": "nasa",
+        "nasa_id": "Mercury-transit-2016-16s",
+        "title": "2016 Mercury transit, SDO visible light",
+        "credit": "NASA's Goddard Space Flight Center/SDO — Mercury-transit-2016-16s",
+        "fit_score": 8,
+        "reason": "SDO görüntüsünde Merkür'ün Güneş önünden geçişi parlak turuncu Güneş üzerinde net görünüyor; geçiş temasına birebir uyuyor.",
+        "media": "video",
+        "clip_s": 13.5,
+        "width": 1920,
+        "height": 1080,
+        "start_s": 18.5,
+        "source_clip_s": 124.6,
+        "focus_x": 0.55
+      },
+      "schematic": null,
+      "ai_prompt": null,
+      "uc_boyut": false,
+      "brief_3d": null,
+      "etiket": "REAL FOOTAGE · SDO, 2016 MERCURY TRANSIT",
+      "kaynak": "NASA/GSFC SDO, 2016 Mercury transit",
+      "overlays": [
+        {
+          "scene_id": 36,
+          "text": "UPDATE DUE: MID-JANUARY",
+          "position": "top",
+          "style": "label",
+          "in_s": 0.4,
+          "out_s": 4
+        }
+      ],
+      "evidence_tracker": null
+    },
+    {
+      "id": 37,
+      "start_s": 222.5,
+      "duration_s": 8.0,
+      "narration": "Here is the plan for Artemis III. Four astronauts, one of them from the European Space Agency, launch from Florida.",
+      "purpose": "evidence",
+      "motion": "arc draws, seats light",
+      "transition": "cut",
+      "media": "photo",
+      "image": null,
+      "video": null,
+      "schematic": null,
+      "ai_prompt": null,
+      "uc_boyut": true,
+      "brief_3d": "[SET: capsule-lander] Plan diagram on the globe: launch arc leaves Florida, four seat icons appear, one highlighted ESA.",
+      "etiket": "ILLUSTRATION (FLIGHT PLAN)",
+      "kaynak": "kendi 3B; NASA [S9, S10]",
+      "overlays": [
+        {
+          "scene_id": 37,
+          "text": "TARGET · ARTEMIS III",
+          "position": "lower-third",
+          "style": "label",
+          "stamp": "TARGET",
+          "in_s": 2.8,
+          "out_s": 7.7
+        }
+      ],
+      "evidence_tracker": {
+        "scene_id": 37,
+        "count": 5,
+        "label": "Artemis III plan"
+      }
+    },
+    {
+      "id": 38,
+      "start_s": 230.5,
+      "duration_s": 6.0,
+      "narration": "They circle Earth for about two weeks. During that time, they practice docking",
+      "purpose": "explain",
+      "motion": "real orbital motion",
+      "transition": "crossfade",
+      "media": "video",
+      "image": null,
+      "video": {
+        "file": "assets/scene_038.mp4",
+        "source": "nasa",
+        "nasa_id": "ISS-Exp65-4K-448s",
+        "title": "Earth from Space in 4K, Expedition 65 (turquoise coast)",
+        "credit": "NASA/JSC — ISS-Exp65-4K-448s",
+        "fit_score": 7,
+        "reason": "ISS dış kamerasından gerçek Dünya, turkuaz sığlıklar ve bulutlarla parlak ve keskin; alçak yörünge hissini verir.",
+        "media": "video",
+        "clip_s": 11.1,
+        "width": 1920,
+        "height": 1012,
+        "start_s": 448.0,
+        "source_clip_s": 3000.3,
+        "focus_x": 0.4
+      },
+      "schematic": null,
+      "ai_prompt": null,
+      "uc_boyut": false,
+      "brief_3d": null,
+      "etiket": "REAL FOOTAGE · ISS (NOT ARTEMIS III)",
+      "kaynak": "NASA ISS exterior video",
+      "overlays": [
+        {
+          "scene_id": 38,
+          "text": "ABOUT 2 WEEKS",
+          "position": "top",
+          "style": "number",
+          "in_s": 0.8,
+          "out_s": 4
+        }
+      ],
+      "evidence_tracker": null
+    },
+    {
+      "id": 39,
+      "start_s": 236.5,
+      "duration_s": 8.0,
+      "narration": "with landers of the kind meant to carry later crews down to the Moon. Then they splash down off California.",
+      "purpose": "explain",
+      "motion": "dock, arrow, splashdown",
+      "transition": "cut",
+      "media": "photo",
+      "image": null,
+      "video": null,
+      "schematic": null,
+      "ai_prompt": null,
+      "uc_boyut": true,
+      "brief_3d": "[SET: capsule-lander] Same diagram, step 3: capsule docks with a generic lander, ghost arrow to the Moon (later crews); at 5 s capsule descends under parachutes to the ocean off California.",
+      "etiket": "ILLUSTRATION (GENERIC LANDER)",
+      "kaynak": "kendi 3B; NASA [S9]",
+      "overlays": [
+        {
+          "scene_id": 39,
+          "text": "LATER CREWS: THE MOON",
+          "position": "top",
+          "style": "label",
+          "in_s": 1.5,
+          "out_s": 5
+        }
+      ],
+      "evidence_tracker": null
+    },
+    {
+      "id": 40,
+      "start_s": 244.5,
+      "duration_s": 11.0,
+      "narration": "Stamp it a target, for 2027, and a loose one, because there is no launch day yet, and the landers have to be ready too.",
+      "purpose": "explain",
+      "motion": "slow push-in, three card steps",
+      "transition": "cut",
+      "media": "photo",
+      "image": {
+        "file": "assets/scene_040.jpg",
+        "source": "nasa",
+        "nasa_id": "KSC-04012026-Artemis II_Launch-1",
+        "title": "Artemis II Launch ",
+        "credit": "NASA/KSC — KSC-04012026-Artemis II_Launch-1",
+        "fit_score": 8,
+        "reason": "Artemis II rampasında mavi gökyüzü ve roket merkezde; metin kartı için sağ ve üst tarafta geniş boş alan var.",
+        "focus_x": 0.5
+      },
+      "video": null,
+      "schematic": null,
+      "ai_prompt": null,
+      "uc_boyut": false,
+      "brief_3d": null,
+      "etiket": "REAL PHOTO · ARTEMIS II, 2026 (NOT ARTEMIS III)",
+      "kaynak": "kendi kart; NASA [S9]; zemin NASA Artemis II fotoğrafı",
+      "overlays": [
+        {
+          "scene_id": 40,
+          "text": "TARGET · 2027",
+          "position": "lower-third",
+          "style": "number",
+          "stamp": "TARGET",
+          "in_s": 1,
+          "out_s": 10.7
+        },
+        {
+          "scene_id": 40,
+          "text": "LAUNCH DAY: --",
+          "position": "top",
+          "style": "label",
+          "in_s": 5,
+          "out_s": 10.7
+        },
+        {
+          "scene_id": 40,
+          "text": "LANDERS MUST BE READY",
+          "position": "center",
+          "style": "label",
+          "in_s": 8,
+          "out_s": 10.7
+        }
+      ],
+      "evidence_tracker": null
+    },
+    {
+      "id": 41,
+      "start_s": 255.5,
+      "duration_s": 7.5,
+      "narration": "At the end of December, part of the giant rocket reached the launch pad for a fueling test.",
+      "purpose": "evidence",
+      "motion": "tilt up",
+      "transition": "crossfade",
+      "media": "photo",
+      "image": {
+        "file": "assets/scene_041.jpg",
+        "source": "nasa",
+        "nasa_id": "SLS_KSC_Artemis III Short Stack Rollout_2",
+        "title": "Artemis III Short Stack Rollout Outside VAB – is rolling ",
+        "credit": "NASA/MSFC — SLS_KSC_Artemis III Short Stack Rollout_2",
+        "fit_score": 8,
+        "reason": "Sahne 6 ile aynı olmayan yatay rollout karesi (VAB ile).",
+        "focus_x": 0.3
+      },
+      "video": null,
+      "schematic": null,
+      "ai_prompt": null,
+      "uc_boyut": false,
+      "brief_3d": null,
+      "etiket": "REAL PHOTO · ARTEMIS III STACK, DEC 2026",
+      "kaynak": "NASA, 28 Dec 2026 blog gallery [S19]",
+      "overlays": [
+        {
+          "scene_id": 41,
+          "text": "28 DEC 2026 · PAD 39B",
+          "position": "top",
+          "style": "label",
+          "in_s": 0.8,
+          "out_s": 7
+        }
+      ],
+      "evidence_tracker": null
+    },
+    {
+      "id": 42,
+      "start_s": 263.0,
+      "duration_s": 7.5,
+      "narration": "So when do boots reach the Moon? NASA was still pointing to 2028 for the first Artemis landing.",
+      "purpose": "explain",
+      "motion": "rotation, number counts up",
+      "transition": "whip",
+      "media": "video",
+      "image": null,
+      "video": {
+        "file": "assets/scene_042.mp4",
+        "source": "nasa",
+        "nasa_id": "moon_turntable_1080p30.mp4",
+        "title": "Moon Essentials: Turntable (LRO)",
+        "credit": "NASA's Scientific Visualization Studio (Ernie Wright) — moon_turntable_1080p30.mp4",
+        "fit_score": 7,
+        "reason": "SVS Ay turntable videosu siyah zemin üzerinde parlak ve dönen bir Ay gösterir; 2028 metni için yer bırakır.",
+        "media": "video",
+        "clip_s": 13.5,
+        "width": 1920,
+        "height": 1080,
+        "start_s": 0.0,
+        "source_clip_s": 120.0,
+        "focus_x": 0.5
+      },
+      "schematic": null,
+      "ai_prompt": null,
+      "uc_boyut": false,
+      "brief_3d": null,
+      "etiket": "ILLUSTRATION (DATA VISUALIZATION)",
+      "kaynak": "NASA SVS, LRO Moon visualization; S11, S20",
+      "overlays": [
+        {
+          "scene_id": 42,
+          "text": "TARGET · LANDING 2028",
+          "position": "lower-third",
+          "style": "number",
+          "stamp": "TARGET",
+          "in_s": 3,
+          "out_s": 7.2
+        }
+      ],
+      "evidence_tracker": null
+    },
+    {
+      "id": 43,
+      "start_s": 270.5,
+      "duration_s": 4.0,
+      "narration": "Schedules can move. Our next event will not.",
+      "purpose": "transition",
+      "motion": "real footage",
+      "transition": "crossfade",
+      "media": "video",
+      "image": null,
+      "video": {
+        "file": "assets/scene_043.mp4",
+        "source": "nasa",
+        "nasa_id": "Mazatlan-2024-38s",
+        "title": "2024 eclipse totality, Mazatlán (corona)",
+        "credit": "NASA — Mazatlan-2024-38s",
+        "fit_score": 6,
+        "reason": "Gerçek 2024 tam tutulma koronası videosu; geçiş anı için tek uygun klip ve müziksiz kaynak (editör önerisi 38 s).",
+        "media": "video",
+        "clip_s": 7.9,
+        "width": 1920,
+        "height": 1080,
+        "start_s": 38.0,
+        "source_clip_s": 85.3,
+        "focus_x": 0.5
+      },
+      "schematic": null,
+      "ai_prompt": null,
+      "uc_boyut": false,
+      "brief_3d": null,
+      "etiket": "REAL FOOTAGE · 2024 ECLIPSE (NOT 2027)",
+      "kaynak": "NASA, 2024 Total Solar Eclipse, Mazatlán time warp",
+      "overlays": [],
+      "evidence_tracker": null
+    },
+    {
+      "id": 44,
+      "start_s": 274.5,
+      "duration_s": 7.0,
+      "narration": "Back to August second. This one is fixed. The longest darkness falls near Luxor, in Egypt:",
+      "purpose": "evidence",
+      "motion": "zoom to Luxor",
+      "transition": "zoom-through",
+      "media": "photo",
+      "image": null,
+      "video": null,
+      "schematic": null,
+      "ai_prompt": null,
+      "uc_boyut": true,
+      "brief_3d": "[SET: Earth-shadow] Return to the shadow track; camera dives along it to Egypt and a pin marks Luxor.",
+      "etiket": "ILLUSTRATION (APPROXIMATE ECLIPSE PATH)",
+      "kaynak": "kendi 3B; S2, S3; iz yaklaşık [S61]",
+      "overlays": [
+        {
+          "scene_id": 44,
+          "text": "FIXED · 2 AUG · LUXOR",
+          "position": "lower-third",
+          "style": "headline",
+          "stamp": "FIXED",
+          "in_s": 2.5,
+          "out_s": 6.7
+        }
+      ],
+      "evidence_tracker": {
+        "scene_id": 44,
+        "count": 6,
+        "label": "2 August eclipse"
+      }
+    },
+    {
+      "id": 45,
+      "start_s": 281.5,
+      "duration_s": 4.5,
+      "narration": "about six minutes and twenty-two seconds. Daylight drains away,",
+      "purpose": "evidence",
+      "motion": "counter, crescent narrows",
+      "transition": "cut",
+      "media": "photo",
+      "image": null,
+      "video": null,
+      "schematic": null,
+      "ai_prompt": null,
+      "uc_boyut": true,
+      "brief_3d": "[SET: Earth-shadow] Counter runs to 6:22 beside the narrowing solar crescent; the light level visibly falls but stays readable.",
+      "etiket": "ILLUSTRATION (ECLIPSE SIMULATION)",
+      "kaynak": "kendi 3B; süre S3",
+      "overlays": [
+        {
+          "scene_id": 45,
+          "text": "ABOUT 6:22 OF TOTALITY",
+          "position": "top",
+          "style": "number",
+          "in_s": 0.5,
+          "out_s": 4.2
+        }
+      ],
+      "evidence_tracker": null
+    },
+    {
+      "id": 46,
+      "start_s": 286.0,
+      "duration_s": 5.5,
+      "narration": "and for those minutes the Moon sits squarely in front of the Sun.",
+      "purpose": "explain",
+      "motion": "real footage, gentle push-in",
+      "transition": "crossfade",
+      "media": "video",
+      "image": null,
+      "video": {
+        "file": "assets/scene_046.mp4",
+        "source": "nasa",
+        "nasa_id": "Mazatlan-2024-20s",
+        "title": "2024 eclipse, Mazatlán: diamond ring fading into totality",
+        "credit": "NASA — Mazatlan-2024-20s",
+        "fit_score": 8,
+        "reason": "Elmas yüzük ve tam tutulma koronası aynı kadrajda; 43. sahneden farklı bir an ve daha parlak.",
+        "media": "video",
+        "clip_s": 10.3,
+        "width": 1920,
+        "height": 1080,
+        "start_s": 20.0,
+        "source_clip_s": 85.3,
+        "focus_x": 0.35
+      },
+      "schematic": null,
+      "ai_prompt": null,
+      "uc_boyut": false,
+      "brief_3d": null,
+      "etiket": "REAL FOOTAGE · 2024 ECLIPSE (NOT 2027)",
+      "kaynak": "NASA, 2024 Total Solar Eclipse, Mazatlán time warp",
+      "overlays": [],
+      "evidence_tracker": null
+    },
+    {
+      "id": 47,
+      "start_s": 291.5,
+      "duration_s": 10.5,
+      "narration": "From the United States, you would have to travel to see that. At home, NASA names just northern Maine, and only for a partial eclipse.",
+      "purpose": "explain",
+      "motion": "arrow draws, zoom to Maine",
+      "transition": "cut",
+      "media": "photo",
+      "image": {
+        "file": "assets/scene_047.jpg",
+        "source": "nasa",
+        "nasa_id": "GSFC_20171208_Archive_e002131",
+        "title": "NASA Blue Marble 2007 West",
+        "credit": "NASA/GSFC — GSFC_20171208_Archive_e002131",
+        "fit_score": 9,
+        "reason": "Mavi Marble 2007 Batı görünümü Kuzey Amerika'yı net gösterir; harita tabanı olarak bu sahne için en uygun ve parlak kare.",
+        "focus_x": 0.35
+      },
+      "video": null,
+      "schematic": null,
+      "ai_prompt": null,
+      "uc_boyut": false,
+      "brief_3d": null,
+      "etiket": "ILLUSTRATION (OUR MAP)",
+      "kaynak": "kendi diyagram; Blue Marble; NASA [S1]",
+      "overlays": [
+        {
+          "scene_id": 47,
+          "text": "FROM THE U.S.: TRAVEL",
+          "position": "top",
+          "style": "headline",
+          "in_s": 0.8,
+          "out_s": 4.8
+        },
+        {
+          "scene_id": 47,
+          "text": "NORTHERN MAINE: PARTIAL ONLY",
+          "position": "top",
+          "style": "label",
+          "in_s": 6,
+          "out_s": 10.2
+        }
+      ],
+      "evidence_tracker": null
+    },
+    {
+      "id": 48,
+      "start_s": 302.0,
+      "duration_s": 6.5,
+      "narration": "If you do travel, check the weather odds first, because clouds do not read calendars.",
+      "purpose": "cutaway",
+      "motion": "real cloud motion",
+      "transition": "crossfade",
+      "media": "video",
+      "image": null,
+      "video": {
+        "file": "assets/scene_048.mp4",
+        "source": "nasa",
+        "nasa_id": "ISS-Exp65-4K-1348s",
+        "title": "Earth from Space in 4K, Expedition 65 (clouds over ocean)",
+        "credit": "NASA/JSC — ISS-Exp65-4K-1348s",
+        "fit_score": 7,
+        "reason": "Gerçek ISS kamerasından okyanus üstünde sürüklenen bulutlar; parlak, dokulu ve hareketli.",
+        "media": "video",
+        "clip_s": 11.9,
+        "width": 1920,
+        "height": 1012,
+        "start_s": 1348.0,
+        "source_clip_s": 3000.3,
+        "focus_x": 0.6
+      },
+      "schematic": null,
+      "ai_prompt": null,
+      "uc_boyut": false,
+      "brief_3d": null,
+      "etiket": "REAL FOOTAGE · ISS (NOT THE 2027 ECLIPSE)",
+      "kaynak": "NASA ISS video",
+      "overlays": [
+        {
+          "scene_id": 48,
+          "text": "CHECK THE WEATHER ODDS",
+          "position": "top",
+          "style": "label",
+          "in_s": 1.2,
+          "out_s": 6
+        }
+      ],
+      "evidence_tracker": null
+    },
+    {
+      "id": 49,
+      "start_s": 308.5,
+      "duration_s": 6.0,
+      "narration": "And wear certified eclipse glasses whenever any bright part of the Sun is showing.",
+      "purpose": "explain",
+      "motion": "Sun rotates, icon slides in",
+      "transition": "cut",
+      "media": "video",
+      "image": null,
+      "video": {
+        "file": "assets/scene_049.mp4",
+        "source": "nasa",
+        "nasa_id": "Mercury-transit-2016-33s",
+        "title": "SDO full Sun, 2016 (Mercury transit sequence)",
+        "credit": "NASA's Goddard Space Flight Center/SDO — Mercury-transit-2016-33s",
+        "fit_score": 8,
+        "reason": "Tam Güneş; önceki klipte gömülü yazılar vardı.",
+        "media": "video",
+        "clip_s": 11.1,
+        "width": 1920,
+        "height": 1080,
+        "start_s": 33.0,
+        "source_clip_s": 124.6,
+        "focus_x": 0.5
+      },
+      "schematic": null,
+      "ai_prompt": null,
+      "uc_boyut": false,
+      "brief_3d": null,
+      "etiket": "REAL SDO FOOTAGE, 2016 + ILLUSTRATION (GLASSES ICON)",
+      "kaynak": "NASA/GSFC SDO; uyarı NASA safety [S68]",
+      "overlays": [
+        {
+          "scene_id": 49,
+          "text": "CERTIFIED ECLIPSE GLASSES",
+          "position": "top",
+          "style": "headline",
+          "in_s": 0.5,
+          "out_s": 5.7
+        }
+      ],
+      "evidence_tracker": null
+    },
+    {
+      "id": 50,
+      "start_s": 314.5,
+      "duration_s": 3.0,
+      "narration": "The sky is not finished that week.",
+      "purpose": "cutaway",
+      "motion": "fly-through",
+      "transition": "whip",
+      "media": "video",
+      "image": null,
+      "video": {
+        "file": "assets/scene_050.mp4",
+        "source": "nasa",
+        "nasa_id": "orion_vis-1920x1080.mp4",
+        "title": "Flight through the Orion Nebula, visible light",
+        "credit": "NASA, ESA, F. Summers, G. Bacon, Z. Levay, J. DePasquale, L. Hustak, L. Frattare, M. Robberto (STScI), R. Hurt (Caltech/IPAC) — orion_vis-1920x1080.mp4",
+        "fit_score": 8,
+        "reason": "Gerçek NASA SVS Orion Bulutsusu uçuşu; renkli, parlak ve keskin, 3 saniyelik kesit için ideal ve klip 12. saniyeden başlıyor.",
+        "media": "video",
+        "clip_s": 6.3,
+        "width": 1920,
+        "height": 1080,
+        "start_s": 12.0,
+        "source_clip_s": 120.0,
+        "focus_x": 0.5
+      },
+      "schematic": null,
+      "ai_prompt": null,
+      "uc_boyut": false,
+      "brief_3d": null,
+      "etiket": "ILLUSTRATION (DATA VISUALIZATION)",
+      "kaynak": "NASA, ESA, STScI, Orion Nebula visualization",
+      "overlays": [],
+      "evidence_tracker": null
+    },
+    {
+      "id": 51,
+      "start_s": 317.5,
+      "duration_s": 6.0,
+      "narration": "On August seventh, at about three oh nine in the morning Eastern time,",
+      "purpose": "evidence",
+      "motion": "clock locks, asteroid approaches",
+      "transition": "cut",
+      "media": "photo",
+      "image": null,
+      "video": null,
+      "schematic": null,
+      "ai_prompt": null,
+      "uc_boyut": true,
+      "brief_3d": "[SET: Earth-Moon-asteroid] Clock and date lock at 3:09 a.m. EDT while the asteroid approaches in the background.",
+      "etiket": "3D VISUALIZATION (based on ESA data)",
+      "kaynak": "kendi 3B; ESA NEOCC [S4]",
+      "overlays": [
+        {
+          "scene_id": 51,
+          "text": "FIXED · 7 AUG · ~3:09 EDT",
+          "position": "lower-third",
+          "style": "number",
+          "stamp": "FIXED",
+          "in_s": 2,
+          "out_s": 5.7
+        }
+      ],
+      "evidence_tracker": {
+        "scene_id": 51,
+        "count": 7,
+        "label": "Asteroid 1999 AN10"
+      }
+    },
+    {
+      "id": 52,
+      "start_s": 323.5,
+      "duration_s": 8.0,
+      "narration": "comes asteroid nineteen ninety-nine A N ten. Picture Earth, and around it, the path of the Moon.",
+      "purpose": "explain",
+      "motion": "pull-out, orbit draws",
+      "transition": "crossfade",
+      "media": "photo",
+      "image": null,
+      "video": null,
+      "schematic": null,
+      "ai_prompt": null,
+      "uc_boyut": true,
+      "brief_3d": "[SET: Earth-Moon-asteroid] Same diagram, step 2: asteroid labelled 1999 AN10, camera pulls out to Earth, then the Moon's path draws.",
+      "etiket": "ILLUSTRATION (ORBIT BASED ON ESA DATA)",
+      "kaynak": "kendi 3B; ESA NEOCC [S4]",
+      "overlays": [
+        {
+          "scene_id": 52,
+          "text": "ASTEROID 1999 AN10",
+          "position": "top",
+          "style": "headline",
+          "in_s": 0.8,
+          "out_s": 5
+        }
+      ],
+      "evidence_tracker": null
+    },
+    {
+      "id": 53,
+      "start_s": 331.5,
+      "duration_s": 7.5,
+      "narration": "The rock slides past at roughly that distance, about two hundred and forty-two thousand miles out.",
+      "purpose": "evidence",
+      "motion": "flyby, ruler counts",
+      "transition": "cut",
+      "media": "photo",
+      "image": null,
+      "video": null,
+      "schematic": null,
+      "ai_prompt": null,
+      "uc_boyut": true,
+      "brief_3d": "[SET: Earth-Moon-asteroid] The asteroid crosses just at the Moon-orbit ring; a distance ruler from Earth counts to about 242,000 miles.",
+      "etiket": "3D VISUALIZATION (based on ESA data)",
+      "kaynak": "kendi 3B; ESA [S4, S5]",
+      "overlays": [
+        {
+          "scene_id": 53,
+          "text": "ABOUT 242,000 MILES",
+          "position": "top",
+          "style": "number",
+          "in_s": 3.5,
+          "out_s": 7.2
+        }
+      ],
+      "evidence_tracker": null
+    },
+    {
+      "id": 54,
+      "start_s": 339.0,
+      "duration_s": 5.5,
+      "narration": "It is a miss, and the date is fixed. How big is it?",
+      "purpose": "explain",
+      "motion": "path completes, swing to rock",
+      "transition": "zoom-through",
+      "media": "photo",
+      "image": null,
+      "video": null,
+      "schematic": null,
+      "ai_prompt": null,
+      "uc_boyut": true,
+      "brief_3d": "[SET: Earth-Moon-asteroid] Step 3: the asteroid's path continues safely away from Earth; camera then swings in on the rock.",
+      "etiket": "ILLUSTRATION (ORBIT BASED ON ESA DATA)",
+      "kaynak": "kendi 3B; ESA [S4, S5]",
+      "overlays": [
+        {
+          "scene_id": 54,
+          "text": "FIXED · A MISS",
+          "position": "lower-third",
+          "style": "label",
+          "stamp": "FIXED",
+          "in_s": 0.5,
+          "out_s": 5.2
+        }
+      ],
+      "evidence_tracker": null
+    },
+    {
+      "id": 55,
+      "start_s": 344.5,
+      "duration_s": 7.5,
+      "narration": "Roughly half a mile across. Walking from one side to the other would take about ten minutes.",
+      "purpose": "explain",
+      "motion": "bar draws, dot walks",
+      "transition": "cut",
+      "media": "photo",
+      "image": null,
+      "video": null,
+      "schematic": null,
+      "ai_prompt": null,
+      "uc_boyut": true,
+      "brief_3d": "[SET: Earth-Moon-asteroid] Rock turning, a half-mile bar across it; a dot 'walks' the bar while a timer runs to ten minutes.",
+      "etiket": "ILLUSTRATION (SHAPE REPRESENTATIVE)",
+      "kaynak": "kendi 3B; ESA [S5] (şekil temsili)",
+      "overlays": [
+        {
+          "scene_id": 55,
+          "text": "ROUGHLY HALF A MILE",
+          "position": "top",
+          "style": "number",
+          "in_s": 0.4,
+          "out_s": 3.3
+        },
+        {
+          "scene_id": 55,
+          "text": "ABOUT 10 MINUTES ON FOOT",
+          "position": "top",
+          "style": "label",
+          "in_s": 3.5,
+          "out_s": 7.2
+        }
+      ],
+      "evidence_tracker": null
+    },
+    {
+      "id": 56,
+      "start_s": 352.0,
+      "duration_s": 11.0,
+      "narration": "That depends on how shiny the rock is assumed to be. The range runs from about four tenths to nine tenths of a mile.",
+      "purpose": "evidence",
+      "motion": "slow zoom, bar builds",
+      "transition": "crossfade",
+      "media": "photo",
+      "image": {
+        "file": "assets/scene_056.jpg",
+        "source": "nasa",
+        "nasa_id": "bennu_spin_light_03_print-5337_print.jpg",
+        "title": "Bennu global view (OSIRIS-REx)",
+        "credit": "NASA/Goddard/University of Arizona — bennu_spin_light_03_print-5337_print.jpg",
+        "fit_score": 7,
+        "reason": "Bennu'nun tam görünümü yan ışıkla dokulu ve keskin çıkıyor; metin kartının arka planı için en iyi adaylardan biri.",
+        "focus_x": 0.5
+      },
+      "video": null,
+      "schematic": null,
+      "ai_prompt": null,
+      "uc_boyut": false,
+      "brief_3d": null,
+      "etiket": "REAL PHOTO: BENNU (NOT 1999 AN10)",
+      "kaynak": "kendi kart; ESA NEOCC [S4]; zemin NASA/Goddard/University of Arizona Bennu",
+      "overlays": [
+        {
+          "scene_id": 56,
+          "text": "SHININESS IS ASSUMED",
+          "position": "top",
+          "style": "label",
+          "in_s": 0.8,
+          "out_s": 5.5
+        },
+        {
+          "scene_id": 56,
+          "text": "0.4–0.9 MILE (ESA)",
+          "position": "center",
+          "style": "number",
+          "in_s": 6,
+          "out_s": 10.7
+        }
+      ],
+      "evidence_tracker": null
+    },
+    {
+      "id": 57,
+      "start_s": 363.0,
+      "duration_s": 10.0,
+      "narration": "Can you see it? Not with your eyes alone. But the European Space Agency has called it an easy target for binoculars.",
+      "purpose": "explain",
+      "motion": "circle sweeps, zoom in circle",
+      "transition": "cut",
+      "media": "photo",
+      "image": {
+        "file": "assets/scene_057.jpg",
+        "source": "nasa",
+        "nasa_id": "iss063e058409",
+        "title": "Milky Way above Earth horizon, from the space station",
+        "credit": "NASA/JSC — iss063e058409",
+        "fit_score": 8,
+        "reason": "Dünya ufku üzerinde Samanyolu, parlak ve keskin.",
+        "focus_x": 0.5
+      },
+      "video": null,
+      "schematic": null,
+      "ai_prompt": null,
+      "uc_boyut": false,
+      "brief_3d": null,
+      "etiket": "REAL PHOTO + ILLUSTRATION (MARKER, NOT ITS POSITION)",
+      "kaynak": "NASA ISS star-field photo; ESA newsletter [S66]",
+      "overlays": [
+        {
+          "scene_id": 57,
+          "text": "BINOCULARS, NOT NAKED EYE",
+          "position": "top",
+          "style": "headline",
+          "in_s": 1.5,
+          "out_s": 9.5
+        }
+      ],
+      "evidence_tracker": null
+    },
+    {
+      "id": 58,
+      "start_s": 373.0,
+      "duration_s": 8.0,
+      "narration": "Whether you can catch it depends on where you are, so check a current sky chart in early August.",
+      "purpose": "cutaway",
+      "motion": "real time-lapse",
+      "transition": "crossfade",
+      "media": "video",
+      "image": null,
+      "video": {
+        "file": "assets/scene_058.mp4",
+        "source": "nasa",
+        "nasa_id": "iss029_aurora_20110917_2304p.mp4",
+        "title": "ISS timelapse: Aurora Australis",
+        "credit": "NASA/JSC Earth Science and Remote Sensing Unit — iss029_aurora_20110917_2304p.mp4",
+        "fit_score": 9,
+        "reason": "ISS'ten gerçek 4K zaman atlamalı parlak yeşil aurora; kare net ve kadraj temiz, klip 12. saniyeden başlıyor.",
+        "media": "video",
+        "clip_s": 14.3,
+        "width": 1920,
+        "height": 1080,
+        "start_s": 12.0,
+        "source_clip_s": 45.8,
+        "focus_x": 0.5
+      },
+      "schematic": null,
+      "ai_prompt": null,
+      "uc_boyut": false,
+      "brief_3d": null,
+      "etiket": "REAL FOOTAGE · ISS",
+      "kaynak": "NASA ISS time-lapse",
+      "overlays": [
+        {
+          "scene_id": 58,
+          "text": "CHECK A SKY CHART",
+          "position": "top",
+          "style": "label",
+          "in_s": 3.5,
+          "out_s": 7.7
+        }
+      ],
+      "evidence_tracker": null
+    },
+    {
+      "id": 59,
+      "start_s": 381.0,
+      "duration_s": 5.5,
+      "narration": "That rock comes to us. Four days later, a spacecraft goes visiting.",
+      "purpose": "transition",
+      "motion": "turntable",
+      "transition": "whip",
+      "media": "video",
+      "image": null,
+      "video": {
+        "file": "assets/scene_059.mp4",
+        "source": "nasa",
+        "nasa_id": "Lucy_black_BG_TT_1080_h264.mp4",
+        "title": "Lucy spacecraft turntable",
+        "credit": "NASA's Goddard Space Flight Center Conceptual Image Lab (J. North, M. Lentz) — Lucy_black_BG_TT_1080_h264.mp4",
+        "fit_score": 6,
+        "reason": "Lucy uzay aracının NASA CIL turntable modeli ortada duruyor; 6,9 saniyelik klip 5,5 saniyelik sahneye yetiyor.",
+        "media": "video",
+        "clip_s": 6.9,
+        "width": 1920,
+        "height": 1080,
+        "start_s": 0.0,
+        "source_clip_s": 6.9,
+        "focus_x": 0.46
+      },
+      "schematic": null,
+      "ai_prompt": null,
+      "uc_boyut": false,
+      "brief_3d": null,
+      "etiket": "ILLUSTRATION (ARTIST CONCEPT)",
+      "kaynak": "NASA SVS, Lucy Mission Animations",
+      "overlays": [
+        {
+          "scene_id": 59,
+          "text": "7 AUG → 11 AUG",
+          "position": "top",
+          "style": "label",
+          "in_s": 2.2,
+          "out_s": 5.2
+        }
+      ],
+      "evidence_tracker": null
+    },
+    {
+      "id": 60,
+      "start_s": 386.5,
+      "duration_s": 6.0,
+      "narration": "NASA's Lucy has reached the Trojan asteroids, a population that shares Jupiter's orbit.",
+      "purpose": "evidence",
+      "motion": "orbit, path arrives",
+      "transition": "cut",
+      "media": "photo",
+      "image": null,
+      "video": null,
+      "schematic": null,
+      "ai_prompt": null,
+      "uc_boyut": true,
+      "brief_3d": "[SET: Trojan-cloud] Top view: Jupiter's orbit with the Trojan swarms; Lucy's path arrives in the leading swarm.",
+      "etiket": "ILLUSTRATION (NOT TO SCALE)",
+      "kaynak": "kendi 3B; NASA Lucy [S25, S62]",
+      "overlays": [],
+      "evidence_tracker": {
+        "scene_id": 60,
+        "count": 8,
+        "label": "Lucy Trojan flybys"
+      }
+    },
+    {
+      "id": 61,
+      "start_s": 392.5,
+      "duration_s": 7.0,
+      "narration": "Its first Trojan target is Eurybates, about forty miles wide, with a tiny moon called Queta,",
+      "purpose": "explain",
+      "motion": "turntable",
+      "transition": "zoom-through",
+      "media": "video",
+      "image": null,
+      "video": {
+        "file": "assets/scene_061.mp4",
+        "source": "nasa",
+        "nasa_id": "ASTEROIDS_Eurybates.mov",
+        "title": "Eurybates turntable (artist concept)",
+        "credit": "NASA's Goddard Space Flight Center Conceptual Image Lab (J. North, M. Lentz) — ASTEROIDS_Eurybates.mov",
+        "fit_score": 5,
+        "reason": "Eurybates için tek gerçek NASA turntable klibi; 4K ve 7 saniye sahneye tam uyuyor.",
+        "media": "video",
+        "clip_s": 7.0,
+        "width": 1920,
+        "height": 1080,
+        "start_s": 0.0,
+        "source_clip_s": 7.0,
+        "focus_x": 0.5
+      },
+      "schematic": null,
+      "ai_prompt": null,
+      "uc_boyut": false,
+      "brief_3d": null,
+      "etiket": "ILLUSTRATION (ARTIST CONCEPT)",
+      "kaynak": "NASA SVS, Lucy asteroid turntables; S38",
+      "overlays": [
+        {
+          "scene_id": 61,
+          "text": "EURYBATES · ABOUT 40 MILES",
+          "position": "top",
+          "style": "label",
+          "in_s": 1,
+          "out_s": 5
+        },
+        {
+          "scene_id": 61,
+          "text": "TINY MOON: QUETA",
+          "position": "lower-third",
+          "style": "label",
+          "in_s": 5,
+          "out_s": 6.8
+        }
+      ],
+      "evidence_tracker": null
+    },
+    {
+      "id": 62,
+      "start_s": 399.5,
+      "duration_s": 7.0,
+      "narration": "probably well under a mile across. The flyby is planned for August eleventh, US Eastern time.",
+      "purpose": "explain",
+      "motion": "pass-by, date counts",
+      "transition": "cut",
+      "media": "photo",
+      "image": null,
+      "video": null,
+      "schematic": null,
+      "ai_prompt": null,
+      "uc_boyut": true,
+      "brief_3d": "[SET: Trojan-cloud] Close view of the tiny moon beside its parent, then a big 11 AUG counts in as the probe passes.",
+      "etiket": "ILLUSTRATION (SHAPES REPRESENTATIVE)",
+      "kaynak": "kendi 3B; NASA [S12, S38]",
+      "overlays": [
+        {
+          "scene_id": 62,
+          "text": "PROBABLY UNDER A MILE",
+          "position": "top",
+          "style": "label",
+          "in_s": 0.3,
+          "out_s": 2.8
+        },
+        {
+          "scene_id": 62,
+          "text": "TARGET · 11 AUG (ET)",
+          "position": "lower-third",
+          "style": "number",
+          "stamp": "TARGET",
+          "in_s": 3.5,
+          "out_s": 6.7
+        }
+      ],
+      "evidence_tracker": null
+    },
+    {
+      "id": 63,
+      "start_s": 406.5,
+      "duration_s": 7.5,
+      "narration": "On September fourteenth comes Polymele, about seventeen miles across at its widest, with its own small moon.",
+      "purpose": "explain",
+      "motion": "rotation, bar draws",
+      "transition": "crossfade",
+      "media": "photo",
+      "image": null,
+      "video": null,
+      "schematic": null,
+      "ai_prompt": null,
+      "uc_boyut": true,
+      "brief_3d": "[SET: Trojan-cloud] Polymele turning beside a size bar (17 miles), Eurybates (40 miles) as a ghost comparison; its small moon appears.",
+      "etiket": "ILLUSTRATION (SHAPES REPRESENTATIVE)",
+      "kaynak": "kendi 3B; NASA [S12, S63]",
+      "overlays": [
+        {
+          "scene_id": 63,
+          "text": "TARGET · 14 SEP",
+          "position": "lower-third",
+          "style": "number",
+          "stamp": "TARGET",
+          "in_s": 0.6,
+          "out_s": 7.2
+        },
+        {
+          "scene_id": 63,
+          "text": "ABOUT 17 MILES WIDE",
+          "position": "top",
+          "style": "label",
+          "in_s": 2.8,
+          "out_s": 7.2
+        }
+      ],
+      "evidence_tracker": null
+    },
+    {
+      "id": 64,
+      "start_s": 414.0,
+      "duration_s": 8.0,
+      "narration": "Lucy is designed to pass these two a few hundred miles away. Not every target date is equally firm.",
+      "purpose": "explain",
+      "motion": "flyby",
+      "transition": "cut",
+      "media": "video",
+      "image": null,
+      "video": {
+        "file": "assets/scene_064.mp4",
+        "source": "nasa",
+        "nasa_id": "Lucy_Flyby_main_1080_H264.mp4",
+        "title": "Lucy flyby of its final target (artist concept)",
+        "credit": "NASA's Goddard Space Flight Center Conceptual Image Lab (J. North, M. Lentz) — Lucy_Flyby_main_1080_H264.mp4",
+        "fit_score": 7,
+        "reason": "Lucy'nin NASA CIL flyby animasyonu parlak ve keskin; klip 6. saniyeden başlıyor ve 8 saniyelik sahneyi karşılıyor.",
+        "media": "video",
+        "clip_s": 14.3,
+        "width": 1920,
+        "height": 1080,
+        "start_s": 6.0,
+        "source_clip_s": 24.7,
+        "focus_x": 0.5
+      },
+      "schematic": null,
+      "ai_prompt": null,
+      "uc_boyut": false,
+      "brief_3d": null,
+      "etiket": "ILLUSTRATION (ARTIST CONCEPT, FINAL TARGET)",
+      "kaynak": "NASA SVS, Lucy Mission Animations (flyby); S37",
+      "overlays": [
+        {
+          "scene_id": 64,
+          "text": "A FEW HUNDRED MILES",
+          "position": "top",
+          "style": "number",
+          "in_s": 1.5,
+          "out_s": 5
+        }
+      ],
+      "evidence_tracker": null
+    },
+    {
+      "id": 65,
+      "start_s": 422.0,
+      "duration_s": 5.5,
+      "narration": "Lucy is already on course, so these two are among the firmer ones.",
+      "purpose": "explain",
+      "motion": "probe moves, pins light",
+      "transition": "crossfade",
+      "media": "photo",
+      "image": null,
+      "video": null,
+      "schematic": null,
+      "ai_prompt": null,
+      "uc_boyut": true,
+      "brief_3d": "[SET: Trojan-cloud] Lucy's path with the probe already on it; Eurybates and Polymele pins light in turn.",
+      "etiket": "ILLUSTRATION (NOT TO SCALE)",
+      "kaynak": "kendi 3B; NASA [S25]",
+      "overlays": [
+        {
+          "scene_id": 65,
+          "text": "TARGET · ON COURSE",
+          "position": "lower-third",
+          "style": "label",
+          "stamp": "TARGET",
+          "in_s": 0.8,
+          "out_s": 5.2
+        }
+      ],
+      "evidence_tracker": null
+    },
+    {
+      "id": 66,
+      "start_s": 427.5,
+      "duration_s": 7.5,
+      "narration": "You will not see any of this from your backyard. The view has to come from Lucy.",
+      "purpose": "evidence",
+      "motion": "real image sequence",
+      "transition": "cut",
+      "media": "video",
+      "image": null,
+      "video": {
+        "file": "assets/scene_066.mp4",
+        "source": "nasa",
+        "nasa_id": "SVS-14596-Dinkinesh",
+        "title": "Lucy sees asteroid Dinkinesh (real L'LORRI images)",
+        "credit": "NASA/Goddard/SwRI/Johns Hopkins APL — SVS-14596-Dinkinesh",
+        "fit_score": 7,
+        "reason": "Lucy'nin gerçek Dinkinesh görüntüleri, 1080p, yazısız bölüm.",
+        "media": "video",
+        "clip_s": 13.5,
+        "width": 1920,
+        "height": 1080,
+        "start_s": 15.5,
+        "source_clip_s": 54.1,
+        "focus_x": 0.5
+      },
+      "schematic": null,
+      "ai_prompt": null,
+      "uc_boyut": false,
+      "brief_3d": null,
+      "etiket": "REAL · DINKINESH, 2023 (NOT A TROJAN)",
+      "kaynak": "NASA/Goddard/SwRI/Johns Hopkins APL, Dinkinesh [S49]",
+      "overlays": [
+        {
+          "scene_id": 66,
+          "text": "LUCY'S OWN VIEW",
+          "position": "top",
+          "style": "label",
+          "in_s": 4,
+          "out_s": 7.2
+        }
+      ],
+      "evidence_tracker": null
+    },
+    {
+      "id": 67,
+      "start_s": 435.0,
+      "duration_s": 4.5,
+      "narration": "And while Lucy is out there, Mars is expecting company.",
+      "purpose": "transition",
+      "motion": "rotation, push-in",
+      "transition": "zoom-through",
+      "media": "video",
+      "image": null,
+      "video": {
+        "file": "assets/scene_067.mp4",
+        "source": "nasa",
+        "nasa_id": "rotating_mars_1080p.mp4",
+        "title": "Rotating Mars",
+        "credit": "NASA/JPL-Caltech — rotating_mars_1080p.mp4",
+        "fit_score": 8,
+        "reason": "Renkli ve dönen Mars kadrajı dolduruyor, parlak ve keskin; 40. saniyeden başlıyor ve 4,5 saniyelik sahneye yetiyor.",
+        "media": "video",
+        "clip_s": 8.7,
+        "width": 1920,
+        "height": 1080,
+        "start_s": 40.0,
+        "source_clip_s": 120.0,
+        "focus_x": 0.5
+      },
+      "schematic": null,
+      "ai_prompt": null,
+      "uc_boyut": false,
+      "brief_3d": null,
+      "etiket": "ILLUSTRATION (DATA VISUALIZATION)",
+      "kaynak": "NASA SVS, Mars globe",
+      "overlays": [],
+      "evidence_tracker": null
+    },
+    {
+      "id": 68,
+      "start_s": 439.5,
+      "duration_s": 6.5,
+      "narration": "Japan's MMX probe launched in October, bound for Phobos, a small moon of Mars.",
+      "purpose": "evidence",
+      "motion": "probe approaches, Phobos orbits",
+      "transition": "cut",
+      "media": "photo",
+      "image": null,
+      "video": null,
+      "schematic": null,
+      "ai_prompt": null,
+      "uc_boyut": true,
+      "brief_3d": "[SET: Mars-Phobos-probe] Simplified probe cruising toward Mars; Phobos highlighted as it orbits.",
+      "etiket": "ILLUSTRATION (SIMPLIFIED SPACECRAFT)",
+      "kaynak": "kendi 3B; ESA MMX [S15]",
+      "overlays": [
+        {
+          "scene_id": 68,
+          "text": "TARGET · MMX → PHOBOS",
+          "position": "lower-third",
+          "style": "label",
+          "stamp": "TARGET",
+          "in_s": 2.5,
+          "out_s": 6.2
+        }
+      ],
+      "evidence_tracker": {
+        "scene_id": 68,
+        "count": 9,
+        "label": "Mars arrivals"
+      }
+    },
+    {
+      "id": 69,
+      "start_s": 446.0,
+      "duration_s": 7.5,
+      "narration": "ESA says it should arrive in the summer of 2027. An updated NASA page says only 2027.",
+      "purpose": "explain",
+      "motion": "date morphs",
+      "transition": "crossfade",
+      "media": "photo",
+      "image": null,
+      "video": null,
+      "schematic": null,
+      "ai_prompt": null,
+      "uc_boyut": true,
+      "brief_3d": "[SET: Mars-Phobos-probe] Big date beside the approaching probe: SUMMER 2027 (ESA), then it simplifies to 2027 (NASA).",
+      "etiket": "ILLUSTRATION (SIMPLIFIED SPACECRAFT)",
+      "kaynak": "kendi 3B; S15, S16",
+      "overlays": [
+        {
+          "scene_id": 69,
+          "text": "TARGET · SUMMER 2027 (ESA)",
+          "position": "lower-third",
+          "style": "number",
+          "stamp": "TARGET",
+          "in_s": 0.5,
+          "out_s": 4.3
+        },
+        {
+          "scene_id": 69,
+          "text": "TARGET · 2027 (NASA)",
+          "position": "lower-third",
+          "style": "number",
+          "stamp": "TARGET",
+          "in_s": 4.5,
+          "out_s": 7.2
+        }
+      ],
+      "evidence_tracker": null
+    },
+    {
+      "id": 70,
+      "start_s": 453.5,
+      "duration_s": 8.0,
+      "narration": "NASA's twin ESCAPADE probes are also on the way. Their engine burns to enter orbit around Mars",
+      "purpose": "explain",
+      "motion": "approach, engines light",
+      "transition": "cut",
+      "media": "photo",
+      "image": null,
+      "video": null,
+      "schematic": null,
+      "ai_prompt": null,
+      "uc_boyut": true,
+      "brief_3d": "[SET: Mars-Phobos-probe] Two simplified probes approach Mars side by side, engines light, dashed orbit paths appear.",
+      "etiket": "ILLUSTRATION (SIMPLIFIED SPACECRAFT)",
+      "kaynak": "kendi 3B; NASA ESCAPADE [S17]",
+      "overlays": [
+        {
+          "scene_id": 70,
+          "text": "TARGET · ESCAPADE",
+          "position": "lower-third",
+          "style": "label",
+          "stamp": "TARGET",
+          "in_s": 0.8,
+          "out_s": 7.7
+        }
+      ],
+      "evidence_tracker": null
+    },
+    {
+      "id": 71,
+      "start_s": 461.5,
+      "duration_s": 7.5,
+      "narration": "are planned for September seventh and ninth. The machines are flying, but each still has to arrive.",
+      "purpose": "explain",
+      "motion": "dates count in, probes coast",
+      "transition": "crossfade",
+      "media": "photo",
+      "image": null,
+      "video": null,
+      "schematic": null,
+      "ai_prompt": null,
+      "uc_boyut": true,
+      "brief_3d": "[SET: Mars-Phobos-probe] Big 7 SEP, then 9 SEP, each beside one probe; the orbit lines stay dashed to the end.",
+      "etiket": "ILLUSTRATION (SIMPLIFIED SPACECRAFT)",
+      "kaynak": "kendi 3B; NASA ESCAPADE [S17]",
+      "overlays": [
+        {
+          "scene_id": 71,
+          "text": "TARGET · 7 SEP / 9 SEP",
+          "position": "lower-third",
+          "style": "number",
+          "stamp": "TARGET",
+          "in_s": 0.5,
+          "out_s": 7.2
+        }
+      ],
+      "evidence_tracker": null
+    },
+    {
+      "id": 72,
+      "start_s": 469.0,
+      "duration_s": 8.0,
+      "narration": "So here is your 2027, as it stood on December thirtieth, 2026. Which date do you think moves first?",
+      "purpose": "outro",
+      "motion": "orbit, markers drift",
+      "transition": "crossfade",
+      "media": "photo",
+      "image": null,
+      "video": null,
+      "schematic": null,
+      "ai_prompt": null,
+      "uc_boyut": true,
+      "brief_3d": "[SET: solar-top] Colourful solar system with the episode's date markers, each with its stamp; FIXED ones stay still, TARGET and MAY SLIP ones drift.",
+      "etiket": "ILLUSTRATION (NOT TO SCALE)",
+      "kaynak": "kendi 3B; bölümdeki kaynaklar",
+      "overlays": [
+        {
+          "scene_id": 72,
+          "text": "AS OF 30 DEC 2026",
+          "position": "top",
+          "style": "label",
+          "in_s": 1,
+          "out_s": 5
+        }
+      ],
+      "evidence_tracker": null
+    },
+    {
+      "id": 73,
+      "start_s": 477.0,
+      "duration_s": 6.0,
+      "narration": "Tell us in the comments, and subscribe to see how the calendar holds up.",
+      "purpose": "outro",
+      "motion": "zoom-in",
+      "transition": "whip",
+      "media": "video",
+      "image": null,
+      "video": {
+        "file": "assets/scene_073.mp4",
+        "source": "nasa",
+        "nasa_id": "Westerlund2-flight-1080",
+        "title": "Flight to star cluster Westerlund 2 (1080p)",
+        "credit": "NASA, ESA, STScI — Westerlund2-flight-1080",
+        "fit_score": 9,
+        "reason": "Yıldız kümesine uçuş, 1080p, renkli ve hareketli.",
+        "media": "video",
+        "clip_s": 11.07,
+        "width": 1920,
+        "height": 1080,
+        "start_s": 18.0,
+        "source_clip_s": 40.0,
+        "focus_x": 0.5
+      },
+      "schematic": null,
+      "ai_prompt": null,
+      "uc_boyut": false,
+      "brief_3d": null,
+      "etiket": "ILLUSTRATION (DATA VISUALIZATION)",
+      "kaynak": "NASA, ESA, STScI star cluster visualization",
+      "overlays": [
+        {
+          "scene_id": 73,
+          "text": "WHICH DATE MOVES FIRST?",
+          "position": "center",
+          "style": "headline",
+          "in_s": 0.5,
+          "out_s": 5.7
+        }
+      ],
+      "evidence_tracker": null
+    },
+    {
+      "id": 74,
+      "start_s": 483.0,
+      "duration_s": 7.0,
+      "narration": "One date will not move. On August second, along a narrow path from Spain to Somalia,",
+      "purpose": "outro",
+      "motion": "shadow sweeps",
+      "transition": "crossfade",
+      "media": "photo",
+      "image": null,
+      "video": null,
+      "schematic": null,
+      "ai_prompt": null,
+      "uc_boyut": true,
+      "brief_3d": "[SET: Earth-shadow] Return to the opening globe: the shadow travels the narrow path once more.",
+      "etiket": "ILLUSTRATION (APPROXIMATE ECLIPSE PATH)",
+      "kaynak": "kendi 3B; S2; iz yaklaşık [S61]",
+      "overlays": [
+        {
+          "scene_id": 74,
+          "text": "FIXED · 2 AUG",
+          "position": "lower-third",
+          "style": "number",
+          "stamp": "FIXED",
+          "in_s": 1.5,
+          "out_s": 6.7
+        }
+      ],
+      "evidence_tracker": null
+    },
+    {
+      "id": 75,
+      "start_s": 490.0,
+      "duration_s": 5.0,
+      "narration": "the Moon will turn day to darkness, right on time.",
+      "purpose": "outro",
+      "motion": "slow push-in",
+      "transition": "crossfade",
+      "media": "video",
+      "image": null,
+      "video": {
+        "file": "assets/scene_075.mp4",
+        "source": "nasa",
+        "nasa_id": "Mazatlan-2024-64s",
+        "title": "2024 eclipse, Mazatlán: corona to returning light",
+        "credit": "NASA — Mazatlan-2024-64s",
+        "fit_score": 8,
+        "reason": "Mazatlán'dan gerçek 2024 totalitesi, parlak korona ve metinsiz kare; kapanış görüntüsü olarak güçlü, klip 64. saniyeden başlıyor.",
+        "media": "video",
+        "clip_s": 9.5,
+        "width": 1920,
+        "height": 1080,
+        "start_s": 64.0,
+        "source_clip_s": 85.3,
+        "focus_x": 0.5
+      },
+      "schematic": null,
+      "ai_prompt": null,
+      "uc_boyut": false,
+      "brief_3d": null,
+      "etiket": "REAL FOOTAGE · 2024 ECLIPSE (NOT 2027)",
+      "kaynak": "NASA, 2024 Total Solar Eclipse, Mazatlán time warp",
+      "overlays": [
+        {
+          "scene_id": 75,
+          "text": "RIGHT ON TIME",
+          "position": "lower-third",
+          "style": "headline",
+          "in_s": 2,
+          "out_s": 4.8
+        }
+      ],
+      "evidence_tracker": null
+    }
+  ]
+}

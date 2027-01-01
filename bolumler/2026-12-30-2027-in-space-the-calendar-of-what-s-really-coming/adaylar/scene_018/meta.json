@@ -1,0 +1,65 @@
+{
+  "scene_id": 18,
+  "media": "video",
+  "scene_duration_s": 5.0,
+  "narration": "That is opposition, and Jupiter reaches it on February tenth.",
+  "visual_brief": "Hubble Jupiter rotation, full screen and bright.",
+  "purpose": "evidence",
+  "nasa_query": "Jupiter rotation Hubble 2024",
+  "candidates": [
+    {
+      "index": 0,
+      "file": "bolumler/2026-12-30-2027-in-space-the-calendar-of-what-s-really-coming/adaylar/scene_018/aday_0.jpg",
+      "nasa_id": "GSFC_20171208_Archive_e000537",
+      "title": "Hubble’s Planetary Portrait Captures New Changes in Jupiter’s Great Red Spot",
+      "center": "GSFC",
+      "date": "2017-12-08",
+      "description": "New imagery from the Hubble Space Telescope is revealing details never before seen on Jupiter. Hubble’s new Jupiter maps were used to create this Ultra HD animation. These new maps and spinning globes of Jupiter were made from observations performed with NASA’s Hubble Space Telescope. They are the f",
+      "links": [
+        "https://images-assets.nasa.gov/image/GSFC_20171208_Archive_e000537/GSFC_20171208_Archive_e000537~medium.jpg",
+        "https://images-assets.nasa.gov/image/GSFC_20171208_Archive_e000537/GSFC_20171208_Archive_e000537~small.jpg",
+        "https://images-assets.nasa.gov/image/GSFC_20171208_Archive_e000537/GSFC_20171208_Archive_e000537~thumb.jpg",
+        "https://images-assets.nasa.gov/image/GSFC_20171208_Archive_e000537/GSFC_20171208_Archive_e000537~orig.jpg"
+      ],
+      "media": "photo",
+      "source": "nasa"
+    },
+    {
+      "index": 1,
+      "file": "bolumler/2026-12-30-2027-in-space-the-calendar-of-what-s-really-coming/adaylar/scene_018/aday_1.jpg",
+      "nasa_id": "GSFC_20171208_Archive_e000536",
+      "title": "Hubble’s Planetary Portrait Captures New Changes in Jupiter’s Great Red Spot",
+      "center": "GSFC",
+      "date": "2017-12-08",
+      "description": "New imagery from the Hubble Space Telescope is revealing details never before seen on Jupiter. Hubble’s new Jupiter maps were used to create this Ultra HD animation. These new maps and spinning globes of Jupiter were made from observations performed with NASA’s Hubble Space Telescope. They are the f",
+      "links": [
+        "https://images-assets.nasa.gov/image/GSFC_20171208_Archive_e000536/GSFC_20171208_Archive_e000536~small.jpg",
+        "https://images-assets.nasa.gov/image/GSFC_20171208_Archive_e000536/GSFC_20171208_Archive_e000536~thumb.jpg",
+        "https://images-assets.nasa.gov/image/GSFC_20171208_Archive_e000536/GSFC_20171208_Archive_e000536~orig.jpg"
+      ],
+      "media": "photo",
+      "source": "nasa"
+    },
+    {
+      "index": 2,
+      "file": "bolumler/2026-12-30-2027-in-space-the-calendar-of-what-s-really-coming/adaylar/scene_018/aday_2.jpg",
+      "nasa_id": "hubble-jupiter-jan2024-stsci-01hppsva1p4cahhx3waqc29wa6.mp4",
+      "title": "Hubble January 2024 Jupiter rotation",
+      "center": "NASA",
+      "date": "",
+      "description": "",
+      "links": [],
+      "video_url": "https://science.nasa.gov/wp-content/uploads/2024/03/hubble-jupiter-jan2024-stsci-01hppsva1p4cahhx3waqc29wa6.mp4",
+      "media": "video",
+      "source": "hand-added",
+      "duration_s": 31.1,
+      "width": 1920,
+      "height": 1080,
+      "start_s": 12.0,
+      "credit_line": "NASA, ESA, Amy Simon (NASA-GSFC)",
+      "page": "https://science.nasa.gov/video-detail/hubble-jupiter-jan2024-stsci-01hppsva1p4cahhx3waqc29wa6/",
+      "label": null,
+      "license": "public domain (NASA)"
+    }
+  ]
+}

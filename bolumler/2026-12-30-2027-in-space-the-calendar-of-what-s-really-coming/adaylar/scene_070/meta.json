@@ -1,0 +1,76 @@
+{
+  "scene_id": 70,
+  "media": "video",
+  "scene_duration_s": 8.0,
+  "narration": "NASA's twin ESCAPADE probes are also on the way. Their engine burns to enter orbit around Mars",
+  "visual_brief": "[SET: Mars-Phobos-probe] Two simplified probes approach Mars side by side, engines light, dashed orbit paths appear.",
+  "purpose": "explain",
+  "nasa_query": "ESCAPADE Mars",
+  "candidates": [
+    {
+      "index": 0,
+      "file": "bolumler/2026-12-30-2027-in-space-the-calendar-of-what-s-really-coming/adaylar/scene_070/aday_0.jpg",
+      "nasa_id": "NASA 2025 To the Moon, Mars, and Beyond",
+      "title": "NASA 2025: To the Moon, Mars, and Beyond",
+      "center": "HQ",
+      "date": "2024-12-27",
+      "description": "Preparing to orbit and do science on the Moon, investigating how solar wind interacts with Mars, and demonstrating quiet supersonic flight are just a FEW of the milestones we have planned for 2025. To learn more about the missions mentioned in this highlight video, take a deep dive into these links:",
+      "links": [
+        "https://images-assets.nasa.gov/video/NASA 2025 To the Moon, Mars, and Beyond/NASA 2025 To the Moon, Mars, and Beyond~large.jpg",
+        "https://images-assets.nasa.gov/video/NASA 2025 To the Moon, Mars, and Beyond/NASA 2025 To the Moon, Mars, and Beyond~medium.jpg",
+        "https://images-assets.nasa.gov/video/NASA 2025 To the Moon, Mars, and Beyond/NASA 2025 To the Moon, Mars, and Beyond~small.jpg",
+        "https://images-assets.nasa.gov/video/NASA 2025 To the Moon, Mars, and Beyond/NASA 2025 To the Moon, Mars, and Beyond~thumb.jpg"
+      ],
+      "media": "video",
+      "source": "nasa-video",
+      "mp4": [
+        "http://images-assets.nasa.gov/video/NASA 2025 To the Moon, Mars, and Beyond/NASA 2025 To the Moon, Mars, and Beyond~large.mp4",
+        "http://images-assets.nasa.gov/video/NASA 2025 To the Moon, Mars, and Beyond/NASA 2025 To the Moon, Mars, and Beyond~medium.mp4",
+        "http://images-assets.nasa.gov/video/NASA 2025 To the Moon, Mars, and Beyond/NASA 2025 To the Moon, Mars, and Beyond~mobile.mp4",
+        "http://images-assets.nasa.gov/video/NASA 2025 To the Moon, Mars, and Beyond/NASA 2025 To the Moon, Mars, and Beyond~small.mp4",
+        "http://images-assets.nasa.gov/video/NASA 2025 To the Moon, Mars, and Beyond/NASA 2025 To the Moon, Mars, and Beyond~preview.mp4",
+        "http://images-assets.nasa.gov/video/NASA 2025 To the Moon, Mars, and Beyond/NASA 2025 To the Moon, Mars, and Beyond~orig.mp4",
+        "http://images-assets.nasa.gov/video/NASA 2025 To the Moon, Mars, and Beyond/NASA 2025 To the Moon, Mars, and Beyond~orig.mp4"
+      ],
+      "duration_s": 123.9,
+      "width": 3840,
+      "height": 2160
+    },
+    {
+      "index": 1,
+      "file": "bolumler/2026-12-30-2027-in-space-the-calendar-of-what-s-really-coming/adaylar/scene_070/aday_1.jpg",
+      "nasa_id": "KSC-20251113-PH-BLU01_0008",
+      "title": "NASA's ESCAPADE Launch on Blue Origin's NG-2",
+      "center": "KSC",
+      "date": "2025-11-13",
+      "description": "Near Cape Canaveral Lighthouse, Blue Origin’s New Glenn rocket carrying NASA’s twin ESCAPADE (Escape and Plasma Acceleration and Dynamics Explorers) spacecraft launches at 3:55 p.m. EST, Thursday, Nov. 13, 2025, from Launch Complex 36 at Cape Canaveral Space Force Station in Florida. The ESCAPADE mi",
+      "links": [
+        "https://images-assets.nasa.gov/image/KSC-20251113-PH-BLU01_0008/KSC-20251113-PH-BLU01_0008~large.jpg",
+        "https://images-assets.nasa.gov/image/KSC-20251113-PH-BLU01_0008/KSC-20251113-PH-BLU01_0008~medium.jpg",
+        "https://images-assets.nasa.gov/image/KSC-20251113-PH-BLU01_0008/KSC-20251113-PH-BLU01_0008~small.jpg",
+        "https://images-assets.nasa.gov/image/KSC-20251113-PH-BLU01_0008/KSC-20251113-PH-BLU01_0008~thumb.jpg",
+        "https://images-assets.nasa.gov/image/KSC-20251113-PH-BLU01_0008/KSC-20251113-PH-BLU01_0008~orig.jpg"
+      ],
+      "media": "photo",
+      "source": "nasa"
+    },
+    {
+      "index": 2,
+      "file": "bolumler/2026-12-30-2027-in-space-the-calendar-of-what-s-really-coming/adaylar/scene_070/aday_2.jpg",
+      "nasa_id": "KSC-20251113-PH-BLU01_0001",
+      "title": "NASA's ESCAPADE Launch on Blue Origin's NG-2",
+      "center": "KSC",
+      "date": "2025-11-13",
+      "description": "Blue Origin’s New Glenn rocket carrying NASA’s twin ESCAPADE (Escape and Plasma Acceleration and Dynamics Explorers) spacecraft launches at 3:55 p.m. EST, Thursday, Nov. 13, 2025, from Launch Complex 36 at Cape Canaveral Space Force Station in Florida. The ESCAPADE mission, built by Rocket Lab, will",
+      "links": [
+        "https://images-assets.nasa.gov/image/KSC-20251113-PH-BLU01_0001/KSC-20251113-PH-BLU01_0001~large.jpg",
+        "https://images-assets.nasa.gov/image/KSC-20251113-PH-BLU01_0001/KSC-20251113-PH-BLU01_0001~medium.jpg",
+        "https://images-assets.nasa.gov/image/KSC-20251113-PH-BLU01_0001/KSC-20251113-PH-BLU01_0001~small.jpg",
+        "https://images-assets.nasa.gov/image/KSC-20251113-PH-BLU01_0001/KSC-20251113-PH-BLU01_0001~thumb.jpg",
+        "https://images-assets.nasa.gov/image/KSC-20251113-PH-BLU01_0001/KSC-20251113-PH-BLU01_0001~orig.jpg"
+      ],
+      "media": "photo",
+      "source": "nasa"
+    }
+  ]
+}

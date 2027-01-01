@@ -1,0 +1,131 @@
+{
+  "scene_id": 23,
+  "media": "video",
+  "scene_duration_s": 8.0,
+  "narration": "Two weeks later, on February twentieth, comes a penumbral lunar eclipse, a subtle shading that is hard to notice.",
+  "visual_brief": "[SET: Earth-Moon-asteroid] Large bright textured Moon; a very faint shading creeps across one side. Keep it subtle.",
+  "purpose": "explain",
+  "nasa_query": "full Moon LRO",
+  "candidates": [
+    {
+      "index": 0,
+      "file": "bolumler/2026-12-30-2027-in-space-the-calendar-of-what-s-really-coming/adaylar/scene_023/aday_0.jpg",
+      "nasa_id": "art002m1200962241_Goodnight-Earth",
+      "title": "Goodnight Earth",
+      "center": "JSC",
+      "date": "2026-07-21",
+      "description": "The Artemis II crew captures the exact moment of Earth set from windows on the Orion capsule, on the sixth day of their mission, as they fly behind the Moon. In the background, Commander Reid Wiseman can be heard commenting, “Dude. No way.”",
+      "links": [
+        "https://images-assets.nasa.gov/video/art002m1200962241_Goodnight-Earth/art002m1200962241_Goodnight-Earth~large.jpg",
+        "https://images-assets.nasa.gov/video/art002m1200962241_Goodnight-Earth/art002m1200962241_Goodnight-Earth~medium.jpg",
+        "https://images-assets.nasa.gov/video/art002m1200962241_Goodnight-Earth/art002m1200962241_Goodnight-Earth~small.jpg",
+        "https://images-assets.nasa.gov/video/art002m1200962241_Goodnight-Earth/art002m1200962241_Goodnight-Earth~thumb.jpg"
+      ],
+      "media": "video",
+      "source": "nasa-video",
+      "mp4": [
+        "http://images-assets.nasa.gov/video/art002m1200962241_Goodnight-Earth/art002m1200962241_Goodnight-Earth~large.mp4",
+        "http://images-assets.nasa.gov/video/art002m1200962241_Goodnight-Earth/art002m1200962241_Goodnight-Earth~medium.mp4",
+        "http://images-assets.nasa.gov/video/art002m1200962241_Goodnight-Earth/art002m1200962241_Goodnight-Earth~mobile.mp4",
+        "http://images-assets.nasa.gov/video/art002m1200962241_Goodnight-Earth/art002m1200962241_Goodnight-Earth~small.mp4",
+        "http://images-assets.nasa.gov/video/art002m1200962241_Goodnight-Earth/art002m1200962241_Goodnight-Earth~preview.mp4"
+      ],
+      "duration_s": 53.0,
+      "width": 3840,
+      "height": 2160
+    },
+    {
+      "index": 1,
+      "file": "bolumler/2026-12-30-2027-in-space-the-calendar-of-what-s-really-coming/adaylar/scene_023/aday_1.jpg",
+      "nasa_id": "art002m1200962241_Goodnight-Earth_mp4",
+      "title": "Goodnight Earth",
+      "center": "JSC",
+      "date": "2026-07-21",
+      "description": "The Artemis II crew captures the exact moment of Earth set from windows on the Orion capsule, on the sixth day of their mission, as they fly behind the Moon. In the background, Commander Reid Wiseman can be heard commenting, “Dude. No way.”",
+      "links": [
+        "https://images-assets.nasa.gov/video/art002m1200962241_Goodnight-Earth_mp4/art002m1200962241_Goodnight-Earth_mp4~large.jpg",
+        "https://images-assets.nasa.gov/video/art002m1200962241_Goodnight-Earth_mp4/art002m1200962241_Goodnight-Earth_mp4~medium.jpg",
+        "https://images-assets.nasa.gov/video/art002m1200962241_Goodnight-Earth_mp4/art002m1200962241_Goodnight-Earth_mp4~small.jpg",
+        "https://images-assets.nasa.gov/video/art002m1200962241_Goodnight-Earth_mp4/art002m1200962241_Goodnight-Earth_mp4~thumb.jpg"
+      ],
+      "media": "video",
+      "source": "nasa-video",
+      "mp4": [
+        "http://images-assets.nasa.gov/video/art002m1200962241_Goodnight-Earth_mp4/art002m1200962241_Goodnight-Earth_mp4~large.mp4",
+        "http://images-assets.nasa.gov/video/art002m1200962241_Goodnight-Earth_mp4/art002m1200962241_Goodnight-Earth_mp4~medium.mp4",
+        "http://images-assets.nasa.gov/video/art002m1200962241_Goodnight-Earth_mp4/art002m1200962241_Goodnight-Earth_mp4~mobile.mp4",
+        "http://images-assets.nasa.gov/video/art002m1200962241_Goodnight-Earth_mp4/art002m1200962241_Goodnight-Earth_mp4~small.mp4",
+        "http://images-assets.nasa.gov/video/art002m1200962241_Goodnight-Earth_mp4/art002m1200962241_Goodnight-Earth_mp4~preview.mp4",
+        "http://images-assets.nasa.gov/video/art002m1200962241_Goodnight-Earth_mp4/art002m1200962241_Goodnight-Earth_mp4~orig.mp4",
+        "http://images-assets.nasa.gov/video/art002m1200962241_Goodnight-Earth_mp4/art002m1200962241_Goodnight-Earth_mp4~orig.mp4"
+      ],
+      "duration_s": 53.0,
+      "width": 2160,
+      "height": 3840
+    },
+    {
+      "index": 2,
+      "file": "bolumler/2026-12-30-2027-in-space-the-calendar-of-what-s-really-coming/adaylar/scene_023/aday_2.jpg",
+      "nasa_id": "The Release of NASA's Budget Request on This Week @NASA - May 28, 2021",
+      "title": "The Release of NASA's Budget Request on This Week @NASA - May 28, 2021",
+      "center": "HQ",
+      "date": "2021-05-28",
+      "description": "The release of NASA's budget request, a new set of Earth-focused missions, and new research findings about Jupiter's moon Europa ... a few of the stories to tell you about - This Week at NASA!",
+      "links": [
+        "https://images-assets.nasa.gov/video/The Release of NASA's Budget Request on This Week @NASA - May 28, 2021/The Release of NASA's Budget Request on This Week @NASA - May 28, 2021~large.jpg",
+        "https://images-assets.nasa.gov/video/The Release of NASA's Budget Request on This Week @NASA - May 28, 2021/The Release of NASA's Budget Request on This Week @NASA - May 28, 2021~medium.jpg",
+        "https://images-assets.nasa.gov/video/The Release of NASA's Budget Request on This Week @NASA - May 28, 2021/The Release of NASA's Budget Request on This Week @NASA - May 28, 2021~small.jpg",
+        "https://images-assets.nasa.gov/video/The Release of NASA's Budget Request on This Week @NASA - May 28, 2021/The Release of NASA's Budget Request on This Week @NASA - May 28, 2021~thumb.jpg"
+      ],
+      "media": "video",
+      "source": "nasa-video",
+      "mp4": [
+        "http://images-assets.nasa.gov/video/The Release of NASA's Budget Request on This Week @NASA - May 28, 2021/The Release of NASA's Budget Request on This Week @NASA - May 28, 2021~large.mp4",
+        "http://images-assets.nasa.gov/video/The Release of NASA's Budget Request on This Week @NASA - May 28, 2021/The Release of NASA's Budget Request on This Week @NASA - May 28, 2021~medium.mp4",
+        "http://images-assets.nasa.gov/video/The Release of NASA's Budget Request on This Week @NASA - May 28, 2021/The Release of NASA's Budget Request on This Week @NASA - May 28, 2021~mobile.mp4",
+        "http://images-assets.nasa.gov/video/The Release of NASA's Budget Request on This Week @NASA - May 28, 2021/The Release of NASA's Budget Request on This Week @NASA - May 28, 2021~small.mp4",
+        "http://images-assets.nasa.gov/video/The Release of NASA's Budget Request on This Week @NASA - May 28, 2021/The Release of NASA's Budget Request on This Week @NASA - May 28, 2021~preview.mp4",
+        "http://images-assets.nasa.gov/video/The Release of NASA's Budget Request on This Week @NASA - May 28, 2021/The Release of NASA's Budget Request on This Week @NASA - May 28, 2021~orig.mp4"
+      ],
+      "duration_s": 169.3,
+      "width": 1920,
+      "height": 1080
+    },
+    {
+      "index": 3,
+      "file": "bolumler/2026-12-30-2027-in-space-the-calendar-of-what-s-really-coming/adaylar/scene_023/aday_3.jpg",
+      "nasa_id": "GSFC_20171208_Archive_e000868",
+      "title": "Full Moon",
+      "center": "GSFC",
+      "date": "2017-12-08",
+      "description": "Full Moon. Rises at sunset, high in the sky around midnight. Visible all night. NASA's Lunar Reconnaissance Orbiter (LRO) has been in orbit around the Moon since the summer of 2009. Its laser altimeter (LOLA) and camera (LROC) are recording the rugged, airless lunar terrain in exceptional detail, ma",
+      "links": [
+        "https://images-assets.nasa.gov/image/GSFC_20171208_Archive_e000868/GSFC_20171208_Archive_e000868~medium.jpg",
+        "https://images-assets.nasa.gov/image/GSFC_20171208_Archive_e000868/GSFC_20171208_Archive_e000868~small.jpg",
+        "https://images-assets.nasa.gov/image/GSFC_20171208_Archive_e000868/GSFC_20171208_Archive_e000868~thumb.jpg",
+        "https://images-assets.nasa.gov/image/GSFC_20171208_Archive_e000868/GSFC_20171208_Archive_e000868~large.jpg",
+        "https://images-assets.nasa.gov/image/GSFC_20171208_Archive_e000868/GSFC_20171208_Archive_e000868~orig.jpg"
+      ],
+      "media": "photo",
+      "source": "nasa"
+    },
+    {
+      "index": 4,
+      "file": "bolumler/2026-12-30-2027-in-space-the-calendar-of-what-s-really-coming/adaylar/scene_023/aday_4.jpg",
+      "nasa_id": "GSFC_20171208_Archive_e001861",
+      "title": "Full Moon",
+      "center": "GSFC",
+      "date": "2017-12-08",
+      "description": "Full Moon. Rises at sunset, high in the sky around midnight. Visible all night. This marks the first time that accurate shadows at this level of detail are possible in such a computer simulation. The shadows are based on the global elevation map being developed from measurements by the Lunar Orbiter",
+      "links": [
+        "https://images-assets.nasa.gov/image/GSFC_20171208_Archive_e001861/GSFC_20171208_Archive_e001861~medium.jpg",
+        "https://images-assets.nasa.gov/image/GSFC_20171208_Archive_e001861/GSFC_20171208_Archive_e001861~small.jpg",
+        "https://images-assets.nasa.gov/image/GSFC_20171208_Archive_e001861/GSFC_20171208_Archive_e001861~thumb.jpg",
+        "https://images-assets.nasa.gov/image/GSFC_20171208_Archive_e001861/GSFC_20171208_Archive_e001861~large.jpg",
+        "https://images-assets.nasa.gov/image/GSFC_20171208_Archive_e001861/GSFC_20171208_Archive_e001861~orig.jpg"
+      ],
+      "media": "photo",
+      "source": "nasa"
+    }
+  ]
+}

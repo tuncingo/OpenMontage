@@ -1,0 +1,60 @@
+{
+  "scene_id": 64,
+  "media": "video",
+  "scene_duration_s": 8.0,
+  "narration": "Lucy is designed to pass these two a few hundred miles away. Not every target date is equally firm.",
+  "visual_brief": "NASA Lucy flyby animation (final-target flyby clip, shown as a generic flyby).",
+  "purpose": "explain",
+  "nasa_query": "Lucy flyby animation",
+  "candidates": [
+    {
+      "index": 0,
+      "file": "bolumler/2026-12-30-2027-in-space-the-calendar-of-what-s-really-coming/adaylar/scene_064/aday_0.jpg",
+      "nasa_id": "Stepping Out for a Spacewalk at the Space Station on This Week @NASA – November 3, 2023",
+      "title": "Stepping Out for a Spacewalk at the Space Station on This Week @NASA – November 3, 2023",
+      "center": "HQ",
+      "date": "2023-11-03",
+      "description": "Stepping out for a spacewalk at the space station, the first asteroid flyby for our Lucy spacecraft, and signing up for safe and peaceful space exploration … a few of the stories to tell you about – This Week at NASA!",
+      "links": [
+        "https://images-assets.nasa.gov/video/Stepping Out for a Spacewalk at the Space Station on This Week @NASA – November 3, 2023/Stepping Out for a Spacewalk at the Space Station on This Week @NASA – November 3, 2023~large.jpg",
+        "https://images-assets.nasa.gov/video/Stepping Out for a Spacewalk at the Space Station on This Week @NASA – November 3, 2023/Stepping Out for a Spacewalk at the Space Station on This Week @NASA – November 3, 2023~medium.jpg",
+        "https://images-assets.nasa.gov/video/Stepping Out for a Spacewalk at the Space Station on This Week @NASA – November 3, 2023/Stepping Out for a Spacewalk at the Space Station on This Week @NASA – November 3, 2023~small.jpg",
+        "https://images-assets.nasa.gov/video/Stepping Out for a Spacewalk at the Space Station on This Week @NASA – November 3, 2023/Stepping Out for a Spacewalk at the Space Station on This Week @NASA – November 3, 2023~thumb.jpg"
+      ],
+      "media": "video",
+      "source": "nasa-video",
+      "mp4": [
+        "http://images-assets.nasa.gov/video/Stepping Out for a Spacewalk at the Space Station on This Week @NASA – November 3, 2023/Stepping Out for a Spacewalk at the Space Station on This Week @NASA – November 3, 2023~large.mp4",
+        "http://images-assets.nasa.gov/video/Stepping Out for a Spacewalk at the Space Station on This Week @NASA – November 3, 2023/Stepping Out for a Spacewalk at the Space Station on This Week @NASA – November 3, 2023~medium.mp4",
+        "http://images-assets.nasa.gov/video/Stepping Out for a Spacewalk at the Space Station on This Week @NASA – November 3, 2023/Stepping Out for a Spacewalk at the Space Station on This Week @NASA – November 3, 2023~mobile.mp4",
+        "http://images-assets.nasa.gov/video/Stepping Out for a Spacewalk at the Space Station on This Week @NASA – November 3, 2023/Stepping Out for a Spacewalk at the Space Station on This Week @NASA – November 3, 2023~small.mp4",
+        "http://images-assets.nasa.gov/video/Stepping Out for a Spacewalk at the Space Station on This Week @NASA – November 3, 2023/Stepping Out for a Spacewalk at the Space Station on This Week @NASA – November 3, 2023~preview.mp4",
+        "http://images-assets.nasa.gov/video/Stepping Out for a Spacewalk at the Space Station on This Week @NASA – November 3, 2023/Stepping Out for a Spacewalk at the Space Station on This Week @NASA – November 3, 2023~orig.mp4"
+      ],
+      "duration_s": 131.0,
+      "width": 1920,
+      "height": 1080
+    },
+    {
+      "index": 1,
+      "file": "bolumler/2026-12-30-2027-in-space-the-calendar-of-what-s-really-coming/adaylar/scene_064/aday_1.jpg",
+      "nasa_id": "Lucy_Flyby_main_1080_H264.mp4",
+      "title": "Lucy flyby of its final target (artist concept)",
+      "center": "NASA",
+      "date": "",
+      "description": "",
+      "links": [],
+      "video_url": "https://assets.science.nasa.gov/content/dam/science/cds/svs/a020000/a020300/a020301/Lucy_Flyby_main_1080_H264.mp4",
+      "media": "video",
+      "source": "hand-added",
+      "duration_s": 24.7,
+      "width": 1920,
+      "height": 1080,
+      "start_s": 6.0,
+      "credit_line": "NASA's Goddard Space Flight Center Conceptual Image Lab (J. North, M. Lentz)",
+      "page": "https://science.nasa.gov/svs/lucy-mission-animations/",
+      "label": null,
+      "license": "public domain (NASA)"
+    }
+  ]
+}

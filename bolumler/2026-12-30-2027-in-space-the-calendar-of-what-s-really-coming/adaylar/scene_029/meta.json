@@ -1,0 +1,83 @@
+{
+  "scene_id": 29,
+  "media": "photo",
+  "scene_duration_s": 10.5,
+  "narration": "And a private space station called Haven-1, plus a possible Starship test of moving fuel between tanks in orbit, have no month at all.",
+  "visual_brief": "Our designed card over a bright Earth-orbit picture: two entries built one after the other (private station; fuel transfer test), month field blank. Generic icons only, no company design.",
+  "purpose": "explain",
+  "nasa_query": "orbital sunrise",
+  "candidates": [
+    {
+      "index": 0,
+      "file": "bolumler/2026-12-30-2027-in-space-the-calendar-of-what-s-really-coming/adaylar/scene_029/aday_0.jpg",
+      "nasa_id": "iss071e000922",
+      "title": "Orbital Sunrise",
+      "center": "JSC",
+      "date": "2024-04-06",
+      "description": "iss071e000922 (April 6, 2024) -- The first moments of an orbital sunrise crown Earth's horizon as the International Space Station soared 268 miles above the Pacific Ocean. Astronauts aboard the orbiting laboratory experience 16 sunrises and sunsets per day.",
+      "links": [
+        "https://images-assets.nasa.gov/image/iss071e000922/iss071e000922~medium.jpg",
+        "https://images-assets.nasa.gov/image/iss071e000922/iss071e000922~small.jpg",
+        "https://images-assets.nasa.gov/image/iss071e000922/iss071e000922~thumb.jpg",
+        "https://images-assets.nasa.gov/image/iss071e000922/iss071e000922~large.jpg",
+        "https://images-assets.nasa.gov/image/iss071e000922/iss071e000922~orig.jpg"
+      ],
+      "media": "photo",
+      "source": "nasa"
+    },
+    {
+      "index": 1,
+      "file": "bolumler/2026-12-30-2027-in-space-the-calendar-of-what-s-really-coming/adaylar/scene_029/aday_1.jpg",
+      "nasa_id": "iss072e487315",
+      "title": "An orbital sunrise above Namibia in Africa",
+      "center": "JSC",
+      "date": "2025-01-16",
+      "description": "An orbital sunrise illuminates the cloud tops in this photograph from the International Space Station as it soared 262 miles above Namibia near the Atlantic coast.",
+      "links": [
+        "https://images-assets.nasa.gov/image/iss072e487315/iss072e487315~medium.jpg",
+        "https://images-assets.nasa.gov/image/iss072e487315/iss072e487315~small.jpg",
+        "https://images-assets.nasa.gov/image/iss072e487315/iss072e487315~thumb.jpg",
+        "https://images-assets.nasa.gov/image/iss072e487315/iss072e487315~large.jpg",
+        "https://images-assets.nasa.gov/image/iss072e487315/iss072e487315~orig.jpg"
+      ],
+      "media": "photo",
+      "source": "nasa"
+    },
+    {
+      "index": 2,
+      "file": "bolumler/2026-12-30-2027-in-space-the-calendar-of-what-s-really-coming/adaylar/scene_029/aday_2.jpg",
+      "nasa_id": "iss071e001425",
+      "title": "An orbital sunrise",
+      "center": "JSC",
+      "date": "2024-04-07",
+      "description": "iss071e001425 (April 7, 2024) -- Orbital sunrise begins illuminating Earth's atmosphere as the Expedition 71 crew aboard the International Space Station orbited 266 miles over the Indian Ocean.",
+      "links": [
+        "https://images-assets.nasa.gov/image/iss071e001425/iss071e001425~medium.jpg",
+        "https://images-assets.nasa.gov/image/iss071e001425/iss071e001425~small.jpg",
+        "https://images-assets.nasa.gov/image/iss071e001425/iss071e001425~thumb.jpg",
+        "https://images-assets.nasa.gov/image/iss071e001425/iss071e001425~large.jpg",
+        "https://images-assets.nasa.gov/image/iss071e001425/iss071e001425~orig.jpg"
+      ],
+      "media": "photo",
+      "source": "nasa"
+    },
+    {
+      "index": 3,
+      "file": "bolumler/2026-12-30-2027-in-space-the-calendar-of-what-s-really-coming/adaylar/scene_029/aday_3.jpg",
+      "nasa_id": "iss071e439624",
+      "title": "An orbital sunrise colorfully illuminates the Earth's atmosphere",
+      "center": "JSC",
+      "date": "2024-08-06",
+      "description": "iss071e439624 (Aug. 6, 2024) --- An orbital sunrise colorfully illuminates the Earth's atmosphere and highlights the boundary between night and day, also known as the terminator, in this photograph from the International Space Station as it orbited 267 miles above the Pacific Ocean north of Auckland",
+      "links": [
+        "https://images-assets.nasa.gov/image/iss071e439624/iss071e439624~medium.jpg",
+        "https://images-assets.nasa.gov/image/iss071e439624/iss071e439624~small.jpg",
+        "https://images-assets.nasa.gov/image/iss071e439624/iss071e439624~thumb.jpg",
+        "https://images-assets.nasa.gov/image/iss071e439624/iss071e439624~large.jpg",
+        "https://images-assets.nasa.gov/image/iss071e439624/iss071e439624~orig.jpg"
+      ],
+      "media": "photo",
+      "source": "nasa"
+    }
+  ]
+}

@@ -1,0 +1,152 @@
+{
+  "scene_id": 9,
+  "media": "video",
+  "scene_duration_s": 4.5,
+  "narration": "Three stamps will help. Fixed: the sky decides.",
+  "visual_brief": "Proba-3 artificial eclipse corona clip (5 s) with the FIXED stamp landing on it.",
+  "purpose": "explain",
+  "nasa_query": "solar corona",
+  "candidates": [
+    {
+      "index": 0,
+      "file": "bolumler/2026-12-30-2027-in-space-the-calendar-of-what-s-really-coming/adaylar/scene_009/aday_0.jpg",
+      "nasa_id": "GSFC_20180725_Parker_m12903_CoronalHeating",
+      "title": "Discovering the Sun’s Mysteriously Hot Atmosphere",
+      "center": "GSFC",
+      "date": "2018-07-25",
+      "description": "Something mysterious is going on at the Sun. In defiance of all logic, its atmosphere gets much, much hotter the farther it stretches from the Sun’s blazing surface. Temperatures in the corona — the tenuous, outermost layer of the solar atmosphere — spike upwards of 2 million degrees Fahrenheit, whi",
+      "links": [
+        "https://images-assets.nasa.gov/video/GSFC_20180725_Parker_m12903_CoronalHeating/GSFC_20180725_Parker_m12903_CoronalHeating~large.jpg",
+        "https://images-assets.nasa.gov/video/GSFC_20180725_Parker_m12903_CoronalHeating/GSFC_20180725_Parker_m12903_CoronalHeating~medium.jpg",
+        "https://images-assets.nasa.gov/video/GSFC_20180725_Parker_m12903_CoronalHeating/GSFC_20180725_Parker_m12903_CoronalHeating~small.jpg",
+        "https://images-assets.nasa.gov/video/GSFC_20180725_Parker_m12903_CoronalHeating/GSFC_20180725_Parker_m12903_CoronalHeating~thumb.jpg"
+      ],
+      "media": "video",
+      "source": "nasa-video",
+      "mp4": [
+        "http://images-assets.nasa.gov/video/GSFC_20180725_Parker_m12903_CoronalHeating/GSFC_20180725_Parker_m12903_CoronalHeating~large.mp4",
+        "http://images-assets.nasa.gov/video/GSFC_20180725_Parker_m12903_CoronalHeating/GSFC_20180725_Parker_m12903_CoronalHeating~medium.mp4",
+        "http://images-assets.nasa.gov/video/GSFC_20180725_Parker_m12903_CoronalHeating/GSFC_20180725_Parker_m12903_CoronalHeating~mobile.mp4",
+        "http://images-assets.nasa.gov/video/GSFC_20180725_Parker_m12903_CoronalHeating/GSFC_20180725_Parker_m12903_CoronalHeating~small.mp4",
+        "http://images-assets.nasa.gov/video/GSFC_20180725_Parker_m12903_CoronalHeating/GSFC_20180725_Parker_m12903_CoronalHeating~preview.mp4",
+        "http://images-assets.nasa.gov/video/GSFC_20180725_Parker_m12903_CoronalHeating/GSFC_20180725_Parker_m12903_CoronalHeating~orig.mp4"
+      ],
+      "duration_s": 204.0,
+      "width": 1920,
+      "height": 1080
+    },
+    {
+      "index": 1,
+      "file": "bolumler/2026-12-30-2027-in-space-the-calendar-of-what-s-really-coming/adaylar/scene_009/aday_1.jpg",
+      "nasa_id": "GSFC_20180725_Parker_m12903_CoronalHeating_Short",
+      "title": "The Sun’s Mysteriously Hot Atmosphere",
+      "center": "GSFC",
+      "date": "2018-07-25",
+      "description": "Something mysterious is going on at the Sun. In defiance of all logic, its atmosphere gets much, much hotter the farther it stretches from the Sun’s blazing surface. Temperatures in the corona — the tenuous, outermost layer of the solar atmosphere — spike upwards of 2 million degrees Fahrenheit, whi",
+      "links": [
+        "https://images-assets.nasa.gov/video/GSFC_20180725_Parker_m12903_CoronalHeating_Short/GSFC_20180725_Parker_m12903_CoronalHeating_Short~large.jpg",
+        "https://images-assets.nasa.gov/video/GSFC_20180725_Parker_m12903_CoronalHeating_Short/GSFC_20180725_Parker_m12903_CoronalHeating_Short~medium.jpg",
+        "https://images-assets.nasa.gov/video/GSFC_20180725_Parker_m12903_CoronalHeating_Short/GSFC_20180725_Parker_m12903_CoronalHeating_Short~small.jpg",
+        "https://images-assets.nasa.gov/video/GSFC_20180725_Parker_m12903_CoronalHeating_Short/GSFC_20180725_Parker_m12903_CoronalHeating_Short~thumb.jpg"
+      ],
+      "media": "video",
+      "source": "nasa-video",
+      "mp4": [
+        "http://images-assets.nasa.gov/video/GSFC_20180725_Parker_m12903_CoronalHeating_Short/GSFC_20180725_Parker_m12903_CoronalHeating_Short~large.mp4",
+        "http://images-assets.nasa.gov/video/GSFC_20180725_Parker_m12903_CoronalHeating_Short/GSFC_20180725_Parker_m12903_CoronalHeating_Short~medium.mp4",
+        "http://images-assets.nasa.gov/video/GSFC_20180725_Parker_m12903_CoronalHeating_Short/GSFC_20180725_Parker_m12903_CoronalHeating_Short~mobile.mp4",
+        "http://images-assets.nasa.gov/video/GSFC_20180725_Parker_m12903_CoronalHeating_Short/GSFC_20180725_Parker_m12903_CoronalHeating_Short~small.mp4",
+        "http://images-assets.nasa.gov/video/GSFC_20180725_Parker_m12903_CoronalHeating_Short/GSFC_20180725_Parker_m12903_CoronalHeating_Short~preview.mp4",
+        "http://images-assets.nasa.gov/video/GSFC_20180725_Parker_m12903_CoronalHeating_Short/GSFC_20180725_Parker_m12903_CoronalHeating_Short~orig.mp4"
+      ],
+      "duration_s": 110.0,
+      "width": 1920,
+      "height": 1080
+    },
+    {
+      "index": 2,
+      "file": "bolumler/2026-12-30-2027-in-space-the-calendar-of-what-s-really-coming/adaylar/scene_009/aday_2.jpg",
+      "nasa_id": "GSFC_20150211_SDO_m11742_Year5",
+      "title": "SDO: Year 5",
+      "center": "GSFC",
+      "date": "2015-02-11",
+      "description": "February 11, 2015 marks five years in space for NASA's Solar Dynamics Observatory, which provides incredibly detailed images of the whole sun 24 hours a day. Capturing an image more than once per second, SDO has provided an unprecedentedly clear picture of how massive explosions on the sun grow and ",
+      "links": [
+        "https://images-assets.nasa.gov/video/GSFC_20150211_SDO_m11742_Year5/GSFC_20150211_SDO_m11742_Year5~large.jpg",
+        "https://images-assets.nasa.gov/video/GSFC_20150211_SDO_m11742_Year5/GSFC_20150211_SDO_m11742_Year5~medium.jpg",
+        "https://images-assets.nasa.gov/video/GSFC_20150211_SDO_m11742_Year5/GSFC_20150211_SDO_m11742_Year5~small.jpg",
+        "https://images-assets.nasa.gov/video/GSFC_20150211_SDO_m11742_Year5/GSFC_20150211_SDO_m11742_Year5~thumb.jpg"
+      ],
+      "media": "video",
+      "source": "nasa-video",
+      "mp4": [
+        "http://images-assets.nasa.gov/video/GSFC_20150211_SDO_m11742_Year5/GSFC_20150211_SDO_m11742_Year5~large.mp4",
+        "http://images-assets.nasa.gov/video/GSFC_20150211_SDO_m11742_Year5/GSFC_20150211_SDO_m11742_Year5~medium.mp4",
+        "http://images-assets.nasa.gov/video/GSFC_20150211_SDO_m11742_Year5/GSFC_20150211_SDO_m11742_Year5~mobile.mp4",
+        "http://images-assets.nasa.gov/video/GSFC_20150211_SDO_m11742_Year5/GSFC_20150211_SDO_m11742_Year5~small.mp4",
+        "http://images-assets.nasa.gov/video/GSFC_20150211_SDO_m11742_Year5/GSFC_20150211_SDO_m11742_Year5~preview.mp4",
+        "http://images-assets.nasa.gov/video/GSFC_20150211_SDO_m11742_Year5/GSFC_20150211_SDO_m11742_Year5~orig.mp4"
+      ],
+      "duration_s": 276.3,
+      "width": 1920,
+      "height": 1080
+    },
+    {
+      "index": 3,
+      "file": "bolumler/2026-12-30-2027-in-space-the-calendar-of-what-s-really-coming/adaylar/scene_009/aday_3.jpg",
+      "nasa_id": "as11-42-6179",
+      "title": "Apollo 11 Mission images - Solar Corona (moon)",
+      "center": "JSC",
+      "date": "1969-07-19",
+      "description": "AS11-42-6179 (19 July 1969) --- This photograph of the solar corona was taken from the Apollo 11 spacecraft during trans-lunar coast and prior to lunar orbit insertion. The moon is the dark disc between the spacecraft and the sun.",
+      "links": [
+        "https://images-assets.nasa.gov/image/as11-42-6179/as11-42-6179~medium.jpg",
+        "https://images-assets.nasa.gov/image/as11-42-6179/as11-42-6179~small.jpg",
+        "https://images-assets.nasa.gov/image/as11-42-6179/as11-42-6179~thumb.jpg",
+        "https://images-assets.nasa.gov/image/as11-42-6179/as11-42-6179~large.jpg",
+        "https://images-assets.nasa.gov/image/as11-42-6179/as11-42-6179~orig.jpg"
+      ],
+      "media": "photo",
+      "source": "nasa"
+    },
+    {
+      "index": 4,
+      "file": "bolumler/2026-12-30-2027-in-space-the-calendar-of-what-s-really-coming/adaylar/scene_009/aday_4.jpg",
+      "nasa_id": "s74-15697",
+      "title": "Solar corona/prominence seen through the White Light Coronograph",
+      "center": "JSC",
+      "date": "1974-01-17",
+      "description": "S74-15697 (17 Jan. 1974) --- The solar corona and a solar prominence as seen through the White Light Coronograph, Skylab Experiment S052, on Jan. 17, 1974. This view was reproduced from a television transmission made by a TV camera aboard the Skylab space station in Earth orbit. The bright spot is a",
+      "links": [
+        "https://images-assets.nasa.gov/image/s74-15697/s74-15697~medium.jpg",
+        "https://images-assets.nasa.gov/image/s74-15697/s74-15697~small.jpg",
+        "https://images-assets.nasa.gov/image/s74-15697/s74-15697~thumb.jpg",
+        "https://images-assets.nasa.gov/image/s74-15697/s74-15697~large.jpg",
+        "https://images-assets.nasa.gov/image/s74-15697/s74-15697~orig.jpg"
+      ],
+      "media": "photo",
+      "source": "nasa"
+    },
+    {
+      "index": 5,
+      "file": "bolumler/2026-12-30-2027-in-space-the-calendar-of-what-s-really-coming/adaylar/scene_009/aday_5.jpg",
+      "nasa_id": "ESA-2608_020",
+      "title": "A double eclipse for Proba-3 (12 Aug 2026)",
+      "center": "NASA",
+      "date": "",
+      "description": "",
+      "links": [],
+      "video_url": "https://media.esa.int/legacy/delivery/public/videos/2026/08/020/orig-2608_020_AR_EN.mp4",
+      "media": "video",
+      "source": "hand-added",
+      "duration_s": 5.2,
+      "width": 1920,
+      "height": 1080,
+      "start_s": 0.0,
+      "credit_line": "ESA/Proba-3/ASPIICS, CC BY-SA 3.0 IGO (https://creativecommons.org/licenses/by-sa/3.0/igo/)",
+      "page": "https://www.esa.int/ESA_Multimedia/Videos/2026/08/A_double_eclipse_for_Proba-3",
+      "label": null,
+      "license": "koşullu: CC BY-SA 3.0 IGO (credit + licence link + share-alike)"
+    }
+  ]
+}

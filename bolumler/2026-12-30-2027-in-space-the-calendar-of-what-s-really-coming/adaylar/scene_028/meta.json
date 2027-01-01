@@ -1,0 +1,131 @@
+{
+  "scene_id": 28,
+  "media": "video",
+  "scene_duration_s": 7.0,
+  "narration": "Europe's planet hunter, Plato, is planned for April, but that may be only the earliest date.",
+  "visual_brief": "[SET: solar-top] A simple probe flies from Earth toward L2; the APRIL marker starts sliding to the right.",
+  "purpose": "explain",
+  "nasa_query": "Lagrange point spacecraft",
+  "candidates": [
+    {
+      "index": 0,
+      "file": "bolumler/2026-12-30-2027-in-space-the-calendar-of-what-s-really-coming/adaylar/scene_028/aday_0.jpg",
+      "nasa_id": "GSFC_20170209_Trojan_m12504_OSIRIS_REx",
+      "title": "Searching for Earth's Trojan Asteroids",
+      "center": "GSFC",
+      "date": "2017-02-09",
+      "description": "Trojan asteroids accompany several of our solar system's planets, leading or trailing the planet in its orbit at the L4 and L5 Lagrange points. Detecting our own planet's Trojan asteroids from Earth is difficult because they appear close to the sun from our perspective. In mid-February 2017, NASA's ",
+      "links": [
+        "https://images-assets.nasa.gov/video/GSFC_20170209_Trojan_m12504_OSIRIS_REx/GSFC_20170209_Trojan_m12504_OSIRIS_REx~large.jpg",
+        "https://images-assets.nasa.gov/video/GSFC_20170209_Trojan_m12504_OSIRIS_REx/GSFC_20170209_Trojan_m12504_OSIRIS_REx~medium.jpg",
+        "https://images-assets.nasa.gov/video/GSFC_20170209_Trojan_m12504_OSIRIS_REx/GSFC_20170209_Trojan_m12504_OSIRIS_REx~small.jpg",
+        "https://images-assets.nasa.gov/video/GSFC_20170209_Trojan_m12504_OSIRIS_REx/GSFC_20170209_Trojan_m12504_OSIRIS_REx~thumb.jpg"
+      ],
+      "media": "video",
+      "source": "nasa-video",
+      "mp4": [
+        "http://images-assets.nasa.gov/video/GSFC_20170209_Trojan_m12504_OSIRIS_REx/GSFC_20170209_Trojan_m12504_OSIRIS_REx~large.mp4",
+        "http://images-assets.nasa.gov/video/GSFC_20170209_Trojan_m12504_OSIRIS_REx/GSFC_20170209_Trojan_m12504_OSIRIS_REx~medium.mp4",
+        "http://images-assets.nasa.gov/video/GSFC_20170209_Trojan_m12504_OSIRIS_REx/GSFC_20170209_Trojan_m12504_OSIRIS_REx~mobile.mp4",
+        "http://images-assets.nasa.gov/video/GSFC_20170209_Trojan_m12504_OSIRIS_REx/GSFC_20170209_Trojan_m12504_OSIRIS_REx~small.mp4",
+        "http://images-assets.nasa.gov/video/GSFC_20170209_Trojan_m12504_OSIRIS_REx/GSFC_20170209_Trojan_m12504_OSIRIS_REx~preview.mp4",
+        "http://images-assets.nasa.gov/video/GSFC_20170209_Trojan_m12504_OSIRIS_REx/GSFC_20170209_Trojan_m12504_OSIRIS_REx~orig.mp4"
+      ],
+      "duration_s": 149.1,
+      "width": 1920,
+      "height": 1080
+    },
+    {
+      "index": 1,
+      "file": "bolumler/2026-12-30-2027-in-space-the-calendar-of-what-s-really-coming/adaylar/scene_028/aday_1.jpg",
+      "nasa_id": "NASA Science Live Lucy in the Sky Studying Asteroid",
+      "title": "NASA Science Live: Lucy in the Sky with Asteroids [Episode 25]",
+      "center": "HQ",
+      "date": "2020-12-03",
+      "description": "Asteroids are prehistoric treasures that hold the lost tales about the origin of our solar system. We are slowly starting to unfold this story and NASA’s Lucy mission will launch in about a year to venture on a 12-year tour studying diverse primordial worlds.",
+      "links": [
+        "https://images-assets.nasa.gov/video/NASA Science Live Lucy in the Sky Studying Asteroid/NASA Science Live Lucy in the Sky Studying Asteroid~large.jpg",
+        "https://images-assets.nasa.gov/video/NASA Science Live Lucy in the Sky Studying Asteroid/NASA Science Live Lucy in the Sky Studying Asteroid~medium.jpg",
+        "https://images-assets.nasa.gov/video/NASA Science Live Lucy in the Sky Studying Asteroid/NASA Science Live Lucy in the Sky Studying Asteroid~small.jpg",
+        "https://images-assets.nasa.gov/video/NASA Science Live Lucy in the Sky Studying Asteroid/NASA Science Live Lucy in the Sky Studying Asteroid~thumb.jpg"
+      ],
+      "media": "video",
+      "source": "nasa-video",
+      "mp4": [
+        "http://images-assets.nasa.gov/video/NASA Science Live Lucy in the Sky Studying Asteroid/NASA Science Live Lucy in the Sky Studying Asteroid~large.mp4",
+        "http://images-assets.nasa.gov/video/NASA Science Live Lucy in the Sky Studying Asteroid/NASA Science Live Lucy in the Sky Studying Asteroid~medium.mp4",
+        "http://images-assets.nasa.gov/video/NASA Science Live Lucy in the Sky Studying Asteroid/NASA Science Live Lucy in the Sky Studying Asteroid~mobile.mp4",
+        "http://images-assets.nasa.gov/video/NASA Science Live Lucy in the Sky Studying Asteroid/NASA Science Live Lucy in the Sky Studying Asteroid~small.mp4",
+        "http://images-assets.nasa.gov/video/NASA Science Live Lucy in the Sky Studying Asteroid/NASA Science Live Lucy in the Sky Studying Asteroid~preview.mp4",
+        "http://images-assets.nasa.gov/video/NASA Science Live Lucy in the Sky Studying Asteroid/NASA Science Live Lucy in the Sky Studying Asteroid~orig.mp4"
+      ],
+      "duration_s": 1740.0,
+      "width": 1280,
+      "height": 720
+    },
+    {
+      "index": 2,
+      "file": "bolumler/2026-12-30-2027-in-space-the-calendar-of-what-s-really-coming/adaylar/scene_028/aday_2.jpg",
+      "nasa_id": "GSFC_20211118_WEBB_Science_Instruments_Brieifng",
+      "title": "Webb Science Instruments Briefing (L-30)",
+      "center": "GSFC",
+      "date": "2021-11-18",
+      "description": "Webb Science Instruments Briefing, 2 PM, EST, Thur, Nov 18, 2021; Michelle Thaller, NASA/GSFC Office of Communications; Eric Smith, Webb Program Scientist, NASA Headquarters; Lee Feinberg, Webb Optical Telescope Element manager, NASA Goddard; Marcia Rieke, NIRCam Principal Investigator, University o",
+      "links": [
+        "https://images-assets.nasa.gov/video/GSFC_20211118_WEBB_Science_Instruments_Brieifng/GSFC_20211118_WEBB_Science_Instruments_Brieifng~large.jpg",
+        "https://images-assets.nasa.gov/video/GSFC_20211118_WEBB_Science_Instruments_Brieifng/GSFC_20211118_WEBB_Science_Instruments_Brieifng~medium.jpg",
+        "https://images-assets.nasa.gov/video/GSFC_20211118_WEBB_Science_Instruments_Brieifng/GSFC_20211118_WEBB_Science_Instruments_Brieifng~small.jpg",
+        "https://images-assets.nasa.gov/video/GSFC_20211118_WEBB_Science_Instruments_Brieifng/GSFC_20211118_WEBB_Science_Instruments_Brieifng~thumb.jpg"
+      ],
+      "media": "video",
+      "source": "nasa-video",
+      "mp4": [
+        "http://images-assets.nasa.gov/video/GSFC_20211118_WEBB_Science_Instruments_Brieifng/GSFC_20211118_WEBB_Science_Instruments_Brieifng~large.mp4",
+        "http://images-assets.nasa.gov/video/GSFC_20211118_WEBB_Science_Instruments_Brieifng/GSFC_20211118_WEBB_Science_Instruments_Brieifng~medium.mp4",
+        "http://images-assets.nasa.gov/video/GSFC_20211118_WEBB_Science_Instruments_Brieifng/GSFC_20211118_WEBB_Science_Instruments_Brieifng~mobile.mp4",
+        "http://images-assets.nasa.gov/video/GSFC_20211118_WEBB_Science_Instruments_Brieifng/GSFC_20211118_WEBB_Science_Instruments_Brieifng~small.mp4",
+        "http://images-assets.nasa.gov/video/GSFC_20211118_WEBB_Science_Instruments_Brieifng/GSFC_20211118_WEBB_Science_Instruments_Brieifng~preview.mp4",
+        "http://images-assets.nasa.gov/video/GSFC_20211118_WEBB_Science_Instruments_Brieifng/GSFC_20211118_WEBB_Science_Instruments_Brieifng~orig.mp4"
+      ],
+      "duration_s": 2697.1,
+      "width": 1280,
+      "height": 720
+    },
+    {
+      "index": 3,
+      "file": "bolumler/2026-12-30-2027-in-space-the-calendar-of-what-s-really-coming/adaylar/scene_028/aday_3.jpg",
+      "nasa_id": "KSC-20250828-PH-KLS01_0039",
+      "title": "IMAP Media Day",
+      "center": "KSC",
+      "date": "2025-08-28",
+      "description": "The two rideshare spacecraft on NASA’s IMAP (Interstellar Mapping and Acceleration Probe) mission – NASA’s exosphere-studying Carruthers Geocorona Observatory and the National Oceanic and Atmospheric Administration’s (NOAA) Space Weather Follow On–Lagrange 1 (SWFO-L1) observatory – sit on spacecraft",
+      "links": [
+        "https://images-assets.nasa.gov/image/KSC-20250828-PH-KLS01_0039/KSC-20250828-PH-KLS01_0039~medium.jpg",
+        "https://images-assets.nasa.gov/image/KSC-20250828-PH-KLS01_0039/KSC-20250828-PH-KLS01_0039~small.jpg",
+        "https://images-assets.nasa.gov/image/KSC-20250828-PH-KLS01_0039/KSC-20250828-PH-KLS01_0039~thumb.jpg",
+        "https://images-assets.nasa.gov/image/KSC-20250828-PH-KLS01_0039/KSC-20250828-PH-KLS01_0039~large.jpg",
+        "https://images-assets.nasa.gov/image/KSC-20250828-PH-KLS01_0039/KSC-20250828-PH-KLS01_0039~orig.JPG"
+      ],
+      "media": "photo",
+      "source": "nasa"
+    },
+    {
+      "index": 4,
+      "file": "bolumler/2026-12-30-2027-in-space-the-calendar-of-what-s-really-coming/adaylar/scene_028/aday_4.jpg",
+      "nasa_id": "KSC-20250721-PH-CNR01_0001",
+      "title": "Arrival of Carruthers Rideshare for IMAP Mission",
+      "center": "KSC",
+      "date": "2025-07-21",
+      "description": "Technicians offloaded NASA’s Carruthers Geocorona Observatory following the spacecraft’s arrival on Monday, July 201, 2025, at the Astrotech Space Operations Facility near the agency’s Kennedy Space Center in Florida. The Carruthers Geocorona Observatory is a small satellite set to operate at Lagran",
+      "links": [
+        "https://images-assets.nasa.gov/image/KSC-20250721-PH-CNR01_0001/KSC-20250721-PH-CNR01_0001~medium.jpg",
+        "https://images-assets.nasa.gov/image/KSC-20250721-PH-CNR01_0001/KSC-20250721-PH-CNR01_0001~small.jpg",
+        "https://images-assets.nasa.gov/image/KSC-20250721-PH-CNR01_0001/KSC-20250721-PH-CNR01_0001~thumb.jpg",
+        "https://images-assets.nasa.gov/image/KSC-20250721-PH-CNR01_0001/KSC-20250721-PH-CNR01_0001~large.jpg",
+        "https://images-assets.nasa.gov/image/KSC-20250721-PH-CNR01_0001/KSC-20250721-PH-CNR01_0001~orig.jpg"
+      ],
+      "media": "photo",
+      "source": "nasa"
+    }
+  ]
+}

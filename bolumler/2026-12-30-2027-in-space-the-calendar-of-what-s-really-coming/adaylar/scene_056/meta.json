@@ -1,0 +1,121 @@
+{
+  "scene_id": 56,
+  "media": "photo",
+  "scene_duration_s": 11.0,
+  "narration": "That depends on how shiny the rock is assumed to be. The range runs from about four tenths to nine tenths of a mile.",
+  "visual_brief": "Our evidence card on a bright real asteroid picture: 'brightness measured, reflectivity assumed', then a range bar 0.4 to 0.9 mile builds.",
+  "purpose": "evidence",
+  "nasa_query": "asteroid Bennu OSIRIS-REx",
+  "candidates": [
+    {
+      "index": 0,
+      "file": "bolumler/2026-12-30-2027-in-space-the-calendar-of-what-s-really-coming/adaylar/scene_056/aday_0.jpg",
+      "nasa_id": "DSCN0123",
+      "title": "OSIRIS-REx Sample Analysis Team Members at NASA Goddard",
+      "center": "GSFC",
+      "date": "2023-11-08",
+      "description": "Researchers at NASA's Goddard Space Flight Center in Greenbelt, Maryland, pose with a cannister that contains a portion of the asteroid Bennu sample delivered to Earth by the agency's OSIRIS-REx (Origins, Spectral Interpretation, Resource Identification, and Security – Regolith Explorer) mission. Fr",
+      "links": [
+        "https://images-assets.nasa.gov/image/DSCN0123/DSCN0123~medium.jpg",
+        "https://images-assets.nasa.gov/image/DSCN0123/DSCN0123~small.jpg",
+        "https://images-assets.nasa.gov/image/DSCN0123/DSCN0123~thumb.jpg",
+        "https://images-assets.nasa.gov/image/DSCN0123/DSCN0123~large.jpg",
+        "https://images-assets.nasa.gov/image/DSCN0123/DSCN0123~orig.jpg"
+      ],
+      "media": "photo",
+      "source": "nasa"
+    },
+    {
+      "index": 1,
+      "file": "bolumler/2026-12-30-2027-in-space-the-calendar-of-what-s-really-coming/adaylar/scene_056/aday_1.jpg",
+      "nasa_id": "jason2",
+      "title": "Vial with Asteroid Bennu Sample",
+      "center": "GSFC",
+      "date": "2025-01-28",
+      "description": "In this video frame, Jason Dworkin holds up a vial that contains part of the sample from asteroid Bennu delivered to Earth by NASA's OSIRIS-REx (Origins, Spectral Interpretation, Resource Identification, and Security – Regolith Explorer) mission in 2023. Dworkin is the mission's project scientist at",
+      "links": [
+        "https://images-assets.nasa.gov/image/jason2/jason2~medium.jpg",
+        "https://images-assets.nasa.gov/image/jason2/jason2~small.jpg",
+        "https://images-assets.nasa.gov/image/jason2/jason2~thumb.jpg",
+        "https://images-assets.nasa.gov/image/jason2/jason2~large.jpg",
+        "https://images-assets.nasa.gov/image/jason2/jason2~orig.png"
+      ],
+      "media": "photo",
+      "source": "nasa"
+    },
+    {
+      "index": 2,
+      "file": "bolumler/2026-12-30-2027-in-space-the-calendar-of-what-s-really-coming/adaylar/scene_056/aday_2.jpg",
+      "nasa_id": "DSCN0135",
+      "title": "Jason Dworkin Examines Asteroid Bennu Sample",
+      "center": "GSFC",
+      "date": "2023-11-08",
+      "description": "Jason Dworkin, project scientist for NASA's OSIRIS-REx (Origins, Spectral Interpretation, Resource Identification, and Security – Regolith Explorer) mission, examines a portion of the asteroid Bennu sample delivered to Earth in a laboratory at the agency's Goddard Space Flight Center in Greenbelt, M",
+      "links": [
+        "https://images-assets.nasa.gov/image/DSCN0135/DSCN0135~medium.jpg",
+        "https://images-assets.nasa.gov/image/DSCN0135/DSCN0135~small.jpg",
+        "https://images-assets.nasa.gov/image/DSCN0135/DSCN0135~thumb.jpg",
+        "https://images-assets.nasa.gov/image/DSCN0135/DSCN0135~large.jpg",
+        "https://images-assets.nasa.gov/image/DSCN0135/DSCN0135~orig.jpg"
+      ],
+      "media": "photo",
+      "source": "nasa"
+    },
+    {
+      "index": 3,
+      "file": "bolumler/2026-12-30-2027-in-space-the-calendar-of-what-s-really-coming/adaylar/scene_056/aday_3.jpg",
+      "nasa_id": "DSCN0120",
+      "title": "OSIRIS-REx Bennu Sample Arrives at NASA Goddard",
+      "center": "GSFC",
+      "date": "2023-11-23",
+      "description": "Photographed inside a laboratory at NASA's Goddard Space Flight Center in Greenbelt, Maryland, this cannister contains a portion of the asteroid Bennu sample delivered to Earth by the agency's OSIRIS-REx (Origins, Spectral Interpretation, Resource Identification, and Security – Regolith Explorer) mi",
+      "links": [
+        "https://images-assets.nasa.gov/image/DSCN0120/DSCN0120~large.jpg",
+        "https://images-assets.nasa.gov/image/DSCN0120/DSCN0120~medium.jpg",
+        "https://images-assets.nasa.gov/image/DSCN0120/DSCN0120~thumb.jpg",
+        "https://images-assets.nasa.gov/image/DSCN0120/DSCN0120~small.jpg",
+        "https://images-assets.nasa.gov/image/DSCN0120/DSCN0120~orig.jpg"
+      ],
+      "media": "photo",
+      "source": "nasa"
+    },
+    {
+      "index": 4,
+      "file": "bolumler/2026-12-30-2027-in-space-the-calendar-of-what-s-really-coming/adaylar/scene_056/aday_4.jpg",
+      "nasa_id": "bennu_spin_light_03_print-5337_print.jpg",
+      "title": "Bennu global view (OSIRIS-REx)",
+      "center": "NASA",
+      "date": "",
+      "description": "",
+      "links": [
+        "https://assets.science.nasa.gov/content/dam/science/cds/svs/a000000/a004800/a004857/bennu_spin_light_03_print-5337_print.jpg"
+      ],
+      "full_url": "https://assets.science.nasa.gov/content/dam/science/cds/svs/a000000/a004800/a004857/bennu_spin_light_03_print-5337_print.jpg",
+      "media": "photo",
+      "source": "science.nasa.gov (hand-added)",
+      "credit_line": "NASA/Goddard/University of Arizona",
+      "page": "https://science.nasa.gov/svs/osiris-rex-detailed-global-views-of-asteroid-bennu/",
+      "label": null,
+      "license": "public domain (NASA)"
+    },
+    {
+      "index": 5,
+      "file": "bolumler/2026-12-30-2027-in-space-the-calendar-of-what-s-really-coming/adaylar/scene_056/aday_5.jpg",
+      "nasa_id": "bennu_spin_light_03_print-5450_print.jpg",
+      "title": "Bennu global view 2 (OSIRIS-REx)",
+      "center": "NASA",
+      "date": "",
+      "description": "",
+      "links": [
+        "https://assets.science.nasa.gov/content/dam/science/cds/svs/a000000/a004800/a004857/bennu_spin_light_03_print-5450_print.jpg"
+      ],
+      "full_url": "https://assets.science.nasa.gov/content/dam/science/cds/svs/a000000/a004800/a004857/bennu_spin_light_03_print-5450_print.jpg",
+      "media": "photo",
+      "source": "science.nasa.gov (hand-added)",
+      "credit_line": "NASA/Goddard/University of Arizona",
+      "page": "https://science.nasa.gov/svs/osiris-rex-detailed-global-views-of-asteroid-bennu/",
+      "label": null,
+      "license": "public domain (NASA)"
+    }
+  ]
+}

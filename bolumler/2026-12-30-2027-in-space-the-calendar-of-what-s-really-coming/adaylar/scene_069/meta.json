@@ -1,0 +1,129 @@
+{
+  "scene_id": 69,
+  "media": "video",
+  "scene_duration_s": 7.5,
+  "narration": "ESA says it should arrive in the summer of 2027. An updated NASA page says only 2027.",
+  "visual_brief": "[SET: Mars-Phobos-probe] Big date beside the approaching probe: SUMMER 2027 (ESA), then it simplifies to 2027 (NASA).",
+  "purpose": "explain",
+  "nasa_query": "Mars approach",
+  "candidates": [
+    {
+      "index": 0,
+      "file": "bolumler/2026-12-30-2027-in-space-the-calendar-of-what-s-really-coming/adaylar/scene_069/aday_0.jpg",
+      "nasa_id": "The First Space Station Spacewalk of the New Year on This Week @NASA – January 29, 2021",
+      "title": "The First Space Station Spacewalk of the New Year on This Week @NASA – January 29, 2021",
+      "center": "HQ",
+      "date": "2021-01-29",
+      "description": "The first space station spacewalk of the new year, a new date for a commercial crew test flight, and our next landing on Mars is fast approaching … a few of the stories to tell you about – This Week at NASA!",
+      "links": [
+        "https://images-assets.nasa.gov/video/The First Space Station Spacewalk of the New Year on This Week @NASA – January 29, 2021/The First Space Station Spacewalk of the New Year on This Week @NASA – January 29, 2021~large.jpg",
+        "https://images-assets.nasa.gov/video/The First Space Station Spacewalk of the New Year on This Week @NASA – January 29, 2021/The First Space Station Spacewalk of the New Year on This Week @NASA – January 29, 2021~medium.jpg",
+        "https://images-assets.nasa.gov/video/The First Space Station Spacewalk of the New Year on This Week @NASA – January 29, 2021/The First Space Station Spacewalk of the New Year on This Week @NASA – January 29, 2021~small.jpg",
+        "https://images-assets.nasa.gov/video/The First Space Station Spacewalk of the New Year on This Week @NASA – January 29, 2021/The First Space Station Spacewalk of the New Year on This Week @NASA – January 29, 2021~thumb.jpg"
+      ],
+      "media": "video",
+      "source": "nasa-video",
+      "mp4": [
+        "http://images-assets.nasa.gov/video/The First Space Station Spacewalk of the New Year on This Week @NASA – January 29, 2021/The First Space Station Spacewalk of the New Year on This Week @NASA – January 29, 2021~large.mp4",
+        "http://images-assets.nasa.gov/video/The First Space Station Spacewalk of the New Year on This Week @NASA – January 29, 2021/The First Space Station Spacewalk of the New Year on This Week @NASA – January 29, 2021~medium.mp4",
+        "http://images-assets.nasa.gov/video/The First Space Station Spacewalk of the New Year on This Week @NASA – January 29, 2021/The First Space Station Spacewalk of the New Year on This Week @NASA – January 29, 2021~mobile.mp4",
+        "http://images-assets.nasa.gov/video/The First Space Station Spacewalk of the New Year on This Week @NASA – January 29, 2021/The First Space Station Spacewalk of the New Year on This Week @NASA – January 29, 2021~small.mp4",
+        "http://images-assets.nasa.gov/video/The First Space Station Spacewalk of the New Year on This Week @NASA – January 29, 2021/The First Space Station Spacewalk of the New Year on This Week @NASA – January 29, 2021~preview.mp4",
+        "http://images-assets.nasa.gov/video/The First Space Station Spacewalk of the New Year on This Week @NASA – January 29, 2021/The First Space Station Spacewalk of the New Year on This Week @NASA – January 29, 2021~orig.mp4"
+      ],
+      "duration_s": 210.5,
+      "width": 1920,
+      "height": 1080
+    },
+    {
+      "index": 1,
+      "file": "bolumler/2026-12-30-2027-in-space-the-calendar-of-what-s-really-coming/adaylar/scene_069/aday_1.jpg",
+      "nasa_id": "KSC-20200730-VP-MMS01-0001-Mars_2020_Live_Launch_Coverage_ISO_Broll_String-3254502",
+      "title": "Mars 2020 Live Launch Coverage - ISO B-roll String",
+      "center": "KSC",
+      "date": "2020-07-30",
+      "description": "Live coverage of the Mars 2020 Perseverance rover launch from NASA’s Kennedy Space Center and Cape Canaveral Air Force Station in Florida. JPL, which is managed by Caltech in Pasadena, is building and will manage operations of the Mars Perseverance rover for NASA. Mars 2020 is part of a larger Moon ",
+      "links": [
+        "https://images-assets.nasa.gov/video/KSC-20200730-VP-MMS01-0001-Mars_2020_Live_Launch_Coverage_ISO_Broll_String-3254502/KSC-20200730-VP-MMS01-0001-Mars_2020_Live_Launch_Coverage_ISO_Broll_String-3254502~large.jpg",
+        "https://images-assets.nasa.gov/video/KSC-20200730-VP-MMS01-0001-Mars_2020_Live_Launch_Coverage_ISO_Broll_String-3254502/KSC-20200730-VP-MMS01-0001-Mars_2020_Live_Launch_Coverage_ISO_Broll_String-3254502~medium.jpg",
+        "https://images-assets.nasa.gov/video/KSC-20200730-VP-MMS01-0001-Mars_2020_Live_Launch_Coverage_ISO_Broll_String-3254502/KSC-20200730-VP-MMS01-0001-Mars_2020_Live_Launch_Coverage_ISO_Broll_String-3254502~small.jpg",
+        "https://images-assets.nasa.gov/video/KSC-20200730-VP-MMS01-0001-Mars_2020_Live_Launch_Coverage_ISO_Broll_String-3254502/KSC-20200730-VP-MMS01-0001-Mars_2020_Live_Launch_Coverage_ISO_Broll_String-3254502~thumb.jpg"
+      ],
+      "media": "video",
+      "source": "nasa-video",
+      "mp4": [
+        "http://images-assets.nasa.gov/video/KSC-20200730-VP-MMS01-0001-Mars_2020_Live_Launch_Coverage_ISO_Broll_String-3254502/KSC-20200730-VP-MMS01-0001-Mars_2020_Live_Launch_Coverage_ISO_Broll_String-3254502~large.mp4",
+        "http://images-assets.nasa.gov/video/KSC-20200730-VP-MMS01-0001-Mars_2020_Live_Launch_Coverage_ISO_Broll_String-3254502/KSC-20200730-VP-MMS01-0001-Mars_2020_Live_Launch_Coverage_ISO_Broll_String-3254502~medium.mp4",
+        "http://images-assets.nasa.gov/video/KSC-20200730-VP-MMS01-0001-Mars_2020_Live_Launch_Coverage_ISO_Broll_String-3254502/KSC-20200730-VP-MMS01-0001-Mars_2020_Live_Launch_Coverage_ISO_Broll_String-3254502~mobile.mp4",
+        "http://images-assets.nasa.gov/video/KSC-20200730-VP-MMS01-0001-Mars_2020_Live_Launch_Coverage_ISO_Broll_String-3254502/KSC-20200730-VP-MMS01-0001-Mars_2020_Live_Launch_Coverage_ISO_Broll_String-3254502~small.mp4",
+        "http://images-assets.nasa.gov/video/KSC-20200730-VP-MMS01-0001-Mars_2020_Live_Launch_Coverage_ISO_Broll_String-3254502/KSC-20200730-VP-MMS01-0001-Mars_2020_Live_Launch_Coverage_ISO_Broll_String-3254502~preview.mp4",
+        "http://images-assets.nasa.gov/video/KSC-20200730-VP-MMS01-0001-Mars_2020_Live_Launch_Coverage_ISO_Broll_String-3254502/KSC-20200730-VP-MMS01-0001-Mars_2020_Live_Launch_Coverage_ISO_Broll_String-3254502~orig.mp4"
+      ],
+      "duration_s": 1510.2,
+      "width": 1280,
+      "height": 720
+    },
+    {
+      "index": 2,
+      "file": "bolumler/2026-12-30-2027-in-space-the-calendar-of-what-s-really-coming/adaylar/scene_069/aday_2.jpg",
+      "nasa_id": "KSC-20200730-VP-MMS01-0001-Mars_2020_Live_Launch_Coverage-3254502",
+      "title": "Mars 2020 Live Launch Coverage",
+      "center": "KSC",
+      "date": "2020-07-30",
+      "description": "Live coverage of the Mars 2020 Perseverance rover launch from NASA’s Kennedy Space Center and Cape Canaveral Air Force Station in Florida. JPL, which is managed by Caltech in Pasadena, is building and will manage operations of the Mars Perseverance rover for NASA. Mars 2020 is part of a larger Moon ",
+      "links": [
+        "https://images-assets.nasa.gov/video/KSC-20200730-VP-MMS01-0001-Mars_2020_Live_Launch_Coverage-3254502/KSC-20200730-VP-MMS01-0001-Mars_2020_Live_Launch_Coverage-3254502~large.jpg",
+        "https://images-assets.nasa.gov/video/KSC-20200730-VP-MMS01-0001-Mars_2020_Live_Launch_Coverage-3254502/KSC-20200730-VP-MMS01-0001-Mars_2020_Live_Launch_Coverage-3254502~medium.jpg",
+        "https://images-assets.nasa.gov/video/KSC-20200730-VP-MMS01-0001-Mars_2020_Live_Launch_Coverage-3254502/KSC-20200730-VP-MMS01-0001-Mars_2020_Live_Launch_Coverage-3254502~small.jpg",
+        "https://images-assets.nasa.gov/video/KSC-20200730-VP-MMS01-0001-Mars_2020_Live_Launch_Coverage-3254502/KSC-20200730-VP-MMS01-0001-Mars_2020_Live_Launch_Coverage-3254502~thumb.jpg"
+      ],
+      "media": "video",
+      "source": "nasa-video",
+      "mp4": [
+        "http://images-assets.nasa.gov/video/KSC-20200730-VP-MMS01-0001-Mars_2020_Live_Launch_Coverage-3254502/KSC-20200730-VP-MMS01-0001-Mars_2020_Live_Launch_Coverage-3254502~large.mp4",
+        "http://images-assets.nasa.gov/video/KSC-20200730-VP-MMS01-0001-Mars_2020_Live_Launch_Coverage-3254502/KSC-20200730-VP-MMS01-0001-Mars_2020_Live_Launch_Coverage-3254502~medium.mp4",
+        "http://images-assets.nasa.gov/video/KSC-20200730-VP-MMS01-0001-Mars_2020_Live_Launch_Coverage-3254502/KSC-20200730-VP-MMS01-0001-Mars_2020_Live_Launch_Coverage-3254502~mobile.mp4",
+        "http://images-assets.nasa.gov/video/KSC-20200730-VP-MMS01-0001-Mars_2020_Live_Launch_Coverage-3254502/KSC-20200730-VP-MMS01-0001-Mars_2020_Live_Launch_Coverage-3254502~small.mp4",
+        "http://images-assets.nasa.gov/video/KSC-20200730-VP-MMS01-0001-Mars_2020_Live_Launch_Coverage-3254502/KSC-20200730-VP-MMS01-0001-Mars_2020_Live_Launch_Coverage-3254502~preview.mp4",
+        "http://images-assets.nasa.gov/video/KSC-20200730-VP-MMS01-0001-Mars_2020_Live_Launch_Coverage-3254502/KSC-20200730-VP-MMS01-0001-Mars_2020_Live_Launch_Coverage-3254502~orig.mp4"
+      ],
+      "duration_s": 9008.2,
+      "width": 640,
+      "height": 360
+    },
+    {
+      "index": 3,
+      "file": "bolumler/2026-12-30-2027-in-space-the-calendar-of-what-s-really-coming/adaylar/scene_069/aday_3.jpg",
+      "nasa_id": "PIA22099",
+      "title": "InSight Approaching Mars",
+      "center": "JPL",
+      "date": "2018-10-25",
+      "description": "The InSight spacecraft approaches Mars in this artist's concept. Interior Exploration using Seismic Investigations, Geodesy and Heat Transport, or InSight, is a Mars lander that probes the planet's deep interior to shed light on the evolution of Mars and the rocky planets of the solar system. There ",
+      "links": [
+        "https://images-assets.nasa.gov/image/PIA22099/PIA22099~small.jpg",
+        "https://images-assets.nasa.gov/image/PIA22099/PIA22099~thumb.jpg",
+        "https://images-assets.nasa.gov/image/PIA22099/PIA22099~orig.jpg"
+      ],
+      "media": "photo",
+      "source": "nasa"
+    },
+    {
+      "index": 4,
+      "file": "bolumler/2026-12-30-2027-in-space-the-calendar-of-what-s-really-coming/adaylar/scene_069/aday_4.jpg",
+      "nasa_id": "PIA02996",
+      "title": "South Pole as viewed by Mariner 9 on Mars Approach",
+      "center": "JPL",
+      "date": "2000-11-22",
+      "description": "South Pole as viewed by Mariner 9 on Mars Approach",
+      "links": [
+        "https://images-assets.nasa.gov/image/PIA02996/PIA02996~medium.jpg",
+        "https://images-assets.nasa.gov/image/PIA02996/PIA02996~small.jpg",
+        "https://images-assets.nasa.gov/image/PIA02996/PIA02996~thumb.jpg",
+        "https://images-assets.nasa.gov/image/PIA02996/PIA02996~large.jpg",
+        "https://images-assets.nasa.gov/image/PIA02996/PIA02996~orig.jpg"
+      ],
+      "media": "photo",
+      "source": "nasa"
+    }
+  ]
+}

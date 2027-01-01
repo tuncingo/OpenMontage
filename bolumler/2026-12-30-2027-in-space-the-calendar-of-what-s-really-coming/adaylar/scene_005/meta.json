@@ -1,0 +1,127 @@
+{
+  "scene_id": 5,
+  "media": "video",
+  "scene_duration_s": 7.5,
+  "narration": "And we already know when, to within one second. Other dates for 2027 are far less certain.",
+  "visual_brief": "[SET: Earth-Moon-asteroid] Large '7 AUG 2027' and a ticking clock that locks, asteroid and Earth behind it. At 4 s cut to [SET: solar-top]: colourful rings, other date markers tremble and drift.",
+  "purpose": "transition",
+  "nasa_query": "asteroid flyby",
+  "candidates": [
+    {
+      "index": 0,
+      "file": "bolumler/2026-12-30-2027-in-space-the-calendar-of-what-s-really-coming/adaylar/scene_005/aday_0.jpg",
+      "nasa_id": "GSFC_20130207_OSIRIS_m11098_Dante_Lauretta",
+      "title": "OSIRIS-REx Targets Near-Earth Asteroid: Dante Lauretta",
+      "center": "GSFC",
+      "date": "2013-02-07",
+      "description": "OSIRIS-REx Principal Investigator Dante Lauretta, University of Arizona, discusses the flyby of asteroid 2012 DA14.",
+      "links": [
+        "https://images-assets.nasa.gov/video/GSFC_20130207_OSIRIS_m11098_Dante_Lauretta/GSFC_20130207_OSIRIS_m11098_Dante_Lauretta~large.jpg",
+        "https://images-assets.nasa.gov/video/GSFC_20130207_OSIRIS_m11098_Dante_Lauretta/GSFC_20130207_OSIRIS_m11098_Dante_Lauretta~medium.jpg",
+        "https://images-assets.nasa.gov/video/GSFC_20130207_OSIRIS_m11098_Dante_Lauretta/GSFC_20130207_OSIRIS_m11098_Dante_Lauretta~small.jpg",
+        "https://images-assets.nasa.gov/video/GSFC_20130207_OSIRIS_m11098_Dante_Lauretta/GSFC_20130207_OSIRIS_m11098_Dante_Lauretta~thumb.jpg"
+      ],
+      "media": "video",
+      "source": "nasa-video",
+      "mp4": [
+        "http://images-assets.nasa.gov/video/GSFC_20130207_OSIRIS_m11098_Dante_Lauretta/GSFC_20130207_OSIRIS_m11098_Dante_Lauretta~large.mp4",
+        "http://images-assets.nasa.gov/video/GSFC_20130207_OSIRIS_m11098_Dante_Lauretta/GSFC_20130207_OSIRIS_m11098_Dante_Lauretta~medium.mp4",
+        "http://images-assets.nasa.gov/video/GSFC_20130207_OSIRIS_m11098_Dante_Lauretta/GSFC_20130207_OSIRIS_m11098_Dante_Lauretta~mobile.mp4",
+        "http://images-assets.nasa.gov/video/GSFC_20130207_OSIRIS_m11098_Dante_Lauretta/GSFC_20130207_OSIRIS_m11098_Dante_Lauretta~small.mp4",
+        "http://images-assets.nasa.gov/video/GSFC_20130207_OSIRIS_m11098_Dante_Lauretta/GSFC_20130207_OSIRIS_m11098_Dante_Lauretta~preview.mp4",
+        "http://images-assets.nasa.gov/video/GSFC_20130207_OSIRIS_m11098_Dante_Lauretta/GSFC_20130207_OSIRIS_m11098_Dante_Lauretta~orig.mp4"
+      ],
+      "duration_s": 60.8,
+      "width": 1280,
+      "height": 720
+    },
+    {
+      "index": 1,
+      "file": "bolumler/2026-12-30-2027-in-space-the-calendar-of-what-s-really-coming/adaylar/scene_005/aday_1.jpg",
+      "nasa_id": "Stepping Out for a Spacewalk at the Space Station on This Week @NASA – November 3, 2023",
+      "title": "Stepping Out for a Spacewalk at the Space Station on This Week @NASA – November 3, 2023",
+      "center": "HQ",
+      "date": "2023-11-03",
+      "description": "Stepping out for a spacewalk at the space station, the first asteroid flyby for our Lucy spacecraft, and signing up for safe and peaceful space exploration … a few of the stories to tell you about – This Week at NASA!",
+      "links": [
+        "https://images-assets.nasa.gov/video/Stepping Out for a Spacewalk at the Space Station on This Week @NASA – November 3, 2023/Stepping Out for a Spacewalk at the Space Station on This Week @NASA – November 3, 2023~large.jpg",
+        "https://images-assets.nasa.gov/video/Stepping Out for a Spacewalk at the Space Station on This Week @NASA – November 3, 2023/Stepping Out for a Spacewalk at the Space Station on This Week @NASA – November 3, 2023~medium.jpg",
+        "https://images-assets.nasa.gov/video/Stepping Out for a Spacewalk at the Space Station on This Week @NASA – November 3, 2023/Stepping Out for a Spacewalk at the Space Station on This Week @NASA – November 3, 2023~small.jpg",
+        "https://images-assets.nasa.gov/video/Stepping Out for a Spacewalk at the Space Station on This Week @NASA – November 3, 2023/Stepping Out for a Spacewalk at the Space Station on This Week @NASA – November 3, 2023~thumb.jpg"
+      ],
+      "media": "video",
+      "source": "nasa-video",
+      "mp4": [
+        "http://images-assets.nasa.gov/video/Stepping Out for a Spacewalk at the Space Station on This Week @NASA – November 3, 2023/Stepping Out for a Spacewalk at the Space Station on This Week @NASA – November 3, 2023~large.mp4",
+        "http://images-assets.nasa.gov/video/Stepping Out for a Spacewalk at the Space Station on This Week @NASA – November 3, 2023/Stepping Out for a Spacewalk at the Space Station on This Week @NASA – November 3, 2023~medium.mp4",
+        "http://images-assets.nasa.gov/video/Stepping Out for a Spacewalk at the Space Station on This Week @NASA – November 3, 2023/Stepping Out for a Spacewalk at the Space Station on This Week @NASA – November 3, 2023~mobile.mp4",
+        "http://images-assets.nasa.gov/video/Stepping Out for a Spacewalk at the Space Station on This Week @NASA – November 3, 2023/Stepping Out for a Spacewalk at the Space Station on This Week @NASA – November 3, 2023~small.mp4",
+        "http://images-assets.nasa.gov/video/Stepping Out for a Spacewalk at the Space Station on This Week @NASA – November 3, 2023/Stepping Out for a Spacewalk at the Space Station on This Week @NASA – November 3, 2023~preview.mp4",
+        "http://images-assets.nasa.gov/video/Stepping Out for a Spacewalk at the Space Station on This Week @NASA – November 3, 2023/Stepping Out for a Spacewalk at the Space Station on This Week @NASA – November 3, 2023~orig.mp4"
+      ],
+      "duration_s": 131.0,
+      "width": 1920,
+      "height": 1080
+    },
+    {
+      "index": 2,
+      "file": "bolumler/2026-12-30-2027-in-space-the-calendar-of-what-s-really-coming/adaylar/scene_005/aday_2.jpg",
+      "nasa_id": "230192_ASU_Psyche_Psyche_1YearLaunchAnniv_UHD2398",
+      "title": "Mission to Psyche: One Year Into the Spacecraft’s Journey to a Metal-Rich Asteroid",
+      "center": "KSC",
+      "date": "2024-12-13",
+      "description": "One year after a successful launch on Oct. 13, 2023, team members on the Psyche mission to the metal-rich asteroid of the same name reflect on launch day, discuss mission operations and accomplishments since launch, and look forward to upcoming milestones, including a flyby of Mars in May 2026. Whet",
+      "links": [
+        "https://images-assets.nasa.gov/video/230192_ASU_Psyche_Psyche_1YearLaunchAnniv_UHD2398/230192_ASU_Psyche_Psyche_1YearLaunchAnniv_UHD2398~large.jpg",
+        "https://images-assets.nasa.gov/video/230192_ASU_Psyche_Psyche_1YearLaunchAnniv_UHD2398/230192_ASU_Psyche_Psyche_1YearLaunchAnniv_UHD2398~medium.jpg",
+        "https://images-assets.nasa.gov/video/230192_ASU_Psyche_Psyche_1YearLaunchAnniv_UHD2398/230192_ASU_Psyche_Psyche_1YearLaunchAnniv_UHD2398~small.jpg",
+        "https://images-assets.nasa.gov/video/230192_ASU_Psyche_Psyche_1YearLaunchAnniv_UHD2398/230192_ASU_Psyche_Psyche_1YearLaunchAnniv_UHD2398~thumb.jpg"
+      ],
+      "media": "video",
+      "source": "nasa-video",
+      "mp4": [
+        "http://images-assets.nasa.gov/video/230192_ASU_Psyche_Psyche_1YearLaunchAnniv_UHD2398/230192_ASU_Psyche_Psyche_1YearLaunchAnniv_UHD2398~large.mp4",
+        "http://images-assets.nasa.gov/video/230192_ASU_Psyche_Psyche_1YearLaunchAnniv_UHD2398/230192_ASU_Psyche_Psyche_1YearLaunchAnniv_UHD2398~medium.mp4",
+        "http://images-assets.nasa.gov/video/230192_ASU_Psyche_Psyche_1YearLaunchAnniv_UHD2398/230192_ASU_Psyche_Psyche_1YearLaunchAnniv_UHD2398~mobile.mp4",
+        "http://images-assets.nasa.gov/video/230192_ASU_Psyche_Psyche_1YearLaunchAnniv_UHD2398/230192_ASU_Psyche_Psyche_1YearLaunchAnniv_UHD2398~small.mp4",
+        "http://images-assets.nasa.gov/video/230192_ASU_Psyche_Psyche_1YearLaunchAnniv_UHD2398/230192_ASU_Psyche_Psyche_1YearLaunchAnniv_UHD2398~preview.mp4",
+        "http://images-assets.nasa.gov/video/230192_ASU_Psyche_Psyche_1YearLaunchAnniv_UHD2398/230192_ASU_Psyche_Psyche_1YearLaunchAnniv_UHD2398~orig.mp4",
+        "http://images-assets.nasa.gov/video/230192_ASU_Psyche_Psyche_1YearLaunchAnniv_UHD2398/230192_ASU_Psyche_Psyche_1YearLaunchAnniv_UHD2398~orig.mp4"
+      ],
+      "duration_s": 181.9,
+      "width": 3840,
+      "height": 2160
+    },
+    {
+      "index": 3,
+      "file": "bolumler/2026-12-30-2027-in-space-the-calendar-of-what-s-really-coming/adaylar/scene_005/aday_3.jpg",
+      "nasa_id": "PIA02886",
+      "title": "Annefrank Near Closest Approach",
+      "center": "JPL",
+      "date": "2002-11-05",
+      "description": "False colors emphasize the variations in surface brightness on asteroid Annefrank, as seen in an image taken by NASA Stardust spacecraft during a Nov. 2, 2002 flyby of the asteroid.",
+      "links": [
+        "https://images-assets.nasa.gov/image/PIA02886/PIA02886~thumb.jpg",
+        "https://images-assets.nasa.gov/image/PIA02886/PIA02886~orig.jpg"
+      ],
+      "media": "photo",
+      "source": "nasa"
+    },
+    {
+      "index": 4,
+      "file": "bolumler/2026-12-30-2027-in-space-the-calendar-of-what-s-really-coming/adaylar/scene_005/aday_4.jpg",
+      "nasa_id": "PIA12653",
+      "title": "Closest View of Helene",
+      "center": "JPL",
+      "date": "2010-06-11",
+      "description": "NASA Cassini spacecraft snapped this image during the spacecraft closest flyby of Saturn moon Helene, on March 3, 2010. Helene is a Trojan moon of Dione, named for the Trojan asteroids that orbit ahead of and behind Jupiter.",
+      "links": [
+        "https://images-assets.nasa.gov/image/PIA12653/PIA12653~small.jpg",
+        "https://images-assets.nasa.gov/image/PIA12653/PIA12653~thumb.jpg",
+        "https://images-assets.nasa.gov/image/PIA12653/PIA12653~orig.jpg"
+      ],
+      "media": "photo",
+      "source": "nasa"
+    }
+  ]
+}

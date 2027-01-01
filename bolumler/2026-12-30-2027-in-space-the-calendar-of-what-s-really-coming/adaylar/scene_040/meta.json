@@ -1,0 +1,83 @@
+{
+  "scene_id": 40,
+  "media": "photo",
+  "scene_duration_s": 11.0,
+  "narration": "Stamp it a target, for 2027, and a loose one, because there is no launch day yet, and the landers have to be ready too.",
+  "visual_brief": "Our status card on a bright Artemis II pad or ascent picture: TARGET stamp, then 'launch day: --', then 'landers: must be ready'.",
+  "purpose": "explain",
+  "nasa_query": "Artemis II launch",
+  "candidates": [
+    {
+      "index": 0,
+      "file": "bolumler/2026-12-30-2027-in-space-the-calendar-of-what-s-really-coming/adaylar/scene_040/aday_0.jpg",
+      "nasa_id": "SLS_MAF_20260401_ArtemisIILaunch_08",
+      "title": "Artemis II launch ",
+      "center": "MAF",
+      "date": "2026-04-01",
+      "description": "Four astronauts aboard NASA’s Orion spacecraft atop the SLS (Space Launch System) rocket launch on the agency’s Artemis II test flight, Wednesday, April 1 from Launch Complex 39B at NASA’s Kennedy Space Center in Florida. Artemis II lifted off at 6:35 p.m. ET. Artemis II is the first crewed mission ",
+      "links": [
+        "https://images-assets.nasa.gov/image/SLS_MAF_20260401_ArtemisIILaunch_08/SLS_MAF_20260401_ArtemisIILaunch_08~large.jpg",
+        "https://images-assets.nasa.gov/image/SLS_MAF_20260401_ArtemisIILaunch_08/SLS_MAF_20260401_ArtemisIILaunch_08~medium.jpg",
+        "https://images-assets.nasa.gov/image/SLS_MAF_20260401_ArtemisIILaunch_08/SLS_MAF_20260401_ArtemisIILaunch_08~small.jpg",
+        "https://images-assets.nasa.gov/image/SLS_MAF_20260401_ArtemisIILaunch_08/SLS_MAF_20260401_ArtemisIILaunch_08~thumb.jpg",
+        "https://images-assets.nasa.gov/image/SLS_MAF_20260401_ArtemisIILaunch_08/SLS_MAF_20260401_ArtemisIILaunch_08~orig.JPG"
+      ],
+      "media": "photo",
+      "source": "nasa"
+    },
+    {
+      "index": 1,
+      "file": "bolumler/2026-12-30-2027-in-space-the-calendar-of-what-s-really-coming/adaylar/scene_040/aday_1.jpg",
+      "nasa_id": "SLS_MAF_20260401_ArtemisIILaunch_01",
+      "title": "Artemis II launch ",
+      "center": "MSFC",
+      "date": "2026-04-01",
+      "description": "Four astronauts aboard NASA’s Orion spacecraft atop the SLS (Space Launch System) rocket launch on the agency’s Artemis II test flight, Wednesday, April 1 from Launch Complex 39B at NASA’s Kennedy Space Center in Florida. Artemis II lifted off at 6:35 p.m. ET. Artemis II is the first crewed mission ",
+      "links": [
+        "https://images-assets.nasa.gov/image/SLS_MAF_20260401_ArtemisIILaunch_01/SLS_MAF_20260401_ArtemisIILaunch_01~large.jpg",
+        "https://images-assets.nasa.gov/image/SLS_MAF_20260401_ArtemisIILaunch_01/SLS_MAF_20260401_ArtemisIILaunch_01~medium.jpg",
+        "https://images-assets.nasa.gov/image/SLS_MAF_20260401_ArtemisIILaunch_01/SLS_MAF_20260401_ArtemisIILaunch_01~small.jpg",
+        "https://images-assets.nasa.gov/image/SLS_MAF_20260401_ArtemisIILaunch_01/SLS_MAF_20260401_ArtemisIILaunch_01~thumb.jpg",
+        "https://images-assets.nasa.gov/image/SLS_MAF_20260401_ArtemisIILaunch_01/SLS_MAF_20260401_ArtemisIILaunch_01~orig.JPG"
+      ],
+      "media": "photo",
+      "source": "nasa"
+    },
+    {
+      "index": 2,
+      "file": "bolumler/2026-12-30-2027-in-space-the-calendar-of-what-s-really-coming/adaylar/scene_040/aday_2.jpg",
+      "nasa_id": "SLS_MAF_20260401_ArtemisIILaunch_03",
+      "title": "Artemis II launch ",
+      "center": "MAF",
+      "date": "2026-04-01",
+      "description": "Four astronauts aboard NASA’s Orion spacecraft atop the SLS (Space Launch System) rocket launch on the agency’s Artemis II test flight, Wednesday, April 1, 2026, from Launch Complex 39B at NASA’s Kennedy Space Center in Florida. Artemis II lifted off at 6:35 p.m. ET. Artemis II is the first crewed m",
+      "links": [
+        "https://images-assets.nasa.gov/image/SLS_MAF_20260401_ArtemisIILaunch_03/SLS_MAF_20260401_ArtemisIILaunch_03~large.jpg",
+        "https://images-assets.nasa.gov/image/SLS_MAF_20260401_ArtemisIILaunch_03/SLS_MAF_20260401_ArtemisIILaunch_03~medium.jpg",
+        "https://images-assets.nasa.gov/image/SLS_MAF_20260401_ArtemisIILaunch_03/SLS_MAF_20260401_ArtemisIILaunch_03~small.jpg",
+        "https://images-assets.nasa.gov/image/SLS_MAF_20260401_ArtemisIILaunch_03/SLS_MAF_20260401_ArtemisIILaunch_03~thumb.jpg",
+        "https://images-assets.nasa.gov/image/SLS_MAF_20260401_ArtemisIILaunch_03/SLS_MAF_20260401_ArtemisIILaunch_03~orig.JPG"
+      ],
+      "media": "photo",
+      "source": "nasa"
+    },
+    {
+      "index": 3,
+      "file": "bolumler/2026-12-30-2027-in-space-the-calendar-of-what-s-really-coming/adaylar/scene_040/aday_3.jpg",
+      "nasa_id": "KSC-04012026-Artemis II_Launch-1",
+      "title": "Artemis II Launch ",
+      "center": "KSC",
+      "date": "2026-04-01",
+      "description": "Four astronauts aboard NASA’s Orion spacecraft atop the SLS (Space Launch System) rocket launch on the agency’s Artemis II test flight, Wednesday, April 1 from Launch Complex 39B at NASA’s Kennedy Space Center in Florida. Artemis II lifted off at 6:35 p.m. ET. Artemis II is the first crewed mission ",
+      "links": [
+        "https://images-assets.nasa.gov/image/KSC-04012026-Artemis II_Launch-1/KSC-04012026-Artemis II_Launch-1~large.jpg",
+        "https://images-assets.nasa.gov/image/KSC-04012026-Artemis II_Launch-1/KSC-04012026-Artemis II_Launch-1~medium.jpg",
+        "https://images-assets.nasa.gov/image/KSC-04012026-Artemis II_Launch-1/KSC-04012026-Artemis II_Launch-1~small.jpg",
+        "https://images-assets.nasa.gov/image/KSC-04012026-Artemis II_Launch-1/KSC-04012026-Artemis II_Launch-1~thumb.jpg",
+        "https://images-assets.nasa.gov/image/KSC-04012026-Artemis II_Launch-1/KSC-04012026-Artemis II_Launch-1~orig.jpg"
+      ],
+      "media": "photo",
+      "source": "nasa"
+    }
+  ]
+}

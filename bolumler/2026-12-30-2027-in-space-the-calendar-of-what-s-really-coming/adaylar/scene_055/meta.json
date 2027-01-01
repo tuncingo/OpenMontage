@@ -1,0 +1,128 @@
+{
+  "scene_id": 55,
+  "media": "video",
+  "scene_duration_s": 7.5,
+  "narration": "Roughly half a mile across. Walking from one side to the other would take about ten minutes.",
+  "visual_brief": "[SET: Earth-Moon-asteroid] Rock turning, a half-mile bar across it; a dot 'walks' the bar while a timer runs to ten minutes.",
+  "purpose": "explain",
+  "nasa_query": "asteroid size",
+  "candidates": [
+    {
+      "index": 0,
+      "file": "bolumler/2026-12-30-2027-in-space-the-calendar-of-what-s-really-coming/adaylar/scene_055/aday_0.jpg",
+      "nasa_id": "GSFC_20181203_WhyBennu_m13112_OSIRIS-REx",
+      "title": "Why Bennu?",
+      "center": "GSFC",
+      "date": "2018-12-03",
+      "description": "This animated feature takes a fun look at how asteroid Bennu was chosen as the target for the OSIRIS-REx mission. Starting in 2008, from a field of over 500,000 known asteroids, scientists went through a process to narrow the choices down to 5 final candidates. The selection criteria was based on an",
+      "links": [
+        "https://images-assets.nasa.gov/video/GSFC_20181203_WhyBennu_m13112_OSIRIS-REx/GSFC_20181203_WhyBennu_m13112_OSIRIS-REx~large.jpg",
+        "https://images-assets.nasa.gov/video/GSFC_20181203_WhyBennu_m13112_OSIRIS-REx/GSFC_20181203_WhyBennu_m13112_OSIRIS-REx~medium.jpg",
+        "https://images-assets.nasa.gov/video/GSFC_20181203_WhyBennu_m13112_OSIRIS-REx/GSFC_20181203_WhyBennu_m13112_OSIRIS-REx~small.jpg",
+        "https://images-assets.nasa.gov/video/GSFC_20181203_WhyBennu_m13112_OSIRIS-REx/GSFC_20181203_WhyBennu_m13112_OSIRIS-REx~thumb.jpg"
+      ],
+      "media": "video",
+      "source": "nasa-video",
+      "mp4": [
+        "http://images-assets.nasa.gov/video/GSFC_20181203_WhyBennu_m13112_OSIRIS-REx/GSFC_20181203_WhyBennu_m13112_OSIRIS-REx~large.mp4",
+        "http://images-assets.nasa.gov/video/GSFC_20181203_WhyBennu_m13112_OSIRIS-REx/GSFC_20181203_WhyBennu_m13112_OSIRIS-REx~medium.mp4",
+        "http://images-assets.nasa.gov/video/GSFC_20181203_WhyBennu_m13112_OSIRIS-REx/GSFC_20181203_WhyBennu_m13112_OSIRIS-REx~mobile.mp4",
+        "http://images-assets.nasa.gov/video/GSFC_20181203_WhyBennu_m13112_OSIRIS-REx/GSFC_20181203_WhyBennu_m13112_OSIRIS-REx~small.mp4",
+        "http://images-assets.nasa.gov/video/GSFC_20181203_WhyBennu_m13112_OSIRIS-REx/GSFC_20181203_WhyBennu_m13112_OSIRIS-REx~preview.mp4",
+        "http://images-assets.nasa.gov/video/GSFC_20181203_WhyBennu_m13112_OSIRIS-REx/GSFC_20181203_WhyBennu_m13112_OSIRIS-REx~orig.mp4"
+      ],
+      "duration_s": 162.3,
+      "width": 1920,
+      "height": 1080
+    },
+    {
+      "index": 1,
+      "file": "bolumler/2026-12-30-2027-in-space-the-calendar-of-what-s-really-coming/adaylar/scene_055/aday_1.jpg",
+      "nasa_id": "GSFC_20130207_NEO_m11098_OSIRIS_REx",
+      "title": "OSIRIS-REx Targets Near-Earth Asteroid",
+      "center": "GSFC",
+      "date": "2013-02-07",
+      "description": "On February 15, 2013, a 45-meter asteroid called Duende (formerly 2012 DA14) passed within 28,000 kilometers of Earth - the closest approach on record for an object of this size. Although such Near-Earth Objects, or NEO's, cross our planet's orbit on a regular basis, only a handful are large enough ",
+      "links": [
+        "https://images-assets.nasa.gov/video/GSFC_20130207_NEO_m11098_OSIRIS_REx/GSFC_20130207_NEO_m11098_OSIRIS_REx~large.jpg",
+        "https://images-assets.nasa.gov/video/GSFC_20130207_NEO_m11098_OSIRIS_REx/GSFC_20130207_NEO_m11098_OSIRIS_REx~medium.jpg",
+        "https://images-assets.nasa.gov/video/GSFC_20130207_NEO_m11098_OSIRIS_REx/GSFC_20130207_NEO_m11098_OSIRIS_REx~small.jpg",
+        "https://images-assets.nasa.gov/video/GSFC_20130207_NEO_m11098_OSIRIS_REx/GSFC_20130207_NEO_m11098_OSIRIS_REx~thumb.jpg"
+      ],
+      "media": "video",
+      "source": "nasa-video",
+      "mp4": [
+        "http://images-assets.nasa.gov/video/GSFC_20130207_NEO_m11098_OSIRIS_REx/GSFC_20130207_NEO_m11098_OSIRIS_REx~medium.mp4",
+        "http://images-assets.nasa.gov/video/GSFC_20130207_NEO_m11098_OSIRIS_REx/GSFC_20130207_NEO_m11098_OSIRIS_REx~mobile.mp4",
+        "http://images-assets.nasa.gov/video/GSFC_20130207_NEO_m11098_OSIRIS_REx/GSFC_20130207_NEO_m11098_OSIRIS_REx~small.mp4",
+        "http://images-assets.nasa.gov/video/GSFC_20130207_NEO_m11098_OSIRIS_REx/GSFC_20130207_NEO_m11098_OSIRIS_REx~preview.mp4"
+      ],
+      "duration_s": 146.0,
+      "width": 1280,
+      "height": 720
+    },
+    {
+      "index": 2,
+      "file": "bolumler/2026-12-30-2027-in-space-the-calendar-of-what-s-really-coming/adaylar/scene_055/aday_2.jpg",
+      "nasa_id": "GSFC_20210511_M13857_OREx_Imagery",
+      "title": "Imaging Asteroid Bennu",
+      "center": "GSFC",
+      "date": "2021-05-11",
+      "description": "OSIRIS-REx has imaged Bennu better than we have Earth and our own Moon. Since its arrival at the asteroid on December 3, 2018, the spacecraft has discovered boulders the size of buildings, and imaged the surface down to 5 centimeter per pixel resolution. Its onboard cameras captured stunning footage",
+      "links": [
+        "https://images-assets.nasa.gov/video/GSFC_20210511_M13857_OREx_Imagery/GSFC_20210511_M13857_OREx_Imagery~large.jpg",
+        "https://images-assets.nasa.gov/video/GSFC_20210511_M13857_OREx_Imagery/GSFC_20210511_M13857_OREx_Imagery~medium.jpg",
+        "https://images-assets.nasa.gov/video/GSFC_20210511_M13857_OREx_Imagery/GSFC_20210511_M13857_OREx_Imagery~small.jpg",
+        "https://images-assets.nasa.gov/video/GSFC_20210511_M13857_OREx_Imagery/GSFC_20210511_M13857_OREx_Imagery~thumb.jpg"
+      ],
+      "media": "video",
+      "source": "nasa-video",
+      "mp4": [
+        "http://images-assets.nasa.gov/video/GSFC_20210511_M13857_OREx_Imagery/GSFC_20210511_M13857_OREx_Imagery~large.mp4",
+        "http://images-assets.nasa.gov/video/GSFC_20210511_M13857_OREx_Imagery/GSFC_20210511_M13857_OREx_Imagery~medium.mp4",
+        "http://images-assets.nasa.gov/video/GSFC_20210511_M13857_OREx_Imagery/GSFC_20210511_M13857_OREx_Imagery~mobile.mp4",
+        "http://images-assets.nasa.gov/video/GSFC_20210511_M13857_OREx_Imagery/GSFC_20210511_M13857_OREx_Imagery~small.mp4",
+        "http://images-assets.nasa.gov/video/GSFC_20210511_M13857_OREx_Imagery/GSFC_20210511_M13857_OREx_Imagery~preview.mp4",
+        "http://images-assets.nasa.gov/video/GSFC_20210511_M13857_OREx_Imagery/GSFC_20210511_M13857_OREx_Imagery~orig.mp4"
+      ],
+      "duration_s": 173.6,
+      "width": 3840,
+      "height": 2160
+    },
+    {
+      "index": 3,
+      "file": "bolumler/2026-12-30-2027-in-space-the-calendar-of-what-s-really-coming/adaylar/scene_055/aday_3.jpg",
+      "nasa_id": "PIA14733",
+      "title": "How to Tell the Size of An Asteroid",
+      "center": "JPL",
+      "date": "2011-09-29",
+      "description": "This chart based on data from NASA Wide-field Infrared Survey Explorer illustrates how infrared is used to more accurately determine an asteroid size; three asteroids of different sizes can look similar when viewed in visible-light.",
+      "links": [
+        "https://images-assets.nasa.gov/image/PIA14733/PIA14733~medium.jpg",
+        "https://images-assets.nasa.gov/image/PIA14733/PIA14733~small.jpg",
+        "https://images-assets.nasa.gov/image/PIA14733/PIA14733~thumb.jpg",
+        "https://images-assets.nasa.gov/image/PIA14733/PIA14733~large.jpg",
+        "https://images-assets.nasa.gov/image/PIA14733/PIA14733~orig.jpg"
+      ],
+      "media": "photo",
+      "source": "nasa"
+    },
+    {
+      "index": 4,
+      "file": "bolumler/2026-12-30-2027-in-space-the-calendar-of-what-s-really-coming/adaylar/scene_055/aday_4.jpg",
+      "nasa_id": "PIA18454",
+      "title": "How to Measure the Size of an Asteroid",
+      "center": "JPL",
+      "date": "2014-06-19",
+      "description": "Observations of infrared light from NASA Spitzer Space Telescope coming from asteroids provide a better estimate of their true sizes than visible-light measurements.",
+      "links": [
+        "https://images-assets.nasa.gov/image/PIA18454/PIA18454~medium.jpg",
+        "https://images-assets.nasa.gov/image/PIA18454/PIA18454~small.jpg",
+        "https://images-assets.nasa.gov/image/PIA18454/PIA18454~thumb.jpg",
+        "https://images-assets.nasa.gov/image/PIA18454/PIA18454~orig.jpg"
+      ],
+      "media": "photo",
+      "source": "nasa"
+    }
+  ]
+}

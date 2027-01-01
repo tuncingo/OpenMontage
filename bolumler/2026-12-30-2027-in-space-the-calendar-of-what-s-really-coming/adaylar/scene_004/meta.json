@@ -1,0 +1,127 @@
+{
+  "scene_id": 4,
+  "media": "video",
+  "scene_duration_s": 7.0,
+  "narration": "Five days later, an asteroid will pass safely by Earth, about as far away as the Moon.",
+  "visual_brief": "[SET: Earth-Moon-asteroid] Bright Earth, the Moon's orbit draws; at 4 s cut to the asteroid in close-up sliding into frame while a distance line appears. Asteroid shape is representative.",
+  "purpose": "hook",
+  "nasa_query": "asteroid near Earth",
+  "candidates": [
+    {
+      "index": 0,
+      "file": "bolumler/2026-12-30-2027-in-space-the-calendar-of-what-s-really-coming/adaylar/scene_004/aday_0.jpg",
+      "nasa_id": "GSFC_20130207_NEO_m11098_OSIRIS_REx",
+      "title": "OSIRIS-REx Targets Near-Earth Asteroid",
+      "center": "GSFC",
+      "date": "2013-02-07",
+      "description": "On February 15, 2013, a 45-meter asteroid called Duende (formerly 2012 DA14) passed within 28,000 kilometers of Earth - the closest approach on record for an object of this size. Although such Near-Earth Objects, or NEO's, cross our planet's orbit on a regular basis, only a handful are large enough ",
+      "links": [
+        "https://images-assets.nasa.gov/video/GSFC_20130207_NEO_m11098_OSIRIS_REx/GSFC_20130207_NEO_m11098_OSIRIS_REx~large.jpg",
+        "https://images-assets.nasa.gov/video/GSFC_20130207_NEO_m11098_OSIRIS_REx/GSFC_20130207_NEO_m11098_OSIRIS_REx~medium.jpg",
+        "https://images-assets.nasa.gov/video/GSFC_20130207_NEO_m11098_OSIRIS_REx/GSFC_20130207_NEO_m11098_OSIRIS_REx~small.jpg",
+        "https://images-assets.nasa.gov/video/GSFC_20130207_NEO_m11098_OSIRIS_REx/GSFC_20130207_NEO_m11098_OSIRIS_REx~thumb.jpg"
+      ],
+      "media": "video",
+      "source": "nasa-video",
+      "mp4": [
+        "http://images-assets.nasa.gov/video/GSFC_20130207_NEO_m11098_OSIRIS_REx/GSFC_20130207_NEO_m11098_OSIRIS_REx~medium.mp4",
+        "http://images-assets.nasa.gov/video/GSFC_20130207_NEO_m11098_OSIRIS_REx/GSFC_20130207_NEO_m11098_OSIRIS_REx~mobile.mp4",
+        "http://images-assets.nasa.gov/video/GSFC_20130207_NEO_m11098_OSIRIS_REx/GSFC_20130207_NEO_m11098_OSIRIS_REx~small.mp4",
+        "http://images-assets.nasa.gov/video/GSFC_20130207_NEO_m11098_OSIRIS_REx/GSFC_20130207_NEO_m11098_OSIRIS_REx~preview.mp4"
+      ],
+      "duration_s": 146.0,
+      "width": 1280,
+      "height": 720
+    },
+    {
+      "index": 1,
+      "file": "bolumler/2026-12-30-2027-in-space-the-calendar-of-what-s-really-coming/adaylar/scene_004/aday_1.jpg",
+      "nasa_id": "GSFC_20150729_Yarkovsky_m11964_Effect",
+      "title": "How Sunlight Pushes Asteroids",
+      "center": "GSFC",
+      "date": "2015-07-29",
+      "description": "Near-Earth asteroids like Bennu pose a potential danger to our planet, so it's important to predict their orbits with great accuracy. Unfortunately, a phenomenon called the Yarkovsky effect can make these predictions difficult over long time periods. How does this effect work? When sunlight strikes ",
+      "links": [
+        "https://images-assets.nasa.gov/video/GSFC_20150729_Yarkovsky_m11964_Effect/GSFC_20150729_Yarkovsky_m11964_Effect~large.jpg",
+        "https://images-assets.nasa.gov/video/GSFC_20150729_Yarkovsky_m11964_Effect/GSFC_20150729_Yarkovsky_m11964_Effect~medium.jpg",
+        "https://images-assets.nasa.gov/video/GSFC_20150729_Yarkovsky_m11964_Effect/GSFC_20150729_Yarkovsky_m11964_Effect~small.jpg",
+        "https://images-assets.nasa.gov/video/GSFC_20150729_Yarkovsky_m11964_Effect/GSFC_20150729_Yarkovsky_m11964_Effect~thumb.jpg"
+      ],
+      "media": "video",
+      "source": "nasa-video",
+      "mp4": [
+        "http://images-assets.nasa.gov/video/GSFC_20150729_Yarkovsky_m11964_Effect/GSFC_20150729_Yarkovsky_m11964_Effect~medium.mp4",
+        "http://images-assets.nasa.gov/video/GSFC_20150729_Yarkovsky_m11964_Effect/GSFC_20150729_Yarkovsky_m11964_Effect~mobile.mp4",
+        "http://images-assets.nasa.gov/video/GSFC_20150729_Yarkovsky_m11964_Effect/GSFC_20150729_Yarkovsky_m11964_Effect~small.mp4",
+        "http://images-assets.nasa.gov/video/GSFC_20150729_Yarkovsky_m11964_Effect/GSFC_20150729_Yarkovsky_m11964_Effect~preview.mp4"
+      ],
+      "duration_s": 123.0,
+      "width": 1280,
+      "height": 720
+    },
+    {
+      "index": 2,
+      "file": "bolumler/2026-12-30-2027-in-space-the-calendar-of-what-s-really-coming/adaylar/scene_004/aday_2.jpg",
+      "nasa_id": "Near-Earth Asteroids Discovered to Date - June 2023 Video",
+      "title": "Near-Earth Objects Discovered to Date | Here's the Count",
+      "center": "HQ",
+      "date": "2023-06-30",
+      "description": "June 30 may be International Asteroid Day, but at NASA, every day is asteroid day! So what do we know about the asteroids that are in Earth's neighborhood? A whole lot. Planetary defense — which includes finding, tracking, and characterizing near-Earth objects — is part of our mission at NASA. This ",
+      "links": [
+        "https://images-assets.nasa.gov/video/Near-Earth Asteroids Discovered to Date - June 2023 Video/Near-Earth Asteroids Discovered to Date - June 2023 Video~large.jpg",
+        "https://images-assets.nasa.gov/video/Near-Earth Asteroids Discovered to Date - June 2023 Video/Near-Earth Asteroids Discovered to Date - June 2023 Video~medium.jpg",
+        "https://images-assets.nasa.gov/video/Near-Earth Asteroids Discovered to Date - June 2023 Video/Near-Earth Asteroids Discovered to Date - June 2023 Video~small.jpg",
+        "https://images-assets.nasa.gov/video/Near-Earth Asteroids Discovered to Date - June 2023 Video/Near-Earth Asteroids Discovered to Date - June 2023 Video~thumb.jpg"
+      ],
+      "media": "video",
+      "source": "nasa-video",
+      "mp4": [
+        "http://images-assets.nasa.gov/video/Near-Earth Asteroids Discovered to Date - June 2023 Video/Near-Earth Asteroids Discovered to Date - June 2023 Video~large.mp4",
+        "http://images-assets.nasa.gov/video/Near-Earth Asteroids Discovered to Date - June 2023 Video/Near-Earth Asteroids Discovered to Date - June 2023 Video~medium.mp4",
+        "http://images-assets.nasa.gov/video/Near-Earth Asteroids Discovered to Date - June 2023 Video/Near-Earth Asteroids Discovered to Date - June 2023 Video~mobile.mp4",
+        "http://images-assets.nasa.gov/video/Near-Earth Asteroids Discovered to Date - June 2023 Video/Near-Earth Asteroids Discovered to Date - June 2023 Video~small.mp4",
+        "http://images-assets.nasa.gov/video/Near-Earth Asteroids Discovered to Date - June 2023 Video/Near-Earth Asteroids Discovered to Date - June 2023 Video~preview.mp4",
+        "http://images-assets.nasa.gov/video/Near-Earth Asteroids Discovered to Date - June 2023 Video/Near-Earth Asteroids Discovered to Date - June 2023 Video~orig.mp4"
+      ],
+      "duration_s": 73.6,
+      "width": 1920,
+      "height": 1080
+    },
+    {
+      "index": 3,
+      "file": "bolumler/2026-12-30-2027-in-space-the-calendar-of-what-s-really-coming/adaylar/scene_004/aday_3.jpg",
+      "nasa_id": "English July NASA Planetary Defense Infographic",
+      "title": "Near-Earth Asteroids: July 2023",
+      "center": "LRC",
+      "date": "2023-06-30",
+      "description": "Near-Earth objects (NEOs) are asteroids and comets that orbit the Sun like the planets with orbits that come within 30 million miles of Earth’s orbit. NASA established the Planetary Defense Coordination Office (PDCO) to manage the agency’s ongoing efforts in Planetary Defense, which is the “applied ",
+      "links": [
+        "https://images-assets.nasa.gov/image/English July NASA Planetary Defense Infographic/English July NASA Planetary Defense Infographic~medium.jpg",
+        "https://images-assets.nasa.gov/image/English July NASA Planetary Defense Infographic/English July NASA Planetary Defense Infographic~small.jpg",
+        "https://images-assets.nasa.gov/image/English July NASA Planetary Defense Infographic/English July NASA Planetary Defense Infographic~thumb.jpg",
+        "https://images-assets.nasa.gov/image/English July NASA Planetary Defense Infographic/English July NASA Planetary Defense Infographic~large.jpg",
+        "https://images-assets.nasa.gov/image/English July NASA Planetary Defense Infographic/English July NASA Planetary Defense Infographic~orig.jpg"
+      ],
+      "media": "photo",
+      "source": "nasa"
+    },
+    {
+      "index": 4,
+      "file": "bolumler/2026-12-30-2027-in-space-the-calendar-of-what-s-really-coming/adaylar/scene_004/aday_4.jpg",
+      "nasa_id": "PIA15627",
+      "title": "Edge-on View of Near-Earth Asteroids",
+      "center": "JPL",
+      "date": "2012-05-16",
+      "description": "NEOWISE, the asteroid-hunting portion of NASA WISE mission, illustrates the differences between orbits of a typical near-Earth asteroid blue and a potentially hazardous asteroid, or PHA orange. PHAs are a subset of the near-Earth asteroids NEAs. ",
+      "links": [
+        "https://images-assets.nasa.gov/image/PIA15627/PIA15627~medium.jpg",
+        "https://images-assets.nasa.gov/image/PIA15627/PIA15627~small.jpg",
+        "https://images-assets.nasa.gov/image/PIA15627/PIA15627~thumb.jpg",
+        "https://images-assets.nasa.gov/image/PIA15627/PIA15627~large.jpg",
+        "https://images-assets.nasa.gov/image/PIA15627/PIA15627~orig.jpg"
+      ],
+      "media": "photo",
+      "source": "nasa"
+    }
+  ]
+}

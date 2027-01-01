@@ -1,0 +1,100 @@
+{
+  "scene_id": 53,
+  "media": "video",
+  "scene_duration_s": 7.5,
+  "narration": "The rock slides past at roughly that distance, about two hundred and forty-two thousand miles out.",
+  "visual_brief": "[SET: Earth-Moon-asteroid] The asteroid crosses just at the Moon-orbit ring; a distance ruler from Earth counts to about 242,000 miles.",
+  "purpose": "evidence",
+  "nasa_query": "asteroid Earth distance",
+  "candidates": [
+    {
+      "index": 0,
+      "file": "bolumler/2026-12-30-2027-in-space-the-calendar-of-what-s-really-coming/adaylar/scene_053/aday_0.jpg",
+      "nasa_id": "GSFC_20201014_M13730_COT",
+      "title": "NASAs Asteroid Heist: The Challenges of TAG",
+      "center": "GSFC",
+      "date": "2020-10-14",
+      "description": "NASA’s first asteroid sample return mission, OSIRIS-REx, will make a daring attempt to “TAG” asteroid Bennu on Oct. 20 – touch its surface and collect a sample for return to Earth. Sample site Nightingale, the mission’s targeted touch down spot, is only a few parking spaces wide and surrounded by bu",
+      "links": [
+        "https://images-assets.nasa.gov/video/GSFC_20201014_M13730_COT/GSFC_20201014_M13730_COT~large.jpg",
+        "https://images-assets.nasa.gov/video/GSFC_20201014_M13730_COT/GSFC_20201014_M13730_COT~medium.jpg",
+        "https://images-assets.nasa.gov/video/GSFC_20201014_M13730_COT/GSFC_20201014_M13730_COT~small.jpg",
+        "https://images-assets.nasa.gov/video/GSFC_20201014_M13730_COT/GSFC_20201014_M13730_COT~thumb.jpg"
+      ],
+      "media": "video",
+      "source": "nasa-video",
+      "mp4": [
+        "http://images-assets.nasa.gov/video/GSFC_20201014_M13730_COT/GSFC_20201014_M13730_COT~large.mp4",
+        "http://images-assets.nasa.gov/video/GSFC_20201014_M13730_COT/GSFC_20201014_M13730_COT~medium.mp4",
+        "http://images-assets.nasa.gov/video/GSFC_20201014_M13730_COT/GSFC_20201014_M13730_COT~mobile.mp4",
+        "http://images-assets.nasa.gov/video/GSFC_20201014_M13730_COT/GSFC_20201014_M13730_COT~small.mp4",
+        "http://images-assets.nasa.gov/video/GSFC_20201014_M13730_COT/GSFC_20201014_M13730_COT~preview.mp4",
+        "http://images-assets.nasa.gov/video/GSFC_20201014_M13730_COT/GSFC_20201014_M13730_COT~orig.mp4"
+      ],
+      "duration_s": 285.1,
+      "width": 3840,
+      "height": 2160
+    },
+    {
+      "index": 1,
+      "file": "bolumler/2026-12-30-2027-in-space-the-calendar-of-what-s-really-coming/adaylar/scene_053/aday_1.jpg",
+      "nasa_id": "JPL-20231218-DSOCf-0001-Deep Space Optical Communications First Video Transmission Media Reel",
+      "title": "NASA Tech Demo Streams First Video From Deep Space Via Laser (Media Reel)",
+      "center": "JPL",
+      "date": "2023-12-18",
+      "description": "B-roll for media and public use. NASA’s Deep Space Optical Communications (DSOC) experiment marked a historic milestone by streaming an ultra-high-definition video from deep space by laser for the first time. A 15-second video featuring a cat named Taters chasing a laser pointer was beamed to Earth ",
+      "links": [
+        "https://images-assets.nasa.gov/video/JPL-20231218-DSOCf-0001-Deep Space Optical Communications First Video Transmission Media Reel/JPL-20231218-DSOCf-0001-Deep Space Optical Communications First Video Transmission Media Reel~large.jpg",
+        "https://images-assets.nasa.gov/video/JPL-20231218-DSOCf-0001-Deep Space Optical Communications First Video Transmission Media Reel/JPL-20231218-DSOCf-0001-Deep Space Optical Communications First Video Transmission Media Reel~medium.jpg",
+        "https://images-assets.nasa.gov/video/JPL-20231218-DSOCf-0001-Deep Space Optical Communications First Video Transmission Media Reel/JPL-20231218-DSOCf-0001-Deep Space Optical Communications First Video Transmission Media Reel~small.jpg",
+        "https://images-assets.nasa.gov/video/JPL-20231218-DSOCf-0001-Deep Space Optical Communications First Video Transmission Media Reel/JPL-20231218-DSOCf-0001-Deep Space Optical Communications First Video Transmission Media Reel~thumb.jpg"
+      ],
+      "media": "video",
+      "source": "nasa-video",
+      "mp4": [
+        "http://images-assets.nasa.gov/video/JPL-20231218-DSOCf-0001-Deep Space Optical Communications First Video Transmission Media Reel/JPL-20231218-DSOCf-0001-Deep Space Optical Communications First Video Transmission Media Reel~large.mp4",
+        "http://images-assets.nasa.gov/video/JPL-20231218-DSOCf-0001-Deep Space Optical Communications First Video Transmission Media Reel/JPL-20231218-DSOCf-0001-Deep Space Optical Communications First Video Transmission Media Reel~medium.mp4",
+        "http://images-assets.nasa.gov/video/JPL-20231218-DSOCf-0001-Deep Space Optical Communications First Video Transmission Media Reel/JPL-20231218-DSOCf-0001-Deep Space Optical Communications First Video Transmission Media Reel~mobile.mp4",
+        "http://images-assets.nasa.gov/video/JPL-20231218-DSOCf-0001-Deep Space Optical Communications First Video Transmission Media Reel/JPL-20231218-DSOCf-0001-Deep Space Optical Communications First Video Transmission Media Reel~small.mp4",
+        "http://images-assets.nasa.gov/video/JPL-20231218-DSOCf-0001-Deep Space Optical Communications First Video Transmission Media Reel/JPL-20231218-DSOCf-0001-Deep Space Optical Communications First Video Transmission Media Reel~preview.mp4",
+        "http://images-assets.nasa.gov/video/JPL-20231218-DSOCf-0001-Deep Space Optical Communications First Video Transmission Media Reel/JPL-20231218-DSOCf-0001-Deep Space Optical Communications First Video Transmission Media Reel~orig.mp4",
+        "http://images-assets.nasa.gov/video/JPL-20231218-DSOCf-0001-Deep Space Optical Communications First Video Transmission Media Reel/JPL-20231218-DSOCf-0001-Deep Space Optical Communications First Video Transmission Media Reel~orig.mp4"
+      ],
+      "duration_s": 335.7,
+      "width": 1920,
+      "height": 1080
+    },
+    {
+      "index": 2,
+      "file": "bolumler/2026-12-30-2027-in-space-the-calendar-of-what-s-really-coming/adaylar/scene_053/aday_2.jpg",
+      "nasa_id": "PIA17957",
+      "title": "Asteroid 2014 EC Flyby of Earth on March 6, 2014",
+      "center": "JPL",
+      "date": "2014-03-06",
+      "description": "This graphic depicts the passage of asteroid 2014 EC past Earth on March 6, 2014. The asteroid closest approach is a distance equivalent to about one-sixth of the distance between Earth and the moon. The indicated times are in Universal Time.",
+      "links": [
+        "https://images-assets.nasa.gov/image/PIA17957/PIA17957~small.jpg",
+        "https://images-assets.nasa.gov/image/PIA17957/PIA17957~thumb.jpg",
+        "https://images-assets.nasa.gov/image/PIA17957/PIA17957~orig.jpg"
+      ],
+      "media": "photo",
+      "source": "nasa"
+    },
+    {
+      "index": 3,
+      "file": "bolumler/2026-12-30-2027-in-space-the-calendar-of-what-s-really-coming/adaylar/scene_053/aday_3.jpg",
+      "nasa_id": "PIA17955",
+      "title": "Asteroid 2014 DX110 Flyby of Earth on March 5, 2014",
+      "center": "JPL",
+      "date": "2014-03-05",
+      "description": "This graphic depicts the passage of asteroid 2014 DX110 past Earth on March 5, 2014. The asteroid closest approach was at a distance equivalent to about nine-tenths of the distance between Earth and the moon.",
+      "links": [
+        "https://images-assets.nasa.gov/image/PIA17955/PIA17955~small.jpg",
+        "https://images-assets.nasa.gov/image/PIA17955/PIA17955~thumb.jpg",
+        "https://images-assets.nasa.gov/image/PIA17955/PIA17955~orig.jpg"
+      ],
+      "media": "photo",
+      "source": "nasa"
+    }
+  ]
+}

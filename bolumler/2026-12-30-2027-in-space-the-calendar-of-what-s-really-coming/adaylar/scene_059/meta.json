@@ -1,0 +1,33 @@
+{
+  "scene_id": 59,
+  "media": "video",
+  "scene_duration_s": 5.5,
+  "narration": "That rock comes to us. Four days later, a spacecraft goes visiting.",
+  "visual_brief": "Lucy spacecraft turntable, sweeping into a fly-away.",
+  "purpose": "transition",
+  "nasa_query": "Lucy spacecraft animation",
+  "candidates": [
+    {
+      "index": 0,
+      "file": "bolumler/2026-12-30-2027-in-space-the-calendar-of-what-s-really-coming/adaylar/scene_059/aday_0.jpg",
+      "nasa_id": "Lucy_black_BG_TT_1080_h264.mp4",
+      "title": "Lucy spacecraft turntable",
+      "center": "NASA",
+      "date": "",
+      "description": "",
+      "links": [],
+      "video_url": "https://assets.science.nasa.gov/content/dam/science/cds/svs/a020000/a020300/a020301/Lucy_black_BG_TT_1080_h264.mp4",
+      "media": "video",
+      "source": "hand-added",
+      "duration_s": 6.9,
+      "width": 1920,
+      "height": 1080,
+      "start_s": 0.0,
+      "credit_line": "NASA's Goddard Space Flight Center Conceptual Image Lab (J. North, M. Lentz)",
+      "page": "https://science.nasa.gov/svs/lucy-mission-animations/",
+      "label": null,
+      "license": "public domain (NASA)"
+    }
+  ],
+  "error": "Expecting value: line 1 column 1 (char 0)"
+}

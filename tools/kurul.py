@@ -534,10 +534,11 @@ def cmd_gorsel_denetim(kod, *ek):
 def cmd_gruplar(kod):
     d = bolum(kod)
     a = ayarlar()
+    uc = {int(s["id"]) for s in oku_json(os.path.join(d, "sahne_plani.json"), {"scenes": []})["scenes"] if s.get("uc_boyut")}
     ids = []
     for m in sorted(glob.glob(os.path.join(d, "adaylar", "scene_*", "meta.json"))):
         j = oku_json(m)
-        if j["candidates"]:
+        if j["candidates"] and j["scene_id"] not in uc:  # kendi 3B sahnelerimiz arşiv görseli almaz
             ids.append(j["scene_id"])
     n = a["scenes_per_selector_batch"]
     gruplar = [ids[i:i + n] for i in range(0, len(ids), n)]
@@ -625,6 +626,7 @@ def yerel_bilgi(path):
 def cmd_indir(kod):
     d = bolum(kod)
     sec = secimleri_oku(d)
+    os.makedirs(os.path.join(d, "assets"), exist_ok=True)  # ffmpeg does not create it
     plan = oku_json(os.path.join(d, "sahne_plani.json"))
     sure_of = {int(x["id"]): float(x.get("duration_s") or 6) for x in plan["scenes"]}
     is_listesi = []
@@ -737,12 +739,15 @@ def cmd_paketle(kod):
         else:
             eksik.append(s)
         video = bool(gorsel and gorsel.get("media") == "video")
+        uc = bool(s.get("uc_boyut")) and not gorsel  # our own 3D scene: rendered by us, never an AI prompt
         sahneler.append({"id": sid, "start_s": round(t, 2), "duration_s": dur, "narration": s.get("narration"),
                          "purpose": s.get("purpose"), "motion": s.get("motion"), "transition": s.get("transition"),
                          "media": "video" if video else "photo",
                          "image": None if video else gorsel, "video": gorsel if video else None,
-                         "schematic": None if gorsel else (s.get("schematic_brief") or None),
-                         "ai_prompt": None if (gorsel or s.get("schematic_brief")) else s.get("ai_prompt"),
+                         "schematic": None if (gorsel or uc) else (s.get("schematic_brief") or None),
+                         "ai_prompt": None if (gorsel or uc or s.get("schematic_brief")) else s.get("ai_prompt"),
+                         "uc_boyut": uc, "brief_3d": s.get("visual_brief") if uc else None,
+                         "etiket": s.get("etiket"), "kaynak": s.get("kaynak"),
                          "overlays": ov.get(sid, []), "evidence_tracker": ev.get(sid)})
         t += dur
     with open(os.path.join(ROOT, "kanal", "stil_rehberi.md"), encoding="utf-8") as f:
@@ -762,13 +767,15 @@ def cmd_paketle(kod):
         muzik_kredi = ayarlar().get("default_music_credit", "") + "\n"
     yaz(os.path.join(d, "credits.txt"), "Image & video credits:\n" + "\n".join(sorted(kredi)) + "\n"
         + (("\n" + muzik_kredi) if muzik_kredi else ""))
-    n_nasa = len(sahneler) - len(eksik)
+    n_nasa = len(sahneler) - len(eksik)  # eksik still holds the own-3D scenes here; they are split off below
+    uclu = [s for s in eksik if s.get("uc_boyut")]
+    eksik = [s for s in eksik if not s.get("uc_boyut")]
     n_sema = sum(1 for s in eksik if s.get("schematic_brief"))
     bos = [s for s in eksik if not s.get("schematic_brief") and not s.get("ai_prompt")]
     n_vid = sum(1 for x in sahneler if x["media"] == "video")
     md = [f"# Görsel Kurulu Raporu — {kod}", "",
           f"**Sahne:** {len(sahneler)} · **Tahmini süre:** {int(t // 60)} dk {int(t % 60)} sn",
-          f"**Görsel kaynağı:** {n_nasa} NASA/SVS arşivi ({n_vid} video klibi, {n_nasa - n_vid} fotoğraf) · {n_sema} sahne şematik grafikle çizilecek · {len(eksik) - n_sema - len(bos)} sahne AI promptlu (eski) · {len(bos)} sahne BOŞ",
+          f"**Görsel kaynağı:** {n_nasa} NASA/SVS arşivi ({n_vid} video klibi, {n_nasa - n_vid} fotoğraf) · {len(uclu)} kendi 3B sahnemiz (render edilecek) · {n_sema} sahne şematik grafikle çizilecek · {len(eksik) - n_sema - len(bos)} sahne AI promptlu (eski) · {len(bos)} sahne BOŞ",
           f"**Müzik:** {prod['music_file'] or 'bulunamadı'}", "",
           "## Yönetmen notu", plan.get("director_notes", ""), "", "## Grafiker notu", g.get("design_notes", ""), "",
           "## Thumbnail", f"\"{(g.get('thumbnail') or {}).get('headline', '')}\" — {(g.get('thumbnail') or {}).get('layout', '')}",
@@ -776,6 +783,10 @@ def cmd_paketle(kod):
     if bos:
         md += ["## ⚠️ BOŞ KALAN SAHNELER (ne arşiv görseli ne şematik tarif var)"]
         md += [f"- Sahne {s['id']}: {s.get('visual_brief', '')}" for s in bos]
+        md.append("")
+    if uclu:
+        md += ["## Kendi 3B sahnelerimiz (render edilecek; AI görsel değil)"]
+        md += [f"- Sahne {s['id']} ({s.get('duration_s')} sn) · {s.get('etiket', '')}: {s.get('visual_brief', '')}" for s in uclu]
         md.append("")
     sema = [s for s in eksik if s.get("schematic_brief")]
     if sema:
@@ -794,7 +805,7 @@ def cmd_paketle(kod):
     md += ["## Render için", "`production.json` + `assets/` render hattına hazır. `schematic` alanı dolu sahneler kod ile çizilen şematik grafiktir (kanal stil rehberi: zemin #05070C, teal #62C2CF, amber #D9A25B, Inter, etiket ≥36px, hafif hareketli kozmik doku); `ai_prompt` alanı dolu (eski biçim) sahneler için görseli ücretsiz araçlarınla üret.",
            "Açıklamaya `credits.txt` içeriğini ekle."]
     yaz(os.path.join(d, "gorsel_raporu.md"), "\n".join(md) + "\n")
-    print(f"PAKET: {len(sahneler)} sahne, ~{mmss(t)} · {n_nasa} arşiv görseli ({n_vid} video) · {n_sema} şematik sahne · {len(eksik) - n_sema - len(bos)} AI (eski) · {len(bos)} BOŞ · {len(zayif)} zayıf eşleşme")
+    print(f"PAKET: {len(sahneler)} sahne, ~{mmss(t)} · {n_nasa} arşiv görseli ({n_vid} video) · {len(uclu)} kendi 3B · {n_sema} şematik sahne · {len(eksik) - n_sema - len(bos)} AI (eski) · {len(bos)} BOŞ · {len(zayif)} zayıf eşleşme")
     print(f"DOSYALAR: bolumler/{kod}/production.json, gorsel_raporu.md, credits.txt")
 
 

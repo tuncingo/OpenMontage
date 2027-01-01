@@ -1,0 +1,133 @@
+{
+  "scene_id": 39,
+  "media": "video",
+  "scene_duration_s": 8.0,
+  "narration": "with landers of the kind meant to carry later crews down to the Moon. Then they splash down off California.",
+  "visual_brief": "[SET: capsule-lander] Same diagram, step 3: capsule docks with a generic lander, ghost arrow to the Moon (later crews); at 5 s capsule descends under parachutes to the ocean off California.",
+  "purpose": "explain",
+  "nasa_query": "Orion docking",
+  "candidates": [
+    {
+      "index": 0,
+      "file": "bolumler/2026-12-30-2027-in-space-the-calendar-of-what-s-really-coming/adaylar/scene_039/aday_0.jpg",
+      "nasa_id": "The Launch of Our First Planetary Defense Test Mission on This Week @NASA – November 26, 2021",
+      "title": "The Launch of Our First Planetary Defense Test Mission on This Week @NASA – November 26, 2021",
+      "center": "HQ",
+      "date": "2021-11-26",
+      "description": "The launch of our first planetary defense test mission, a new docking module for the space station, and shielding the Orion spacecraft from the heat … a few of the stories to tell you about – This Week at NASA!",
+      "links": [
+        "https://images-assets.nasa.gov/video/The Launch of Our First Planetary Defense Test Mission on This Week @NASA – November 26, 2021/The Launch of Our First Planetary Defense Test Mission on This Week @NASA – November 26, 2021~large.jpg",
+        "https://images-assets.nasa.gov/video/The Launch of Our First Planetary Defense Test Mission on This Week @NASA – November 26, 2021/The Launch of Our First Planetary Defense Test Mission on This Week @NASA – November 26, 2021~medium.jpg",
+        "https://images-assets.nasa.gov/video/The Launch of Our First Planetary Defense Test Mission on This Week @NASA – November 26, 2021/The Launch of Our First Planetary Defense Test Mission on This Week @NASA – November 26, 2021~small.jpg",
+        "https://images-assets.nasa.gov/video/The Launch of Our First Planetary Defense Test Mission on This Week @NASA – November 26, 2021/The Launch of Our First Planetary Defense Test Mission on This Week @NASA – November 26, 2021~thumb.jpg"
+      ],
+      "media": "video",
+      "source": "nasa-video",
+      "mp4": [
+        "http://images-assets.nasa.gov/video/The Launch of Our First Planetary Defense Test Mission on This Week @NASA – November 26, 2021/The Launch of Our First Planetary Defense Test Mission on This Week @NASA – November 26, 2021~large.mp4",
+        "http://images-assets.nasa.gov/video/The Launch of Our First Planetary Defense Test Mission on This Week @NASA – November 26, 2021/The Launch of Our First Planetary Defense Test Mission on This Week @NASA – November 26, 2021~medium.mp4",
+        "http://images-assets.nasa.gov/video/The Launch of Our First Planetary Defense Test Mission on This Week @NASA – November 26, 2021/The Launch of Our First Planetary Defense Test Mission on This Week @NASA – November 26, 2021~mobile.mp4",
+        "http://images-assets.nasa.gov/video/The Launch of Our First Planetary Defense Test Mission on This Week @NASA – November 26, 2021/The Launch of Our First Planetary Defense Test Mission on This Week @NASA – November 26, 2021~small.mp4",
+        "http://images-assets.nasa.gov/video/The Launch of Our First Planetary Defense Test Mission on This Week @NASA – November 26, 2021/The Launch of Our First Planetary Defense Test Mission on This Week @NASA – November 26, 2021~preview.mp4",
+        "http://images-assets.nasa.gov/video/The Launch of Our First Planetary Defense Test Mission on This Week @NASA – November 26, 2021/The Launch of Our First Planetary Defense Test Mission on This Week @NASA – November 26, 2021~orig.mp4"
+      ],
+      "duration_s": 182.9,
+      "width": 1920,
+      "height": 1080
+    },
+    {
+      "index": 1,
+      "file": "bolumler/2026-12-30-2027-in-space-the-calendar-of-what-s-really-coming/adaylar/scene_039/aday_1.jpg",
+      "nasa_id": "KSC-20260427-MH-CSH01-0001-Artemis_III_Core_Stage_Arrival_Waterway-M20626.MP4",
+      "title": "Artemis III Core Stage Arrival",
+      "center": "KSC",
+      "date": "2026-04-27",
+      "description": "NASA’s Pegasus barge, carrying the top four-fifths of the agency’s SLS (Space Launch System) core stage for the Artemis III mission, arrives at NASA’s Kennedy Space Center Complex 39 turn basin wharf in Florida on Monday, April 27, 2026. Artemis III will launch astronauts to Earth’s orbit aboard the",
+      "links": [
+        "https://images-assets.nasa.gov/video/KSC-20260427-MH-CSH01-0001-Artemis_III_Core_Stage_Arrival_Waterway-M20626.MP4/KSC-20260427-MH-CSH01-0001-Artemis_III_Core_Stage_Arrival_Waterway-M20626.MP4~large.jpg",
+        "https://images-assets.nasa.gov/video/KSC-20260427-MH-CSH01-0001-Artemis_III_Core_Stage_Arrival_Waterway-M20626.MP4/KSC-20260427-MH-CSH01-0001-Artemis_III_Core_Stage_Arrival_Waterway-M20626.MP4~medium.jpg",
+        "https://images-assets.nasa.gov/video/KSC-20260427-MH-CSH01-0001-Artemis_III_Core_Stage_Arrival_Waterway-M20626.MP4/KSC-20260427-MH-CSH01-0001-Artemis_III_Core_Stage_Arrival_Waterway-M20626.MP4~small.jpg",
+        "https://images-assets.nasa.gov/video/KSC-20260427-MH-CSH01-0001-Artemis_III_Core_Stage_Arrival_Waterway-M20626.MP4/KSC-20260427-MH-CSH01-0001-Artemis_III_Core_Stage_Arrival_Waterway-M20626.MP4~thumb.jpg"
+      ],
+      "media": "video",
+      "source": "nasa-video",
+      "mp4": [
+        "http://images-assets.nasa.gov/video/KSC-20260427-MH-CSH01-0001-Artemis_III_Core_Stage_Arrival_Waterway-M20626.MP4/KSC-20260427-MH-CSH01-0001-Artemis_III_Core_Stage_Arrival_Waterway-M20626.MP4~large.mp4",
+        "http://images-assets.nasa.gov/video/KSC-20260427-MH-CSH01-0001-Artemis_III_Core_Stage_Arrival_Waterway-M20626.MP4/KSC-20260427-MH-CSH01-0001-Artemis_III_Core_Stage_Arrival_Waterway-M20626.MP4~medium.mp4",
+        "http://images-assets.nasa.gov/video/KSC-20260427-MH-CSH01-0001-Artemis_III_Core_Stage_Arrival_Waterway-M20626.MP4/KSC-20260427-MH-CSH01-0001-Artemis_III_Core_Stage_Arrival_Waterway-M20626.MP4~mobile.mp4",
+        "http://images-assets.nasa.gov/video/KSC-20260427-MH-CSH01-0001-Artemis_III_Core_Stage_Arrival_Waterway-M20626.MP4/KSC-20260427-MH-CSH01-0001-Artemis_III_Core_Stage_Arrival_Waterway-M20626.MP4~small.mp4",
+        "http://images-assets.nasa.gov/video/KSC-20260427-MH-CSH01-0001-Artemis_III_Core_Stage_Arrival_Waterway-M20626.MP4/KSC-20260427-MH-CSH01-0001-Artemis_III_Core_Stage_Arrival_Waterway-M20626.MP4~preview.mp4",
+        "http://images-assets.nasa.gov/video/KSC-20260427-MH-CSH01-0001-Artemis_III_Core_Stage_Arrival_Waterway-M20626.MP4/KSC-20260427-MH-CSH01-0001-Artemis_III_Core_Stage_Arrival_Waterway-M20626.MP4~orig.mp4",
+        "http://images-assets.nasa.gov/video/KSC-20260427-MH-CSH01-0001-Artemis_III_Core_Stage_Arrival_Waterway-M20626.MP4/KSC-20260427-MH-CSH01-0001-Artemis_III_Core_Stage_Arrival_Waterway-M20626.MP4~orig.mp4"
+      ],
+      "duration_s": 236.6,
+      "width": 3840,
+      "height": 2160
+    },
+    {
+      "index": 2,
+      "file": "bolumler/2026-12-30-2027-in-space-the-calendar-of-what-s-really-coming/adaylar/scene_039/aday_2.jpg",
+      "nasa_id": "KSC-20260427-RV-FMX01_Artemis_III_Core_Stage_Arrival_at_KSC_Timelapse-WON_M20626",
+      "title": "Artemis III Core Stage Arrival at KSC Timelapse",
+      "center": "KSC",
+      "date": "2026-04-27",
+      "description": "This timelapse video captures NASA’s Pegasus barge, carrying the top four-fifths of the agency’s SLS (Space Launch System) core stage for the Artemis III mission, arrives at NASA’s Kennedy Space Center Complex 39 turn basin wharf in Florida on Monday, April 27, 2026. Artemis III will launch astronau",
+      "links": [
+        "https://images-assets.nasa.gov/video/KSC-20260427-RV-FMX01_Artemis_III_Core_Stage_Arrival_at_KSC_Timelapse-WON_M20626/KSC-20260427-RV-FMX01_Artemis_III_Core_Stage_Arrival_at_KSC_Timelapse-WON_M20626~large.jpg",
+        "https://images-assets.nasa.gov/video/KSC-20260427-RV-FMX01_Artemis_III_Core_Stage_Arrival_at_KSC_Timelapse-WON_M20626/KSC-20260427-RV-FMX01_Artemis_III_Core_Stage_Arrival_at_KSC_Timelapse-WON_M20626~medium.jpg",
+        "https://images-assets.nasa.gov/video/KSC-20260427-RV-FMX01_Artemis_III_Core_Stage_Arrival_at_KSC_Timelapse-WON_M20626/KSC-20260427-RV-FMX01_Artemis_III_Core_Stage_Arrival_at_KSC_Timelapse-WON_M20626~small.jpg",
+        "https://images-assets.nasa.gov/video/KSC-20260427-RV-FMX01_Artemis_III_Core_Stage_Arrival_at_KSC_Timelapse-WON_M20626/KSC-20260427-RV-FMX01_Artemis_III_Core_Stage_Arrival_at_KSC_Timelapse-WON_M20626~thumb.jpg"
+      ],
+      "media": "video",
+      "source": "nasa-video",
+      "mp4": [
+        "http://images-assets.nasa.gov/video/KSC-20260427-RV-FMX01_Artemis_III_Core_Stage_Arrival_at_KSC_Timelapse-WON_M20626/KSC-20260427-RV-FMX01_Artemis_III_Core_Stage_Arrival_at_KSC_Timelapse-WON_M20626~large.mp4",
+        "http://images-assets.nasa.gov/video/KSC-20260427-RV-FMX01_Artemis_III_Core_Stage_Arrival_at_KSC_Timelapse-WON_M20626/KSC-20260427-RV-FMX01_Artemis_III_Core_Stage_Arrival_at_KSC_Timelapse-WON_M20626~medium.mp4",
+        "http://images-assets.nasa.gov/video/KSC-20260427-RV-FMX01_Artemis_III_Core_Stage_Arrival_at_KSC_Timelapse-WON_M20626/KSC-20260427-RV-FMX01_Artemis_III_Core_Stage_Arrival_at_KSC_Timelapse-WON_M20626~mobile.mp4",
+        "http://images-assets.nasa.gov/video/KSC-20260427-RV-FMX01_Artemis_III_Core_Stage_Arrival_at_KSC_Timelapse-WON_M20626/KSC-20260427-RV-FMX01_Artemis_III_Core_Stage_Arrival_at_KSC_Timelapse-WON_M20626~small.mp4",
+        "http://images-assets.nasa.gov/video/KSC-20260427-RV-FMX01_Artemis_III_Core_Stage_Arrival_at_KSC_Timelapse-WON_M20626/KSC-20260427-RV-FMX01_Artemis_III_Core_Stage_Arrival_at_KSC_Timelapse-WON_M20626~preview.mp4",
+        "http://images-assets.nasa.gov/video/KSC-20260427-RV-FMX01_Artemis_III_Core_Stage_Arrival_at_KSC_Timelapse-WON_M20626/KSC-20260427-RV-FMX01_Artemis_III_Core_Stage_Arrival_at_KSC_Timelapse-WON_M20626~orig.mp4",
+        "http://images-assets.nasa.gov/video/KSC-20260427-RV-FMX01_Artemis_III_Core_Stage_Arrival_at_KSC_Timelapse-WON_M20626/KSC-20260427-RV-FMX01_Artemis_III_Core_Stage_Arrival_at_KSC_Timelapse-WON_M20626~orig.mp4"
+      ],
+      "duration_s": 173.3,
+      "width": 3840,
+      "height": 2160
+    },
+    {
+      "index": 3,
+      "file": "bolumler/2026-12-30-2027-in-space-the-calendar-of-what-s-really-coming/adaylar/scene_039/aday_3.jpg",
+      "nasa_id": "jsc2022e045005",
+      "title": "Orion docking hatch evaluation",
+      "center": "JSC",
+      "date": "2016-07-28",
+      "description": "Engineers and astronauts conduct testing in a representative model of the Orion spacecraft at NASA’s Johnson Space Center in Houston on July 28, 2016 to gather the crew's feedback on the design of the docking hatch and on post-landing equipment operations. ..While the crew will primarily use the sid",
+      "links": [
+        "https://images-assets.nasa.gov/image/jsc2022e045005/jsc2022e045005~medium.jpg",
+        "https://images-assets.nasa.gov/image/jsc2022e045005/jsc2022e045005~small.jpg",
+        "https://images-assets.nasa.gov/image/jsc2022e045005/jsc2022e045005~thumb.jpg",
+        "https://images-assets.nasa.gov/image/jsc2022e045005/jsc2022e045005~large.jpg",
+        "https://images-assets.nasa.gov/image/jsc2022e045005/jsc2022e045005~orig.jpg"
+      ],
+      "media": "photo",
+      "source": "nasa"
+    },
+    {
+      "index": 4,
+      "file": "bolumler/2026-12-30-2027-in-space-the-calendar-of-what-s-really-coming/adaylar/scene_039/aday_4.jpg",
+      "nasa_id": "jsc2022e045015",
+      "title": "Orion docking hatch evaluation",
+      "center": "JSC",
+      "date": "2016-07-28",
+      "description": "Engineers and astronauts conduct testing in a representative model of the Orion spacecraft at NASA’s Johnson Space Center in Houston on July 28, 2016 to gather the crew's feedback on the design of the docking hatch and on post-landing equipment operations. ..While the crew will primarily use the sid",
+      "links": [
+        "https://images-assets.nasa.gov/image/jsc2022e045015/jsc2022e045015~medium.jpg",
+        "https://images-assets.nasa.gov/image/jsc2022e045015/jsc2022e045015~small.jpg",
+        "https://images-assets.nasa.gov/image/jsc2022e045015/jsc2022e045015~thumb.jpg",
+        "https://images-assets.nasa.gov/image/jsc2022e045015/jsc2022e045015~large.jpg",
+        "https://images-assets.nasa.gov/image/jsc2022e045015/jsc2022e045015~orig.jpg"
+      ],
+      "media": "photo",
+      "source": "nasa"
+    }
+  ]
+}

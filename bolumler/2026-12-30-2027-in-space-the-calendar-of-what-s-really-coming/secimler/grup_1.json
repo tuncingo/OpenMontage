@@ -1,0 +1,162 @@
+{
+  "selections": [
+    {
+      "scene_id": 6,
+      "chosen": 1,
+      "focus_x": 0.42,
+      "fit_score": 8,
+      "reason": "Yatay, parlak ve keskin bir Artemis III short stack rollout fotoğrafı; roket ve mobil rampa push-in için uygun bir odak veriyor.",
+      "issues": [
+        "Lisans: NASA kamu malı (images-assets.nasa.gov, KSC).",
+        "Roket kadrajda görece küçük; push-in sırasında kadraj roketi dışarı atmayacak şekilde sıkı tutulmalı.",
+        "Aday 0 dikey, aday 2 roket yakın çekim olduğu için elendi; aday 3 de yatay ama aday 1 daha parlak ve net."
+      ]
+    },
+    {
+      "scene_id": 9,
+      "chosen": 5,
+      "focus_x": 0.5,
+      "start_s": 0.0,
+      "fit_score": 6,
+      "reason": "Proba-3 yapay tutulma koronası gerçek ESA görüntüsü ve brief'in istediği tek uygun klip; kare içinde küçük logo ve zaman damgası olduğu için kırpma gerekir.",
+      "issues": [
+        "Lisans: koşullu, ESA/Proba-3/ASPIICS, CC BY-SA 3.0 IGO; atıf satırı ve lisans bağlantısı gerekli, paylaşım aynı lisansla yapılmalı.",
+        "Kare sol üstte ESA logosu ve alt ortada zaman damgası (2026-08-12T07:10:34.038) içeriyor; kırpma veya maskeleme gerekli.",
+        "Aday 0 (Parker) yörünge diyagramı, aday 1 ve 2 büyük metin/rakam içeriyor, aday 3 ve 4 gri tek tonlu fotoğraf; reddedildi.",
+        "Klip 5.2 sn, sahne 4.5 sn: yeterli."
+      ]
+    },
+    {
+      "scene_id": 10,
+      "chosen": 5,
+      "focus_x": 0.5,
+      "start_s": 40.0,
+      "fit_score": 8,
+      "reason": "Artemis II kalkışı gerçek NASA görüntüsü; editörün kontrol ettiği hand-added klip 40. saniyede kalkışa giriyor ve roket merkezde.",
+      "issues": [
+        "Lisans: kamu malı (NASA), kaynak KSC-ART-II-Causeway-low-40s.",
+        "Başlangıç 40 sn olarak alındı (kalkış anı); ilk karede roket henüz rampada.",
+        "Aday 0 aynı kaynak kliptir (daha yüksek çözünürlük); hand-added olan tercih edildi. Aday 1 Orion yakın çekim fragmanı, aday 2 yüksek açı, aday 3 ve 4 fotoğraf olduğu için seçilmedi."
+      ]
+    },
+    {
+      "scene_id": 11,
+      "chosen": 3,
+      "focus_x": 0.5,
+      "start_s": 0.0,
+      "fit_score": 8,
+      "reason": "Hubble Jüpiter küresi siyah fonda parlak ve keskin, dönen globe brief'ine tam uyuyor.",
+      "issues": [
+        "Lisans: kamu malı (NASA Goddard, SVS Jupiter01).",
+        "Aday 2 (harita karşılaştırma) düz harita görünümünde olduğu için globe brief'ine uymuyor; aday 0 durağan harita fotoğrafı, aday 1 siyah kare.",
+        "Klip 24 sn, sahne 5 sn: yeterli."
+      ]
+    },
+    {
+      "scene_id": 12,
+      "chosen": 5,
+      "focus_x": 0.47,
+      "start_s": 14.0,
+      "fit_score": 7,
+      "reason": "Roman uzay teleskobunun yıldız alanı önünde parlak ve keskin beauty pass görüntüsü; brief'teki Roman beauty pass çekimine uyuyor.",
+      "issues": [
+        "Lisans: kamu malı (NASA Goddard, SVS Roman 2026 beauty pass 2).",
+        "Klip 37.1 sn, 14. saniyeden başlayarak 23 sn kullanılabilir; sahne 8 sn, kesim 3 sn'de yapılabilir.",
+        "Aday 0 (fragman) kare köşesinde 'Animation' etiketi ve koyu kare içeriyor; aday 1 konuşmacı görüntüsü; aday 2 kamyon çekimi; aday 3 NASA logolu fairing; aday 4 fairing içi fotoğraf olduğu için reddedildi."
+      ]
+    },
+    {
+      "scene_id": 15,
+      "chosen": 5,
+      "focus_x": 0.5,
+      "start_s": 26.0,
+      "fit_score": 8,
+      "reason": "Roman'ın ilk görüntülerinden galaktik merkez yıldız alanı; parlak, renkli ve basın etkinliği olmayan NASA turu klibi.",
+      "issues": [
+        "Lisans: kamu malı (NASA, STScI, Caltech/IPAC; Producer Scott Wiessinger).",
+        "Klip 77 sn, 26. saniyeden başlayarak 51 sn kullanılabilir; sahne 4 sn.",
+        "Aday 0 (canlı yayın) podyumda konuşmacı ve ekran üstü sayaç içeriyor; aday 2 basın toplantısı, aday 3 ve 4 AGU panel/sahne fotoğrafları insan içerdiği için reddedildi.",
+        "Aday 1 (fragman) siyah fonda uydu görüntüsü; galaktik merkez brief'e daha uygun."
+      ]
+    },
+    {
+      "scene_id": 16,
+      "chosen": 0,
+      "focus_x": 0.53,
+      "start_s": 2.0,
+      "fit_score": 5,
+      "reason": "Roman 360 dönüşü bu sahnenin brief'ine en yakın NASA klibi; kare koyu olduğu için parlaklık zayıf.",
+      "issues": [
+        "Lisans: kamu malı (NASA SVS, Roman 2026 360 animasyonu).",
+        "Önizleme karesi siyah fon üzerinde koyu; kurgu sırasında parlaklık kontrolü veya geçiş kısmı gerekebilir.",
+        "Aday 1 (beauty pass 2, sonraki kısım) sahne 12'de kullanıldığı için bu sahnede verilmedi.",
+        "Klip 40 sn, 2. saniyeden başlayarak 38 sn kullanılabilir; sahne 6 sn."
+      ]
+    },
+    {
+      "scene_id": 18,
+      "chosen": 2,
+      "focus_x": 0.5,
+      "start_s": 12.0,
+      "fit_score": 8,
+      "reason": "Hubble'ın Ocak 2024 Jüpiter dönüşü tam ekranda parlak, renkli ve keskin; brief'teki Jüpiter dönüşü sahnesine uygun.",
+      "issues": [
+        "Lisans: kamu malı (NASA, ESA, Amy Simon (NASA-GSFC)).",
+        "Klip 31 sn, 12. saniyeden başlayarak 19 sn kullanılabilir; sahne 5 sn.",
+        "Aday 0 durağan harita fotoğrafı, aday 1 neredeyse siyah kare olduğu için elendi; brief dönüş istediği için klip seçildi."
+      ]
+    },
+    {
+      "scene_id": 19,
+      "chosen": 2,
+      "focus_x": 0.5,
+      "start_s": 0.0,
+      "fit_score": 7,
+      "reason": "Hubble Mars dönüşü siyah fonda parlak ve tam disk; 19 ŞUBAT ve FIXED damgası için alan bırakıyor.",
+      "issues": [
+        "Lisans: kamu malı (NASA, ESA, STScI; Acknowledgement Amy Simon).",
+        "Klip 30 sn, sahne 4.5 sn: yeterli.",
+        "Aday 0 (1997 Mars karşıtlığı üçlü panel, alt yazılı) ve aday 1 (2016, etiketli Mars haritası) yazılı metin içerdiği için reddedildi."
+      ]
+    },
+    {
+      "scene_id": 24,
+      "chosen": 2,
+      "focus_x": 0.5,
+      "fit_score": 8,
+      "reason": "Washington nehir kıyısı ve kent silüetinin üzerinde doğan Ay; ufuk ve ABD şehir manzarası brief'e en uygun, keskin ve iyi okunuyor.",
+      "issues": [
+        "Lisans: kamu malı (NASA/Bill Ingalls, NHQ202105250002).",
+        "Ay kadrajda küçük; doğu/batı işaretleri için üst boşluk kullanılabilir.",
+        "Ön planda bulanık insan silüetleri var; kadraj kırpmasında dikkat edilmeli.",
+        "Aday 0 kemer içi Ay (ABD simgesi yok), aday 1 metro trenli ve daha koyu, aday 3 ISS görüntüsü ABD manzarası içermediği için reddedildi."
+      ]
+    },
+    {
+      "scene_id": 25,
+      "chosen": 5,
+      "focus_x": 0.55,
+      "start_s": 36.0,
+      "fit_score": 9,
+      "reason": "Webb Cosmic Cliffs 3D klibi parlak, renkli ve keskin; Carina Nebulası uçuşu brief'iyle birebir uyuyor.",
+      "issues": [
+        "Lisans: kamu malı (NASA, ESA, CSA, STScI; AstroViz).",
+        "Klip 104 sn, 36. saniyeden başlayarak 68 sn kullanılabilir; sahne 4 sn.",
+        "Aday 0 ve 1 ekranda NASA/ESA sunucu ve studyo görüntüsü içeriyor; aday 0 altyazı ve logo içeriyor; aday 2 Ring Nebula üzerinde 'James Webb Space Telescope (2023)' yazısı, aday 4 sunum ekranında altyazı ve izleyici olduğu için reddedildi.",
+        "Aday 3 (Carina fotoğrafı) yedek olarak uygun; klip daha hareketli olduğu için tercih edildi."
+      ]
+    },
+    {
+      "scene_id": 29,
+      "chosen": 3,
+      "focus_x": 0.5,
+      "fit_score": 7,
+      "reason": "Parlak mavi-turuncu atmosfer hattı ve koyu uzay; metin kartı için yeterince sakin bir arka plan sağlıyor.",
+      "issues": [
+        "Lisans: kamu malı (NASA, iss071e439624, 6 Ağustos 2024).",
+        "Sağ üstte ISS paneli ve sağ tarafta parlak ışık var; kart sol/ orta bölgeye konmalı.",
+        "Aday 0 ve 2 çok koyu, aday 1 merkezde güneş parlaması olduğu için metnin arkasında gürültü yaratır; reddedildi."
+      ]
+    }
+  ]
+}

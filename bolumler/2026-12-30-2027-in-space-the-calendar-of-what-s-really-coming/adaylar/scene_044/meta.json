@@ -1,0 +1,75 @@
+{
+  "scene_id": 44,
+  "media": "video",
+  "scene_duration_s": 7.0,
+  "narration": "Back to August second. This one is fixed. The longest darkness falls near Luxor, in Egypt:",
+  "visual_brief": "[SET: Earth-shadow] Return to the shadow track; camera dives along it to Egypt and a pin marks Luxor.",
+  "purpose": "evidence",
+  "nasa_query": "Nile Egypt from space",
+  "candidates": [
+    {
+      "index": 0,
+      "file": "bolumler/2026-12-30-2027-in-space-the-calendar-of-what-s-really-coming/adaylar/scene_044/aday_0.jpg",
+      "nasa_id": "JPL-20221122-SWOTf-0005-SWOT Mission Makers Tahani Amer",
+      "title": "Mission Makers: Tahani Amer, NASA Program Executive for the SWOT Water-Tracking Mission",
+      "center": "JPL",
+      "date": "2022-11-22",
+      "description": "Tahani Amer oversees several Earth science missions for NASA, including the international Surface Water and Ocean Topography (SWOT) satellite, a mission led by NASA and the French space agency Centre National d’Études Spatiales (CNES). SWOT ]will make the first global survey of nearly all the water ",
+      "links": [
+        "https://images-assets.nasa.gov/video/JPL-20221122-SWOTf-0005-SWOT Mission Makers Tahani Amer/JPL-20221122-SWOTf-0005-SWOT Mission Makers Tahani Amer~large.jpg",
+        "https://images-assets.nasa.gov/video/JPL-20221122-SWOTf-0005-SWOT Mission Makers Tahani Amer/JPL-20221122-SWOTf-0005-SWOT Mission Makers Tahani Amer~medium.jpg",
+        "https://images-assets.nasa.gov/video/JPL-20221122-SWOTf-0005-SWOT Mission Makers Tahani Amer/JPL-20221122-SWOTf-0005-SWOT Mission Makers Tahani Amer~small.jpg",
+        "https://images-assets.nasa.gov/video/JPL-20221122-SWOTf-0005-SWOT Mission Makers Tahani Amer/JPL-20221122-SWOTf-0005-SWOT Mission Makers Tahani Amer~thumb.jpg"
+      ],
+      "media": "video",
+      "source": "nasa-video",
+      "mp4": [
+        "http://images-assets.nasa.gov/video/JPL-20221122-SWOTf-0005-SWOT Mission Makers Tahani Amer/JPL-20221122-SWOTf-0005-SWOT Mission Makers Tahani Amer~large.mp4",
+        "http://images-assets.nasa.gov/video/JPL-20221122-SWOTf-0005-SWOT Mission Makers Tahani Amer/JPL-20221122-SWOTf-0005-SWOT Mission Makers Tahani Amer~medium.mp4",
+        "http://images-assets.nasa.gov/video/JPL-20221122-SWOTf-0005-SWOT Mission Makers Tahani Amer/JPL-20221122-SWOTf-0005-SWOT Mission Makers Tahani Amer~mobile.mp4",
+        "http://images-assets.nasa.gov/video/JPL-20221122-SWOTf-0005-SWOT Mission Makers Tahani Amer/JPL-20221122-SWOTf-0005-SWOT Mission Makers Tahani Amer~small.mp4",
+        "http://images-assets.nasa.gov/video/JPL-20221122-SWOTf-0005-SWOT Mission Makers Tahani Amer/JPL-20221122-SWOTf-0005-SWOT Mission Makers Tahani Amer~preview.mp4",
+        "http://images-assets.nasa.gov/video/JPL-20221122-SWOTf-0005-SWOT Mission Makers Tahani Amer/JPL-20221122-SWOTf-0005-SWOT Mission Makers Tahani Amer~orig.mp4"
+      ],
+      "duration_s": 135.0,
+      "width": 3840,
+      "height": 2160
+    },
+    {
+      "index": 1,
+      "file": "bolumler/2026-12-30-2027-in-space-the-calendar-of-what-s-really-coming/adaylar/scene_044/aday_1.jpg",
+      "nasa_id": "iss073e0422279",
+      "title": "Egypt’s Nile River stretches is pictured at night from the International Space Station",
+      "center": "JSC",
+      "date": "2025-07-18",
+      "description": "iss073e0422279 (July 18, 2025) --- Egypt’s Nile River stretches from left to right in this nighttime view from the International Space Station, with the brightest city lights tracing its path from Minya to New Bani Sewf City, and onward to the sprawling metropolitan area of Cairo at the base of the ",
+      "links": [
+        "https://images-assets.nasa.gov/image/iss073e0422279/iss073e0422279~medium.jpg",
+        "https://images-assets.nasa.gov/image/iss073e0422279/iss073e0422279~small.jpg",
+        "https://images-assets.nasa.gov/image/iss073e0422279/iss073e0422279~thumb.jpg",
+        "https://images-assets.nasa.gov/image/iss073e0422279/iss073e0422279~large.jpg",
+        "https://images-assets.nasa.gov/image/iss073e0422279/iss073e0422279~orig.jpg"
+      ],
+      "media": "photo",
+      "source": "nasa"
+    },
+    {
+      "index": 2,
+      "file": "bolumler/2026-12-30-2027-in-space-the-calendar-of-what-s-really-coming/adaylar/scene_044/aday_2.jpg",
+      "nasa_id": "iss073e0134645",
+      "title": "Sohag, Egypt, on the River Nile's fertile plain, pictured from the International Space Station",
+      "center": "JSC",
+      "date": "2025-05-22",
+      "description": "iss073e0134645 (May 22, 2025) --- Sohag, Egypt (top center), on the River Nile's fertile plain with a population of about 270,000, is pictured at approximately 12:17 a.m. local time from the International Space Station as it orbited 259 miles above. Just to the south of Sohag, is the city of Sohag A",
+      "links": [
+        "https://images-assets.nasa.gov/image/iss073e0134645/iss073e0134645~medium.jpg",
+        "https://images-assets.nasa.gov/image/iss073e0134645/iss073e0134645~small.jpg",
+        "https://images-assets.nasa.gov/image/iss073e0134645/iss073e0134645~thumb.jpg",
+        "https://images-assets.nasa.gov/image/iss073e0134645/iss073e0134645~large.jpg",
+        "https://images-assets.nasa.gov/image/iss073e0134645/iss073e0134645~orig.jpg"
+      ],
+      "media": "photo",
+      "source": "nasa"
+    }
+  ]
+}

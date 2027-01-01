@@ -1,0 +1,126 @@
+{
+  "scene_id": 8,
+  "media": "video",
+  "scene_duration_s": 3.5,
+  "narration": "And there is no launch day yet.",
+  "visual_brief": "[SET: solar-top] Calendar pages flip fast over a colourful orbit backdrop; the day field stays empty.",
+  "purpose": "explain",
+  "nasa_query": "Earth orbit sunrise",
+  "candidates": [
+    {
+      "index": 0,
+      "file": "bolumler/2026-12-30-2027-in-space-the-calendar-of-what-s-really-coming/adaylar/scene_008/aday_0.jpg",
+      "nasa_id": "YourOrbitingLab",
+      "title": "Your Orbiting Laboratory: Space Station Benefits",
+      "center": "HQ",
+      "date": "2022-07-25",
+      "description": "The International Space Station is a modern marvel. Only 400 kilometers (250 miles) above our heads, it streaks spectacularly across the sky at 28,100 kilometers (17,500 miles) per hour, orbiting the Earth every 90 minutes. The station carries an impressive array of research facilities supporting hu",
+      "links": [
+        "https://images-assets.nasa.gov/video/YourOrbitingLab/YourOrbitingLab~large.jpg",
+        "https://images-assets.nasa.gov/video/YourOrbitingLab/YourOrbitingLab~medium.jpg",
+        "https://images-assets.nasa.gov/video/YourOrbitingLab/YourOrbitingLab~small.jpg",
+        "https://images-assets.nasa.gov/video/YourOrbitingLab/YourOrbitingLab~thumb.jpg"
+      ],
+      "media": "video",
+      "source": "nasa-video",
+      "mp4": [
+        "http://images-assets.nasa.gov/video/YourOrbitingLab/YourOrbitingLab~large.mp4",
+        "http://images-assets.nasa.gov/video/YourOrbitingLab/YourOrbitingLab~medium.mp4",
+        "http://images-assets.nasa.gov/video/YourOrbitingLab/YourOrbitingLab~mobile.mp4",
+        "http://images-assets.nasa.gov/video/YourOrbitingLab/YourOrbitingLab~small.mp4",
+        "http://images-assets.nasa.gov/video/YourOrbitingLab/YourOrbitingLab~preview.mp4",
+        "http://images-assets.nasa.gov/video/YourOrbitingLab/YourOrbitingLab~orig.mp4"
+      ],
+      "duration_s": 85.0,
+      "width": 3840,
+      "height": 2160
+    },
+    {
+      "index": 1,
+      "file": "bolumler/2026-12-30-2027-in-space-the-calendar-of-what-s-really-coming/adaylar/scene_008/aday_1.jpg",
+      "nasa_id": "GSFC_20160519_SPB_m12262_Balloons",
+      "title": "NASA Launches Super-Pressure Balloon",
+      "center": "GSFC",
+      "date": "2016-05-19",
+      "description": "NASA successfully launched a super pressure balloon (SPB) from Wanaka Airport, New Zealand, at 11:35 a.m. Tuesday, May 17, (7:35 p.m. EDT Monday, May 16) on a potentially record-breaking, around-the-world test flight. The balloon flies at an altitude of about 110,000 feet, in a layer of Earth's atmo",
+      "links": [
+        "https://images-assets.nasa.gov/video/GSFC_20160519_SPB_m12262_Balloons/GSFC_20160519_SPB_m12262_Balloons~large.jpg",
+        "https://images-assets.nasa.gov/video/GSFC_20160519_SPB_m12262_Balloons/GSFC_20160519_SPB_m12262_Balloons~medium.jpg",
+        "https://images-assets.nasa.gov/video/GSFC_20160519_SPB_m12262_Balloons/GSFC_20160519_SPB_m12262_Balloons~small.jpg",
+        "https://images-assets.nasa.gov/video/GSFC_20160519_SPB_m12262_Balloons/GSFC_20160519_SPB_m12262_Balloons~thumb.jpg"
+      ],
+      "media": "video",
+      "source": "nasa-video",
+      "mp4": [
+        "http://images-assets.nasa.gov/video/GSFC_20160519_SPB_m12262_Balloons/GSFC_20160519_SPB_m12262_Balloons~large.mp4",
+        "http://images-assets.nasa.gov/video/GSFC_20160519_SPB_m12262_Balloons/GSFC_20160519_SPB_m12262_Balloons~medium.mp4",
+        "http://images-assets.nasa.gov/video/GSFC_20160519_SPB_m12262_Balloons/GSFC_20160519_SPB_m12262_Balloons~mobile.mp4",
+        "http://images-assets.nasa.gov/video/GSFC_20160519_SPB_m12262_Balloons/GSFC_20160519_SPB_m12262_Balloons~small.mp4",
+        "http://images-assets.nasa.gov/video/GSFC_20160519_SPB_m12262_Balloons/GSFC_20160519_SPB_m12262_Balloons~preview.mp4",
+        "http://images-assets.nasa.gov/video/GSFC_20160519_SPB_m12262_Balloons/GSFC_20160519_SPB_m12262_Balloons~orig.mp4"
+      ],
+      "duration_s": 84.0,
+      "width": 1920,
+      "height": 1080
+    },
+    {
+      "index": 2,
+      "file": "bolumler/2026-12-30-2027-in-space-the-calendar-of-what-s-really-coming/adaylar/scene_008/aday_2.jpg",
+      "nasa_id": "van_052005_noaa_intro",
+      "title": "KSC-05-S-00124",
+      "center": "KSC",
+      "date": "2005-05-20",
+      "description": "From Vandenberg Air Force Base in California, this is Delta Launch Control at T minus 111 minutes, 34 seconds and counting. The launch countdown for the launch of NOAA-N for NASA and NOAA is on schedule for a liftoff at 3:22 a.m. this morning. The gantry-like mobile service tower was retracted from ",
+      "links": [
+        "https://images-assets.nasa.gov/video/van_052005_noaa_intro/van_052005_noaa_intro~small.jpg",
+        "https://images-assets.nasa.gov/video/van_052005_noaa_intro/van_052005_noaa_intro~thumb.jpg"
+      ],
+      "media": "video",
+      "source": "nasa-video",
+      "mp4": [
+        "http://images-assets.nasa.gov/video/van_052005_noaa_intro/van_052005_noaa_intro~mobile.mp4",
+        "http://images-assets.nasa.gov/video/van_052005_noaa_intro/van_052005_noaa_intro~preview.mp4",
+        "http://images-assets.nasa.gov/video/van_052005_noaa_intro/van_052005_noaa_intro~orig.mp4"
+      ],
+      "duration_s": 367.6,
+      "width": 320,
+      "height": 212
+    },
+    {
+      "index": 3,
+      "file": "bolumler/2026-12-30-2027-in-space-the-calendar-of-what-s-really-coming/adaylar/scene_008/aday_3.jpg",
+      "nasa_id": "iss071e439624",
+      "title": "An orbital sunrise colorfully illuminates the Earth's atmosphere",
+      "center": "JSC",
+      "date": "2024-08-06",
+      "description": "iss071e439624 (Aug. 6, 2024) --- An orbital sunrise colorfully illuminates the Earth's atmosphere and highlights the boundary between night and day, also known as the terminator, in this photograph from the International Space Station as it orbited 267 miles above the Pacific Ocean north of Auckland",
+      "links": [
+        "https://images-assets.nasa.gov/image/iss071e439624/iss071e439624~medium.jpg",
+        "https://images-assets.nasa.gov/image/iss071e439624/iss071e439624~small.jpg",
+        "https://images-assets.nasa.gov/image/iss071e439624/iss071e439624~thumb.jpg",
+        "https://images-assets.nasa.gov/image/iss071e439624/iss071e439624~large.jpg",
+        "https://images-assets.nasa.gov/image/iss071e439624/iss071e439624~orig.jpg"
+      ],
+      "media": "photo",
+      "source": "nasa"
+    },
+    {
+      "index": 4,
+      "file": "bolumler/2026-12-30-2027-in-space-the-calendar-of-what-s-really-coming/adaylar/scene_008/aday_4.jpg",
+      "nasa_id": "iss072e340644",
+      "title": "An orbital sunrise crowns Earth's horizon",
+      "center": "JSC",
+      "date": "2024-11-18",
+      "description": "iss072e340644 (Nov., 18, 2024) --- An orbital sunrise crowns Earth's horizon in this photograph from the International Space Station as it orbited 261 miles above Brazil. At top right, the city lights of Rio de Janiero and Sao Paulo on the Atlantic coast are visible from the orbital outpost.",
+      "links": [
+        "https://images-assets.nasa.gov/image/iss072e340644/iss072e340644~medium.jpg",
+        "https://images-assets.nasa.gov/image/iss072e340644/iss072e340644~small.jpg",
+        "https://images-assets.nasa.gov/image/iss072e340644/iss072e340644~thumb.jpg",
+        "https://images-assets.nasa.gov/image/iss072e340644/iss072e340644~large.jpg",
+        "https://images-assets.nasa.gov/image/iss072e340644/iss072e340644~orig.jpg"
+      ],
+      "media": "photo",
+      "source": "nasa"
+    }
+  ]
+}

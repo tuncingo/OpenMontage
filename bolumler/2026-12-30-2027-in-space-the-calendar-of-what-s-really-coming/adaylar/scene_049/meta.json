@@ -1,0 +1,152 @@
+{
+  "scene_id": 49,
+  "media": "video",
+  "scene_duration_s": 6.0,
+  "narration": "And wear certified eclipse glasses whenever any bright part of the Sun is showing.",
+  "visual_brief": "Bright SDO Sun in motion; a simple drawn pair of eclipse glasses slides over it.",
+  "purpose": "explain",
+  "nasa_query": "SDO Sun",
+  "candidates": [
+    {
+      "index": 0,
+      "file": "bolumler/2026-12-30-2027-in-space-the-calendar-of-what-s-really-coming/adaylar/scene_049/aday_0.jpg",
+      "nasa_id": "GSFC_20150914_SDO_m11993_transit",
+      "title": "SDO Transit - September 2015",
+      "center": "GSFC",
+      "date": "2015-09-14",
+      "description": "On Sept. 13, 2015, as NASA’s Solar Dynamics Observatory, or SDO, kept up its constant watch on the sun, its view was photobombed not once, but twice. Just as the moon came into SDO’s field of view on a path to cross the sun, Earth entered the picture, blocking SDO’s view completely. When SDO's orbit",
+      "links": [
+        "https://images-assets.nasa.gov/video/GSFC_20150914_SDO_m11993_transit/GSFC_20150914_SDO_m11993_transit~large.jpg",
+        "https://images-assets.nasa.gov/video/GSFC_20150914_SDO_m11993_transit/GSFC_20150914_SDO_m11993_transit~medium.jpg",
+        "https://images-assets.nasa.gov/video/GSFC_20150914_SDO_m11993_transit/GSFC_20150914_SDO_m11993_transit~small.jpg",
+        "https://images-assets.nasa.gov/video/GSFC_20150914_SDO_m11993_transit/GSFC_20150914_SDO_m11993_transit~thumb.jpg"
+      ],
+      "media": "video",
+      "source": "nasa-video",
+      "mp4": [
+        "http://images-assets.nasa.gov/video/GSFC_20150914_SDO_m11993_transit/GSFC_20150914_SDO_m11993_transit~large.mp4",
+        "http://images-assets.nasa.gov/video/GSFC_20150914_SDO_m11993_transit/GSFC_20150914_SDO_m11993_transit~medium.mp4",
+        "http://images-assets.nasa.gov/video/GSFC_20150914_SDO_m11993_transit/GSFC_20150914_SDO_m11993_transit~mobile.mp4",
+        "http://images-assets.nasa.gov/video/GSFC_20150914_SDO_m11993_transit/GSFC_20150914_SDO_m11993_transit~small.mp4",
+        "http://images-assets.nasa.gov/video/GSFC_20150914_SDO_m11993_transit/GSFC_20150914_SDO_m11993_transit~preview.mp4",
+        "http://images-assets.nasa.gov/video/GSFC_20150914_SDO_m11993_transit/GSFC_20150914_SDO_m11993_transit~orig.mp4"
+      ],
+      "duration_s": 50.2,
+      "width": 1920,
+      "height": 1080
+    },
+    {
+      "index": 1,
+      "file": "bolumler/2026-12-30-2027-in-space-the-calendar-of-what-s-really-coming/adaylar/scene_049/aday_1.jpg",
+      "nasa_id": "GSFC_20160624_SDO_m12292_DoubleEclipse",
+      "title": "Solar Highlights of 2016/2017: Double Eclipse",
+      "center": "GSFC",
+      "date": "2016-06-24",
+      "description": "Early in the morning of Sept. 1, 2016, NASA’s Solar Dynamics Observatory, or SDO, caught both the Earth and moon crossing in front of the sun. SDO keeps a constant eye on the sun, but during SDO’s semiannual eclipse seasons, Earth briefly blocks SDO’s line of sight each day – a consequence of SDO’s ",
+      "links": [
+        "https://images-assets.nasa.gov/video/GSFC_20160624_SDO_m12292_DoubleEclipse/GSFC_20160624_SDO_m12292_DoubleEclipse~large.jpg",
+        "https://images-assets.nasa.gov/video/GSFC_20160624_SDO_m12292_DoubleEclipse/GSFC_20160624_SDO_m12292_DoubleEclipse~medium.jpg",
+        "https://images-assets.nasa.gov/video/GSFC_20160624_SDO_m12292_DoubleEclipse/GSFC_20160624_SDO_m12292_DoubleEclipse~small.jpg",
+        "https://images-assets.nasa.gov/video/GSFC_20160624_SDO_m12292_DoubleEclipse/GSFC_20160624_SDO_m12292_DoubleEclipse~thumb.jpg"
+      ],
+      "media": "video",
+      "source": "nasa-video",
+      "mp4": [
+        "http://images-assets.nasa.gov/video/GSFC_20160624_SDO_m12292_DoubleEclipse/GSFC_20160624_SDO_m12292_DoubleEclipse~large.mp4",
+        "http://images-assets.nasa.gov/video/GSFC_20160624_SDO_m12292_DoubleEclipse/GSFC_20160624_SDO_m12292_DoubleEclipse~medium.mp4",
+        "http://images-assets.nasa.gov/video/GSFC_20160624_SDO_m12292_DoubleEclipse/GSFC_20160624_SDO_m12292_DoubleEclipse~mobile.mp4",
+        "http://images-assets.nasa.gov/video/GSFC_20160624_SDO_m12292_DoubleEclipse/GSFC_20160624_SDO_m12292_DoubleEclipse~small.mp4",
+        "http://images-assets.nasa.gov/video/GSFC_20160624_SDO_m12292_DoubleEclipse/GSFC_20160624_SDO_m12292_DoubleEclipse~preview.mp4",
+        "http://images-assets.nasa.gov/video/GSFC_20160624_SDO_m12292_DoubleEclipse/GSFC_20160624_SDO_m12292_DoubleEclipse~orig.mp4"
+      ],
+      "duration_s": 34.0,
+      "width": 1920,
+      "height": 1080
+    },
+    {
+      "index": 2,
+      "file": "bolumler/2026-12-30-2027-in-space-the-calendar-of-what-s-really-coming/adaylar/scene_049/aday_2.jpg",
+      "nasa_id": "GSFC_20170211_SDO_m12500_Year7",
+      "title": "SDO: Year 7",
+      "center": "GSFC",
+      "date": "2017-02-11",
+      "description": "Our sun is ever-changing, and the Solar Dynamics Observatory has a front-row seat. On Feb. 11, 2010, NASA launched the Solar Dynamics Observatory, also known as SDO. SDO keeps a constant eye on the sun, helping us track everything from sunspots to solar flares to other types of space weather that ca",
+      "links": [
+        "https://images-assets.nasa.gov/video/GSFC_20170211_SDO_m12500_Year7/GSFC_20170211_SDO_m12500_Year7~large.jpg",
+        "https://images-assets.nasa.gov/video/GSFC_20170211_SDO_m12500_Year7/GSFC_20170211_SDO_m12500_Year7~medium.jpg",
+        "https://images-assets.nasa.gov/video/GSFC_20170211_SDO_m12500_Year7/GSFC_20170211_SDO_m12500_Year7~small.jpg",
+        "https://images-assets.nasa.gov/video/GSFC_20170211_SDO_m12500_Year7/GSFC_20170211_SDO_m12500_Year7~thumb.jpg"
+      ],
+      "media": "video",
+      "source": "nasa-video",
+      "mp4": [
+        "http://images-assets.nasa.gov/video/GSFC_20170211_SDO_m12500_Year7/GSFC_20170211_SDO_m12500_Year7~large.mp4",
+        "http://images-assets.nasa.gov/video/GSFC_20170211_SDO_m12500_Year7/GSFC_20170211_SDO_m12500_Year7~medium.mp4",
+        "http://images-assets.nasa.gov/video/GSFC_20170211_SDO_m12500_Year7/GSFC_20170211_SDO_m12500_Year7~mobile.mp4",
+        "http://images-assets.nasa.gov/video/GSFC_20170211_SDO_m12500_Year7/GSFC_20170211_SDO_m12500_Year7~small.mp4",
+        "http://images-assets.nasa.gov/video/GSFC_20170211_SDO_m12500_Year7/GSFC_20170211_SDO_m12500_Year7~preview.mp4",
+        "http://images-assets.nasa.gov/video/GSFC_20170211_SDO_m12500_Year7/GSFC_20170211_SDO_m12500_Year7~orig.mp4"
+      ],
+      "duration_s": 201.8,
+      "width": 3840,
+      "height": 2160
+    },
+    {
+      "index": 3,
+      "file": "bolumler/2026-12-30-2027-in-space-the-calendar-of-what-s-really-coming/adaylar/scene_049/aday_3.jpg",
+      "nasa_id": "GSFC_20171208_Archive_e000790",
+      "title": "NASA's SDO Sees Giant Filament on the Sun",
+      "center": "GSFC",
+      "date": "2017-12-08",
+      "description": "A dark line snaked across the lower half of the sun on Feb.10, 2015, as seen in this image from NASA's Solar Dynamics Observatory, or SDO. SDO shows colder material as dark and hotter material as light, so the line is, in fact, an enormous swatch of colder material hovering in the sun's atmosphere, ",
+      "links": [
+        "https://images-assets.nasa.gov/image/GSFC_20171208_Archive_e000790/GSFC_20171208_Archive_e000790~medium.jpg",
+        "https://images-assets.nasa.gov/image/GSFC_20171208_Archive_e000790/GSFC_20171208_Archive_e000790~small.jpg",
+        "https://images-assets.nasa.gov/image/GSFC_20171208_Archive_e000790/GSFC_20171208_Archive_e000790~thumb.jpg",
+        "https://images-assets.nasa.gov/image/GSFC_20171208_Archive_e000790/GSFC_20171208_Archive_e000790~large.jpg",
+        "https://images-assets.nasa.gov/image/GSFC_20171208_Archive_e000790/GSFC_20171208_Archive_e000790~orig.jpg"
+      ],
+      "media": "photo",
+      "source": "nasa"
+    },
+    {
+      "index": 4,
+      "file": "bolumler/2026-12-30-2027-in-space-the-calendar-of-what-s-really-coming/adaylar/scene_049/aday_4.jpg",
+      "nasa_id": "GSFC_20171208_Archive_e001831",
+      "title": "SDO Spots Extra Energy in the Sun's Corona",
+      "center": "GSFC",
+      "date": "2017-12-08",
+      "description": "NASA release July 27, 2011 These jets, known as spicules, were captured in an SDO image on April 25, 2010. Combined with the energy from ripples in the magnetic field, they may contain enough energy to power the solar wind that streams from the sun toward Earth at 1.5 million miles per hour. Credit:",
+      "links": [
+        "https://images-assets.nasa.gov/image/GSFC_20171208_Archive_e001831/GSFC_20171208_Archive_e001831~medium.jpg",
+        "https://images-assets.nasa.gov/image/GSFC_20171208_Archive_e001831/GSFC_20171208_Archive_e001831~small.jpg",
+        "https://images-assets.nasa.gov/image/GSFC_20171208_Archive_e001831/GSFC_20171208_Archive_e001831~thumb.jpg",
+        "https://images-assets.nasa.gov/image/GSFC_20171208_Archive_e001831/GSFC_20171208_Archive_e001831~large.jpg",
+        "https://images-assets.nasa.gov/image/GSFC_20171208_Archive_e001831/GSFC_20171208_Archive_e001831~orig.jpg"
+      ],
+      "media": "photo",
+      "source": "nasa"
+    },
+    {
+      "index": 5,
+      "file": "bolumler/2026-12-30-2027-in-space-the-calendar-of-what-s-really-coming/adaylar/scene_049/aday_5.jpg",
+      "nasa_id": "Mercury-transit-2016-33s",
+      "title": "SDO full Sun, 2016 (Mercury transit sequence)",
+      "center": "NASA",
+      "date": "",
+      "description": "",
+      "links": [],
+      "video_url": "https://images-assets.nasa.gov/video/GSFC_20160509_Mercury_m12235_Transit2016/GSFC_20160509_Mercury_m12235_Transit2016~large.mp4",
+      "media": "video",
+      "source": "hand-added",
+      "duration_s": 124.6,
+      "width": 1920,
+      "height": 1080,
+      "start_s": 33.0,
+      "credit_line": "NASA's Goddard Space Flight Center/SDO",
+      "page": "https://images.nasa.gov/details/GSFC_20160509_Mercury_m12235_Transit2016",
+      "label": null,
+      "license": "public domain (NASA)"
+    }
+  ]
+}

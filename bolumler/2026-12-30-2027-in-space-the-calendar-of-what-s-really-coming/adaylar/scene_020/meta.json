@@ -1,0 +1,47 @@
+{
+  "scene_id": 20,
+  "media": "video",
+  "scene_duration_s": 8.0,
+  "narration": "Each planet rises around sunset and stays up most of the night, for skywatchers all across the United States.",
+  "visual_brief": "[SET: solar-top] Same alignment diagram: camera drops to Earth's night side, two bright points rise on the horizon at sunset; at 4.5 s the day-night line sweeps across the United States.",
+  "purpose": "explain",
+  "nasa_query": "Earth terminator United States",
+  "candidates": [
+    {
+      "index": 0,
+      "file": "bolumler/2026-12-30-2027-in-space-the-calendar-of-what-s-really-coming/adaylar/scene_020/aday_0.jpg",
+      "nasa_id": "as08-16-2596",
+      "title": "View of earth visible from Apollo 8 spacecraft during lunar orbital mission",
+      "center": "JSC",
+      "date": "1968-12-22",
+      "description": "AS08-16-2596 (21-27 Dec. 1968) --- View of Earth as photographed by the Apollo 8 astronauts during their lunar orbit mission. North is about five percent to the right of vertical. The sunset terminator crosses North and South America. Clouds cover most of the United States. Only the desert southwest",
+      "links": [
+        "https://images-assets.nasa.gov/image/as08-16-2596/as08-16-2596~medium.jpg",
+        "https://images-assets.nasa.gov/image/as08-16-2596/as08-16-2596~small.jpg",
+        "https://images-assets.nasa.gov/image/as08-16-2596/as08-16-2596~thumb.jpg",
+        "https://images-assets.nasa.gov/image/as08-16-2596/as08-16-2596~large.jpg",
+        "https://images-assets.nasa.gov/image/as08-16-2596/as08-16-2596~orig.jpg"
+      ],
+      "media": "photo",
+      "source": "nasa"
+    },
+    {
+      "index": 1,
+      "file": "bolumler/2026-12-30-2027-in-space-the-calendar-of-what-s-really-coming/adaylar/scene_020/aday_1.jpg",
+      "nasa_id": "KSC-2009-3848",
+      "title": "KSC-2009-3848",
+      "center": "KSC",
+      "date": "2009-06-26",
+      "description": "CAPE CANAVERAL, Fla. – The mobile service tower on Launch Complex 37 at Cape Canaveral Air Force Station has been rolled back to reveal the Boeing Delta IV rocket that will launch the GOES-O satellite into orbit. The terminal countdown to the liftoff of GOES-O will begin at 12:59 p.m. EDT for a laun",
+      "links": [
+        "https://images-assets.nasa.gov/image/KSC-2009-3848/KSC-2009-3848~medium.jpg",
+        "https://images-assets.nasa.gov/image/KSC-2009-3848/KSC-2009-3848~small.jpg",
+        "https://images-assets.nasa.gov/image/KSC-2009-3848/KSC-2009-3848~thumb.jpg",
+        "https://images-assets.nasa.gov/image/KSC-2009-3848/KSC-2009-3848~large.jpg",
+        "https://images-assets.nasa.gov/image/KSC-2009-3848/KSC-2009-3848~orig.jpg"
+      ],
+      "media": "photo",
+      "source": "nasa"
+    }
+  ]
+}

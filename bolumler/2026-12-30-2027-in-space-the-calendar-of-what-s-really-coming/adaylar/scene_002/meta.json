@@ -1,0 +1,75 @@
+{
+  "scene_id": 2,
+  "media": "video",
+  "scene_duration_s": 6.0,
+  "narration": "Its shadow will sweep from Spain, across North Africa and Arabia, to Somalia.",
+  "visual_brief": "[SET: Earth-shadow] Wide view of the same globe: the shadow runs from Spain to Somalia, the track draws behind it, names appear as the shadow passes.",
+  "purpose": "explain",
+  "nasa_query": "Earth Africa globe",
+  "candidates": [
+    {
+      "index": 0,
+      "file": "bolumler/2026-12-30-2027-in-space-the-calendar-of-what-s-really-coming/adaylar/scene_002/aday_0.jpg",
+      "nasa_id": "GSFC_20161025_Eclipse_m12412_Path",
+      "title": "Tracing the 2017 Solar Eclipse",
+      "center": "GSFC",
+      "date": "2016-12-14",
+      "description": "When depicting an eclipse path, data visualizers have usually chosen to represent the moon's shadow as an oval. By bringing in a variety of NASA data sets, visualizer Ernie Wright has created a new and more accurate representation of the eclipse. For the first time, we are able to see that the moon'",
+      "links": [
+        "https://images-assets.nasa.gov/video/GSFC_20161025_Eclipse_m12412_Path/GSFC_20161025_Eclipse_m12412_Path~large.jpg",
+        "https://images-assets.nasa.gov/video/GSFC_20161025_Eclipse_m12412_Path/GSFC_20161025_Eclipse_m12412_Path~medium.jpg",
+        "https://images-assets.nasa.gov/video/GSFC_20161025_Eclipse_m12412_Path/GSFC_20161025_Eclipse_m12412_Path~small.jpg",
+        "https://images-assets.nasa.gov/video/GSFC_20161025_Eclipse_m12412_Path/GSFC_20161025_Eclipse_m12412_Path~thumb.jpg"
+      ],
+      "media": "video",
+      "source": "nasa-video",
+      "mp4": [
+        "http://images-assets.nasa.gov/video/GSFC_20161025_Eclipse_m12412_Path/GSFC_20161025_Eclipse_m12412_Path~large.mp4",
+        "http://images-assets.nasa.gov/video/GSFC_20161025_Eclipse_m12412_Path/GSFC_20161025_Eclipse_m12412_Path~medium.mp4",
+        "http://images-assets.nasa.gov/video/GSFC_20161025_Eclipse_m12412_Path/GSFC_20161025_Eclipse_m12412_Path~mobile.mp4",
+        "http://images-assets.nasa.gov/video/GSFC_20161025_Eclipse_m12412_Path/GSFC_20161025_Eclipse_m12412_Path~small.mp4",
+        "http://images-assets.nasa.gov/video/GSFC_20161025_Eclipse_m12412_Path/GSFC_20161025_Eclipse_m12412_Path~preview.mp4",
+        "http://images-assets.nasa.gov/video/GSFC_20161025_Eclipse_m12412_Path/GSFC_20161025_Eclipse_m12412_Path~orig.mp4"
+      ],
+      "duration_s": 153.9,
+      "width": 1920,
+      "height": 1080
+    },
+    {
+      "index": 1,
+      "file": "bolumler/2026-12-30-2027-in-space-the-calendar-of-what-s-really-coming/adaylar/scene_002/aday_1.jpg",
+      "nasa_id": "GSFC_20171208_Archive_e001591",
+      "title": "Black Marble - Africa, Europe, and the Middle East",
+      "center": "GSFC",
+      "date": "2017-12-08",
+      "description": "NASA image acquired April 18 - October 23, 2012 This new image of Europe, Africa, and the Middle East at night is a composite assembled from data acquired by the Suomi NPP satellite in April and October 2012. The new data was mapped over existing Blue Marble imagery of Earth to provide a realistic v",
+      "links": [
+        "https://images-assets.nasa.gov/image/GSFC_20171208_Archive_e001591/GSFC_20171208_Archive_e001591~medium.jpg",
+        "https://images-assets.nasa.gov/image/GSFC_20171208_Archive_e001591/GSFC_20171208_Archive_e001591~small.jpg",
+        "https://images-assets.nasa.gov/image/GSFC_20171208_Archive_e001591/GSFC_20171208_Archive_e001591~thumb.jpg",
+        "https://images-assets.nasa.gov/image/GSFC_20171208_Archive_e001591/GSFC_20171208_Archive_e001591~large.jpg",
+        "https://images-assets.nasa.gov/image/GSFC_20171208_Archive_e001591/GSFC_20171208_Archive_e001591~orig.jpg"
+      ],
+      "media": "photo",
+      "source": "nasa"
+    },
+    {
+      "index": 2,
+      "file": "bolumler/2026-12-30-2027-in-space-the-calendar-of-what-s-really-coming/adaylar/scene_002/aday_2.jpg",
+      "nasa_id": "sts071-741-004",
+      "title": "Fisheye view of Atlantis from Mir space station",
+      "center": "JSC",
+      "date": "1995-06-29",
+      "description": "STS071-741-004 (27 June-7 July 1995) --- Docked already with Russia's Mir Space Station and backdropped against a half globe of Earth featuring the Crimean Peninsula, the space shuttle Atlantis is partially visible through a window on the Kvant 2 Module. A 70mm camera, carried into space by the STS-",
+      "links": [
+        "https://images-assets.nasa.gov/image/sts071-741-004/sts071-741-004~medium.jpg",
+        "https://images-assets.nasa.gov/image/sts071-741-004/sts071-741-004~small.jpg",
+        "https://images-assets.nasa.gov/image/sts071-741-004/sts071-741-004~thumb.jpg",
+        "https://images-assets.nasa.gov/image/sts071-741-004/sts071-741-004~large.jpg",
+        "https://images-assets.nasa.gov/image/sts071-741-004/sts071-741-004~orig.jpg"
+      ],
+      "media": "photo",
+      "source": "nasa"
+    }
+  ]
+}

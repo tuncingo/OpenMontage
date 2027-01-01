@@ -1,0 +1,61 @@
+{
+  "scene_id": 46,
+  "media": "video",
+  "scene_duration_s": 5.5,
+  "narration": "and for those minutes the Moon sits squarely in front of the Sun.",
+  "visual_brief": "Anchor: real 2024 totality with corona, a different shot from scene 43.",
+  "purpose": "explain",
+  "nasa_query": "totality corona 2024",
+  "candidates": [
+    {
+      "index": 0,
+      "file": "bolumler/2026-12-30-2027-in-space-the-calendar-of-what-s-really-coming/adaylar/scene_046/aday_0.jpg",
+      "nasa_id": "14520_TSEBroadcastTrailer_YT",
+      "title": "2024 Total Solar Eclipse: Through the Eyes of NASA Official Trailer",
+      "center": "HQ",
+      "date": "2024-02-09",
+      "description": "On April 8, 2024, a total solar eclipse will travel through Mexico, cross the United States from Texas to Maine, and exit North America along Canada’s Atlantic coast. A total solar eclipse occurs when the Moon passes between the Sun and Earth and briefly covers the full disk of the Sun. This reveals",
+      "links": [
+        "https://images-assets.nasa.gov/video/14520_TSEBroadcastTrailer_YT/14520_TSEBroadcastTrailer_YT~large.jpg",
+        "https://images-assets.nasa.gov/video/14520_TSEBroadcastTrailer_YT/14520_TSEBroadcastTrailer_YT~medium.jpg",
+        "https://images-assets.nasa.gov/video/14520_TSEBroadcastTrailer_YT/14520_TSEBroadcastTrailer_YT~small.jpg",
+        "https://images-assets.nasa.gov/video/14520_TSEBroadcastTrailer_YT/14520_TSEBroadcastTrailer_YT~thumb.jpg"
+      ],
+      "media": "video",
+      "source": "nasa-video",
+      "mp4": [
+        "http://images-assets.nasa.gov/video/14520_TSEBroadcastTrailer_YT/14520_TSEBroadcastTrailer_YT~large.mp4",
+        "http://images-assets.nasa.gov/video/14520_TSEBroadcastTrailer_YT/14520_TSEBroadcastTrailer_YT~medium.mp4",
+        "http://images-assets.nasa.gov/video/14520_TSEBroadcastTrailer_YT/14520_TSEBroadcastTrailer_YT~mobile.mp4",
+        "http://images-assets.nasa.gov/video/14520_TSEBroadcastTrailer_YT/14520_TSEBroadcastTrailer_YT~small.mp4",
+        "http://images-assets.nasa.gov/video/14520_TSEBroadcastTrailer_YT/14520_TSEBroadcastTrailer_YT~preview.mp4",
+        "http://images-assets.nasa.gov/video/14520_TSEBroadcastTrailer_YT/14520_TSEBroadcastTrailer_YT~orig.mp4",
+        "http://images-assets.nasa.gov/video/14520_TSEBroadcastTrailer_YT/14520_TSEBroadcastTrailer_YT~orig.mp4"
+      ],
+      "duration_s": 68.8,
+      "width": 1920,
+      "height": 1080
+    },
+    {
+      "index": 1,
+      "file": "bolumler/2026-12-30-2027-in-space-the-calendar-of-what-s-really-coming/adaylar/scene_046/aday_1.jpg",
+      "nasa_id": "Mazatlan-2024-20s",
+      "title": "2024 eclipse, Mazatlán: diamond ring fading into totality",
+      "center": "NASA",
+      "date": "",
+      "description": "",
+      "links": [],
+      "video_url": "https://images-assets.nasa.gov/video/TIME%20WARP%20TOTAL%20SOLAR%20ECLIPSE%20TIMELAPSE_HD/TIME%20WARP%20TOTAL%20SOLAR%20ECLIPSE%20TIMELAPSE_HD~large.mp4",
+      "media": "video",
+      "source": "hand-added",
+      "duration_s": 85.3,
+      "width": 1920,
+      "height": 1080,
+      "start_s": 20.0,
+      "credit_line": "NASA",
+      "page": "https://images.nasa.gov/",
+      "label": null,
+      "license": "public domain (NASA)"
+    }
+  ]
+}

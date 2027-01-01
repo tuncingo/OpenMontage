@@ -1,0 +1,42 @@
+{
+  "scene_id": 62,
+  "media": "video",
+  "scene_duration_s": 7.0,
+  "narration": "probably well under a mile across. The flyby is planned for August eleventh, US Eastern time.",
+  "visual_brief": "[SET: Trojan-cloud] Close view of the tiny moon beside its parent, then a big 11 AUG counts in as the probe passes.",
+  "purpose": "explain",
+  "nasa_query": "small asteroid moon",
+  "candidates": [
+    {
+      "index": 0,
+      "file": "bolumler/2026-12-30-2027-in-space-the-calendar-of-what-s-really-coming/adaylar/scene_062/aday_0.jpg",
+      "nasa_id": "PIA16151",
+      "title": "Phobos in Transit",
+      "center": "JPL",
+      "date": "2012-09-19",
+      "description": "Mars has two small, asteroid-sized moons named Phobos and Deimos. This frame from an animation shows the point of view of the rover, located near the equator of Mars, as these moons occasionally pass in front of, or transit, the disk of the sun.",
+      "links": [
+        "https://images-assets.nasa.gov/image/PIA16151/PIA16151~thumb.jpg",
+        "https://images-assets.nasa.gov/image/PIA16151/PIA16151~orig.jpg"
+      ],
+      "media": "photo",
+      "source": "nasa"
+    },
+    {
+      "index": 1,
+      "file": "bolumler/2026-12-30-2027-in-space-the-calendar-of-what-s-really-coming/adaylar/scene_062/aday_1.jpg",
+      "nasa_id": "PIA21712",
+      "title": "Sky Survey Detected This Small Asteroid",
+      "center": "JPL",
+      "date": "2017-06-30",
+      "description": "This frame from a sequence of four images taken during one night of observation by NASA's Catalina Sky Survey near Tucson, Arizona, shows the speck of light that moves relative to the background stars is a small asteroid that was, at the time, about as far away as the moon. This asteroid, named 2014",
+      "links": [
+        "https://images-assets.nasa.gov/image/PIA21712/PIA21712~small.jpg",
+        "https://images-assets.nasa.gov/image/PIA21712/PIA21712~thumb.jpg",
+        "https://images-assets.nasa.gov/image/PIA21712/PIA21712~orig.jpg"
+      ],
+      "media": "photo",
+      "source": "nasa"
+    }
+  ]
+}

@@ -1,0 +1,129 @@
+{
+  "scene_id": 74,
+  "media": "video",
+  "scene_duration_s": 7.0,
+  "narration": "One date will not move. On August second, along a narrow path from Spain to Somalia,",
+  "visual_brief": "[SET: Earth-shadow] Return to the opening globe: the shadow travels the narrow path once more.",
+  "purpose": "outro",
+  "nasa_query": "Earth eclipse shadow",
+  "candidates": [
+    {
+      "index": 0,
+      "file": "bolumler/2026-12-30-2027-in-space-the-calendar-of-what-s-really-coming/adaylar/scene_074/aday_0.jpg",
+      "nasa_id": "GSFC_20170614_Eclipse_m12534_Plane",
+      "title": "What determines when we have an eclipse?",
+      "center": "GSFC",
+      "date": "2017-06-14",
+      "description": "Why are eclipses rare? The moon's orbit is tilted. Sometimes the moon's shadow is too high above the Earth. Sometimes it is too low. Other times, it is just right.",
+      "links": [
+        "https://images-assets.nasa.gov/video/GSFC_20170614_Eclipse_m12534_Plane/GSFC_20170614_Eclipse_m12534_Plane~large.jpg",
+        "https://images-assets.nasa.gov/video/GSFC_20170614_Eclipse_m12534_Plane/GSFC_20170614_Eclipse_m12534_Plane~medium.jpg",
+        "https://images-assets.nasa.gov/video/GSFC_20170614_Eclipse_m12534_Plane/GSFC_20170614_Eclipse_m12534_Plane~small.jpg",
+        "https://images-assets.nasa.gov/video/GSFC_20170614_Eclipse_m12534_Plane/GSFC_20170614_Eclipse_m12534_Plane~thumb.jpg"
+      ],
+      "media": "video",
+      "source": "nasa-video",
+      "mp4": [
+        "http://images-assets.nasa.gov/video/GSFC_20170614_Eclipse_m12534_Plane/GSFC_20170614_Eclipse_m12534_Plane~large.mp4",
+        "http://images-assets.nasa.gov/video/GSFC_20170614_Eclipse_m12534_Plane/GSFC_20170614_Eclipse_m12534_Plane~medium.mp4",
+        "http://images-assets.nasa.gov/video/GSFC_20170614_Eclipse_m12534_Plane/GSFC_20170614_Eclipse_m12534_Plane~mobile.mp4",
+        "http://images-assets.nasa.gov/video/GSFC_20170614_Eclipse_m12534_Plane/GSFC_20170614_Eclipse_m12534_Plane~small.mp4",
+        "http://images-assets.nasa.gov/video/GSFC_20170614_Eclipse_m12534_Plane/GSFC_20170614_Eclipse_m12534_Plane~preview.mp4",
+        "http://images-assets.nasa.gov/video/GSFC_20170614_Eclipse_m12534_Plane/GSFC_20170614_Eclipse_m12534_Plane~orig.mp4"
+      ],
+      "duration_s": 47.4,
+      "width": 1920,
+      "height": 1080
+    },
+    {
+      "index": 1,
+      "file": "bolumler/2026-12-30-2027-in-space-the-calendar-of-what-s-really-coming/adaylar/scene_074/aday_1.jpg",
+      "nasa_id": "GSFC_20160414_Moon_m12117_Eclipse",
+      "title": "Visualizing the 2017 All-American Eclipse",
+      "center": "GSFC",
+      "date": "2016-04-14",
+      "description": "On August 21, 2017, the Earth will cross the shadow of the Moon, creating a total solar eclipse. Eclipses happen about every six months, but this one is special. For the first time in almost 40 years, the path of the Moon's shadow passes through the continental United States. The video features seve",
+      "links": [
+        "https://images-assets.nasa.gov/video/GSFC_20160414_Moon_m12117_Eclipse/GSFC_20160414_Moon_m12117_Eclipse~large.jpg",
+        "https://images-assets.nasa.gov/video/GSFC_20160414_Moon_m12117_Eclipse/GSFC_20160414_Moon_m12117_Eclipse~medium.jpg",
+        "https://images-assets.nasa.gov/video/GSFC_20160414_Moon_m12117_Eclipse/GSFC_20160414_Moon_m12117_Eclipse~small.jpg",
+        "https://images-assets.nasa.gov/video/GSFC_20160414_Moon_m12117_Eclipse/GSFC_20160414_Moon_m12117_Eclipse~thumb.jpg"
+      ],
+      "media": "video",
+      "source": "nasa-video",
+      "mp4": [
+        "http://images-assets.nasa.gov/video/GSFC_20160414_Moon_m12117_Eclipse/GSFC_20160414_Moon_m12117_Eclipse~large.mp4",
+        "http://images-assets.nasa.gov/video/GSFC_20160414_Moon_m12117_Eclipse/GSFC_20160414_Moon_m12117_Eclipse~medium.mp4",
+        "http://images-assets.nasa.gov/video/GSFC_20160414_Moon_m12117_Eclipse/GSFC_20160414_Moon_m12117_Eclipse~mobile.mp4",
+        "http://images-assets.nasa.gov/video/GSFC_20160414_Moon_m12117_Eclipse/GSFC_20160414_Moon_m12117_Eclipse~small.mp4",
+        "http://images-assets.nasa.gov/video/GSFC_20160414_Moon_m12117_Eclipse/GSFC_20160414_Moon_m12117_Eclipse~preview.mp4",
+        "http://images-assets.nasa.gov/video/GSFC_20160414_Moon_m12117_Eclipse/GSFC_20160414_Moon_m12117_Eclipse~orig.mp4"
+      ],
+      "duration_s": 79.0,
+      "width": 1920,
+      "height": 1080
+    },
+    {
+      "index": 2,
+      "file": "bolumler/2026-12-30-2027-in-space-the-calendar-of-what-s-really-coming/adaylar/scene_074/aday_2.jpg",
+      "nasa_id": "GSFC_20140408_LRO_M11516_Lunar",
+      "title": "Understanding Lunar Eclipses",
+      "center": "GSFC",
+      "date": "2014-04-08",
+      "description": "What can cause the full Moon to quickly darken, then glow red? A lunar eclipse: a striking display of orbital mechanics that occurs when the Moon passes through the Earth's shadow. To learn more, watch the video below.",
+      "links": [
+        "https://images-assets.nasa.gov/video/GSFC_20140408_LRO_M11516_Lunar/GSFC_20140408_LRO_M11516_Lunar~large.jpg",
+        "https://images-assets.nasa.gov/video/GSFC_20140408_LRO_M11516_Lunar/GSFC_20140408_LRO_M11516_Lunar~medium.jpg",
+        "https://images-assets.nasa.gov/video/GSFC_20140408_LRO_M11516_Lunar/GSFC_20140408_LRO_M11516_Lunar~small.jpg",
+        "https://images-assets.nasa.gov/video/GSFC_20140408_LRO_M11516_Lunar/GSFC_20140408_LRO_M11516_Lunar~thumb.jpg"
+      ],
+      "media": "video",
+      "source": "nasa-video",
+      "mp4": [
+        "http://images-assets.nasa.gov/video/GSFC_20140408_LRO_M11516_Lunar/GSFC_20140408_LRO_M11516_Lunar~medium.mp4",
+        "http://images-assets.nasa.gov/video/GSFC_20140408_LRO_M11516_Lunar/GSFC_20140408_LRO_M11516_Lunar~mobile.mp4",
+        "http://images-assets.nasa.gov/video/GSFC_20140408_LRO_M11516_Lunar/GSFC_20140408_LRO_M11516_Lunar~small.mp4",
+        "http://images-assets.nasa.gov/video/GSFC_20140408_LRO_M11516_Lunar/GSFC_20140408_LRO_M11516_Lunar~preview.mp4"
+      ],
+      "duration_s": 118.0,
+      "width": 1280,
+      "height": 720
+    },
+    {
+      "index": 3,
+      "file": "bolumler/2026-12-30-2027-in-space-the-calendar-of-what-s-really-coming/adaylar/scene_074/aday_3.jpg",
+      "nasa_id": "AFRC2018-0020-09",
+      "title": "Image shows Trona Pinnacles near California’s NASA Armstrong Flight Research Center during Jan. 31 Super Blue Blood Moon. Trona Pinnacles is an unusual geological feature of the state’s Desert National Conservation.",
+      "center": "AFRC",
+      "date": "2017-01-31",
+      "description": "NASA Armstrong Flight Research Center photographer Lauren Hughes takes photos of the Super Blue Blood Moon eclipse from California’s Trona Pinnacles Desert National Conservation for the Jan. 31 of the total lunar eclipse that provided a rare opportunity to capture a supermoon, a blue moon and a luna",
+      "links": [
+        "https://images-assets.nasa.gov/image/AFRC2018-0020-09/AFRC2018-0020-09~medium.jpg",
+        "https://images-assets.nasa.gov/image/AFRC2018-0020-09/AFRC2018-0020-09~small.jpg",
+        "https://images-assets.nasa.gov/image/AFRC2018-0020-09/AFRC2018-0020-09~thumb.jpg",
+        "https://images-assets.nasa.gov/image/AFRC2018-0020-09/AFRC2018-0020-09~large.jpg",
+        "https://images-assets.nasa.gov/image/AFRC2018-0020-09/AFRC2018-0020-09~orig.jpg"
+      ],
+      "media": "photo",
+      "source": "nasa"
+    },
+    {
+      "index": 4,
+      "file": "bolumler/2026-12-30-2027-in-space-the-calendar-of-what-s-really-coming/adaylar/scene_074/aday_4.jpg",
+      "nasa_id": "AFRC2018-0020-08",
+      "title": "Image shows Trona Pinnacles near California’s NASA Armstrong Flight Research Center during Jan. 31 Super Blue Blood Moon. Trona Pinnacles is an unusual geological feature of the state’s Desert National Conservation.",
+      "center": "AFRC",
+      "date": "2017-01-31",
+      "description": "NASA Armstrong Flight Research Center photographer Lauren Hughes takes photos of the Super Blue Blood Moon eclipse from California’s Trona Pinnacles Desert National Conservation for the Jan. 31 of the total lunar eclipse that provided a rare opportunity to capture a supermoon, a blue moon and a luna",
+      "links": [
+        "https://images-assets.nasa.gov/image/AFRC2018-0020-08/AFRC2018-0020-08~medium.jpg",
+        "https://images-assets.nasa.gov/image/AFRC2018-0020-08/AFRC2018-0020-08~small.jpg",
+        "https://images-assets.nasa.gov/image/AFRC2018-0020-08/AFRC2018-0020-08~thumb.jpg",
+        "https://images-assets.nasa.gov/image/AFRC2018-0020-08/AFRC2018-0020-08~large.jpg",
+        "https://images-assets.nasa.gov/image/AFRC2018-0020-08/AFRC2018-0020-08~orig.jpg"
+      ],
+      "media": "photo",
+      "source": "nasa"
+    }
+  ]
+}

@@ -1,0 +1,377 @@
+[
+ {
+  "scenes": [
+   9
+  ],
+  "video_url": "https://media.esa.int/legacy/delivery/public/videos/2026/08/020/orig-2608_020_AR_EN.mp4",
+  "start_s": 0,
+  "title": "A double eclipse for Proba-3 (12 Aug 2026)",
+  "credit_line": "ESA/Proba-3/ASPIICS, CC BY-SA 3.0 IGO (https://creativecommons.org/licenses/by-sa/3.0/igo/)",
+  "page": "https://www.esa.int/ESA_Multimedia/Videos/2026/08/A_double_eclipse_for_Proba-3",
+  "license": "koşullu: CC BY-SA 3.0 IGO (credit + licence link + share-alike)",
+  "description": "",
+  "nasa_id": "ESA-2608_020"
+ },
+ {
+  "scenes": [
+   10
+  ],
+  "video_url": "https://images-assets.nasa.gov/video/KSC%20ART%20II%20Cause%20Way%20Launch%20low%20angle/KSC%20ART%20II%20Cause%20Way%20Launch%20low%20angle~large.mp4",
+  "start_s": 40,
+  "title": "Artemis II launch, causeway slow motion (starts at liftoff)",
+  "credit_line": "NASA",
+  "page": "https://images.nasa.gov/details/KSC%20ART%20II%20Cause%20Way%20Launch%20low%20angle",
+  "license": "public domain (NASA)",
+  "description": "",
+  "nasa_id": "KSC-ART-II-Causeway-low-40s"
+ },
+ {
+  "scenes": [
+   11
+  ],
+  "video_url": "https://assets.science.nasa.gov/content/dam/science/cds/svs/a010000/a012000/a012021/Hubble_Jupiter_maps_compared_H264_1920x1080.mp4",
+  "start_s": 0,
+  "title": "Hubble Jupiter maps (full frame, bright)",
+  "credit_line": "NASA's Goddard Space Flight Center",
+  "page": "https://science.nasa.gov/svs/hubble-maps-jupiter-in-4k-ultra-hd/",
+  "license": "public domain (NASA)",
+  "description": ""
+ },
+ {
+  "scenes": [
+   11
+  ],
+  "video_url": "https://assets.science.nasa.gov/content/dam/science/cds/svs/a010000/a012000/a012021/Jupiter01-H264_1920x1080.mp4",
+  "start_s": 0,
+  "title": "Hubble spinning Jupiter globe",
+  "credit_line": "NASA's Goddard Space Flight Center",
+  "page": "https://science.nasa.gov/svs/hubble-maps-jupiter-in-4k-ultra-hd/",
+  "license": "public domain (NASA)",
+  "description": ""
+ },
+ {
+  "scenes": [
+   12
+  ],
+  "video_url": "https://assets.science.nasa.gov/content/dam/science/cds/svs/a020000/a020400/a020416/Space_Beauty_Shot_2_16_9_1080.mp4",
+  "start_s": 14,
+  "title": "Roman 2026 Beauty Pass 2",
+  "credit_line": "NASA's Goddard Space Flight Center",
+  "page": "https://science.nasa.gov/svs/roman-space-telescope-2026-beauty-passes/",
+  "license": "public domain (NASA)",
+  "description": ""
+ },
+ {
+  "scenes": [
+   16
+  ],
+  "video_url": "https://assets.science.nasa.gov/content/dam/science/cds/svs/a010000/a014900/a014971/Roman2025_360Spin_1080.mp4",
+  "start_s": 2,
+  "title": "Roman 360 spin",
+  "credit_line": "NASA's Scientific Visualization Studio",
+  "page": "https://science.nasa.gov/svs/2026-roman-space-telescope-360-animation/",
+  "license": "public domain (NASA)",
+  "description": ""
+ },
+ {
+  "scenes": [
+   16
+  ],
+  "video_url": "https://assets.science.nasa.gov/content/dam/science/cds/svs/a020000/a020400/a020416/Space_Beauty_Shot_2_16_9_1080.mp4",
+  "start_s": 26,
+  "title": "Roman 2026 Beauty Pass 2 (later part)",
+  "credit_line": "NASA's Goddard Space Flight Center",
+  "page": "https://science.nasa.gov/svs/roman-space-telescope-2026-beauty-passes/",
+  "license": "public domain (NASA)",
+  "description": "",
+  "nasa_id": "Space_Beauty_Shot_2_late"
+ },
+ {
+  "scenes": [
+   15
+  ],
+  "video_url": "https://assets.science.nasa.gov/content/dam/science/missions/rst/science/first-images/galactic-center/GAL%20CEN%20Short%20HORIZ%201080%2010.mp4",
+  "start_s": 26,
+  "title": "Roman first image tour: galactic center",
+  "credit_line": "NASA, STScI, Caltech/IPAC; Producer: Scott Wiessinger (NASA Goddard)",
+  "page": "https://www.nasa.gov/news-release/nasa-releases-first-images-from-nancy-grace-roman-space-telescope/",
+  "license": "public domain (NASA)",
+  "description": "",
+  "nasa_id": "Roman-tour-gc"
+ },
+ {
+  "scenes": [
+   18
+  ],
+  "video_url": "https://science.nasa.gov/wp-content/uploads/2024/03/hubble-jupiter-jan2024-stsci-01hppsva1p4cahhx3waqc29wa6.mp4",
+  "start_s": 12,
+  "title": "Hubble January 2024 Jupiter rotation",
+  "credit_line": "NASA, ESA, Amy Simon (NASA-GSFC)",
+  "page": "https://science.nasa.gov/video-detail/hubble-jupiter-jan2024-stsci-01hppsva1p4cahhx3waqc29wa6/",
+  "license": "public domain (NASA)",
+  "description": ""
+ },
+ {
+  "scenes": [
+   19
+  ],
+  "video_url": "https://assets.science.nasa.gov/content/dam/science/missions/hubble/releases/2025/04/STScI-01JQ6NVC0ADF4DHTSFB9YVRZ7R.mp4",
+  "start_s": 0,
+  "title": "Hubble Mars rotation",
+  "credit_line": "NASA, ESA, STScI, Joseph DePasquale (STScI), Leah Hustak (STScI); Acknowledgement: Amy Simon (GSFC)",
+  "page": "https://science.nasa.gov/asset/hubble/mars-rotation/",
+  "license": "public domain (NASA)",
+  "description": ""
+ },
+ {
+  "scenes": [
+   25
+  ],
+  "video_url": "https://assets.science.nasa.gov/content/dam/science/missions/webb/science/2025/05/STScI-01JSZ3G2CEMVS4WBP0HQ8D07TJ.mp4",
+  "start_s": 36,
+  "title": "Exploring the Cosmic Cliffs in 3D",
+  "credit_line": "NASA, ESA, CSA, STScI, Caltech/IPAC (AstroViz, NASA's Universe of Learning)",
+  "page": "https://science.nasa.gov/asset/webb/exploring-the-cosmic-cliffs-in-3d/",
+  "license": "public domain (NASA)",
+  "description": ""
+ },
+ {
+  "scenes": [
+   30
+  ],
+  "video_url": "https://assets.science.nasa.gov/content/dam/science/psd/solar/2023/09/m/MESSENGER_falsecolor_Mercury_globe_spin_big.mov",
+  "start_s": 0,
+  "title": "MESSENGER false-color Mercury spin (840x840, square)",
+  "credit_line": "NASA/Johns Hopkins University Applied Physics Laboratory/Carnegie Institution of Washington",
+  "page": "https://science.nasa.gov/resource/mercury-false-color-rotation-movie/",
+  "license": "public domain (NASA)",
+  "description": ""
+ },
+ {
+  "scenes": [
+   36
+  ],
+  "video_url": "https://images-assets.nasa.gov/video/GSFC_20160509_Mercury_m12235_Transit2016/GSFC_20160509_Mercury_m12235_Transit2016~large.mp4",
+  "start_s": 16,
+  "title": "2016 Mercury transit, SDO visible light",
+  "credit_line": "NASA's Goddard Space Flight Center/SDO",
+  "page": "https://images.nasa.gov/details/GSFC_20160509_Mercury_m12235_Transit2016",
+  "license": "public domain (NASA)",
+  "description": "",
+  "nasa_id": "Mercury-transit-2016-16s"
+ },
+ {
+  "scenes": [
+   49
+  ],
+  "video_url": "https://images-assets.nasa.gov/video/GSFC_20160509_Mercury_m12235_Transit2016/GSFC_20160509_Mercury_m12235_Transit2016~large.mp4",
+  "start_s": 33,
+  "title": "SDO full Sun, 2016 (Mercury transit sequence)",
+  "credit_line": "NASA's Goddard Space Flight Center/SDO",
+  "page": "https://images.nasa.gov/details/GSFC_20160509_Mercury_m12235_Transit2016",
+  "license": "public domain (NASA)",
+  "description": "",
+  "nasa_id": "Mercury-transit-2016-33s"
+ },
+ {
+  "scenes": [
+   38
+  ],
+  "video_url": "https://images-assets.nasa.gov/video/jsc2022m000172_Earth_in_4K_Expedition_65_Edition/jsc2022m000172_Earth_in_4K_Expedition_65_Edition~large.mp4",
+  "start_s": 448,
+  "title": "Earth from Space in 4K, Expedition 65 (turquoise coast)",
+  "credit_line": "NASA/JSC",
+  "page": "https://images.nasa.gov/details/jsc2022m000172_Earth_in_4K_Expedition_65_Edition",
+  "license": "public domain (NASA)",
+  "description": "",
+  "nasa_id": "ISS-Exp65-4K-448s"
+ },
+ {
+  "scenes": [
+   48
+  ],
+  "video_url": "https://images-assets.nasa.gov/video/jsc2022m000172_Earth_in_4K_Expedition_65_Edition/jsc2022m000172_Earth_in_4K_Expedition_65_Edition~large.mp4",
+  "start_s": 1348,
+  "title": "Earth from Space in 4K, Expedition 65 (clouds over ocean)",
+  "credit_line": "NASA/JSC",
+  "page": "https://images.nasa.gov/details/jsc2022m000172_Earth_in_4K_Expedition_65_Edition",
+  "license": "public domain (NASA)",
+  "description": "",
+  "nasa_id": "ISS-Exp65-4K-1348s"
+ },
+ {
+  "scenes": [
+   42
+  ],
+  "video_url": "https://assets.science.nasa.gov/content/dam/science/cds/svs/a000000/a005300/a005319/moon_turntable_1080p30.mp4",
+  "start_s": 0,
+  "title": "Moon Essentials: Turntable (LRO)",
+  "credit_line": "NASA's Scientific Visualization Studio (Ernie Wright)",
+  "page": "https://science.nasa.gov/svs/moon-essentials-turntable/",
+  "license": "public domain (NASA)",
+  "description": ""
+ },
+ {
+  "scenes": [
+   43
+  ],
+  "video_url": "https://images-assets.nasa.gov/video/TIME%20WARP%20TOTAL%20SOLAR%20ECLIPSE%20TIMELAPSE_HD/TIME%20WARP%20TOTAL%20SOLAR%20ECLIPSE%20TIMELAPSE_HD~large.mp4",
+  "start_s": 38,
+  "title": "2024 eclipse totality, Mazatlán (corona)",
+  "credit_line": "NASA",
+  "page": "https://images.nasa.gov/",
+  "license": "public domain (NASA)",
+  "description": "",
+  "nasa_id": "Mazatlan-2024-38s"
+ },
+ {
+  "scenes": [
+   46
+  ],
+  "video_url": "https://images-assets.nasa.gov/video/TIME%20WARP%20TOTAL%20SOLAR%20ECLIPSE%20TIMELAPSE_HD/TIME%20WARP%20TOTAL%20SOLAR%20ECLIPSE%20TIMELAPSE_HD~large.mp4",
+  "start_s": 20,
+  "title": "2024 eclipse, Mazatlán: diamond ring fading into totality",
+  "credit_line": "NASA",
+  "page": "https://images.nasa.gov/",
+  "license": "public domain (NASA)",
+  "description": "",
+  "nasa_id": "Mazatlan-2024-20s"
+ },
+ {
+  "scenes": [
+   75
+  ],
+  "video_url": "https://images-assets.nasa.gov/video/TIME%20WARP%20TOTAL%20SOLAR%20ECLIPSE%20TIMELAPSE_HD/TIME%20WARP%20TOTAL%20SOLAR%20ECLIPSE%20TIMELAPSE_HD~large.mp4",
+  "start_s": 64,
+  "title": "2024 eclipse, Mazatlán: corona to returning light",
+  "credit_line": "NASA",
+  "page": "https://images.nasa.gov/",
+  "license": "public domain (NASA)",
+  "description": "",
+  "nasa_id": "Mazatlan-2024-64s"
+ },
+ {
+  "scenes": [
+   50
+  ],
+  "video_url": "https://assets.science.nasa.gov/content/dam/science/cds/svs/a030000/a030900/a030957/orion_vis-1920x1080.mp4",
+  "start_s": 12,
+  "title": "Flight through the Orion Nebula, visible light",
+  "credit_line": "NASA, ESA, F. Summers, G. Bacon, Z. Levay, J. DePasquale, L. Hustak, L. Frattare, M. Robberto (STScI), R. Hurt (Caltech/IPAC)",
+  "page": "https://science.nasa.gov/svs/flight-through-the-orion-nebula-in-visible-and-infrared-light/",
+  "license": "public domain (NASA)",
+  "description": ""
+ },
+ {
+  "scenes": [
+   58
+  ],
+  "video_url": "https://assets.science.nasa.gov/content/dam/science/cds/svs/a030000/a030100/a030179/iss029_aurora_20110917_2304p.mp4",
+  "start_s": 12,
+  "title": "ISS timelapse: Aurora Australis",
+  "credit_line": "NASA/JSC Earth Science and Remote Sensing Unit",
+  "page": "https://science.nasa.gov/svs/iss-timelapse-aurora-australis/",
+  "license": "public domain (NASA)",
+  "description": ""
+ },
+ {
+  "scenes": [
+   59
+  ],
+  "video_url": "https://assets.science.nasa.gov/content/dam/science/cds/svs/a020000/a020300/a020301/Lucy_black_BG_TT_1080_h264.mp4",
+  "start_s": 0,
+  "title": "Lucy spacecraft turntable",
+  "credit_line": "NASA's Goddard Space Flight Center Conceptual Image Lab (J. North, M. Lentz)",
+  "page": "https://science.nasa.gov/svs/lucy-mission-animations/",
+  "license": "public domain (NASA)",
+  "description": ""
+ },
+ {
+  "scenes": [
+   61
+  ],
+  "video_url": "https://assets.science.nasa.gov/content/dam/science/cds/svs/a020000/a020300/a020301/ASTEROIDS_Eurybates.mov",
+  "start_s": 0,
+  "title": "Eurybates turntable (artist concept)",
+  "credit_line": "NASA's Goddard Space Flight Center Conceptual Image Lab (J. North, M. Lentz)",
+  "page": "https://science.nasa.gov/svs/lucy-mission-animations/",
+  "license": "public domain (NASA)",
+  "description": ""
+ },
+ {
+  "scenes": [
+   64
+  ],
+  "video_url": "https://assets.science.nasa.gov/content/dam/science/cds/svs/a020000/a020300/a020301/Lucy_Flyby_main_1080_H264.mp4",
+  "start_s": 6,
+  "title": "Lucy flyby of its final target (artist concept)",
+  "credit_line": "NASA's Goddard Space Flight Center Conceptual Image Lab (J. North, M. Lentz)",
+  "page": "https://science.nasa.gov/svs/lucy-mission-animations/",
+  "license": "public domain (NASA)",
+  "description": ""
+ },
+ {
+  "scenes": [
+   67
+  ],
+  "video_url": "https://assets.science.nasa.gov/content/dam/science/cds/svs/a030000/a030300/a030338/rotating_mars_1080p.mp4",
+  "start_s": 40,
+  "title": "Rotating Mars",
+  "credit_line": "NASA/JPL-Caltech",
+  "page": "https://science.nasa.gov/svs/rotating-mars/",
+  "license": "public domain (NASA)",
+  "description": ""
+ },
+ {
+  "scenes": [
+   56
+  ],
+  "url": "https://assets.science.nasa.gov/content/dam/science/cds/svs/a000000/a004800/a004857/bennu_spin_light_03_print-5337_print.jpg",
+  "title": "Bennu global view (OSIRIS-REx)",
+  "credit_line": "NASA/Goddard/University of Arizona",
+  "page": "https://science.nasa.gov/svs/osiris-rex-detailed-global-views-of-asteroid-bennu/"
+ },
+ {
+  "scenes": [
+   56
+  ],
+  "url": "https://assets.science.nasa.gov/content/dam/science/cds/svs/a000000/a004800/a004857/bennu_spin_light_03_print-5450_print.jpg",
+  "title": "Bennu global view 2 (OSIRIS-REx)",
+  "credit_line": "NASA/Goddard/University of Arizona",
+  "page": "https://science.nasa.gov/svs/osiris-rex-detailed-global-views-of-asteroid-bennu/"
+ },
+ {
+  "scenes": [
+   73
+  ],
+  "video_url": "https://assets.science.nasa.gov/content/dam/science/missions/hubble/releases/2015/04/STScI-01EVSKCAH1X78111AQBDZGAAXP.mp4/jcr:content/renditions/STScI-01EVSKC8DX5P4AX0BWAMQHA4AC.mp4",
+  "start_s": 18,
+  "nasa_id": "Westerlund2-flight-1080",
+  "title": "Flight to star cluster Westerlund 2 (1080p)",
+  "credit_line": "NASA, ESA, STScI",
+  "page": "https://science.nasa.gov/asset/hubble/flight-to-star-cluster-westerlund-2/",
+  "license": "public domain (NASA)"
+ },
+ {
+  "scenes": [
+   66
+  ],
+  "video_url": "https://assets.science.nasa.gov/content/dam/science/cds/svs/a010000/a014500/a014596/14596_Dinkinesh_Detailed_View_1080.mp4",
+  "start_s": 15.5,
+  "nasa_id": "SVS-14596-Dinkinesh",
+  "title": "Lucy sees asteroid Dinkinesh (real L'LORRI images)",
+  "credit_line": "NASA/Goddard/SwRI/Johns Hopkins APL",
+  "page": "https://science.nasa.gov/svs/lucy-sees-asteroid-dinkinesh-in-detail/",
+  "license": "public domain (NASA)"
+ },
+ {
+  "scenes": [
+   57
+  ],
+  "url": "https://images-assets.nasa.gov/image/iss063e058409/iss063e058409~orig.jpg",
+  "nasa_id": "iss063e058409",
+  "title": "Milky Way above Earth horizon, from the space station",
+  "credit_line": "NASA/JSC",
+  "page": "https://images.nasa.gov/details/iss063e058409"
+ }
+]

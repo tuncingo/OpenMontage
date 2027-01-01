@@ -1,0 +1,84 @@
+{
+ "selections": [
+  {
+   "scene_id": 24,
+   "chosen": 1,
+   "focus_x": 0.6,
+   "start_s": 0,
+   "fit_score": 8,
+   "reason": "Yatay, gerçek Ay doğuşu (ABD, 2019); önceki seçimde ön planda insanlar vardı.",
+   "issues": []
+  },
+  {
+   "scene_id": 30,
+   "chosen": 2,
+   "focus_x": 0.5,
+   "start_s": 0,
+   "fit_score": 8,
+   "reason": "Dönen Merkür (MESSENGER yanlış renk); hareketli ve renkli.",
+   "issues": [
+    "Kaynak 840x840 kare: ortada, siyah zemin üzerinde gösterilmeli"
+   ]
+  },
+  {
+   "scene_id": 41,
+   "chosen": 3,
+   "focus_x": 0.3,
+   "start_s": 0,
+   "fit_score": 8,
+   "reason": "Sahne 6 ile aynı olmayan yatay rollout karesi (VAB ile).",
+   "issues": []
+  },
+  {
+   "scene_id": 49,
+   "chosen": 5,
+   "focus_x": 0.5,
+   "start_s": 33,
+   "fit_score": 8,
+   "reason": "Tam Güneş; önceki klipte gömülü yazılar vardı.",
+   "issues": []
+  },
+  {
+   "scene_id": 57,
+   "chosen": 4,
+   "focus_x": 0.5,
+   "start_s": 0,
+   "fit_score": 8,
+   "reason": "Dünya ufku üzerinde Samanyolu, parlak ve keskin.",
+   "issues": []
+  },
+  {
+   "scene_id": 66,
+   "chosen": 3,
+   "focus_x": 0.5,
+   "start_s": 15.5,
+   "fit_score": 7,
+   "reason": "Lucy'nin gerçek Dinkinesh görüntüleri, 1080p, yazısız bölüm.",
+   "issues": [
+    "Kadrajın çoğu siyah: yakınlaştırılmalı"
+   ]
+  },
+  {
+   "scene_id": 73,
+   "chosen": 4,
+   "focus_x": 0.5,
+   "start_s": 18,
+   "fit_score": 9,
+   "reason": "Yıldız kümesine uçuş, 1080p, renkli ve hareketli.",
+   "issues": []
+  },
+  {
+   "scene_id": 36,
+   "chosen": 5,
+   "focus_x": 0.55,
+   "start_s": 18.5,
+   "fit_score": 8,
+   "reason": "SDO görüntüsünde Merkür'ün Güneş önünden geçişi parlak turuncu Güneş üzerinde net görünüyor; geçiş temasına birebir uyuyor.",
+   "issues": [
+    "Editörün önerdiği başlangıç 16 s kullanıldı (hand-added, tam kontrol edilmiş).",
+    "Aynı Merkür geçişi kaynağı (GSFC 2016) başka adaylarda da var; bu sahnede yalnızca bu segment seçildi.",
+    "Lisans: NASA kamu malı (GSFC/SDO)."
+   ]
+  }
+ ]
+}

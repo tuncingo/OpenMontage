@@ -1,0 +1,50 @@
+{
+  "scene_id": 67,
+  "media": "video",
+  "scene_duration_s": 4.5,
+  "narration": "And while Lucy is out there, Mars is expecting company.",
+  "visual_brief": "Colourful rotating Mars filling the frame.",
+  "purpose": "transition",
+  "nasa_query": "Mars globe rotating",
+  "candidates": [
+    {
+      "index": 0,
+      "file": "bolumler/2026-12-30-2027-in-space-the-calendar-of-what-s-really-coming/adaylar/scene_067/aday_0.jpg",
+      "nasa_id": "KSC-20220820-PH-RNB01_0036",
+      "title": "JPSS-2 Spacecraft Uncrating and Lift to Vertical",
+      "center": "KSC",
+      "date": "2022-08-20",
+      "description": "NASA and the National Oceanic and Atmospheric Administration's Joint Polar Satellite System-2 (JPSS-2) satellite is rotated to a vertical position after it was removed from its shipping container inside the airlock of the Astrotech processing facility on Aug. 20, 2022, at Vandenberg Space Force Base",
+      "links": [
+        "https://images-assets.nasa.gov/image/KSC-20220820-PH-RNB01_0036/KSC-20220820-PH-RNB01_0036~medium.jpg",
+        "https://images-assets.nasa.gov/image/KSC-20220820-PH-RNB01_0036/KSC-20220820-PH-RNB01_0036~small.jpg",
+        "https://images-assets.nasa.gov/image/KSC-20220820-PH-RNB01_0036/KSC-20220820-PH-RNB01_0036~thumb.jpg",
+        "https://images-assets.nasa.gov/image/KSC-20220820-PH-RNB01_0036/KSC-20220820-PH-RNB01_0036~large.jpg",
+        "https://images-assets.nasa.gov/image/KSC-20220820-PH-RNB01_0036/KSC-20220820-PH-RNB01_0036~orig.jpg"
+      ],
+      "media": "photo",
+      "source": "nasa"
+    },
+    {
+      "index": 1,
+      "file": "bolumler/2026-12-30-2027-in-space-the-calendar-of-what-s-really-coming/adaylar/scene_067/aday_1.jpg",
+      "nasa_id": "rotating_mars_1080p.mp4",
+      "title": "Rotating Mars",
+      "center": "NASA",
+      "date": "",
+      "description": "",
+      "links": [],
+      "video_url": "https://assets.science.nasa.gov/content/dam/science/cds/svs/a030000/a030300/a030338/rotating_mars_1080p.mp4",
+      "media": "video",
+      "source": "hand-added",
+      "duration_s": 120.0,
+      "width": 1920,
+      "height": 1080,
+      "start_s": 40.0,
+      "credit_line": "NASA/JPL-Caltech",
+      "page": "https://science.nasa.gov/svs/rotating-mars/",
+      "label": null,
+      "license": "public domain (NASA)"
+    }
+  ]
+}

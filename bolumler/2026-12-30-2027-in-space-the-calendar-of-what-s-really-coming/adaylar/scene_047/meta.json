@@ -1,0 +1,29 @@
+{
+  "scene_id": 47,
+  "media": "photo",
+  "scene_duration_s": 10.5,
+  "narration": "From the United States, you would have to travel to see that. At home, NASA names just northern Maine, and only for a partial eclipse.",
+  "visual_brief": "Our bright full-screen map diagram: arrow from the US across the Atlantic to the path (0-5 s), then zoom to northern Maine with a small partial-Sun icon.",
+  "purpose": "explain",
+  "nasa_query": "Blue Marble 2007 West",
+  "candidates": [
+    {
+      "index": 0,
+      "file": "bolumler/2026-12-30-2027-in-space-the-calendar-of-what-s-really-coming/adaylar/scene_047/aday_0.jpg",
+      "nasa_id": "GSFC_20171208_Archive_e002131",
+      "title": "NASA Blue Marble 2007 West",
+      "center": "GSFC",
+      "date": "2017-12-08",
+      "description": "<b>RELEASE DATE: OCTOBER 9, 2007</b> <b>Credit: NASA/Goddard Space Flight Center/Reto Stöckli</b> A day’s clouds. The shape and texture of the land. The living ocean. City lights as a beacon of human presence across the globe. This amazingly beautiful view of Earth from space is a fusion of science ",
+      "links": [
+        "https://images-assets.nasa.gov/image/GSFC_20171208_Archive_e002131/GSFC_20171208_Archive_e002131~medium.jpg",
+        "https://images-assets.nasa.gov/image/GSFC_20171208_Archive_e002131/GSFC_20171208_Archive_e002131~small.jpg",
+        "https://images-assets.nasa.gov/image/GSFC_20171208_Archive_e002131/GSFC_20171208_Archive_e002131~thumb.jpg",
+        "https://images-assets.nasa.gov/image/GSFC_20171208_Archive_e002131/GSFC_20171208_Archive_e002131~large.jpg",
+        "https://images-assets.nasa.gov/image/GSFC_20171208_Archive_e002131/GSFC_20171208_Archive_e002131~orig.jpg"
+      ],
+      "media": "photo",
+      "source": "nasa"
+    }
+  ]
+}

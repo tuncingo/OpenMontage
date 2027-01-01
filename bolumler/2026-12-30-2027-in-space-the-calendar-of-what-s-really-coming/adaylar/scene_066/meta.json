@@ -1,0 +1,109 @@
+{
+  "scene_id": 66,
+  "media": "video",
+  "scene_duration_s": 7.5,
+  "narration": "You will not see any of this from your backyard. The view has to come from Lucy.",
+  "visual_brief": "Real Lucy camera sequence of asteroid Dinkinesh and its moon (textless parts only), as an example of Lucy's own view.",
+  "purpose": "evidence",
+  "nasa_query": "Lucy Dinkinesh",
+  "candidates": [
+    {
+      "index": 0,
+      "file": "bolumler/2026-12-30-2027-in-space-the-calendar-of-what-s-really-coming/adaylar/scene_066/aday_0.jpg",
+      "nasa_id": "Science and Supplies Delivered to the Space Station on This Week @NASA – November 17, 2023",
+      "title": "Science and Supplies Delivered to the Space Station on This Week @NASA – November 17, 2023",
+      "center": "HQ",
+      "date": "2023-11-17",
+      "description": "Science and supplies delivered to the space station, another early discovery by our Lucy mission, and celebrating the one-year anniversary of Artemis I … a few of the stories to tell you about – This Week at NASA!",
+      "links": [
+        "https://images-assets.nasa.gov/video/Science and Supplies Delivered to the Space Station on This Week @NASA – November 17, 2023/Science and Supplies Delivered to the Space Station on This Week @NASA – November 17, 2023~large.jpg",
+        "https://images-assets.nasa.gov/video/Science and Supplies Delivered to the Space Station on This Week @NASA – November 17, 2023/Science and Supplies Delivered to the Space Station on This Week @NASA – November 17, 2023~medium.jpg",
+        "https://images-assets.nasa.gov/video/Science and Supplies Delivered to the Space Station on This Week @NASA – November 17, 2023/Science and Supplies Delivered to the Space Station on This Week @NASA – November 17, 2023~small.jpg",
+        "https://images-assets.nasa.gov/video/Science and Supplies Delivered to the Space Station on This Week @NASA – November 17, 2023/Science and Supplies Delivered to the Space Station on This Week @NASA – November 17, 2023~thumb.jpg"
+      ],
+      "media": "video",
+      "source": "nasa-video",
+      "mp4": [
+        "http://images-assets.nasa.gov/video/Science and Supplies Delivered to the Space Station on This Week @NASA – November 17, 2023/Science and Supplies Delivered to the Space Station on This Week @NASA – November 17, 2023~large.mp4",
+        "http://images-assets.nasa.gov/video/Science and Supplies Delivered to the Space Station on This Week @NASA – November 17, 2023/Science and Supplies Delivered to the Space Station on This Week @NASA – November 17, 2023~medium.mp4",
+        "http://images-assets.nasa.gov/video/Science and Supplies Delivered to the Space Station on This Week @NASA – November 17, 2023/Science and Supplies Delivered to the Space Station on This Week @NASA – November 17, 2023~mobile.mp4",
+        "http://images-assets.nasa.gov/video/Science and Supplies Delivered to the Space Station on This Week @NASA – November 17, 2023/Science and Supplies Delivered to the Space Station on This Week @NASA – November 17, 2023~small.mp4",
+        "http://images-assets.nasa.gov/video/Science and Supplies Delivered to the Space Station on This Week @NASA – November 17, 2023/Science and Supplies Delivered to the Space Station on This Week @NASA – November 17, 2023~preview.mp4",
+        "http://images-assets.nasa.gov/video/Science and Supplies Delivered to the Space Station on This Week @NASA – November 17, 2023/Science and Supplies Delivered to the Space Station on This Week @NASA – November 17, 2023~orig.mp4"
+      ],
+      "duration_s": 139.2,
+      "width": 1920,
+      "height": 1080
+    },
+    {
+      "index": 1,
+      "file": "bolumler/2026-12-30-2027-in-space-the-calendar-of-what-s-really-coming/adaylar/scene_066/aday_1.jpg",
+      "nasa_id": "Stepping Out for a Spacewalk at the Space Station on This Week @NASA – November 3, 2023",
+      "title": "Stepping Out for a Spacewalk at the Space Station on This Week @NASA – November 3, 2023",
+      "center": "HQ",
+      "date": "2023-11-03",
+      "description": "Stepping out for a spacewalk at the space station, the first asteroid flyby for our Lucy spacecraft, and signing up for safe and peaceful space exploration … a few of the stories to tell you about – This Week at NASA!",
+      "links": [
+        "https://images-assets.nasa.gov/video/Stepping Out for a Spacewalk at the Space Station on This Week @NASA – November 3, 2023/Stepping Out for a Spacewalk at the Space Station on This Week @NASA – November 3, 2023~large.jpg",
+        "https://images-assets.nasa.gov/video/Stepping Out for a Spacewalk at the Space Station on This Week @NASA – November 3, 2023/Stepping Out for a Spacewalk at the Space Station on This Week @NASA – November 3, 2023~medium.jpg",
+        "https://images-assets.nasa.gov/video/Stepping Out for a Spacewalk at the Space Station on This Week @NASA – November 3, 2023/Stepping Out for a Spacewalk at the Space Station on This Week @NASA – November 3, 2023~small.jpg",
+        "https://images-assets.nasa.gov/video/Stepping Out for a Spacewalk at the Space Station on This Week @NASA – November 3, 2023/Stepping Out for a Spacewalk at the Space Station on This Week @NASA – November 3, 2023~thumb.jpg"
+      ],
+      "media": "video",
+      "source": "nasa-video",
+      "mp4": [
+        "http://images-assets.nasa.gov/video/Stepping Out for a Spacewalk at the Space Station on This Week @NASA – November 3, 2023/Stepping Out for a Spacewalk at the Space Station on This Week @NASA – November 3, 2023~large.mp4",
+        "http://images-assets.nasa.gov/video/Stepping Out for a Spacewalk at the Space Station on This Week @NASA – November 3, 2023/Stepping Out for a Spacewalk at the Space Station on This Week @NASA – November 3, 2023~medium.mp4",
+        "http://images-assets.nasa.gov/video/Stepping Out for a Spacewalk at the Space Station on This Week @NASA – November 3, 2023/Stepping Out for a Spacewalk at the Space Station on This Week @NASA – November 3, 2023~mobile.mp4",
+        "http://images-assets.nasa.gov/video/Stepping Out for a Spacewalk at the Space Station on This Week @NASA – November 3, 2023/Stepping Out for a Spacewalk at the Space Station on This Week @NASA – November 3, 2023~small.mp4",
+        "http://images-assets.nasa.gov/video/Stepping Out for a Spacewalk at the Space Station on This Week @NASA – November 3, 2023/Stepping Out for a Spacewalk at the Space Station on This Week @NASA – November 3, 2023~preview.mp4",
+        "http://images-assets.nasa.gov/video/Stepping Out for a Spacewalk at the Space Station on This Week @NASA – November 3, 2023/Stepping Out for a Spacewalk at the Space Station on This Week @NASA – November 3, 2023~orig.mp4"
+      ],
+      "duration_s": 131.0,
+      "width": 1920,
+      "height": 1080
+    },
+    {
+      "index": 2,
+      "file": "bolumler/2026-12-30-2027-in-space-the-calendar-of-what-s-really-coming/adaylar/scene_066/aday_2.jpg",
+      "nasa_id": "Lucy-Dinkinesh-Encounter.mp4",
+      "title": "Lucy encounter with Dinkinesh (real L'LORRI images)",
+      "center": "NASA",
+      "date": "",
+      "description": "",
+      "links": [],
+      "video_url": "https://assets.science.nasa.gov/content/dam/science/cds/svs/a010000/a014500/a014596/Lucy-Dinkinesh-Encounter.mp4",
+      "media": "video",
+      "source": "hand-added",
+      "duration_s": 27.2,
+      "width": 1600,
+      "height": 700,
+      "start_s": 6.0,
+      "credit_line": "NASA/Goddard/SwRI/Johns Hopkins APL",
+      "page": "https://science.nasa.gov/svs/lucy-sees-asteroid-dinkinesh-in-detail/",
+      "label": null,
+      "license": "public domain (NASA)"
+    },
+    {
+      "index": 3,
+      "file": "bolumler/2026-12-30-2027-in-space-the-calendar-of-what-s-really-coming/adaylar/scene_066/aday_3.jpg",
+      "nasa_id": "SVS-14596-Dinkinesh",
+      "title": "Lucy sees asteroid Dinkinesh (real L'LORRI images)",
+      "center": "NASA",
+      "date": "",
+      "description": "",
+      "links": [],
+      "video_url": "https://assets.science.nasa.gov/content/dam/science/cds/svs/a010000/a014500/a014596/14596_Dinkinesh_Detailed_View_1080.mp4",
+      "media": "video",
+      "source": "hand-added",
+      "duration_s": 54.1,
+      "width": 1920,
+      "height": 1080,
+      "start_s": 15.5,
+      "credit_line": "NASA/Goddard/SwRI/Johns Hopkins APL",
+      "page": "https://science.nasa.gov/svs/lucy-sees-asteroid-dinkinesh-in-detail/",
+      "label": null,
+      "license": "public domain (NASA)"
+    }
+  ]
+}

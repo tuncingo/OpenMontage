@@ -1,0 +1,131 @@
+{
+  "scene_id": 3,
+  "media": "video",
+  "scene_duration_s": 5.0,
+  "narration": "But nowhere in the United States will that eclipse be total.",
+  "visual_brief": "[SET: Earth-shadow] The sunlit globe rotates to the United States; the totality band stays beyond the horizon.",
+  "purpose": "hook",
+  "nasa_query": "Earth North America",
+  "candidates": [
+    {
+      "index": 0,
+      "file": "bolumler/2026-12-30-2027-in-space-the-calendar-of-what-s-really-coming/adaylar/scene_003/aday_0.jpg",
+      "nasa_id": "GSFC_20170822_Total_m12690_Eclipse",
+      "title": "An EPIC View of the 2017 Total Solar Eclipse",
+      "center": "GSFC",
+      "date": "2017-08-22",
+      "description": "NASA's Earth Polychromatic Imaging Camera (EPIC) tracked the path of the total solar eclipse across North America on Aug. 21, 2017. On board NOAA's Deep Space Climate Observatory (DSCOVR), EPIC collected these natural color images. Scientists set the instrument to gather images more frequently than ",
+      "links": [
+        "https://images-assets.nasa.gov/video/GSFC_20170822_Total_m12690_Eclipse/GSFC_20170822_Total_m12690_Eclipse~large.jpg",
+        "https://images-assets.nasa.gov/video/GSFC_20170822_Total_m12690_Eclipse/GSFC_20170822_Total_m12690_Eclipse~medium.jpg",
+        "https://images-assets.nasa.gov/video/GSFC_20170822_Total_m12690_Eclipse/GSFC_20170822_Total_m12690_Eclipse~small.jpg",
+        "https://images-assets.nasa.gov/video/GSFC_20170822_Total_m12690_Eclipse/GSFC_20170822_Total_m12690_Eclipse~thumb.jpg"
+      ],
+      "media": "video",
+      "source": "nasa-video",
+      "mp4": [
+        "http://images-assets.nasa.gov/video/GSFC_20170822_Total_m12690_Eclipse/GSFC_20170822_Total_m12690_Eclipse~large.mp4",
+        "http://images-assets.nasa.gov/video/GSFC_20170822_Total_m12690_Eclipse/GSFC_20170822_Total_m12690_Eclipse~medium.mp4",
+        "http://images-assets.nasa.gov/video/GSFC_20170822_Total_m12690_Eclipse/GSFC_20170822_Total_m12690_Eclipse~mobile.mp4",
+        "http://images-assets.nasa.gov/video/GSFC_20170822_Total_m12690_Eclipse/GSFC_20170822_Total_m12690_Eclipse~small.mp4",
+        "http://images-assets.nasa.gov/video/GSFC_20170822_Total_m12690_Eclipse/GSFC_20170822_Total_m12690_Eclipse~preview.mp4",
+        "http://images-assets.nasa.gov/video/GSFC_20170822_Total_m12690_Eclipse/GSFC_20170822_Total_m12690_Eclipse~orig.mp4"
+      ],
+      "duration_s": 28.0,
+      "width": 1920,
+      "height": 1080
+    },
+    {
+      "index": 1,
+      "file": "bolumler/2026-12-30-2027-in-space-the-calendar-of-what-s-really-coming/adaylar/scene_003/aday_1.jpg",
+      "nasa_id": "NASA, Smithsonian Briefing on TEMPO Air Quality Satellite Instrument",
+      "title": "NASA, Smithsonian Briefing on TEMPO Air Quality Satellite Instrument",
+      "center": "HQ",
+      "date": "2023-03-20",
+      "description": "NASA and The Smithsonian Astrophysical Observatory discuss the first space-based instrument to observe major air pollutants across North America every hour during the daytime. NASA’s TEMPO (Tropospheric Emissions: Monitoring of Pollution) instrument will improve life on Earth by revolutionizing the ",
+      "links": [
+        "https://images-assets.nasa.gov/video/NASA, Smithsonian Briefing on TEMPO Air Quality Satellite Instrument/NASA, Smithsonian Briefing on TEMPO Air Quality Satellite Instrument~large.jpg",
+        "https://images-assets.nasa.gov/video/NASA, Smithsonian Briefing on TEMPO Air Quality Satellite Instrument/NASA, Smithsonian Briefing on TEMPO Air Quality Satellite Instrument~medium.jpg",
+        "https://images-assets.nasa.gov/video/NASA, Smithsonian Briefing on TEMPO Air Quality Satellite Instrument/NASA, Smithsonian Briefing on TEMPO Air Quality Satellite Instrument~small.jpg",
+        "https://images-assets.nasa.gov/video/NASA, Smithsonian Briefing on TEMPO Air Quality Satellite Instrument/NASA, Smithsonian Briefing on TEMPO Air Quality Satellite Instrument~thumb.jpg"
+      ],
+      "media": "video",
+      "source": "nasa-video",
+      "mp4": [
+        "http://images-assets.nasa.gov/video/NASA, Smithsonian Briefing on TEMPO Air Quality Satellite Instrument/NASA, Smithsonian Briefing on TEMPO Air Quality Satellite Instrument~large.mp4",
+        "http://images-assets.nasa.gov/video/NASA, Smithsonian Briefing on TEMPO Air Quality Satellite Instrument/NASA, Smithsonian Briefing on TEMPO Air Quality Satellite Instrument~medium.mp4",
+        "http://images-assets.nasa.gov/video/NASA, Smithsonian Briefing on TEMPO Air Quality Satellite Instrument/NASA, Smithsonian Briefing on TEMPO Air Quality Satellite Instrument~mobile.mp4",
+        "http://images-assets.nasa.gov/video/NASA, Smithsonian Briefing on TEMPO Air Quality Satellite Instrument/NASA, Smithsonian Briefing on TEMPO Air Quality Satellite Instrument~small.mp4",
+        "http://images-assets.nasa.gov/video/NASA, Smithsonian Briefing on TEMPO Air Quality Satellite Instrument/NASA, Smithsonian Briefing on TEMPO Air Quality Satellite Instrument~preview.mp4",
+        "http://images-assets.nasa.gov/video/NASA, Smithsonian Briefing on TEMPO Air Quality Satellite Instrument/NASA, Smithsonian Briefing on TEMPO Air Quality Satellite Instrument~orig.mp4"
+      ],
+      "duration_s": 3218.0,
+      "width": 1280,
+      "height": 720
+    },
+    {
+      "index": 2,
+      "file": "bolumler/2026-12-30-2027-in-space-the-calendar-of-what-s-really-coming/adaylar/scene_003/aday_2.jpg",
+      "nasa_id": "AFRC-2021-13589_ER2DCOTTS_Trailer",
+      "title": "NASA’s DCOTSS Mission Trailer",
+      "center": "AFRC",
+      "date": "2021-07-27",
+      "description": "As part of NASA’s Earth Science Division, the Dynamics and Chemistry of the Summer Stratosphere, or DCOTSS, project will be flying out of Salina, Kansas during the summers of 2021 and 2022. The project will directly study the convective impacts of thunderstorms over North America.",
+      "links": [
+        "https://images-assets.nasa.gov/video/AFRC-2021-13589_ER2DCOTTS_Trailer/AFRC-2021-13589_ER2DCOTTS_Trailer~large.jpg",
+        "https://images-assets.nasa.gov/video/AFRC-2021-13589_ER2DCOTTS_Trailer/AFRC-2021-13589_ER2DCOTTS_Trailer~medium.jpg",
+        "https://images-assets.nasa.gov/video/AFRC-2021-13589_ER2DCOTTS_Trailer/AFRC-2021-13589_ER2DCOTTS_Trailer~small.jpg",
+        "https://images-assets.nasa.gov/video/AFRC-2021-13589_ER2DCOTTS_Trailer/AFRC-2021-13589_ER2DCOTTS_Trailer~thumb.jpg"
+      ],
+      "media": "video",
+      "source": "nasa-video",
+      "mp4": [
+        "http://images-assets.nasa.gov/video/AFRC-2021-13589_ER2DCOTTS_Trailer/AFRC-2021-13589_ER2DCOTTS_Trailer~large.mp4",
+        "http://images-assets.nasa.gov/video/AFRC-2021-13589_ER2DCOTTS_Trailer/AFRC-2021-13589_ER2DCOTTS_Trailer~medium.mp4",
+        "http://images-assets.nasa.gov/video/AFRC-2021-13589_ER2DCOTTS_Trailer/AFRC-2021-13589_ER2DCOTTS_Trailer~mobile.mp4",
+        "http://images-assets.nasa.gov/video/AFRC-2021-13589_ER2DCOTTS_Trailer/AFRC-2021-13589_ER2DCOTTS_Trailer~small.mp4",
+        "http://images-assets.nasa.gov/video/AFRC-2021-13589_ER2DCOTTS_Trailer/AFRC-2021-13589_ER2DCOTTS_Trailer~preview.mp4",
+        "http://images-assets.nasa.gov/video/AFRC-2021-13589_ER2DCOTTS_Trailer/AFRC-2021-13589_ER2DCOTTS_Trailer~orig.mp4"
+      ],
+      "duration_s": 100.3,
+      "width": 3840,
+      "height": 2160
+    },
+    {
+      "index": 3,
+      "file": "bolumler/2026-12-30-2027-in-space-the-calendar-of-what-s-really-coming/adaylar/scene_003/aday_3.jpg",
+      "nasa_id": "iss070e062746",
+      "title": "iss070e062746",
+      "center": "JSC",
+      "date": "2024-01-10",
+      "description": "iss070e062746 (Jan. 10, 2024) --- The city lights of North America appear under Earth's airglow and a starry night sky in this photograph from the International Space Station as it orbited 262 miles above North Dakota.",
+      "links": [
+        "https://images-assets.nasa.gov/image/iss070e062746/iss070e062746~medium.jpg",
+        "https://images-assets.nasa.gov/image/iss070e062746/iss070e062746~small.jpg",
+        "https://images-assets.nasa.gov/image/iss070e062746/iss070e062746~thumb.jpg",
+        "https://images-assets.nasa.gov/image/iss070e062746/iss070e062746~large.jpg",
+        "https://images-assets.nasa.gov/image/iss070e062746/iss070e062746~orig.jpg"
+      ],
+      "media": "photo",
+      "source": "nasa"
+    },
+    {
+      "index": 4,
+      "file": "bolumler/2026-12-30-2027-in-space-the-calendar-of-what-s-really-coming/adaylar/scene_003/aday_4.jpg",
+      "nasa_id": "as08-16-2596",
+      "title": "View of earth visible from Apollo 8 spacecraft during lunar orbital mission",
+      "center": "JSC",
+      "date": "1968-12-22",
+      "description": "AS08-16-2596 (21-27 Dec. 1968) --- View of Earth as photographed by the Apollo 8 astronauts during their lunar orbit mission. North is about five percent to the right of vertical. The sunset terminator crosses North and South America. Clouds cover most of the United States. Only the desert southwest",
+      "links": [
+        "https://images-assets.nasa.gov/image/as08-16-2596/as08-16-2596~medium.jpg",
+        "https://images-assets.nasa.gov/image/as08-16-2596/as08-16-2596~small.jpg",
+        "https://images-assets.nasa.gov/image/as08-16-2596/as08-16-2596~thumb.jpg",
+        "https://images-assets.nasa.gov/image/as08-16-2596/as08-16-2596~large.jpg",
+        "https://images-assets.nasa.gov/image/as08-16-2596/as08-16-2596~orig.jpg"
+      ],
+      "media": "photo",
+      "source": "nasa"
+    }
+  ]
+}

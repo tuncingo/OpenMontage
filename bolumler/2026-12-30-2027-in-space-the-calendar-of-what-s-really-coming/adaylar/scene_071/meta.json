@@ -1,0 +1,121 @@
+{
+  "scene_id": 71,
+  "media": "video",
+  "scene_duration_s": 7.5,
+  "narration": "are planned for September seventh and ninth. The machines are flying, but each still has to arrive.",
+  "visual_brief": "[SET: Mars-Phobos-probe] Big 7 SEP, then 9 SEP, each beside one probe; the orbit lines stay dashed to the end.",
+  "purpose": "explain",
+  "nasa_query": "Mars orbit insertion",
+  "candidates": [
+    {
+      "index": 0,
+      "file": "bolumler/2026-12-30-2027-in-space-the-calendar-of-what-s-really-coming/adaylar/scene_071/aday_0.jpg",
+      "nasa_id": "ksc_080805_mro_smrekar2",
+      "title": "KSC-05-S-00251",
+      "center": "KSC",
+      "date": "2005-08-18",
+      "description": "Our next question comes from Pawan from Sharjah. If the spacecraft fails to slow down to some malfunctioning, what are the backup plans of the scientists for this problem, or, if the spacecraft can not be captured into orbit around Mars? Well, orbit insertion around Mars is probably the most critica",
+      "links": [
+        "https://images-assets.nasa.gov/video/ksc_080805_mro_smrekar2/ksc_080805_mro_smrekar2~small.jpg",
+        "https://images-assets.nasa.gov/video/ksc_080805_mro_smrekar2/ksc_080805_mro_smrekar2~thumb.jpg"
+      ],
+      "media": "video",
+      "source": "nasa-video",
+      "mp4": [
+        "http://images-assets.nasa.gov/video/ksc_080805_mro_smrekar2/ksc_080805_mro_smrekar2~mobile.mp4",
+        "http://images-assets.nasa.gov/video/ksc_080805_mro_smrekar2/ksc_080805_mro_smrekar2~preview.mp4",
+        "http://images-assets.nasa.gov/video/ksc_080805_mro_smrekar2/ksc_080805_mro_smrekar2~orig.mp4"
+      ],
+      "duration_s": 81.5,
+      "width": 320,
+      "height": 212
+    },
+    {
+      "index": 1,
+      "file": "bolumler/2026-12-30-2027-in-space-the-calendar-of-what-s-really-coming/adaylar/scene_071/aday_1.jpg",
+      "nasa_id": "ksc_080805_mro_smrekar8",
+      "title": "KSC-05-S-00257",
+      "center": "KSC",
+      "date": "2005-08-18",
+      "description": "Pawan also has another question. Could you explain more about the experimental navigation camera and how it is different from the other cameras that the MRO is carrying? Sure. Well, the optical navigation camera, its goal is to be able to send future spacecraft, we're not actually using it for our s",
+      "links": [
+        "https://images-assets.nasa.gov/video/ksc_080805_mro_smrekar8/ksc_080805_mro_smrekar8~small.jpg",
+        "https://images-assets.nasa.gov/video/ksc_080805_mro_smrekar8/ksc_080805_mro_smrekar8~thumb.jpg"
+      ],
+      "media": "video",
+      "source": "nasa-video",
+      "mp4": [
+        "http://images-assets.nasa.gov/video/ksc_080805_mro_smrekar8/ksc_080805_mro_smrekar8~mobile.mp4",
+        "http://images-assets.nasa.gov/video/ksc_080805_mro_smrekar8/ksc_080805_mro_smrekar8~preview.mp4",
+        "http://images-assets.nasa.gov/video/ksc_080805_mro_smrekar8/ksc_080805_mro_smrekar8~orig.mp4"
+      ],
+      "duration_s": 103.6,
+      "width": 320,
+      "height": 212
+    },
+    {
+      "index": 2,
+      "file": "bolumler/2026-12-30-2027-in-space-the-calendar-of-what-s-really-coming/adaylar/scene_071/aday_2.jpg",
+      "nasa_id": "KSC-20200130-VP--MMS01-0002-Veg03_3242473",
+      "title": "NASA ready to send more plants and a new way to handle seeds to the International Space Station",
+      "center": "KSC",
+      "date": "2020-01-31",
+      "description": "Sending people to the Moon and Mars requires understanding how to provide nutrition for astronauts who may be away from Earth for extended periods of time. One solution is growing food in space, which can be challenging. To learn more, scientists will send three types of leafy greens and a new way t",
+      "links": [
+        "https://images-assets.nasa.gov/video/KSC-20200130-VP--MMS01-0002-Veg03_3242473/KSC-20200130-VP--MMS01-0002-Veg03_3242473~large.jpg",
+        "https://images-assets.nasa.gov/video/KSC-20200130-VP--MMS01-0002-Veg03_3242473/KSC-20200130-VP--MMS01-0002-Veg03_3242473~medium.jpg",
+        "https://images-assets.nasa.gov/video/KSC-20200130-VP--MMS01-0002-Veg03_3242473/KSC-20200130-VP--MMS01-0002-Veg03_3242473~small.jpg",
+        "https://images-assets.nasa.gov/video/KSC-20200130-VP--MMS01-0002-Veg03_3242473/KSC-20200130-VP--MMS01-0002-Veg03_3242473~thumb.jpg"
+      ],
+      "media": "video",
+      "source": "nasa-video",
+      "mp4": [
+        "http://images-assets.nasa.gov/video/KSC-20200130-VP--MMS01-0002-Veg03_3242473/KSC-20200130-VP--MMS01-0002-Veg03_3242473~large.mp4",
+        "http://images-assets.nasa.gov/video/KSC-20200130-VP--MMS01-0002-Veg03_3242473/KSC-20200130-VP--MMS01-0002-Veg03_3242473~medium.mp4",
+        "http://images-assets.nasa.gov/video/KSC-20200130-VP--MMS01-0002-Veg03_3242473/KSC-20200130-VP--MMS01-0002-Veg03_3242473~mobile.mp4",
+        "http://images-assets.nasa.gov/video/KSC-20200130-VP--MMS01-0002-Veg03_3242473/KSC-20200130-VP--MMS01-0002-Veg03_3242473~small.mp4",
+        "http://images-assets.nasa.gov/video/KSC-20200130-VP--MMS01-0002-Veg03_3242473/KSC-20200130-VP--MMS01-0002-Veg03_3242473~preview.mp4",
+        "http://images-assets.nasa.gov/video/KSC-20200130-VP--MMS01-0002-Veg03_3242473/KSC-20200130-VP--MMS01-0002-Veg03_3242473~orig.mp4"
+      ],
+      "duration_s": 161.6,
+      "width": 1280,
+      "height": 720
+    },
+    {
+      "index": 3,
+      "file": "bolumler/2026-12-30-2027-in-space-the-calendar-of-what-s-really-coming/adaylar/scene_071/aday_3.jpg",
+      "nasa_id": "PIA07242",
+      "title": "Orbit Insertion by Mars Reconnaissance Orbiter Artist Concept",
+      "center": "JPL",
+      "date": "2005-06-03",
+      "description": "This is an artist concept of NASA Mars Reconnaissance Orbiter during the critical process of Mars orbit insertion.",
+      "links": [
+        "https://images-assets.nasa.gov/image/PIA07242/PIA07242~medium.jpg",
+        "https://images-assets.nasa.gov/image/PIA07242/PIA07242~small.jpg",
+        "https://images-assets.nasa.gov/image/PIA07242/PIA07242~thumb.jpg",
+        "https://images-assets.nasa.gov/image/PIA07242/PIA07242~large.jpg",
+        "https://images-assets.nasa.gov/image/PIA07242/PIA07242~orig.jpg"
+      ],
+      "media": "photo",
+      "source": "nasa"
+    },
+    {
+      "index": 4,
+      "file": "bolumler/2026-12-30-2027-in-space-the-calendar-of-what-s-really-coming/adaylar/scene_071/aday_4.jpg",
+      "nasa_id": "PIA04246",
+      "title": "Artist Concept of Mars Odyssey Aerobraking",
+      "center": "JPL",
+      "date": "2002-12-21",
+      "description": "Artist concept of Mars Odyssey orbit insertion. http://photojournal.jpl.nasa.gov/catalog/PIA04246",
+      "links": [
+        "https://images-assets.nasa.gov/image/PIA04246/PIA04246~medium.jpg",
+        "https://images-assets.nasa.gov/image/PIA04246/PIA04246~small.jpg",
+        "https://images-assets.nasa.gov/image/PIA04246/PIA04246~thumb.jpg",
+        "https://images-assets.nasa.gov/image/PIA04246/PIA04246~large.jpg",
+        "https://images-assets.nasa.gov/image/PIA04246/PIA04246~orig.jpg"
+      ],
+      "media": "photo",
+      "source": "nasa"
+    }
+  ]
+}

@@ -265,3 +265,10 @@ Kapaklar: (a) dev "2027" + "6:22 DARKNESS", parlak korona; (b) "2027: WHICH SLIP
 
 ## 3D pilot (`teslim/3d-deneme`)
 Bennu yüzey geçişi: Three.js 3 örnek kare (0, 4, 8 sn) + 1 Blender karşılaştırması. Süre (`kanal/ogrenilenler.md` F notu): Three.js ~1,5 sn/kare (1080p, 2 çekirdek; 8 sn'lik 30 fps klip ≈ 6 dk, hesap), Blender Cycles ~53 sn/kare. Kareler parlak ve etiketli; kayalar yakında düşük poligonlu görünüyor.
+
+## Görsel plan denetimi (E)
+
+Eksik yok; plan onaylanabilir.
+
+Uyarılar:
+- ⚠️ HAREKET: hareketli 410 sn / sabit 86 sn (%83 hareketli; kendi 3B 261 sn)

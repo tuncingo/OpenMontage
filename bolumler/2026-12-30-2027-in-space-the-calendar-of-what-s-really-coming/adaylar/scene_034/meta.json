@@ -1,0 +1,81 @@
+{
+  "scene_id": 34,
+  "media": "photo",
+  "scene_duration_s": 10.0,
+  "narration": "Then came a sunshield scare. Data suggested the shield had separated. Later analysis says it is still attached, and the spacecraft is safe.",
+  "visual_brief": "Our evidence card on a bright Mercury picture: line 1 'Data suggested: shield separated', struck through at 5 s, line 2 'Later analysis: still attached, spacecraft safe'. ESA, updated 18 Dec 2026.",
+  "purpose": "evidence",
+  "nasa_query": "Mercury enhanced color",
+  "candidates": [
+    {
+      "index": 0,
+      "file": "bolumler/2026-12-30-2027-in-space-the-calendar-of-what-s-really-coming/adaylar/scene_034/aday_0.jpg",
+      "nasa_id": "PIA12371",
+      "title": "Mercury in True and Enhanced Color",
+      "center": "JPL",
+      "date": "2009-11-17",
+      "description": "Mercury in True and Enhanced Color",
+      "links": [
+        "https://images-assets.nasa.gov/image/PIA12371/PIA12371~small.jpg",
+        "https://images-assets.nasa.gov/image/PIA12371/PIA12371~thumb.jpg",
+        "https://images-assets.nasa.gov/image/PIA12371/PIA12371~orig.jpg"
+      ],
+      "media": "photo",
+      "source": "nasa"
+    },
+    {
+      "index": 1,
+      "file": "bolumler/2026-12-30-2027-in-space-the-calendar-of-what-s-really-coming/adaylar/scene_034/aday_1.jpg",
+      "nasa_id": "PIA17386",
+      "title": "Enhanced Color Mercury Map",
+      "center": "JPL",
+      "date": "2013-07-18",
+      "description": "Enhanced Color Mercury Map",
+      "links": [
+        "https://images-assets.nasa.gov/image/PIA17386/PIA17386~medium.jpg",
+        "https://images-assets.nasa.gov/image/PIA17386/PIA17386~small.jpg",
+        "https://images-assets.nasa.gov/image/PIA17386/PIA17386~thumb.jpg",
+        "https://images-assets.nasa.gov/image/PIA17386/PIA17386~large.jpg",
+        "https://images-assets.nasa.gov/image/PIA17386/PIA17386~orig.jpg"
+      ],
+      "media": "photo",
+      "source": "nasa"
+    },
+    {
+      "index": 2,
+      "file": "bolumler/2026-12-30-2027-in-space-the-calendar-of-what-s-really-coming/adaylar/scene_034/aday_2.jpg",
+      "nasa_id": "GSFC_20171208_Archive_e001425",
+      "title": "Enhanced Color Mercury Map",
+      "center": "GSFC",
+      "date": "2017-12-08",
+      "description": "This colorful view of Mercury was produced by using images from the color base map imaging campaign during MESSENGER's primary mission. These colors are not what Mercury would look like to the human eye, but rather the colors enhance the chemical, mineralogical, and physical differences between the ",
+      "links": [
+        "https://images-assets.nasa.gov/image/GSFC_20171208_Archive_e001425/GSFC_20171208_Archive_e001425~medium.jpg",
+        "https://images-assets.nasa.gov/image/GSFC_20171208_Archive_e001425/GSFC_20171208_Archive_e001425~small.jpg",
+        "https://images-assets.nasa.gov/image/GSFC_20171208_Archive_e001425/GSFC_20171208_Archive_e001425~thumb.jpg",
+        "https://images-assets.nasa.gov/image/GSFC_20171208_Archive_e001425/GSFC_20171208_Archive_e001425~large.jpg",
+        "https://images-assets.nasa.gov/image/GSFC_20171208_Archive_e001425/GSFC_20171208_Archive_e001425~orig.jpg"
+      ],
+      "media": "photo",
+      "source": "nasa"
+    },
+    {
+      "index": 3,
+      "file": "bolumler/2026-12-30-2027-in-space-the-calendar-of-what-s-really-coming/adaylar/scene_034/aday_3.jpg",
+      "nasa_id": "PIA18147",
+      "title": "MESSENGER Near Hokusai Crater Artist Concept",
+      "center": "JPL",
+      "date": "2008-10-29",
+      "description": "An artist rendering of the MESSENGER spacecraft is shown passing near the crater Hokusai and its extensive system of rays. Both the monochrome and enhanced color views of Mercury were obtained during MESSENGER second Mercury flyby.",
+      "links": [
+        "https://images-assets.nasa.gov/image/PIA18147/PIA18147~medium.jpg",
+        "https://images-assets.nasa.gov/image/PIA18147/PIA18147~small.jpg",
+        "https://images-assets.nasa.gov/image/PIA18147/PIA18147~thumb.jpg",
+        "https://images-assets.nasa.gov/image/PIA18147/PIA18147~large.jpg",
+        "https://images-assets.nasa.gov/image/PIA18147/PIA18147~orig.jpg"
+      ],
+      "media": "photo",
+      "source": "nasa"
+    }
+  ]
+}

@@ -1,0 +1,110 @@
+{
+  "scene_id": 31,
+  "media": "video",
+  "scene_duration_s": 4.5,
+  "narration": "BepiColombo, a mission from Europe and Japan, is already there.",
+  "visual_brief": "ESA animation of BepiColombo's journey, the arrival-at-Mercury part.",
+  "purpose": "evidence",
+  "nasa_query": "BepiColombo Mercury",
+  "candidates": [
+    {
+      "index": 0,
+      "file": "bolumler/2026-12-30-2027-in-space-the-calendar-of-what-s-really-coming/adaylar/scene_031/aday_0.jpg",
+      "nasa_id": "JPL-20200929-SENT6f-0001-Sentinel 6 Animation Reel UHD YT",
+      "title": "Sentinel-6 Michael Freilich Spacecraft Animations",
+      "center": "JPL",
+      "date": "2020-09-30",
+      "description": "Animations for media and public use. These animations show the Sentinel-6 Michael Freilich satellite orbiting Earth and measuring global sea surface height with an accuracy down to a few centimeters for more than 90% of the world’s oceans. By measuring sea surface height, scientists worldwide are ab",
+      "links": [
+        "https://images-assets.nasa.gov/video/JPL-20200929-SENT6f-0001-Sentinel 6 Animation Reel UHD YT/JPL-20200929-SENT6f-0001-Sentinel 6 Animation Reel UHD YT~large.jpg",
+        "https://images-assets.nasa.gov/video/JPL-20200929-SENT6f-0001-Sentinel 6 Animation Reel UHD YT/JPL-20200929-SENT6f-0001-Sentinel 6 Animation Reel UHD YT~medium.jpg",
+        "https://images-assets.nasa.gov/video/JPL-20200929-SENT6f-0001-Sentinel 6 Animation Reel UHD YT/JPL-20200929-SENT6f-0001-Sentinel 6 Animation Reel UHD YT~small.jpg",
+        "https://images-assets.nasa.gov/video/JPL-20200929-SENT6f-0001-Sentinel 6 Animation Reel UHD YT/JPL-20200929-SENT6f-0001-Sentinel 6 Animation Reel UHD YT~thumb.jpg"
+      ],
+      "media": "video",
+      "source": "nasa-video",
+      "mp4": [
+        "http://images-assets.nasa.gov/video/JPL-20200929-SENT6f-0001-Sentinel 6 Animation Reel UHD YT/JPL-20200929-SENT6f-0001-Sentinel 6 Animation Reel UHD YT~large.mp4",
+        "http://images-assets.nasa.gov/video/JPL-20200929-SENT6f-0001-Sentinel 6 Animation Reel UHD YT/JPL-20200929-SENT6f-0001-Sentinel 6 Animation Reel UHD YT~medium.mp4",
+        "http://images-assets.nasa.gov/video/JPL-20200929-SENT6f-0001-Sentinel 6 Animation Reel UHD YT/JPL-20200929-SENT6f-0001-Sentinel 6 Animation Reel UHD YT~mobile.mp4",
+        "http://images-assets.nasa.gov/video/JPL-20200929-SENT6f-0001-Sentinel 6 Animation Reel UHD YT/JPL-20200929-SENT6f-0001-Sentinel 6 Animation Reel UHD YT~small.mp4",
+        "http://images-assets.nasa.gov/video/JPL-20200929-SENT6f-0001-Sentinel 6 Animation Reel UHD YT/JPL-20200929-SENT6f-0001-Sentinel 6 Animation Reel UHD YT~preview.mp4"
+      ],
+      "duration_s": 308.7,
+      "width": 3840,
+      "height": 2160
+    },
+    {
+      "index": 1,
+      "file": "bolumler/2026-12-30-2027-in-space-the-calendar-of-what-s-really-coming/adaylar/scene_031/aday_1.jpg",
+      "nasa_id": "jsc2021m000202_US_Spacewalk_77_Animation-210907-MP4",
+      "title": "jsc2021m000202_US_Spacewalk_77_Animation-210907-MP4",
+      "center": "JSC",
+      "date": "2021-09-09",
+      "description": "Title: U.S. Spacewalk 77 Animation Description: This animation discusses the September 12th spacewalk in which ESA (European Space Agency) astronaut Thomas Pesquet and Japan Aerospace Exploration Agency (JAXA) astronaut Akihiko Hoshide will install a support bracket, called a modification kit, on th",
+      "links": [
+        "https://images-assets.nasa.gov/video/jsc2021m000202_US_Spacewalk_77_Animation-210907-MP4/jsc2021m000202_US_Spacewalk_77_Animation-210907-MP4~large.jpg",
+        "https://images-assets.nasa.gov/video/jsc2021m000202_US_Spacewalk_77_Animation-210907-MP4/jsc2021m000202_US_Spacewalk_77_Animation-210907-MP4~medium.jpg",
+        "https://images-assets.nasa.gov/video/jsc2021m000202_US_Spacewalk_77_Animation-210907-MP4/jsc2021m000202_US_Spacewalk_77_Animation-210907-MP4~small.jpg",
+        "https://images-assets.nasa.gov/video/jsc2021m000202_US_Spacewalk_77_Animation-210907-MP4/jsc2021m000202_US_Spacewalk_77_Animation-210907-MP4~thumb.jpg"
+      ],
+      "media": "video",
+      "source": "nasa-video",
+      "mp4": [
+        "http://images-assets.nasa.gov/video/jsc2021m000202_US_Spacewalk_77_Animation-210907-MP4/jsc2021m000202_US_Spacewalk_77_Animation-210907-MP4~large.mp4",
+        "http://images-assets.nasa.gov/video/jsc2021m000202_US_Spacewalk_77_Animation-210907-MP4/jsc2021m000202_US_Spacewalk_77_Animation-210907-MP4~medium.mp4",
+        "http://images-assets.nasa.gov/video/jsc2021m000202_US_Spacewalk_77_Animation-210907-MP4/jsc2021m000202_US_Spacewalk_77_Animation-210907-MP4~mobile.mp4",
+        "http://images-assets.nasa.gov/video/jsc2021m000202_US_Spacewalk_77_Animation-210907-MP4/jsc2021m000202_US_Spacewalk_77_Animation-210907-MP4~small.mp4",
+        "http://images-assets.nasa.gov/video/jsc2021m000202_US_Spacewalk_77_Animation-210907-MP4/jsc2021m000202_US_Spacewalk_77_Animation-210907-MP4~preview.mp4",
+        "http://images-assets.nasa.gov/video/jsc2021m000202_US_Spacewalk_77_Animation-210907-MP4/jsc2021m000202_US_Spacewalk_77_Animation-210907-MP4~orig.mp4"
+      ],
+      "duration_s": 482.5,
+      "width": 1280,
+      "height": 720
+    },
+    {
+      "index": 2,
+      "file": "bolumler/2026-12-30-2027-in-space-the-calendar-of-what-s-really-coming/adaylar/scene_031/aday_2.jpg",
+      "nasa_id": "JPL-20221117-MSRf-0001-MSR Animation Trailer",
+      "title": "Mars Sample Return: Bringing Mars Rock Samples Back to Earth",
+      "center": "JPL",
+      "date": "2022-11-17",
+      "description": "NASA and the European Space Agency are developing plans for one of the most ambitious campaigns ever attempted in space: bringing the first samples of Mars material safely back to Earth for detailed study. The diverse set of scientifically curated samples now being collected by NASA’s Mars Persevera",
+      "links": [
+        "https://images-assets.nasa.gov/video/JPL-20221117-MSRf-0001-MSR Animation Trailer/JPL-20221117-MSRf-0001-MSR Animation Trailer~large.jpg",
+        "https://images-assets.nasa.gov/video/JPL-20221117-MSRf-0001-MSR Animation Trailer/JPL-20221117-MSRf-0001-MSR Animation Trailer~medium.jpg",
+        "https://images-assets.nasa.gov/video/JPL-20221117-MSRf-0001-MSR Animation Trailer/JPL-20221117-MSRf-0001-MSR Animation Trailer~small.jpg",
+        "https://images-assets.nasa.gov/video/JPL-20221117-MSRf-0001-MSR Animation Trailer/JPL-20221117-MSRf-0001-MSR Animation Trailer~thumb.jpg"
+      ],
+      "media": "video",
+      "source": "nasa-video",
+      "mp4": [
+        "http://images-assets.nasa.gov/video/JPL-20221117-MSRf-0001-MSR Animation Trailer/JPL-20221117-MSRf-0001-MSR Animation Trailer~large.mp4",
+        "http://images-assets.nasa.gov/video/JPL-20221117-MSRf-0001-MSR Animation Trailer/JPL-20221117-MSRf-0001-MSR Animation Trailer~medium.mp4",
+        "http://images-assets.nasa.gov/video/JPL-20221117-MSRf-0001-MSR Animation Trailer/JPL-20221117-MSRf-0001-MSR Animation Trailer~mobile.mp4",
+        "http://images-assets.nasa.gov/video/JPL-20221117-MSRf-0001-MSR Animation Trailer/JPL-20221117-MSRf-0001-MSR Animation Trailer~small.mp4",
+        "http://images-assets.nasa.gov/video/JPL-20221117-MSRf-0001-MSR Animation Trailer/JPL-20221117-MSRf-0001-MSR Animation Trailer~preview.mp4",
+        "http://images-assets.nasa.gov/video/JPL-20221117-MSRf-0001-MSR Animation Trailer/JPL-20221117-MSRf-0001-MSR Animation Trailer~orig.mp4"
+      ],
+      "duration_s": 106.9,
+      "width": 3840,
+      "height": 2160
+    },
+    {
+      "index": 3,
+      "file": "bolumler/2026-12-30-2027-in-space-the-calendar-of-what-s-really-coming/adaylar/scene_031/aday_3.jpg",
+      "nasa_id": "PIA19497",
+      "title": "Best Determination of MESSENGER Impact Location",
+      "center": "JPL",
+      "date": "2015-06-03",
+      "description": "The day before the MESSENGER spacecraft impacted the surface of Mercury, the best prediction for the location and time of the impact was 54.4° N, 210.1° E, on 30 April 2015 at 19.26:02 UTC, as shown in the featured image of that day. In the last month since impact, MESSENGER engineers have completed",
+      "links": [
+        "https://images-assets.nasa.gov/image/PIA19497/PIA19497~small.jpg",
+        "https://images-assets.nasa.gov/image/PIA19497/PIA19497~thumb.jpg",
+        "https://images-assets.nasa.gov/image/PIA19497/PIA19497~orig.jpg"
+      ],
+      "media": "photo",
+      "source": "nasa"
+    }
+  ]
+}

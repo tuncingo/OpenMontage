@@ -1,0 +1,155 @@
+{
+  "scene_id": 15,
+  "media": "video",
+  "scene_duration_s": 4.0,
+  "narration": "It sent home its first images in early December.",
+  "visual_brief": "Roman's real first image of the galactic center, NASA's own slow tour over the bright star field (no logo parts).",
+  "purpose": "evidence",
+  "nasa_query": "Roman first images",
+  "candidates": [
+    {
+      "index": 0,
+      "file": "bolumler/2026-12-30-2027-in-space-the-calendar-of-what-s-really-coming/adaylar/scene_015/aday_0.jpg",
+      "nasa_id": "20261207_Roman_First_Images_Broadcast",
+      "title": "Roman First Images Broadcast",
+      "center": "GSFC",
+      "date": "2026-12-07",
+      "description": "Live broadcast from AGU San Francisco revealing the first images from NASA's Nancy Grace Roman Space Telescope.",
+      "links": [
+        "https://images-assets.nasa.gov/video/20261207_Roman_First_Images_Broadcast/20261207_Roman_First_Images_Broadcast~large.jpg",
+        "https://images-assets.nasa.gov/video/20261207_Roman_First_Images_Broadcast/20261207_Roman_First_Images_Broadcast~medium.jpg",
+        "https://images-assets.nasa.gov/video/20261207_Roman_First_Images_Broadcast/20261207_Roman_First_Images_Broadcast~small.jpg",
+        "https://images-assets.nasa.gov/video/20261207_Roman_First_Images_Broadcast/20261207_Roman_First_Images_Broadcast~thumb.jpg"
+      ],
+      "media": "video",
+      "source": "nasa-video",
+      "mp4": [
+        "http://images-assets.nasa.gov/video/20261207_Roman_First_Images_Broadcast/20261207_Roman_First_Images_Broadcast~large.mp4",
+        "http://images-assets.nasa.gov/video/20261207_Roman_First_Images_Broadcast/20261207_Roman_First_Images_Broadcast~medium.mp4",
+        "http://images-assets.nasa.gov/video/20261207_Roman_First_Images_Broadcast/20261207_Roman_First_Images_Broadcast~mobile.mp4",
+        "http://images-assets.nasa.gov/video/20261207_Roman_First_Images_Broadcast/20261207_Roman_First_Images_Broadcast~small.mp4",
+        "http://images-assets.nasa.gov/video/20261207_Roman_First_Images_Broadcast/20261207_Roman_First_Images_Broadcast~preview.mp4",
+        "http://images-assets.nasa.gov/video/20261207_Roman_First_Images_Broadcast/20261207_Roman_First_Images_Broadcast~orig.mp4",
+        "http://images-assets.nasa.gov/video/20261207_Roman_First_Images_Broadcast/20261207_Roman_First_Images_Broadcast~orig.mp4"
+      ],
+      "duration_s": 2749.4,
+      "width": 1920,
+      "height": 1080
+    },
+    {
+      "index": 1,
+      "file": "bolumler/2026-12-30-2027-in-space-the-calendar-of-what-s-really-coming/adaylar/scene_015/aday_1.jpg",
+      "nasa_id": "15081- Roman Mission Trailer - Long",
+      "title": "The Nancy Grace Roman Space Telescope Mission Trailer ",
+      "center": "GSFC",
+      "date": "2026-08-24",
+      "description": "Our newest orbiting observatory, the Nancy Grace Roman Space Telescope, is scheduled to lift off on Aug. 30. After launching, it will start its journey to its new home 1 million miles away from Earth. Named after NASA’s first chief astronomer, the Nancy Grace Roman Space Telescope will have a deep, ",
+      "links": [
+        "https://images-assets.nasa.gov/video/15081- Roman Mission Trailer - Long/15081- Roman Mission Trailer - Long~large.jpg",
+        "https://images-assets.nasa.gov/video/15081- Roman Mission Trailer - Long/15081- Roman Mission Trailer - Long~medium.jpg",
+        "https://images-assets.nasa.gov/video/15081- Roman Mission Trailer - Long/15081- Roman Mission Trailer - Long~small.jpg",
+        "https://images-assets.nasa.gov/video/15081- Roman Mission Trailer - Long/15081- Roman Mission Trailer - Long~thumb.jpg"
+      ],
+      "media": "video",
+      "source": "nasa-video",
+      "mp4": [
+        "http://images-assets.nasa.gov/video/15081- Roman Mission Trailer - Long/15081- Roman Mission Trailer - Long~large.mp4",
+        "http://images-assets.nasa.gov/video/15081- Roman Mission Trailer - Long/15081- Roman Mission Trailer - Long~medium.mp4",
+        "http://images-assets.nasa.gov/video/15081- Roman Mission Trailer - Long/15081- Roman Mission Trailer - Long~mobile.mp4",
+        "http://images-assets.nasa.gov/video/15081- Roman Mission Trailer - Long/15081- Roman Mission Trailer - Long~small.mp4",
+        "http://images-assets.nasa.gov/video/15081- Roman Mission Trailer - Long/15081- Roman Mission Trailer - Long~preview.mp4",
+        "http://images-assets.nasa.gov/video/15081- Roman Mission Trailer - Long/15081- Roman Mission Trailer - Long~orig.mp4",
+        "http://images-assets.nasa.gov/video/15081- Roman Mission Trailer - Long/15081- Roman Mission Trailer - Long~orig.mp4"
+      ],
+      "duration_s": 90.0,
+      "width": 3840,
+      "height": 2160
+    },
+    {
+      "index": 2,
+      "file": "bolumler/2026-12-30-2027-in-space-the-calendar-of-what-s-really-coming/adaylar/scene_015/aday_2.jpg",
+      "nasa_id": "20260421_GSFC_Roman_Media_Day",
+      "title": "NASA News Conference: Nancy Grace Roman Space Telescope is Complete",
+      "center": "GSFC",
+      "date": "2026-04-21",
+      "description": "Named after NASA’s first chief astronomer, the Nancy Grace Roman Space Telescope will have a deep, panoramic view of the cosmos, generating never-before-seen pictures that will revolutionize our understanding of the universe. Roman will also showcase cutting-edge technology, including a test of the ",
+      "links": [
+        "https://images-assets.nasa.gov/video/20260421_GSFC_Roman_Media_Day/20260421_GSFC_Roman_Media_Day~large.jpg",
+        "https://images-assets.nasa.gov/video/20260421_GSFC_Roman_Media_Day/20260421_GSFC_Roman_Media_Day~medium.jpg",
+        "https://images-assets.nasa.gov/video/20260421_GSFC_Roman_Media_Day/20260421_GSFC_Roman_Media_Day~small.jpg",
+        "https://images-assets.nasa.gov/video/20260421_GSFC_Roman_Media_Day/20260421_GSFC_Roman_Media_Day~thumb.jpg"
+      ],
+      "media": "video",
+      "source": "nasa-video",
+      "mp4": [
+        "http://images-assets.nasa.gov/video/20260421_GSFC_Roman_Media_Day/20260421_GSFC_Roman_Media_Day~large.mp4",
+        "http://images-assets.nasa.gov/video/20260421_GSFC_Roman_Media_Day/20260421_GSFC_Roman_Media_Day~medium.mp4",
+        "http://images-assets.nasa.gov/video/20260421_GSFC_Roman_Media_Day/20260421_GSFC_Roman_Media_Day~mobile.mp4",
+        "http://images-assets.nasa.gov/video/20260421_GSFC_Roman_Media_Day/20260421_GSFC_Roman_Media_Day~small.mp4",
+        "http://images-assets.nasa.gov/video/20260421_GSFC_Roman_Media_Day/20260421_GSFC_Roman_Media_Day~preview.mp4",
+        "http://images-assets.nasa.gov/video/20260421_GSFC_Roman_Media_Day/20260421_GSFC_Roman_Media_Day~orig.mp4",
+        "http://images-assets.nasa.gov/video/20260421_GSFC_Roman_Media_Day/20260421_GSFC_Roman_Media_Day~orig.mp4"
+      ],
+      "duration_s": 2611.1,
+      "width": 1920,
+      "height": 1080
+    },
+    {
+      "index": 3,
+      "file": "bolumler/2026-12-30-2027-in-space-the-calendar-of-what-s-really-coming/adaylar/scene_015/aday_3.jpg",
+      "nasa_id": "ACD26-0161-008",
+      "title": "NASA Reveals First Roman Space Telescope Images at AGU 2026",
+      "center": "ARC",
+      "date": "2026-12-07",
+      "description": "NASA reveals the first images from the Nancy Grace Roman Space Telescope at the American Geophysical Union (AGU) 2026 annual meeting, the premier Earth and space science conference, at the Moscone Center, San Francisco, CA. Julie McEnery, Roman Space Telescope Senior Project Scientist, NASA Goddard ",
+      "links": [
+        "https://images-assets.nasa.gov/image/ACD26-0161-008/ACD26-0161-008~large.jpg",
+        "https://images-assets.nasa.gov/image/ACD26-0161-008/ACD26-0161-008~medium.jpg",
+        "https://images-assets.nasa.gov/image/ACD26-0161-008/ACD26-0161-008~small.jpg",
+        "https://images-assets.nasa.gov/image/ACD26-0161-008/ACD26-0161-008~thumb.jpg",
+        "https://images-assets.nasa.gov/image/ACD26-0161-008/ACD26-0161-008~orig.jpg"
+      ],
+      "media": "photo",
+      "source": "nasa"
+    },
+    {
+      "index": 4,
+      "file": "bolumler/2026-12-30-2027-in-space-the-calendar-of-what-s-really-coming/adaylar/scene_015/aday_4.jpg",
+      "nasa_id": "ACD26-0161-046",
+      "title": "NASA Reveals First Roman Space Telescope Images at AGU 2026",
+      "center": "ARC",
+      "date": "2026-12-07",
+      "description": "NASA reveals the first images from the Nancy Grace Roman Space Telescope at the American Geophysical Union (AGU) 2026 annual meeting, the premier Earth and space science conference, at the Moscone Center, San Francisco, CA. Julie McEnery, Roman Space Telescope Senior Project Scientist, NASA Goddard ",
+      "links": [
+        "https://images-assets.nasa.gov/image/ACD26-0161-046/ACD26-0161-046~large.jpg",
+        "https://images-assets.nasa.gov/image/ACD26-0161-046/ACD26-0161-046~medium.jpg",
+        "https://images-assets.nasa.gov/image/ACD26-0161-046/ACD26-0161-046~small.jpg",
+        "https://images-assets.nasa.gov/image/ACD26-0161-046/ACD26-0161-046~thumb.jpg",
+        "https://images-assets.nasa.gov/image/ACD26-0161-046/ACD26-0161-046~orig.jpg"
+      ],
+      "media": "photo",
+      "source": "nasa"
+    },
+    {
+      "index": 5,
+      "file": "bolumler/2026-12-30-2027-in-space-the-calendar-of-what-s-really-coming/adaylar/scene_015/aday_5.jpg",
+      "nasa_id": "Roman-tour-gc",
+      "title": "Roman first image tour: galactic center",
+      "center": "NASA",
+      "date": "",
+      "description": "",
+      "links": [],
+      "video_url": "https://assets.science.nasa.gov/content/dam/science/missions/rst/science/first-images/galactic-center/GAL%20CEN%20Short%20HORIZ%201080%2010.mp4",
+      "media": "video",
+      "source": "hand-added",
+      "duration_s": 77.1,
+      "width": 1920,
+      "height": 1080,
+      "start_s": 26.0,
+      "credit_line": "NASA, STScI, Caltech/IPAC; Producer: Scott Wiessinger (NASA Goddard)",
+      "page": "https://www.nasa.gov/news-release/nasa-releases-first-images-from-nancy-grace-roman-space-telescope/",
+      "label": null,
+      "license": "public domain (NASA)"
+    }
+  ]
+}

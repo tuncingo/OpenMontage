@@ -1,0 +1,11 @@
+{
+  "scene_id": 65,
+  "media": "video",
+  "scene_duration_s": 5.5,
+  "narration": "Lucy is already on course, so these two are among the firmer ones.",
+  "visual_brief": "[SET: Trojan-cloud] Lucy's path with the probe already on it; Eurybates and Polymele pins light in turn.",
+  "purpose": "explain",
+  "nasa_query": "Lucy trajectory",
+  "candidates": [],
+  "error": "Expecting value: line 1 column 1 (char 0)"
+}

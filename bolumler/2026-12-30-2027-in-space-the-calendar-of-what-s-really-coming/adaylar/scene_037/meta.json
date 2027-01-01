@@ -1,0 +1,132 @@
+{
+  "scene_id": 37,
+  "media": "video",
+  "scene_duration_s": 8.0,
+  "narration": "Here is the plan for Artemis III. Four astronauts, one of them from the European Space Agency, launch from Florida.",
+  "visual_brief": "[SET: capsule-lander] Plan diagram on the globe: launch arc leaves Florida, four seat icons appear, one highlighted ESA.",
+  "purpose": "evidence",
+  "nasa_query": "Florida from space",
+  "candidates": [
+    {
+      "index": 0,
+      "file": "bolumler/2026-12-30-2027-in-space-the-calendar-of-what-s-really-coming/adaylar/scene_037/aday_0.jpg",
+      "nasa_id": "iss065m262321449_Expedition_65_Inflight_with_Lake_Highland_High_School",
+      "title": "Space Station Crew Answers Questions from Students in Orlando, Florida",
+      "center": "JSC",
+      "date": "2021-08-27",
+      "description": "Aboard the International Space Station, Expedition 65 Flight Engineer Megan McArthur and Space Station Commander Aki Hoshide of the Japan Aerospace Exploration Agency (JAXA) answered pre-recorded questions from Lake Highland High School in Orlando, Florida August 20 during an educational in-flight e",
+      "links": [
+        "https://images-assets.nasa.gov/video/iss065m262321449_Expedition_65_Inflight_with_Lake_Highland_High_School/iss065m262321449_Expedition_65_Inflight_with_Lake_Highland_High_School~large.jpg",
+        "https://images-assets.nasa.gov/video/iss065m262321449_Expedition_65_Inflight_with_Lake_Highland_High_School/iss065m262321449_Expedition_65_Inflight_with_Lake_Highland_High_School~medium.jpg",
+        "https://images-assets.nasa.gov/video/iss065m262321449_Expedition_65_Inflight_with_Lake_Highland_High_School/iss065m262321449_Expedition_65_Inflight_with_Lake_Highland_High_School~small.jpg",
+        "https://images-assets.nasa.gov/video/iss065m262321449_Expedition_65_Inflight_with_Lake_Highland_High_School/iss065m262321449_Expedition_65_Inflight_with_Lake_Highland_High_School~thumb.jpg"
+      ],
+      "media": "video",
+      "source": "nasa-video",
+      "mp4": [
+        "http://images-assets.nasa.gov/video/iss065m262321449_Expedition_65_Inflight_with_Lake_Highland_High_School/iss065m262321449_Expedition_65_Inflight_with_Lake_Highland_High_School~large.mp4",
+        "http://images-assets.nasa.gov/video/iss065m262321449_Expedition_65_Inflight_with_Lake_Highland_High_School/iss065m262321449_Expedition_65_Inflight_with_Lake_Highland_High_School~medium.mp4",
+        "http://images-assets.nasa.gov/video/iss065m262321449_Expedition_65_Inflight_with_Lake_Highland_High_School/iss065m262321449_Expedition_65_Inflight_with_Lake_Highland_High_School~mobile.mp4",
+        "http://images-assets.nasa.gov/video/iss065m262321449_Expedition_65_Inflight_with_Lake_Highland_High_School/iss065m262321449_Expedition_65_Inflight_with_Lake_Highland_High_School~small.mp4",
+        "http://images-assets.nasa.gov/video/iss065m262321449_Expedition_65_Inflight_with_Lake_Highland_High_School/iss065m262321449_Expedition_65_Inflight_with_Lake_Highland_High_School~preview.mp4",
+        "http://images-assets.nasa.gov/video/iss065m262321449_Expedition_65_Inflight_with_Lake_Highland_High_School/iss065m262321449_Expedition_65_Inflight_with_Lake_Highland_High_School~orig.mp4"
+      ],
+      "duration_s": 1205.5,
+      "width": 1280,
+      "height": 720
+    },
+    {
+      "index": 1,
+      "file": "bolumler/2026-12-30-2027-in-space-the-calendar-of-what-s-really-coming/adaylar/scene_037/aday_1.jpg",
+      "nasa_id": "ICPS III Shipment_4K",
+      "title": "ICPS III Shipment from United Launch Alliance to Kennedy Space Center",
+      "center": "MSFC",
+      "date": "2023-07-31",
+      "description": "The Interim Cryogenic Propulsion Stage for the Artemis III Space Launch System rocket gets shipped out from the United Launch Alliance in Decatur, Alabama and makes its way to the Kennedy Space Center in Cape Canaveral, Florida.",
+      "links": [
+        "https://images-assets.nasa.gov/video/ICPS III Shipment_4K/ICPS III Shipment_4K~large.jpg",
+        "https://images-assets.nasa.gov/video/ICPS III Shipment_4K/ICPS III Shipment_4K~medium.jpg",
+        "https://images-assets.nasa.gov/video/ICPS III Shipment_4K/ICPS III Shipment_4K~small.jpg",
+        "https://images-assets.nasa.gov/video/ICPS III Shipment_4K/ICPS III Shipment_4K~thumb.jpg"
+      ],
+      "media": "video",
+      "source": "nasa-video",
+      "mp4": [
+        "http://images-assets.nasa.gov/video/ICPS III Shipment_4K/ICPS III Shipment_4K~large.mp4",
+        "http://images-assets.nasa.gov/video/ICPS III Shipment_4K/ICPS III Shipment_4K~medium.mp4",
+        "http://images-assets.nasa.gov/video/ICPS III Shipment_4K/ICPS III Shipment_4K~mobile.mp4",
+        "http://images-assets.nasa.gov/video/ICPS III Shipment_4K/ICPS III Shipment_4K~small.mp4",
+        "http://images-assets.nasa.gov/video/ICPS III Shipment_4K/ICPS III Shipment_4K~preview.mp4",
+        "http://images-assets.nasa.gov/video/ICPS III Shipment_4K/ICPS III Shipment_4K~orig.mp4",
+        "http://images-assets.nasa.gov/video/ICPS III Shipment_4K/ICPS III Shipment_4K~orig.mp4"
+      ],
+      "duration_s": 195.5,
+      "width": 3840,
+      "height": 2160
+    },
+    {
+      "index": 2,
+      "file": "bolumler/2026-12-30-2027-in-space-the-calendar-of-what-s-really-coming/adaylar/scene_037/aday_2.jpg",
+      "nasa_id": "GSFC_20180602_Pegasus_m12910_Launch_Animation",
+      "title": "ICON Launch Sequence",
+      "center": "GSFC",
+      "date": "2018-06-02",
+      "description": "The Ionospheric Connection Explorer, or ICON, will study the frontier of space: the dynamic zone high in our atmosphere where Earth weather and space weather meet. In fall 2018, the mission launches on an Northrop Grumman (formerly Orbital ATK) Pegasus XL rocket from NASA's Kennedy Space Center in F",
+      "links": [
+        "https://images-assets.nasa.gov/video/GSFC_20180602_Pegasus_m12910_Launch_Animation/GSFC_20180602_Pegasus_m12910_Launch_Animation~large.jpg",
+        "https://images-assets.nasa.gov/video/GSFC_20180602_Pegasus_m12910_Launch_Animation/GSFC_20180602_Pegasus_m12910_Launch_Animation~medium.jpg",
+        "https://images-assets.nasa.gov/video/GSFC_20180602_Pegasus_m12910_Launch_Animation/GSFC_20180602_Pegasus_m12910_Launch_Animation~small.jpg",
+        "https://images-assets.nasa.gov/video/GSFC_20180602_Pegasus_m12910_Launch_Animation/GSFC_20180602_Pegasus_m12910_Launch_Animation~thumb.jpg"
+      ],
+      "media": "video",
+      "source": "nasa-video",
+      "mp4": [
+        "http://images-assets.nasa.gov/video/GSFC_20180602_Pegasus_m12910_Launch_Animation/GSFC_20180602_Pegasus_m12910_Launch_Animation~large.mp4",
+        "http://images-assets.nasa.gov/video/GSFC_20180602_Pegasus_m12910_Launch_Animation/GSFC_20180602_Pegasus_m12910_Launch_Animation~medium.mp4",
+        "http://images-assets.nasa.gov/video/GSFC_20180602_Pegasus_m12910_Launch_Animation/GSFC_20180602_Pegasus_m12910_Launch_Animation~mobile.mp4",
+        "http://images-assets.nasa.gov/video/GSFC_20180602_Pegasus_m12910_Launch_Animation/GSFC_20180602_Pegasus_m12910_Launch_Animation~small.mp4",
+        "http://images-assets.nasa.gov/video/GSFC_20180602_Pegasus_m12910_Launch_Animation/GSFC_20180602_Pegasus_m12910_Launch_Animation~preview.mp4",
+        "http://images-assets.nasa.gov/video/GSFC_20180602_Pegasus_m12910_Launch_Animation/GSFC_20180602_Pegasus_m12910_Launch_Animation~orig.mp4"
+      ],
+      "duration_s": 61.2,
+      "width": 2720,
+      "height": 1530
+    },
+    {
+      "index": 3,
+      "file": "bolumler/2026-12-30-2027-in-space-the-calendar-of-what-s-really-coming/adaylar/scene_037/aday_3.jpg",
+      "nasa_id": "sts060-84-021",
+      "title": "Kennedy Space Center, Florida as seen from STS-60",
+      "center": "JSC",
+      "date": "1994-02-09",
+      "description": "STS060-84-021 (3-11 Feb 1994) --- The Kennedy Space Center (KSC) and its partially cloud-covered environs were captured on 70mm by one of the STS-60 crew members during the eight-day mission. The Shuttle landing facility, on which Discovery landed February 11, 1994, visible at left center.",
+      "links": [
+        "https://images-assets.nasa.gov/image/sts060-84-021/sts060-84-021~medium.jpg",
+        "https://images-assets.nasa.gov/image/sts060-84-021/sts060-84-021~small.jpg",
+        "https://images-assets.nasa.gov/image/sts060-84-021/sts060-84-021~thumb.jpg",
+        "https://images-assets.nasa.gov/image/sts060-84-021/sts060-84-021~large.jpg",
+        "https://images-assets.nasa.gov/image/sts060-84-021/sts060-84-021~orig.jpg"
+      ],
+      "media": "photo",
+      "source": "nasa"
+    },
+    {
+      "index": 4,
+      "file": "bolumler/2026-12-30-2027-in-space-the-calendar-of-what-s-really-coming/adaylar/scene_037/aday_4.jpg",
+      "nasa_id": "KSC-03pp3059",
+      "title": "KENNEDY SPACE CENTER, FLA. -  Official portrait of James W. Kennedy, the director of the NASA Kennedy Space Center in Florida from August 2003 to January 2007.",
+      "center": "KSC",
+      "date": "2003-10-31",
+      "description": "KENNEDY SPACE CENTER, FLA. - Official portrait of James W. Kennedy, the director of the NASA Kennedy Space Center in Florida from August 2003 to January 2007.",
+      "links": [
+        "https://images-assets.nasa.gov/image/KSC-03pp3059/KSC-03pp3059~medium.jpg",
+        "https://images-assets.nasa.gov/image/KSC-03pp3059/KSC-03pp3059~small.jpg",
+        "https://images-assets.nasa.gov/image/KSC-03pp3059/KSC-03pp3059~thumb.jpg",
+        "https://images-assets.nasa.gov/image/KSC-03pp3059/KSC-03pp3059~large.jpg",
+        "https://images-assets.nasa.gov/image/KSC-03pp3059/KSC-03pp3059~orig.jpg"
+      ],
+      "media": "photo",
+      "source": "nasa"
+    }
+  ]
+}

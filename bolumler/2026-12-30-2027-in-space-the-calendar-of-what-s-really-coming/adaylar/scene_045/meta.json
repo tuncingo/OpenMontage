@@ -1,0 +1,58 @@
+{
+  "scene_id": 45,
+  "media": "video",
+  "scene_duration_s": 4.5,
+  "narration": "about six minutes and twenty-two seconds. Daylight drains away,",
+  "visual_brief": "[SET: Earth-shadow] Counter runs to 6:22 beside the narrowing solar crescent; the light level visibly falls but stays readable.",
+  "purpose": "evidence",
+  "nasa_query": "solar eclipse crescent",
+  "candidates": [
+    {
+      "index": 0,
+      "file": "bolumler/2026-12-30-2027-in-space-the-calendar-of-what-s-really-coming/adaylar/scene_045/aday_0.jpg",
+      "nasa_id": "art002m1200970119",
+      "title": "Solar Eclipse Captured by Orion During Artemis II Lunar Flyby",
+      "center": "JSC",
+      "date": "2026-04-06",
+      "description": "art002m1200970119 (April 6, 2026) – On April 6, 2026, during flight day 6 of NASA’s Artemis II mission, a camera mounted on one of the Orion spacecraft’s solar array wings captured this view of the Moon blocking the Sun during a solar eclipse. A faint glow is visible along the Moon’s edge as the spa",
+      "links": [
+        "https://images-assets.nasa.gov/video/art002m1200970119/art002m1200970119~large.jpg",
+        "https://images-assets.nasa.gov/video/art002m1200970119/art002m1200970119~medium.jpg",
+        "https://images-assets.nasa.gov/video/art002m1200970119/art002m1200970119~small.jpg",
+        "https://images-assets.nasa.gov/video/art002m1200970119/art002m1200970119~thumb.jpg"
+      ],
+      "media": "video",
+      "source": "nasa-video",
+      "mp4": [
+        "http://images-assets.nasa.gov/video/art002m1200970119/art002m1200970119~large.mp4",
+        "http://images-assets.nasa.gov/video/art002m1200970119/art002m1200970119~medium.mp4",
+        "http://images-assets.nasa.gov/video/art002m1200970119/art002m1200970119~mobile.mp4",
+        "http://images-assets.nasa.gov/video/art002m1200970119/art002m1200970119~small.mp4",
+        "http://images-assets.nasa.gov/video/art002m1200970119/art002m1200970119~preview.mp4",
+        "http://images-assets.nasa.gov/video/art002m1200970119/art002m1200970119~orig.MP4",
+        "http://images-assets.nasa.gov/video/art002m1200970119/art002m1200970119~orig.MP4"
+      ],
+      "duration_s": 130.0,
+      "width": 1920,
+      "height": 1080
+    },
+    {
+      "index": 1,
+      "file": "bolumler/2026-12-30-2027-in-space-the-calendar-of-what-s-really-coming/adaylar/scene_045/aday_1.jpg",
+      "nasa_id": "PIA17172",
+      "title": "The Day the Earth Smiled",
+      "center": "JPL",
+      "date": "2013-11-12",
+      "description": "On July 19, 2013, in an event celebrated the world over, NASA's Cassini spacecraft slipped into Saturn's shadow and turned to image the planet, seven of its moons, its inner rings -- and, in the background, our home planet, Earth. With the sun's powerful and potentially damaging rays eclipsed by Sat",
+      "links": [
+        "https://images-assets.nasa.gov/image/PIA17172/PIA17172~medium.jpg",
+        "https://images-assets.nasa.gov/image/PIA17172/PIA17172~small.jpg",
+        "https://images-assets.nasa.gov/image/PIA17172/PIA17172~thumb.jpg",
+        "https://images-assets.nasa.gov/image/PIA17172/PIA17172~large.jpg",
+        "https://images-assets.nasa.gov/image/PIA17172/PIA17172~orig.jpg"
+      ],
+      "media": "photo",
+      "source": "nasa"
+    }
+  ]
+}
