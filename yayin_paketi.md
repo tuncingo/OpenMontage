@@ -179,3 +179,4 @@ _Bilimsel doğruluk notu:_ 2 Ağustos 2027 tam güneş tutulması (sahne 1); fot
 
 - ⚠️ EKSİK: shorts_plani.json yok (/shorts çalıştırılmadı)
 
+- ⚠️ YAYINDAN ÖNCE: ESA, BepiColombo için en geç ocak ortasında yeni bilgi vereceğini söyledi. Yayın günü şu sayfaya bak; yeni bilgi varsa 03:10-03:59 arası eskimiş olabilir: https://www.esa.int/Science_Exploration/Space_Science/BepiColombo/Latest_updates_BepiColombo_s_arrival_at_Mercury (1 Ocak 2027'de kontrol edildi, senaryoyla uyumlu)
