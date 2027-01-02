@@ -1,0 +1,19 @@
+{
+  "batch_score": 9.1,
+  "range": "02:32-04:57",
+  "problems": [
+    {
+      "time": "02:37",
+      "type": "okunabilirlik",
+      "detail": "Küre karesinde (t_0155) 'SUNSET LINE' etiketi çok soluk; mavi deniz ve turuncu çizgi üzerinde telefonda neredeyse okunmuyor. Turuncu çizginin ne olduğu bu yüzden anlaşılmıyor (örnek kare yalnızca bu anı gösteriyor; etiket belirme anında olabilir).",
+      "fix": "Etiketi diğer etiketler gibi koyu kutu üzerinde tam opak yap ve çizgiyle aynı anda, sahnenin başından göster."
+    },
+    {
+      "time": "03:47",
+      "type": "tekrar",
+      "detail": "'APRIL 2027 ?' karesi (t_0225) 03:22 'DEC: TWO ORBITERS' karesiyle (t_0200) neredeyse aynı kompozisyon: sağda Merkür, solda üst üste iki yörünge aracı, turkuaz zemin. Yaklaşık 25 sn sonra aynı görüntüye dönülmüş gibi duruyor.",
+      "fix": "Sahne 35'te kadrajı değiştir: Merkür'ün yakın ufkunda iki aracın ayrı yörüngeleri görünsün, 'APRIL 2027' yazısı bu yeni planın üzerine gelsin."
+    }
+  ],
+  "notes": "Kare zamanı dosya adındaki saniye + 2,5 sn; 30 karenin tamamı incelendi. Önceki tur: motor alevi (03:27) artık görünüyor; Plato karesindeki sarı yay yok; Artemis III fırlatma yayı kısaltılmış, mürettebat kutusunun arkasına girmiyor; uzun Artemis çekimi çözülmüş (04:28-04:31 iniş aracı planı yönetmen bilgisine göre var, örnek kareler arasında kaldığı için görülmedi); 03:13-03:25 Merkür düzeni ayna kadraj ve yeni yazıyla yeterince ayrışıyor; 'SUNSET LINE' etiketi eklenmiş ama soluk. Küçük, sorun listesine alınmayan noktalar: 04:07'de fırlatma çizgisi Atlantik ortasında etiketsiz bir noktada bitiyor ('LOW EARTH ORBIT' etiketi iyi olur); 03:57 ve 04:22-04:27'de altyazı roketin platformundaki 'ARTEMIS III' yazısının üstüne geliyor. 04:57 karesinde sayaç sahnenin ilk anında '0:00'; 6:22'ye ulaştığı bu karelerden doğrulanamadı. (1) Etiket: gruptaki tüm CGI, animasyon, 3B ve kart karelerinde etiket ile kaynak satırı var; arşiv görüntüleri 'NOT 2027', 'NOT ARTEMIS III' gibi doğru etiketli. (2) Kredi: ekrandaki kaynaklar (NHQ201907160022, Carina AstroViz, MESSENGER, SDO, NASA/MSFC ve KSC Artemis, ISS, SVS Ay, Mazatlán, Blue Marble, DE421) credits.txt ile uyumlu; ISS kliplerinin hangi credits.txt dosyasına karşılık geldiği ekrandan tek tek doğrulanamaz. (3) Renk dengesi iyi: mavi 3B zeminler, gri Ay, yeşil-mavi Dünya; turuncu ağırlıklı kareler (Ay doğumu, Carina, SDO) art arda gelmiyor. Tek koyu kare 04:47 gerçek tam tutulma, içerik gereği kabul edilebilir. Bulanık ya da dokusuz 'cam' kare görülmedi. (4) 4 sn üstü aynı görsel: 04:22-04:28 Artemis platform çekimi (gerçek hareketli görüntü, kart adımlı, yaklaşık 6 sn; sorun sayılmadı). Art arda aynı türde rahatsız eden sahne görülmedi. (5) AI görsel payı 0; AI artefaktı, sahte yazı ya da filigran yok. Yazılar güvenli alan içinde ve telefonda okunuyor (02:37 etiketi dışında)."
+}

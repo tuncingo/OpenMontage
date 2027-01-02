@@ -1,0 +1,19 @@
+{
+  "batch_score": 8.8,
+  "range": "07:32-08:22",
+  "problems": [
+    {
+      "time": "07:32",
+      "type": "tekrar",
+      "detail": "Sahne 68-71 boyunca (yaklaşık 07:27-07:58, 31 sn) aynı düzen sürüyor: mavi zemin, turuncu Mars küresi, basit sonda ve sol altta TARGET damgası. Sondalar, yörüngeler, yazılar ve zemin tonu değişiyor, ama kompozisyon birbirine çok benziyor. Önceki turdan kalan küçük sorun; yayını engellemez.",
+      "fix": "İsteğe bağlı: sahne 70'in başında (yaklaşık 07:44) 3-4 sn gerçek bir NASA Mars görüntüsü ara sahnesi ekle veya kamerayı belirgin biçimde farklı bir açıya al; anlatım ve süre değişmesin."
+    },
+    {
+      "time": "08:02",
+      "type": "okunabilirlik",
+      "detail": "Takvim halkasında etiketler birbirinin ve ay adlarının üstüne biniyor: HERA etiketi 'NOV' yazısını neredeyse tamamen kapatıyor; MERCURY etiketi 'MAY' yazısını örtüyor ve PLATO iğnesinin ucu bu etiketin arkasında kaybolduğu için PLATO çizgisinin hangi aya indiği okunmuyor (sahne 72). Kamera dönünce (yaklaşık 08:07) PLATO noktası görünür oluyor. Küçük sorun.",
+      "fix": "PLATO etiketini ve iğnesini MERCURY'den yatayda ayır veya kamera dönüşünün başlangıç açısını birkaç derece kaydır; HERA etiketini 'NOV' yazısını kapatmayacak kadar yukarı al."
+    }
+  ],
+  "notes": "Görülen kareler: t_0450-t_0500 (11 kare; gerçek zaman = dosya saniyesi + 2,5 sn). Önceki turun (tur2) sorunları: ESCAPADE ikizlerinin iç içe geçmesi ÇÖZÜLDÜ (TWIN 1 ve TWIN 2 ayrı, damgayla çakışma yok). Yandan görünen sarı yörünge ÇÖZÜLDÜ (elips biçimi belli; camgöbeği yörünge yatık ama yörünge olarak okunuyor). 31 sn'lik benzer Mars düzeni ÇÖZÜLMEDİ (yukarıda, isteğe bağlı). (1) Etiket: tüm 3B/CGI karelerde '3D VISUALIZATION' veya 'ILLUSTRATION (NASA DATA VISUALIZATION)' etiketi ve kaynak satırı var; 2024 tutulma karesinde 'REAL FOOTAGE · 2024, NOT 2027' doğru. Eksik yok. (2) Kredi: ekrandaki kaynaklar (NASA Mars dokusu, Westerlund 2 NASA/ESA/STScI, Blue Marble, DE421, Mazatlán 2024) credits.txt ile uyumlu; MMX ve ESCAPADE sondaları kendi sadeleştirilmiş modellerimiz olarak belirtilmiş. (3) Renk dengesi: parlak mavi 3B zeminler, ardından renkli Westerlund 2 ve mavi-yeşil Dünya; tek tonlu turuncu/kahve kare dizisi yok. Son tutulma karesi (08:22) çoğunlukla koyu, gerçek tam tutulmanın doğası; karartma değil. (4) Ardışık sahne türleri plana göre farklı; 5 sn aralıklı karelerde 4 sn'den uzun donuk görüntü saptanmadı (bu aralıkla hareket tam doğrulanamaz). (5) Yapay zekâ görseli payı: 0. Altyazılar ve başlık kutuları okunaklı, güvenli alanda. Önemsiz: 07:57'de sondaların güneş panelleri yandan göründüğü için ince çizgi gibi kalıyor; 08:07'de Jüpiter küresi 'SEP' yazısını kısmen örtüyor. Sahne 74'te (08:17) yalnızca iz şeridi görünüyor, plandaki hareketli gölge tek karede seçilemiyor; videoda bakılması iyi olur."
+}

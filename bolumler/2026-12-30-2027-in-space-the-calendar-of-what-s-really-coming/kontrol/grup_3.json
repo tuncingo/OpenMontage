@@ -1,0 +1,25 @@
+{
+  "batch_score": 8.8,
+  "range": "05:02-07:27",
+  "problems": [
+    {
+      "time": "05:57",
+      "type": "tekrar",
+      "detail": "Sahne 54-55 (353,2-364,5 sn; kareler 357,5 ve 362,5 sn): aynı bej kaya modeli, aynı düz mavi zeminde, kadrajın ortasında yaklaşık 11 sn kalıyor. Yalnızca üstüne ölçek çubuğu ve sayaç ekleniyor. Aynı kaya ve mavi zemin 333,9 sn'den beri sürüyor (yaklaşık 30 sn tek ton). Önceki turdaki sorun büyük ölçüde duruyor.",
+      "fix": "Sahne 55'in başında kamerayı yüzeye yakın bir yan plana al ve noktayı kayanın yüzeyinde yürüt ya da zemini koyu yıldızlı uzaya çevirip ışık yönünü değiştir."
+    },
+    {
+      "time": "06:37",
+      "type": "teknik",
+      "detail": "Sahne 60 (kare 397,5 sn): altyazı 'Lucy Truva asteroitlerine ulaştı' derken araç iç yörüngelerde, Güneş'e yakın duruyor; Truva sürüsü çok uzakta. Görüntü anlatımla çelişiyor. Bu sahneden tek kare görüldü; sahne sonunda (yaklaşık 401 sn) aracın sürüye varıp varmadığı doğrulanamadı.",
+      "fix": "Videoda sahne sonunu kontrol et. Araç sürüye varmıyorsa yolunu, cümle söylenirken Lucy sürünün içinde olacak şekilde öne al."
+    },
+    {
+      "time": "06:47",
+      "type": "teknik",
+      "detail": "Sahne 61 (kare 407,5 sn): anlatım 'minik uydu Queta' derken Queta, Eurybates'in yaklaşık beşte biri kadar büyük görünüyor (402,5 sn'de ise küçük bir nokta). Kaynak satırında ölçeksiz olduğu yazmıyor; izleyici gerçek boyut oranı sanabilir.",
+      "fix": "Queta'yı perspektifte büyümeyecek şekilde küçük tut ya da kaynak satırına 'Sizes not to scale' ekle."
+    }
+  ],
+  "notes": "30 karenin tamamı görüldü (dosya adı 300-445 sn, gerçek zaman +2,5 sn; 'time' alanı gerçek zamandır).\nÖnceki tur (tur2/grup_3.json): ÇÖZÜLDÜ: Lucy'nin alt kenarda kesilmesi, Dinkinesh uydusunun düz kenarlı dilimi, Eurybates dairesinin küçük uydu etiketinden geçmesi, Lucy panelinin yarım disk görünmesi, ISS fotoğrafındaki beyaz parça. KISMEN: Bennu fotoğrafı (364,5-372,9 sn) yine yaklaşık 8 sn aynı; yakınlaştırma hafif, ama başlık, sayı ve çubuk değiştiği için ayrıca sorun yazılmadı. ÇÖZÜLMEDİ: 1999 AN10 kayasının tekrarı (yukarıda).\nEtiketler: bütün CGI, animasyon, 3B ve artist konsepti karelerinde etiket ve kaynak satırı var. Arşiv görüntülerinde 'NOT 2027', 'NOT THE ASTEROID', 'NOT 1999 AN10', 'NOT A TROJAN' uyarıları doğru.\ncredits.txt: ekrandaki kaynaklarla uyumlu (Mazatlán, Blue Marble, ISS, SDO, Orion görselleştirmesi, Bennu, Conceptual Image Lab, Dinkinesh, Mars dokusu). Uyumsuzluk görülmedi.\nRenk dengesi: genel olarak iyi (tutulma, dünya, Güneş, yeşil kutup ışığı, gri asteroit dönüşümlü). Arka arkaya ikiden fazla turuncu/kahverengi kare yok. Tek uzun tek tonlu kısım 05:34-06:04 arasındaki mavi zeminli AN10 sahneleri.\n4 sn'den uzun aynı görüntü: AN10 kayası (05:53-06:04) ve Bennu (06:04-06:13). Sahne planındaki 'tur' alanında bu aralıkta arka arkaya aynı tür yok.\nYapay zekâ görsel payı: 0. Siyah ya da boş kare, sahte yazı ve filigran yok. Yazılar telefonda okunuyor ve güvenli alanda.\nDoğrulanamayanlar: ISS yıldız fotoğrafı sahnesi (06:13-06:22) tek karede görüldü; planlanan dürbün dairesi 06:17 karesinde yok, hareket edip etmediği videoda kontrol edilmeli. 06:57 karesinde Polymele'nin altındaki tek beyaz çizgi, çizilmekte olan ölçek çubuğu; kısa sürdüğü için sorun sayılmadı."
+}
