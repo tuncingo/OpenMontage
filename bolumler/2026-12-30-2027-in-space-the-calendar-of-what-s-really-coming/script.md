@@ -2,7 +2,7 @@
 
 ## Script
 
-[COLD OPEN: 0-4.2 s, real launch audio, no narration]
+[COLD OPEN: 0-4.1 s, real STS-135 launch team radio, no narration: "NTD, CLS, we are ready to go." / "All right, very good."]
 Five shuttles flew a hundred and thirty-five missions and helped build the space station. [S71][S73] Then Artemis Two flew people around the Moon. [S74] So which dates in twenty twenty-seven are fixed, and which may slip?
 
 On August second, 2027, the Moon will hide the Sun, for more than six minutes at the best spot. [S3] Its shadow will sweep from Spain, across North Africa and Arabia, to Somalia. [S2] But nowhere in the United States will that eclipse be total. [S1][S2] Five days later, an asteroid will pass safely by Earth, about as far away as the Moon. [S4][S5] And we already know when, to within one second. [S4]

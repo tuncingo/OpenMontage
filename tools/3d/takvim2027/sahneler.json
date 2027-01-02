@@ -89,7 +89,19 @@
     "son": 1
    }
   ],
-  "yazi": []
+  "yazi": [],
+  "telsiz": [
+   [
+    0.2,
+    2.5,
+    "\"NTD, CLS, we are ready to go.\""
+   ],
+   [
+    3.2,
+    4.1,
+    "\"All right, very good.\""
+   ]
+  ]
  },
  "102": {
   "etiket": "REAL – NASA archive, 2011",

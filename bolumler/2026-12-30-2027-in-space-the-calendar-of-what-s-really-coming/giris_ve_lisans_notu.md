@@ -26,3 +26,9 @@ Kullanılan bölümlerde haber kuruluşu görüntüsü, müzik ya da tanınabili
 | 29 | jsc2022m000172_Earth_in_4K_Expedition_65_Edition | 820 sn |
 
 Sahne 64 ve 66 ara kare üretilerek (ffmpeg minterpolate) yavaşlatıldı; 66'nın ikinci yarısı klipten tek karedir.
+
+## Açılış değişikliği (2 Ocak 2027, Tunç'un isteği: başta 3-5 sn telsiz konuşması)
+
+- Ses: aynı NASA kaydı (STS-135, 8 Temmuz 2011), 1095,55. saniyeden 4,1 sn. Kalkış spikeri yerine fırlatma ekibinin telsizi: "NTD, CLS, we are ready to go." / "All right, very good." Sözler NASA'nın kendi altyazı dosyasından; zamanı ses tanımayla eşleştirildi.
+- Görüntü: 0-3 sn rampadaki Atlantis (kayıt 1123,8. sn), 3 sn'den sonra kalkış. Telsiz, geri sayım T-31 sn'de beklerken konuşulmuştur; ses ve görüntü aynı yayındandır ama aynı ana ait değildir (kurgu).
+- Üretim: `tools/3d/takvim2027/ses.sh`, sonra `acilis.sh`, sonra `ses_tam.py`.

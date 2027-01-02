@@ -32,7 +32,7 @@ for s in plan["scenes"]:
     if s["narration"]:
         d = sf.info(A % sid + ".wav").duration; seg = json.load(open(A % sid + ".json"))["segments"]
         sub = [q for x in seg for q in satirlar(x["text"], t + x["start"], t + x["end"])]; bas = t; t += d
-    else: d, sub, bas = ILK, [], 0.0
+    else: d, sub, bas = ILK, V.get(str(sid), {}).get("telsiz", []), 0.0
     R.append([s, bas, sub])
 toplam = t + SON
 bas = [0.0, KES1] + [x[1] for x in R[2:]] + [toplam]
