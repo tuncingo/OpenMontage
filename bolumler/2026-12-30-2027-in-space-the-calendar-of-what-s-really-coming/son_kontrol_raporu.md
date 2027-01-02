@@ -44,3 +44,7 @@ GEÇTİ: final.mp4 — ilk kare luma 150.5 (eşik 52) · UZUN video, 2 sn arayla
 ```
 
 YÖNTEM-UYARISI satırları (E-h) bloklamaz; eşikleri henüz izleyici verisiyle doğrulanmadı.
+
+## Onay
+
+2 Ocak 2027: Tunç bölümü bu haliyle onayladı (açılışı STS-135 telsizli sürüm, `teslim/2027-takvim-tam-bolum` dalı, commit f23fb90). Rapordaki 9 küçük kusur bilinerek bırakıldı. Bu rapor açılış değişikliğinden önceki sürüm içindir. Video henüz YAYINLANMADI; yayınlanınca `kanal/onceki_bolumler.md` dosyasına eklenecek.
