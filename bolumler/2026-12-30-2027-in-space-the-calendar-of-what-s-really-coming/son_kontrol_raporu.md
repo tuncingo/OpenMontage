@@ -48,3 +48,13 @@ YÖNTEM-UYARISI satırları (E-h) bloklamaz; eşikleri henüz izleyici verisiyle
 ## Onay
 
 2 Ocak 2027: Tunç bölümü bu haliyle onayladı (açılışı STS-135 telsizli sürüm, `teslim/2027-takvim-tam-bolum` dalı, commit f23fb90). Rapordaki 9 küçük kusur bilinerek bırakıldı. Bu rapor açılış değişikliğinden önceki sürüm içindir. Video henüz YAYINLANMADI; yayınlanınca `kanal/onceki_bolumler.md` dosyasına eklenecek.
+
+## Üç düzeltme ve dar kapsamlı son kontrol (2 Ocak 2027)
+
+Tunç'un isteğiyle yalnızca 3 nokta düzeltildi; giriş ve diğer kusurlar aynı. Teslim: `teslim/2027-takvim-tam-bolum`, commit adbed6d.
+
+1. 06:41-06:56 Queta: Eurybates'e oranla ölçekli (çap oranı yaklaşık 1/64), yeri halkayla işaretli. Yakın planda (06:48-06:52) "EURYBATES AND QUETA: NOT TO SCALE" etiketi var.
+2. 02:24-02:32 yarı gölgeli tutulma: gölge belirgin, "EARTH'S OUTER SHADOW" etiketi eklendi, "Shading strengthened to be visible, illustrative" notu duruyor.
+3. 07:59-08:08 halka: LUCY / 7 AUG / 2 AUG etiketleri çizgilerle ayrıldı, üst üste binmiyor.
+
+Kontrol: bu noktalardan 9 kare ve rastgele 6 kare (1881, 3384, 9806, 11079, 11774, 13697) editör tarafından bakıldı, yeni sorun görülmedi. Parlaklık GEÇTİ (ort 106,4), ses önceki sürümle birebir aynı, video baştan sona hatasız çözülüyor.
