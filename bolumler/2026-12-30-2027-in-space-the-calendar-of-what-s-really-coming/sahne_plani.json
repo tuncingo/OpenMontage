@@ -384,14 +384,15 @@
       "overlay_hint": "stamp MAY SLIP",
       "tur": "renkli_ara",
       "kaynak": "NASA SVS, Hubble Maps Jupiter in 4K",
-      "lisans": "NASA kamu malı",
-      "etiket": "ILLUSTRATION (NASA DATA VISUALIZATION)",
+      "lisans": "kendi; NASA dokusu",
+      "etiket": "3D VISUALIZATION (based on NASA data)",
       "gorsel_olay": [
         "overlay"
       ],
       "ai_gorsel": false,
       "start_s": 76.58,
-      "kaynak_ekran": "NASA's Goddard Space Flight Center SVS · Jupiter map from Hubble images (NASA, ESA)"
+      "kaynak_ekran": "Planet textures: NASA · Calendar ring and pins: illustrative",
+      "uc_boyut": true
     },
     {
       "id": 12,

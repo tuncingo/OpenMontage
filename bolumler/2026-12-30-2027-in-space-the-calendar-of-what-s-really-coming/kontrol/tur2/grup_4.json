@@ -1,0 +1,25 @@
+{
+  "batch_score": 8.4,
+  "range": "07:32-08:22",
+  "problems": [
+    {
+      "time": "07:47",
+      "type": "artefakt",
+      "detail": "ESCAPADE ikizleri üst üste dizilmiş: TWIN 1'in alt paneli ile TWIN 2'nin üst paneli birbirine geçiyor ve iki sonda tek bir yapı gibi okunuyor. TWIN 2'nin alt panelinin ucu da TARGET damgasının arkasında kalıyor (sahne 70).",
+      "fix": "İki sondayı yatayda yaklaşık 70-90 px (960x540 karede) kaydırıp çapraz diz veya ölçeklerini yaklaşık %15 küçült; paneller arasında ve TARGET damgasının üstünde en az 12 px boşluk kalsın."
+    },
+    {
+      "time": "07:52",
+      "type": "artefakt",
+      "detail": "Yörünge elipsleri Mars diskinin dışına taşacak şekilde genişlemiş, ancak sarı elips neredeyse tam yandan görünüyor: Mars'ın üzerinden geçen düz, kesikli bir çizgi (mavi çizgiyle X) gibi okunuyor, yörünge hissi zayıf (07:52-07:57, sahne 71).",
+      "fix": "Sarı yörüngenin kameraya göre eğimini artırıp elips biçimi belli olacak kadar açın (kısa eksen en az Mars yarıçapının yarısı); arkada kalan yay gezegen tarafından gizlensin."
+    },
+    {
+      "time": "07:32",
+      "type": "tekrar",
+      "detail": "Sahne 68-71 boyunca (yaklaşık 07:27-07:58, 31 sn) aynı düzen sürüyor: düz mavi zemin, turuncu Mars küresi, basit sonda ve sol altta TARGET damgası. Hareket ve yazılar değişiyor, zemin tonu da hafif farklı, ama görsel olarak birbirine çok benziyor. Küçük sorun, yayını engellemez.",
+      "fix": "İsteğe bağlı: sahne 70'in başında (yaklaşık 07:44) 3-4 sn gerçek bir NASA Mars görüntüsü ara sahnesi ekle veya kamerayı Mars'ın kutbundan belirgin farklı bir açıya al; anlatım ve süre değişmesin."
+    }
+  ],
+  "notes": "Görülen kareler: t_0450-t_0500 (11 kare; gerçek zaman = dosya saniyesi + 2,5 sn). Birinci turdaki sorunların durumu: Ağustos etiket çakışması (LUCY / 7 AUG / 2 AUG) çözüldü; '6–20 FEB' etiketi ve PLATO iğnesi düzeltildi; ay adları çoğunlukla okunuyor (yanlarda dik duruyor); MMX modeli artık üst etiketin arkasına girmiyor (sol panel kenara çok yakın ama kesilmesi fark edilmiyor); TWIN 1 paneli üstten taşmıyor; yörünge elipsleri ve 31 sn'lik benzer düzen yalnızca kısmen / çözülmedi (yukarıda). Önemsiz: 08:07'de 'ESCAPADE' ile '2 AUG' kutuları köşeden birkaç piksel değiyor ve Jüpiter küresi 'SEP' yazısını kısmen örtüyor. (1) Etiket: tüm 3B/CGI karelerde '3D VISUALIZATION' veya 'ILLUSTRATION (NASA DATA VISUALIZATION)' etiketi ve kaynak satırı var; 2024 tutulma karesinde 'REAL FOOTAGE · 2024, NOT 2027' doğru. Eksik yok. (2) Kredi: ekrandaki kaynaklar (NASA Mars dokusu, Westerlund 2 NASA/ESA/STScI, Blue Marble, DE421, Mazatlán 2024) credits.txt ile uyumlu. (3) Renk dengesi: 3B zeminler parlak mavi, ardından renkli Westerlund 2; tek tonlu turuncu kare dizisi yok. Son kare (08:22) büyük oranda siyah, gerçek tam tutulmanın doğası; karartma değil. (4) Ardışık sahne türleri farklı (diyagram, sayi, misyon, sayi, diyagram, renkli_ara, diyagram, capa); örneklenen karelerde 4 sn'den uzun donuk görüntü saptanmadı (5 sn aralıklı karelerle hareket tam doğrulanamaz). (5) Yapay zekâ görseli payı: 0. Altyazılar okunaklı, başlık kutularıyla çakışmıyor. Sahne 74'te yalnızca iz şeridi görünüyor, plandaki hareketli gölge tek karede seçilemiyor; videoda bakılması iyi olur."
+}

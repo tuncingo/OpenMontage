@@ -1,0 +1,43 @@
+{
+  "batch_score": 8.5,
+  "range": "02:32-04:57",
+  "problems": [
+    {
+      "time": "03:17",
+      "type": "tekrar",
+      "detail": "03:17 ve 03:22 kareleri (t_0195, t_0200; sahne 31 ve 32 art arda, yaklaşık 03:13-03:25) neredeyse aynı kompozisyon: solda aynı Merkür küresi, sağda üstte MPO, altta MIO, mavi zemin. Yalnızca yazı değişiyor; yörüngeye giriş ve ayrılma görsel olarak hissedilmiyor.",
+      "fix": "Sahne 32'de farklı bir kadraj kullan: önce tek parça aracın yörüngeye kıvrılarak girdiğini Merkür'ün yakın planında göster ('NOV'), sonra iki yörünge aracının gözle görülür biçimde birbirinden ayrılmasını yakın planda göster ('DEC')."
+    },
+    {
+      "time": "03:27",
+      "type": "artefakt",
+      "detail": "'ENGINE BURN' etiketli karede (t_0205) motordan alev ya da itki izi görünmüyor; araç öylece duruyor. İzleyici yanmayı ve erken kesilmesini anlayamıyor.",
+      "fix": "Cümlenin başında belirgin bir motor alevi göster, 'cut short' sözünde söndür ve etiketi aynı anda 'BURN CUT SHORT' yap. Alev zaten varsa süresini bu ana kadar uzat."
+    },
+    {
+      "time": "02:37",
+      "type": "okunabilirlik",
+      "detail": "Küre karesindeki (t_0155) turuncu çizginin ne olduğu ana görüntüde yazmıyor; yalnızca küçük kaynak satırında 'Sunset line' geçiyor. 'FAR WEST: LIKELY MISSED' yazısı hangi tarafın kaçırdığını haritada göstermiyor ve doğu için bir işaret yok.",
+      "fix": "Çizginin yanına 'SUNSET LINE' etiketi koy; doğu tarafına 'EAST: MOON ALREADY UP', batı tarafına 'FAR WEST: LIKELY MISSED' etiketini yerleştir."
+    },
+    {
+      "time": "02:56",
+      "type": "artefakt",
+      "detail": "Plato karesinde (t_0175) sol kenarda yarısı kadraj dışında kalan, hiçbir nesneye bağlanmayan sarı bir yay var; çizim hatası gibi duruyor.",
+      "fix": "Yayı kaldır ya da neyin yörüngesiyse (ör. Güneş çevresi) tamamını ve merkezindeki cismi kadraja alıp etiketle."
+    },
+    {
+      "time": "04:07",
+      "type": "okunabilirlik",
+      "detail": "Artemis III planında (t_0245) Florida'dan çıkan fırlatma yayı Atlantik'i geçip mürettebat kutusunun arkasına giriyor ve 'ONE FROM ESA' etiketine bağlanıyormuş gibi görünüyor; Avrupa/Afrika'ya uçuş gibi de okunabiliyor.",
+      "fix": "Yayı kısa tutup Dünya çevresinde bir alçak yörünge halkasına bağla ('LOW EARTH ORBIT' etiketiyle); yay mürettebat kutusunun ve ESA etiketinin arkasından geçmesin."
+    },
+    {
+      "time": "04:22",
+      "type": "tempo",
+      "detail": "04:22-04:31 arasında (t_0260, t_0265; yaklaşık 9 sn) aynı alttan Artemis III çekimi sürüyor, yalnızca kart yazıları ekleniyor. Ardından sahne 41 de yine aynı roket (toplam yaklaşık 16 sn; açılar farklı).",
+      "fix": "'And the landers have to be ready too' cümlesinde (yaklaşık 04:28) genel iniş aracı 3B görüntüsüne kes ('ILLUSTRATION' etiketiyle, şirket tasarımı olmadan)."
+    }
+  ],
+  "notes": "Kare zamanı dosya adındaki saniye + 2,5 sn. Birinci tur: ay doğumu uzun bekleme ve kredi, Carina kredi/etiket, küçük ay ile asteroidin üst üste binmesi, güneş kalkanı kartı (üstü çizili satır ve zemin değişimi), soru işareti kutusu, SDO/KSC karışık kredi ve t_0235 ile t_0265 benzerliği çözüldü. Plato karesindeki eski küre/çizgi hatası da giderilmiş (yerine sol kenarda küçük bir yay sorunu var). Merkür bloğu belirgin biçimde çeşitlenmiş, yalnızca 03:13-03:25 hâlâ tekdüze. Artemis bloğu kısmen çözüldü. (1) Etiket: bu gruptaki tüm CGI, animasyon, 3B ve kart karelerinde etiket ile kaynak satırı var; arşiv görüntüleri 'NOT 2027', 'NOT ARTEMIS III' gibi doğru etiketli. (2) Kredi: ekrandaki kaynaklar (NHQ201907160022, Carina AstroViz, MESSENGER, SDO, NASA/MSFC ve KSC Artemis, SVS Ay, Mazatlán) credits.txt ile uyumlu; ISS kliplerinin hangi credits.txt dosyasına karşılık geldiği ekrandan tek tek doğrulanamadı. Lisanslar ekranda yazmıyor. (3) Renk dengesi: iyi; mavi 3B zeminler, renkli Merkür, turuncu yalnızca kısa SDO karesinde. Koyu kare yalnızca 04:47 gerçek tam tutulma ve içerik gereği kabul edilebilir. Cam gibi ya da bulanık kare görülmedi. (4) 4 sn üstü aynı görsel: 03:13-03:25 Merkür düzeni, 04:22-04:31 Artemis çekimi; 03:00-03:10 ISS klibi hareketli ve kart adımlı olduğu için sorun sayılmadı. Art arda aynı türde hissedilen sahneler: 31-32 ve 40-41. (5) AI görsel payı: 0; AI artefaktı, sahte yazı ya da filigran görülmedi. Doğrulanamayan nokta: 04:57'de sayaç '0:00' iken anlatım '6 dakika 22' diyor; sahne 45 yaklaşık 05:02'de bittiği ve örnek karelerde sonrası olmadığı için sayacın 6:22'ye ulaştığı videoda ayrıca kontrol edilmeli. Yazılar telefonda okunuyor, güvenli alan dışına taşma ya da altyazı çakışması yok."
+}

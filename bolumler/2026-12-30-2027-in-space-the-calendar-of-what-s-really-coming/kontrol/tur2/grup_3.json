@@ -1,0 +1,49 @@
+{
+  "batch_score": 8.3,
+  "range": "05:02-07:28",
+  "problems": [
+    {
+      "time": "07:12",
+      "type": "okunabilirlik",
+      "detail": "Sahne 65 (432,1-436,8 sn; kare 432,5 sn): anlatımın konusu olan Lucy aracı alt kenarda yarı kesik; altyazı ile kaynak satırının arkasında kalıyor. İlk turdaki sorun çözülmemiş.",
+      "fix": "Kamera hedefini ya da Lucy'nin yolunu yukarı al; araç sahnenin başından sonuna altyazı bandının üstünde (y en fazla %80) tam görünsün."
+    },
+    {
+      "time": "07:22",
+      "type": "artefakt",
+      "detail": "Sahne 66 (kare 442,5 sn): Dinkinesh'in uydusu sağ altta, sol kenarı cetvelle kesilmiş gibi düz biten ince bir dilim olarak görünüyor. Ekran hatası ya da leke izlenimi veriyor. İlk turdaki sorun çözülmemiş.",
+      "fix": "Kırpmayı ve yakınlaştırmayı uydunun tamamı görünecek şekilde değiştir. Kaynak klipte uydu zaten kesikse o bölümü kullanma ya da uydunun tam göründüğü ana geç."
+    },
+    {
+      "time": "06:05",
+      "type": "tempo",
+      "detail": "Sahne 56 (364,5-372,9 sn; kareler 367,5 ve 372,5 sn): aynı Bennu fotoğrafı yaklaşık 8 sn duruyor. Aralık çubuğu artık çiziliyor, ama görüntünün kendisi neredeyse hiç hareket etmiyor ve 6 sn sınırını aşıyor.",
+      "fix": "Yaklaşık 4. saniyede belirgin bir yakın plana geç ya da yakınlaştırma ve kaydırmayı gözle görülür düzeyde artır. Dönen Bennu görüntüsü de kullanılabilir."
+    },
+    {
+      "time": "05:55",
+      "type": "tekrar",
+      "detail": "Sahne 54-55 (yaklaşık 355-364,5 sn; kareler 357,5 ve 362,5 sn): aynı bej kaya modeli, aynı zeminde ve ortada yaklaşık 9 sn kalıyor. Yalnızca boyutu biraz büyüyor ve üstüne çubukla sayaç ekleniyor.",
+      "fix": "Sahne 55'in başında kamera açısını ve kadrajı belirgin biçimde değiştir (ör. yüzeye yakın yan plan, noktanın yüzeyde yürümesi)."
+    },
+    {
+      "time": "07:02",
+      "type": "okunabilirlik",
+      "detail": "Sahne 63 (kare 422,5 sn): 40 millik Eurybates karşılaştırma dairesi Polymele'nin küçük uydusunun ve 'ITS SMALL MOON' etiketinin içinden geçiyor. İzleyici daireyi uydunun yörüngesi sanabilir.",
+      "fix": "Daireyi uydu belirmeden önce söndür ya da uyduyu dairenin belirgin biçimde dışına veya içine al. 'EURYBATES, 40 MI' etiketini kısa bir çizgiyle daireye bağla."
+    },
+    {
+      "time": "06:52",
+      "type": "teknik",
+      "detail": "Sahne 62 (kare 412,5 sn): Lucy'nin güneş paneli sol üst kenarda, gövdesi görünmeden yarım bir disk olarak duruyor ve sol üstteki etiketin hemen altında yabancı bir nesne gibi görünüyor.",
+      "fix": "Aracın geçiş yolunu kadrajın içine al; gövde ve iki panel birlikte, etiketlerin altından geçsin."
+    },
+    {
+      "time": "06:17",
+      "type": "artefakt",
+      "detail": "Sahne 57 (kare 377,5 sn): ISS yıldız fotoğrafının üst kenarında kesik, parlak beyaz bir parça (istasyon donanımı) görünüyor; başlığın üstünde leke gibi duruyor. Planlanan dürbün dairesi de bu karede yok.",
+      "fix": "Fotoğrafı biraz büyütüp yukarıdan kırp, beyaz parça kadraj dışında kalsın. Dürbün dairesini ekleyerek yaklaşık 9 sn süren sahneye hareket kat."
+    }
+  ],
+  "notes": "Görülen 30 kare: dosya adı 300-445 sn, gerçek video zamanı +2,5 sn; 'time' alanı gerçek zamana göredir.\nİlk tur (tur1/grup_3.json) durumu: 'THE MOON'S PATH' etiketi ve başlığın yörüngeyi kapatması çözülmüş. Eurybates adı ve boyutu çözülmüş. Eurybates modeli artık 1999 AN10'dan farklı ve açı değişiyor (yaklaşık 15 sn aynı model sürüyor, kabul edilebilir). Polymele ölçek çubuğu, 40 mil dairesi ve kalabalık ekran çözülmüş (kalan küçük çakışma ayrıca yazıldı). Lucy kredisi çözülmüş. MMX etiketi çakışması çözülmüş. Kısmen ya da hiç çözülmeyenler: 1999 AN10 kayasının tekrarı, Bennu'nun durağanlığı, Lucy'nin alt kenarda kesilmesi, Dinkinesh uydusunun kesilmesi.\n(1) Etiketler: bu gruptaki bütün CGI, animasyon ve 3B karelerde etiket ve kaynak satırı var. Gerçek görüntülerde arşiv etiketleri doğru (2024 tutulması 'NOT 2027', ISS, SDO, Bennu 'NOT 1999 AN10', Dinkinesh 'NOT A TROJAN').\n(2) credits.txt: ekrandaki kaynaklarla uyumlu (Lucy için Conceptual Image Lab, Bennu, Dinkinesh, Orion, ISS, Mazatlán, Blue Marble, Mars dokusu). Uyumsuzluk görülmedi.\n(3) Renk dengesi: iyi. luma.txt (tüm video): ilk kare 150,6, ortalama 105,8, p10 61,8, tek tonlu pay 0,11, en uzun dizi 6 sn. Bu grupta arka arkaya ikiden fazla turuncu/kahverengi kare yok. Maine yakın planında (317,5 sn) harita dokusu hafif yumuşak, ama okunuyor.\n(4) 4 sn'den uzun aynı görüntü: 05:55 ve 06:05 maddeleri; 06:17 (ISS fotoğrafı, yaklaşık 9 sn) tek karede görüldüğü için hareketi doğrulanamadı. Plandaki 'tur' alanında bu aralıkta arka arkaya aynı tür yok.\n(5) AI görsel payı: 0.\nKontrol önerisi: 397,5 sn karesinde anlatım Lucy'nin Truvalılara ulaştığını söylerken araç hâlâ iç yörüngede; sahne sonunda (yaklaşık 401 sn) sürüye vardığını videoda doğrulayın. Eurybates sahnelerinde Queta perspektif yüzünden 407,5 sn'de olduğundan büyük görünüyor; kaynak satırına 'Sizes not to scale' eklemek iyi olur."
+}
